@@ -1,68 +1,51 @@
 {
-  "headline": "Last session: Sensex and Nifty snapped their four-week winning streak as benchmark indices ended lower.",
+  "headline": "Market closed for weekend; SEBI evaluates pre-IPO trading platform as data centre expansion scales up",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Tuesday, 1 December.",
-    "nextOpen": "Tuesday, 1 December"
+    "nextOpen": "2026-12-01T09:15:00+05:30"
   },
   "why": [
-    "Brent crude oil rising above $97 put pressure on market sentiment.",
-    "IT stocks dragged down indices during Friday's session.",
-    "Sensex tumbled nearly 1,000 points following a mid-week recovery.",
-    "Profit-booking resulted in snapping a four-week winning streak."
+    "The market is closed today for the weekend.",
+    "Trading is scheduled to resume on Tuesday, 1 December."
   ],
   "whatHappening": [
-    "Sensex and Nifty50 ended their four-week rally to close in the red.",
-    "Nifty fell below the 25,650 level during Friday's trading session.",
-    "TCS led weekly gains among major stocks while Tata Steel lagged.",
-    "Metals outperformed early on Friday even as IT dragged broader markets."
+    "SEBI is considering the creation of a separate trading platform for shares of companies planning IPOs.",
+    "Knight Frank reports that India's data centre expansion is shifting toward larger, more centralized facilities.",
+    "The government has imposed stock limits on raw jute, requiring surplus offloading by December 10.",
+    "Comparative data reveals that gold has outperformed the Nifty index over the last five years despite a 30% crash."
   ],
-  "stocksInNews": [
-    {
-      "symbol": "TCS",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "TATASTEEL",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        15
-      ]
-    }
-  ],
-  "summary": "On the last trading day, Indian benchmark indices snapped a four-week winning streak to close in the red. Sensex tumbled nearly 1,000 points with Nifty slipping below 25,650 due to pressure from IT stocks and rising crude oil prices. TCS emerged as a leading gainer in weekly trends while Tata Steel lagged.",
-  "updatedAt": "2026-11-28T14:32:32.240Z",
+  "stocksInNews": [],
+  "summary": "The Indian stock market is currently closed for the weekend, with the next session set for Tuesday. Key regulatory developments include SEBI's proposal for a pre-IPO share platform and new government mandates on jute stocks. Additionally, reports highlight significant structural shifts in India's data centre industry.",
+  "updatedAt": "2026-11-28T14:53:21.810Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-11-28",
   "articleKeys": [
+    "indias data centre expansion shifts to larger facilities knight frank",
+    "sebi weighs separate trading platform for shares of companies eyeing ipos",
     "274 ancient sculptures one villages refusal why jageshwar is fighting asis move to delhi",
     "two exjudges crpf guard only 50 devotees how karthigai deepam was finally lit at thiruparankundram",
     "wall streets most feared investor just lost 23 billion the mistake is one retail investors make too",
+    "govt imposes raw jute stock limits directs offloading of surplus by dec 10",
     "maharashtra asks schools not to stop st students from appearing for exams over delayed payments",
     "ramayana producer namit malhotra breaks silence on claims of ravanas glorification",
     "gold crashed 30 yet it still beat nifty over 5 years heres the data",
-    "for suhana khan king song daddy cool is definitely party track of the year",
-    "malaika aroras october photo dump from arhaans birthday to moments from the month",
-    "trapped in a severe debt cycle man seeks pm modis help after trading losses",
-    "lastminute cat exam preparation heres how to decide what to solve skip and revisit",
-    "stock market update 27 november 2026 sensex down by over 150 points nifty 50 below 25900 in early trading kotak neo",
-    "sensex nifty trade lower as it drags metals outperform hdfc sky",
-    "indian stock markets end in red nifty and sensex snap fourweek winning streak telangana today",
-    "sensex gains nearly 400 pts in early trade as it stocks rally nifty below 25900 dd news",
-    "stock market this week sensex nifty snap midweek recovery as brent crude tops 97 the indian awaaz",
-    "market weekly wrap nifty50 sensex end 4week rally tata steel lags tcs leads gains upstox",
-    "stock market update 26 november 2026 sensex drops over 150 points nifty 50 below 25750 in early trade kotak neo",
-    "sensex opens flat nifty slips as it stocks lead early gains hdfc sky",
-    "stock market update 25 november 2026 sensex zooms over 1450 points nifty 50 above 25750 in early trading kotak neo",
-    "stock market today sensex tumbles nearly 1000 points nifty50 below 25650 after 2day rally key reaso the times of india"
+    "for suhana khan king song daddy cool is definitely party track of the year"
   ],
   "articles": [
+    {
+      "title": "India's data centre expansion shifts to larger facilities: Knight Frank",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html",
+      "publishedAt": "Sat, 28 Nov 2026 19:21:16 +0530"
+    },
+    {
+      "title": "Sebi weighs separate trading platform for shares of companies eyeing IPOs",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html",
+      "publishedAt": "Sat, 28 Nov 2026 19:13:13 +0530"
+    },
     {
       "title": "274 Ancient Sculptures, One Village's Refusal: Why Jageshwar Is Fighting ASI's Move To Delhi",
       "source": "Zerodha Pulse",
@@ -80,6 +63,12 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/wall-streets-most-feared-investor-just-lost-23-billion-the-mistake-is-one-retail-investors-make-too-12389527#publisher=newsstand",
       "publishedAt": "Sat, 28 Nov 2026 19:04:51 +0530"
+    },
+    {
+      "title": "Govt imposes raw jute stock limits, directs offloading of surplus by Dec 10",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/news/govt-imposes-raw-jute-stock-limits-directs-offloading-of-surplus-by-dec-10-126112800666_1.html",
+      "publishedAt": "Sat, 28 Nov 2026 19:04:17 +0530"
     },
     {
       "title": "Maharashtra Asks Schools Not to Stop ST Students From Appearing For Exams Over Delayed Payments",
@@ -104,84 +93,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/suhana-khan-is-daddy-cool-shah-rukh-khans-biggest-cheerleader-12389133#publisher=newsstand",
       "publishedAt": "Sat, 28 Nov 2026 18:03:13 +0530"
-    },
-    {
-      "title": "Malaika Arora's October Photo Dump: From Arhaan's Birthday To Moments From The Month",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/malaika-aroras-october-photo-dump-from-arhaans-birthday-to-moments-from-the-month-12389129#publisher=newsstand",
-      "publishedAt": "Sat, 28 Nov 2026 17:49:08 +0530"
-    },
-    {
-      "title": "'Trapped In A Severe Debt Cycle': Man Seeks PM Modi's Help After Trading Losses",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/trapped-in-a-severe-debt-cycle-man-suffering-losses-from-trading-seeks-help-from-pm-modi-12388618#publisher=newsstand",
-      "publishedAt": "Sat, 28 Nov 2026 17:41:34 +0530"
-    },
-    {
-      "title": "Last-Minute CAT Exam Preparation? Here's How To Decide What To Solve, Skip And Revisit",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/last-minute-cat-exam-2026-preparation-heres-how-to-decide-what-to-solve-skip-and-revisit-12389187#publisher=newsstand",
-      "publishedAt": "Sat, 28 Nov 2026 17:41:23 +0530"
-    },
-    {
-      "title": "Stock Market Update 27 November 2026: Sensex Down by Over 150 Points; Nifty 50 Below 25,900 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjIwZ0pNcTkyb0RpSlpuSmNjamg0a19LU0tOV2F1eGdqd1hxWjRrYkM2Z2JXLWtLU21fSGxYQXdxRURpYXI3SzUyNExickxaLTFTbkhfamREME9jSFpvMVhtLVRtcmExbjJ1QVRiSUpXR2htU0NUUmx6MmRfc2hxVld4UHhJX1lxRXNuMVBaMnlIQ0pTSXJj?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 04:23:39 GMT"
-    },
-    {
-      "title": "Sensex, Nifty Trade Lower as IT Drags; Metals Outperform - HDFC Sky",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeUxkbUJBd1IxTVF0bG1ja3F5SEY1T0Z4Rm5tOGZlNGh4dFpRRlZ4LXVxekE1YTZqOFBwWHp5ZWtMelNlWlllYlVGSkpab2VZa3N4Ry0tWFB4aFVFdy1iWGFNUUcxaDVDT2duUU01NHEzZWItZjN4Tmh1MkJzWmZYSk5UVUVKSDNoOWFzQXNJN0hsdl9xMW5nbkNSU1BkY0EtcXlYTENuRFZTbjlHbHdncmt1SjJTX0tyUDYxU0dxbG5DVHlHU1o2WFNLV0VOU2FrNzNlME9jb0RjcE9lMUFSdDM4dFZYeEM5MXV4amJRZktpS1VoQ0tJSnlkbUdJZ1VLOEE?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 04:49:39 GMT"
-    },
-    {
-      "title": "Indian stock markets end in red, Nifty and Sensex snap four-week winning streak - Telangana Today",
-      "source": "Telangana Today",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU82Tkxxb3JQa0R4MVhLSDdoUXZudHRBYTZlalJLN3lEOVlZQ1ROZWVEcllfUmxpdVQtcDJ3UGJBUU5VcWNUTmVhWlY3U2NUdEx0aDVvUFdnMjM5MTU2dFNtU2pHYUhZS1lsTnpIMjBCa0J3NFBBMUlISXpzd1JMUkJKV3cwVHZ0RXpYNVNWeTRmX3ZVSkRSbk1SdjJPRUhMWHJsOEFjZHQ?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 06:22:32 GMT"
-    },
-    {
-      "title": "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFBWZ1RaVnhOeTdEYXVremNXa3loSjlfT3lDd2VNMkZrLUg5YTAwVDRJLWJNeDJlbUFYZHRESUY0MVE4VVdILW9aRjBIUTgxQ3lZOXVOMFBjdDY5eGJ6SkNVNlZFVi1TWWtUTElkcmk0LTJRX3A0ZGphdkVDUkQwSUlaa0RXVTJZclJJZTZURTRwZjNnV2I0dFJ4aU80bzRMSHFHMS1Ba1A?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 04:43:27 GMT"
-    },
-    {
-      "title": "Stock Market This Week: Sensex, Nifty Snap Mid-Week Recovery as Brent Crude Tops $97 - The Indian Awaaz",
-      "source": "The Indian Awaaz",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTdFM18xNkkzV2NJczhEYTVoSnVRRXZEeEc2TlJydlM4OWRDZVA3bkZCb0Nsbk9qbjhsSUR6YkU4SkRRYTZWVTE3LVZnY3F4VjMxTHdDcUt5Ty1ZR2xsbGo3b2FSYWR4ZHBoTmdzRllMUE9HaUd4dUVMRmp5T2dFc0RQSVdRWUdhNXNKQTVzSjNIakRvNE9mSFYtMkdNUHZpNmFTOTRGMFIwdW9JRnY3V19xUl9zdElJY0xv?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 15:41:00 GMT"
-    },
-    {
-      "title": "Market weekly wrap: NIFTY50, SENSEX end 4-week rally; Tata Steel lags, TCS leads gains - Upstox",
-      "source": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNHRVLXBOMlc0UlhQeUMzN0ZFamtwdTdCOVhGdUhWVXFFNkctUkN4cGlJd0R2c0lEYVZabzZrMU1uN1dyc2lLOEtWbnJMZVFpbDU2VFpnbVNNWjJVQThqUUhoa2dSZWFyRFZMT00xYU55OGF5Q2g2NUx5NVdMM1UzN3BMS2FVTG9LdTh3RlRiQ01jSTREN0NOekYzQVZCSlhKWTlmSWJmaHh6ZFRWQlFHN3NtanVrU3ZjU2JtMG50QkNpdU1VTWQ5SzRZcXFUNG1nUS1JWm9QRDJJUQ?oc=5",
-      "publishedAt": "Sat, 28 Nov 2026 04:06:39 GMT"
-    },
-    {
-      "title": "Stock Market Update 26 November 2026: Sensex Drops Over 150 Points; Nifty 50 Below 25,750 in Early Trade - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazZmZzFJeFNOOWhnM2pZUjlZM096TENxc05IbkVZdC1HNmJ5MUpnVHdjQUMwMlFiWkhiclVLaHJVTVRoTkFSUUFsM1o0NlFNNm81VHY5Yl9QVE1jQ2NHdVZMd3B1MUtqV2EyNFpSVXA4czh5b0RUTllseEZGS2FNbTcxZjBiaWJHckVxNF8tbmktOUNhb3RZ?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 04:13:52 GMT"
-    },
-    {
-      "title": "Sensex Opens Flat, Nifty Slips as IT Stocks Lead Early Gains - HDFC Sky",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaHlsV0VsR2Zlc196dnk4WnU3SEFnSWVmVS1uVFExMW9rTmxNTUR3ZkYtR25Ka2V1cm01SEJhY2hIS2lBQ3RJZ0ZXX0VyYzdPcDZWNFU3OFZQaGE2bjZZdHN1d21yY2thQzJpZDNjc19SVzZLQjMzMzBUalc1Tm5ELUR5RjI1b3ZJZk5LbXJFaW5sbjdJUkRwT21VX2R6SlhnZERpUE10SzJLT0dsaUJzVmhWcVJtVWM2SzJsanM2ZmEyZElIeFo5QUJQcFVqTDNNbGZ5bnNaNmQ3d0U0enZXemlFMGhhR1p1cFJTcm96OUM?oc=5",
-      "publishedAt": "Thu, 26 Nov 2026 04:36:12 GMT"
-    },
-    {
-      "title": "Stock Market Update 25 November 2026: Sensex Zooms Over 1,450 Points; Nifty 50 Above 25,750 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzNLMF9hSlJxZW1LR01nbFFfVEhZb0pSM29YMXpySkthcUpTMHg0S2hNVnNyVnN1Tk5TaF9sd2lrNkM0VGtFTllMRjlZMF9yT3B1MnVQelpIZ2FHdHVsOHVEaV9JbnhLc0NKeVBVbzlvVFV5TFZJNjdleFhmcmhIU29mU3BHWWw4cGlIZVg0X2MwQmlkUEJJ?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 04:03:51 GMT"
-    },
-    {
-      "title": "Stock market today: Sensex tumbles nearly 1000 points, Nifty50 below 25,650 after 2-day rally - key reaso - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNkhJTEZQZWR5UGtmNWl6MzdIM0hqM3lRbWZzT0xsZ1J0LVplVXNZejNGU1dueVdQRXlVRkExQzllbzlJZ0RRQmxvbHdCbmEtRWxEU1M0WXRLSDlaS2Y4aFMtSl9LSnRDN2lsWGd4dlBicHlkTjNpd2M4MGF0SjVmbHdNOGtwVDBsS2xFZG8zV0tPVW0tOFBNdTZUY2I2WmtPZE1PYmV3OHZGLU9SLXhJeGM1YVJKa0NtZm9WX2pqLWNRVVVSUnFzOXR5dVZtSzN4YjJOY2dHZ1NhZmFvRmtkVkcwQWVkaXV4dmhVemV6WFk4V1FyR1ZtZVBia0czLU96Z0pCYjdEbHlyUGw3MUg0STA3bURTS0ppMGRUeDdlNTlyX3NRLVpF0gGsAkFVX3lxTE5nM18zX0ZQVm9IOE56clFkZGpCVGRBN2lDelNiZnU5Z2V3X3JLbG9XZEtKbzN5VjR1ems3eEZmTktaM3VWN3JzT1B6TllmUk5TRU9zQzgzUHBIS0k1SHVHY2VwclVNcUFjcUZzN0ZJdVFHb2VPOFAtWXg0eVBWYnZMcHFZTTRuVEhKQVRvcW5kcnN6bDN3Y1BlaWFodVVwXy05YWUtazZQd2FOMHA1elZVSUI5T1h4WV9yREw2RFE3U3JkTHVPV2k2T0Q2alRRNER6dl9qREtxdDZYWUhJdHRLV19zbnpyNk5zNGVhX29mWWJEV0VEUHRXM0F1WkdHVGJnM080M3ZRSXBVVDFTeHliSmF3a3AwSkZ3N1o2a3Z4Y2dHNDlqNlQ1ZmZwUA?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 10:37:00 GMT"
     }
   ]
 }
