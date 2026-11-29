@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex tumbled nearly 1,000 points as Indian benchmark indices snapped a two-day rally amid profit booking.",
+  "headline": "Last session: Sensex tumbles nearly 1,000 points as markets snap 2-day rally amid profit booking",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,33 +7,50 @@
     "nextOpen": "Tuesday, 1 December"
   },
   "why": [
-    "Profit booking heavily weighed on market sentiment after a brief two-day mid-week recovery.",
-    "Brent crude oil prices topped $97 per barrel, creating headwinds for Indian equities.",
-    "Weakness in IT stocks dragged the broader market lower during the session.",
-    "Key technical support levels for Nifty slipped toward 25,400 after Friday's decline."
+    "Sensex tumbled nearly 1,000 points as indices snapped a two-day recovery run.",
+    "Profit booking across heavyweights triggered selling pressure during the session.",
+    "IT sector weakness dragged the broader market lower.",
+    "Rising crude oil prices exerted pressure as Brent crude topped $97 per barrel."
   ],
   "whatHappening": [
-    "In the last session, Sensex tumbled nearly 1,000 points while Nifty 50 closed below the 25,650 mark.",
-    "Metals outperformed the broader market even as IT sector stocks saw significant selling pressure.",
-    "Foreign investors poured ₹9,535 crore into Fully Accessible Route (FAR) bonds in November.",
-    "Options traders adopted a cautious stance despite Indian equities leading global market gains in November."
+    "BAT is set to sell a 6.3% stake in ITC Hotels via a block deal worth ₹2,288 crore.",
+    "Greaves Electric Mobility is contemplating expanding manufacturing capacity for its Ampere EV business.",
+    "Nifty support key levels dropped toward 25,400 following Friday's market slump.",
+    "Metal stocks managed to outperform even as broader markets traded in the red."
   ],
-  "stocksInNews": [],
-  "summary": "On the last trading session, Indian stock markets snapped a two-day rally as the Sensex tumbled nearly 1,000 points and Nifty fell below 25,650. The sharp drop was driven by profit booking, weakness in IT stocks, and Brent crude topping $97 per barrel. Markets are closed today for the weekend and will reopen on Tuesday, 1 December.",
-  "updatedAt": "2026-11-29T14:31:27.313Z",
+  "stocksInNews": [
+    {
+      "symbol": "ITCHOTELS",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "GREAVESCOT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        3
+      ]
+    }
+  ],
+  "summary": "On the last trading day, Indian benchmark indices snapped a two-day rally with the Sensex tumbling nearly 1,000 points amid heavy profit booking and weakness in IT stocks. Brent crude rising above $97 per barrel added to cautious market sentiment. Key corporate updates included BAT's proposed block deal in ITC Hotels and Greaves Electric Mobility's EV capacity expansion plans.",
+  "updatedAt": "2026-11-29T15:01:39.818Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-11-29",
   "articleKeys": [
+    "adventures overland targeting rs 150rs 200 crore revenue in fy30",
+    "bat to sell 63 stake in itc hotels via block deal worth 2288 crore",
+    "agilent bets on indias shift to biologics to drive next phase of growth",
+    "greaves electric mobility mulls set up of additional manufacturing capacity for ampere twowheeler ev business",
+    "how one ceos exit and return sent wall streets fear gauge on a wild ride",
+    "cat 2026 slot 2 exam analysis sectionwise review expected cutoffs tips for slot 3",
     "memory shortage splits device market phone laptop prices rise earbuds appliances costs fall",
     "ramayana beats dhurandhar 2 in worldwide box office collection",
     "indiaeu fta eight eu regulations may raise costs for small exporters says gtri",
     "trade setup for nov 30 nifty support slips to nearly 25400 after friday slump analysts flag key levels",
-    "bertelsmann india to make up to six investments a year across fy27fy28",
-    "australia hikes onshore student visa fee to a4000 check who is exempt from it",
-    "foreign investors return to far bonds invest 9535 crore in november",
-    "crude oil futures set for volatile week as supply risks loom analysts",
-    "delhis air quality turns very poor experts blame reduced wind speed",
-    "centre to replace two bills introduce constitutional amendment for womens quota",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse",
     "stock market update 27 november 2026 sensex down by over 150 points nifty 50 below 25900 in early trading kotak neo",
     "sensex nifty trade lower as it drags metals outperform hdfc sky",
@@ -46,6 +63,42 @@
     "stock market today sensex tumbles nearly 1000 points nifty50 below 25650 after 2day rally key reaso the times of india"
   ],
   "articles": [
+    {
+      "title": "Adventures Overland Targeting Rs 150-Rs 200 Crore Revenue In FY30",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/adventures-overland-targeting-rs-150-rs-200-crore-revenue-in-fy30-12393063#publisher=newsstand",
+      "publishedAt": "Sun, 29 Nov 2026 19:48:26 +0530"
+    },
+    {
+      "title": "BAT to sell 6.3% stake in ITC Hotels via block deal worth ₹2,288 crore",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html",
+      "publishedAt": "Sun, 29 Nov 2026 19:47:50 +0530"
+    },
+    {
+      "title": "Agilent bets on India's shift to biologics to drive next phase of growth",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/agilent-bets-on-india-s-shift-to-biologics-to-drive-next-phase-of-growth-126112900619_1.html",
+      "publishedAt": "Sun, 29 Nov 2026 19:18:04 +0530"
+    },
+    {
+      "title": "Greaves Electric Mobility Mulls Set Up Of Additional Manufacturing Capacity For Ampere Two-Wheeler EV Business",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/greaves-electric-mobility-mulls-set-up-of-additional-manufacturing-capacity-for-ampere-two-wheeler-ev-12392930#publisher=newsstand",
+      "publishedAt": "Sun, 29 Nov 2026 19:04:41 +0530"
+    },
+    {
+      "title": "How One CEO's Exit And Return Sent Wall Street's Fear Gauge On A Wild Ride",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/the-jensen-effect-from-86-to-30-how-one-ceos-exit-and-return-sent-wall-streets-fear-gauge-on-a-wild-ride-12392913#publisher=newsstand",
+      "publishedAt": "Sun, 29 Nov 2026 19:00:10 +0530"
+    },
+    {
+      "title": "CAT 2026 Slot 2 Exam Analysis: Section-Wise Review, Expected Cutoffs & Tips For Slot 3",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/cat-2026-slot-2-exam-analysis-section-wise-review-expected-cutoffs-12392851#publisher=newsstand",
+      "publishedAt": "Sun, 29 Nov 2026 18:50:40 +0530"
+    },
     {
       "title": "Memory Shortage Splits Device Market: Phone, Laptop Prices Rise; Earbuds, Appliances Costs Fall",
       "source": "Zerodha Pulse",
@@ -69,42 +122,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/trade-setup-for-nov-30-nifty-support-slips-to-nearly-25-400-after-friday-slump-analysts-flag-key-levels-12390268#publisher=newsstand",
       "publishedAt": "Sun, 29 Nov 2026 18:00:01 +0530"
-    },
-    {
-      "title": "Bertelsmann India To Make Up To Six Investments A Year Across FY27-FY28",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/bertelsmann-india-to-make-up-to-six-investments-a-year-across-fy27-fy28-12392684#publisher=newsstand",
-      "publishedAt": "Sun, 29 Nov 2026 17:52:25 +0530"
-    },
-    {
-      "title": "Australia Hikes Onshore Student Visa Fee To A$4,000: Check Who Is Exempt From It",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/australia-hikes-onshore-student-visa-fee-to-a-4-000-check-who-is-exempt-from-it-12392679#publisher=newsstand",
-      "publishedAt": "Sun, 29 Nov 2026 17:51:54 +0530"
-    },
-    {
-      "title": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/news/foreign-investors-return-to-far-bonds-invest-9-535-crore-in-november-126112900514_1.html",
-      "publishedAt": "Sun, 29 Nov 2026 17:49:35 +0530"
-    },
-    {
-      "title": "Crude Oil Futures Set For Volatile Week As Supply Risks Loom: Analysts",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/crude-oil-futures-set-for-volatile-week-as-supply-risks-loom-analysts-12392513#publisher=newsstand",
-      "publishedAt": "Sun, 29 Nov 2026 17:46:37 +0530"
-    },
-    {
-      "title": "Delhi's air quality turns 'very poor', experts blame reduced wind speed",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/delhi-s-air-quality-turns-very-poor-experts-blame-reduced-wind-speed-126112900499_1.html",
-      "publishedAt": "Sun, 29 Nov 2026 17:38:23 +0530"
-    },
-    {
-      "title": "Centre To Replace Two Bills, Introduce Constitutional Amendment For Women's Quota",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/centre-to-replace-two-bills-introduce-constitutional-amendment-for-womens-quota-12392336#publisher=newsstand",
-      "publishedAt": "Sun, 29 Nov 2026 17:35:54 +0530"
     },
     {
       "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
