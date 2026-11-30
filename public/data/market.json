@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty face pressure from IT sector while ICICI Bank and Siemens Energy see positive outlooks",
+  "headline": "Sensex and Nifty eye global cues as Goldman Sachs favors private banks; Exide and Siemens in focus",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "IT stocks are dragging the market benchmarks lower in recent sessions",
-    "Brent crude prices topping $97 per barrel has impacted investor sentiment",
-    "Goldman Sachs has favored ICICI Bank and Kotak Bank due to lower Loan-to-Deposit Ratios",
-    "Motilal Oswal sees a 32% upside for Siemens Energy following strong Q4 results"
+    "Goldman Sachs favors ICICI Bank and Kotak Bank due to lower loan-to-deposit ratios as deposit costs rise.",
+    "Motilal Oswal projects a 32% upside for Siemens Energy following strong Q4 results.",
+    "Exide Industries increases investment in its lithium-ion battery subsidiary to strengthen its position.",
+    "Global markets react to US jobs data focus and signals of a December rate hike from the Bank of Japan."
   ],
   "whatHappening": [
-    "Nifty 50 has been trading below the 25,900 level amid early session volatility",
-    "Exide Industries is strengthening its investment in its lithium-ion battery subsidiary",
-    "Metal stocks have shown outperformance despite broader market weakness",
-    "Gold prices are extending a recovery as global focus shifts to upcoming US jobs data"
+    "Asian markets extend rallies while investors monitor Nvidia performance and upcoming US economic data.",
+    "Oil prices face their first monthly loss in five months due to Middle East export developments.",
+    "Gold prices recover as market focus shifts toward the upcoming US employment reports.",
+    "Indian markets are monitoring a diverse set of stocks including SBI, NTPC, GAIL, and ITC Hotels."
   ],
   "stocksInNews": [
     {
@@ -48,12 +48,60 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        14
+        15
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "GAIL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "LUPIN",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "RAILTEL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "BPCL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
       ]
     }
   ],
-  "summary": "The Indian market is experiencing volatility as IT stocks drag indices lower, though metals and private banks show resilience. Analysts remain bullish on ICICI Bank and Siemens Energy following strong performance metrics and favorable deposit costs. Global cues, including Brent crude at $97 and shifting US economic data, continue to influence domestic trade.",
-  "updatedAt": "2026-11-30T03:01:38.199Z",
+  "summary": "Indian markets open with a focus on private banks like ICICI and Kotak following positive brokerage reports from Goldman Sachs. Exide Industries and Siemens Energy see specific interest due to expansion plans and strong earnings results. Global factors, including oil price drops and US jobs data, continue to influence broader market sentiment.",
+  "updatedAt": "2026-11-30T03:31:30.440Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-11-30",
   "articleKeys": [
@@ -67,15 +115,15 @@
     "japans 10year bond yield jumps as boj chief signals december rate hike",
     "stocks to buy three top stock picks by motilal oswals chandan taparia",
     "dollar hovers near 20month high on ai rally hawkish fed bets",
-    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse",
+    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
     "sensex soars close to 400 pts nifty nears 26600 3 reasons why the stock market is up today kotak neo",
+    "asian shares extend rally as investors eye nvidia woes us jobs data business standard",
     "sensex nifty end lower as it stocks drag market dd news",
     "sensex nifty trade lower as it drags metals outperform hdfc sky",
     "exide industries strengthens lithiumion battery subsidiary investment why defence stocks were rising on friday top buzzing stocks today equitymaster",
-    "stock market this week sensex nifty snap midweek recovery as brent crude tops 97 the indian awaaz",
     "why stock market is down today factors behind the fall of equity benchmarks in todays trade kotak neo",
     "sensex opens flat nifty slips as it stocks lead early gains hdfc sky",
-    "markets fall in early trade after 3day rally sensex tumbles 460 points dd news",
+    "stocks to watch itc hotels lupin sbi ntpc railtel gail bccl bpcl business standard",
     "stock market update 27 november 2026 sensex down by over 150 points nifty 50 below 25900 in early trading kotak neo"
   ],
   "articles": [
@@ -140,8 +188,8 @@
       "publishedAt": "Mon, 30 Nov 2026 07:32:53 +0530"
     },
     {
-      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-      "source": "NSE",
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
+      "source": "NSE India",
       "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
       "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT"
     },
@@ -150,6 +198,12 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
       "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Asian shares extend rally as investors eye Nvidia woes, US jobs data - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0RvbUtsTEUwMmdUM1lMNmJUVFE2aWhtS1p4bnFXN1p4OE04SzJYNDNmdW43VGRjWFVOZTN6LV96OWl2dUxvdEFaNXpiZ1JmZFNWNzZxSTRFYzVyRU0yRjFSLUh3QWxiRkRiWWtHOTBZYTZrWFRlNm5VMkpWVTlNMlVrOXNXd0xoclNoR3JhUzE2REQ3ZjJOYWw4Q2VuSHhRSGxHRTV5bGw4dVBfQ0ZuazQ0WXY1LVc3b3VoUTZ3dXNqWVVYM3JjbUxaVkxVNFHSAdQBQVVfeXFMTWZOWlE1NGZxMjlqcHV4VXdfT2RQd3h2aWQtWG1mdDh5Wmp1ZkxscnBnV2xTeUVWVzhSLWVLUEZsb1NHcTdYRnJkMDFZQzdQTW5CeHdESTR3c3Z5cGNqZnlmQnJybXpkYTRKOW9kZTQ1cFFzN05jb21aQ0t4M0ZoRzROMVFPbnZZT09qbjZ6ZkhoOG5TZHlQZmIzLW15MWpVV2N1cGRlMldEQ2tjblpCZmROcFY1R29LQmFSUFBBdUptQ2l6a19wOTNFb1lLa2V4bWNhejk?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 02:51:02 GMT"
     },
     {
       "title": "Sensex, Nifty end lower as IT stocks drag market - DD News",
@@ -170,12 +224,6 @@
       "publishedAt": "Mon, 30 Nov 2026 00:30:00 GMT"
     },
     {
-      "title": "Stock Market This Week: Sensex, Nifty Snap Mid-Week Recovery as Brent Crude Tops $97 - The Indian Awaaz",
-      "source": "The Indian Awaaz",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTdFM18xNkkzV2NJczhEYTVoSnVRRXZEeEc2TlJydlM4OWRDZVA3bkZCb0Nsbk9qbjhsSUR6YkU4SkRRYTZWVTE3LVZnY3F4VjMxTHdDcUt5Ty1ZR2xsbGo3b2FSYWR4ZHBoTmdzRllMUE9HaUd4dUVMRmp5T2dFc0RQSVdRWUdhNXNKQTVzSjNIakRvNE9mSFYtMkdNUHZpNmFTOTRGMFIwdW9JRnY3V19xUl9zdElJY0xv?oc=5",
-      "publishedAt": "Fri, 27 Nov 2026 15:41:00 GMT"
-    },
-    {
       "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
@@ -188,10 +236,10 @@
       "publishedAt": "Thu, 26 Nov 2026 04:36:12 GMT"
     },
     {
-      "title": "Markets fall in early trade after 3-day rally; Sensex tumbles 460 points - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFJfbmp3X1p4c0Nkb2REMHhWSVNoTE9qTUNiaUloTy10aXVLalZ5TUN4WER5R2w4Y3V0Yzg3TXdsOG9TZFRkdE9INUZsTEZETmRHQmliTWw2d0VPZjNrWTVmNk5lSVBFMFJ5Q0NhVEtZanF1VUpGV2tCUUh2RG5acTNlcWY4Ykc4NWNtQVowRDZqelJRTnJFamprZ3R4dw?oc=5",
-      "publishedAt": "Fri, 13 Nov 2026 05:33:10 GMT"
+      "title": "Stocks to watch: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjZQb3BXNDRGZkJrLU85d1AyQ0hLbnhWXzFBOVh1cHdncVFpejdvcDJFY3lYVWNVR0FhU19fWFVvUmt6QzlNMGVLTzRiajMzdkFUblREZjdNbngxN1VlZ2xvMEN3RVdrWTdSb3pIblRzTjJhcEVJZFVPZzBHWThGdFBveFNyZ0NzdWdXejFOT1hIalY2UzJsX3c4ZWxEWm5sejVLYlVMZkNGSnhsNGpGcGwwYnlYOVpfUTU1QUEtaUVNSG5oS1Y5VWJic9IB0AFBVV95cUxNVWVQRlZ3RlFaOGRSdHlXeUxXTEFTVXdDOWxGNS15WUdETmRuVXdYNDRFLVpGM3owZ0k3OXJCckg1aUg5UEg3STEyRW1ZTkJzYlNqdnpzNENLVU1jN1A2ckV4RFBQWVhGQnpxZkI4eFVnU1JJbE1TLVVESG51UGpmc2JJUFBXbkpRS3Jsc09pQzRnSDFBdUpta3BCNEVodlg1N0QtQW9PYmRDWXZpaHZ6WTAtLVhUVUp5VGx6WFFxNEdCRjc2aVFHdkhrVnVNRlFy?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 02:49:30 GMT"
     },
     {
       "title": "Stock Market Update 27 November 2026: Sensex Down by Over 150 Points; Nifty 50 Below 25,900 in Early Trading - Kotak Neo",
