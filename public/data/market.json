@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex drops over 700 points, Nifty slips below 25,900 on profit-booking led by IT and banks",
+  "headline": "Sensex drops over 600 points as profit-booking and F&O volatility weigh on markets",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,52 +7,61 @@
     "nextOpen": ""
   },
   "why": [
-    "Investors engaged in profit-booking following the previous session's rally.",
-    "Heavyweight IT and banking stocks faced selling pressure, dragging down benchmark indices.",
-    "Tech Mahindra and Sun Pharma emerged as top losers in morning trade.",
-    "Nomura warned of inflation risks even as it pegged India's 2027 GDP growth at 6.8%."
+    "Profit-booking by investors following recent market gains.",
+    "Derivatives volatility weighing down index performance.",
+    "Investor caution ahead of the upcoming RBI monetary policy decision.",
+    "Weakness in auto stocks, pushing Nifty Auto down nearly 2%."
   ],
   "whatHappening": [
-    "BSE Sensex fell over 700 points while Nifty 50 dropped below the 25,900 mark on December 1.",
-    "Force Motors reported a 24% year-on-year rise in November domestic wholesales to 3,418 units.",
-    "Ashok Leyland rolled out a 28-seater armoured vehicle designed for counter-insurgency operations.",
-    "Motilal Oswal highlighted limited re-rating potential for BPCL despite ongoing expansion plans."
+    "Sensex dropped over 600 points while Nifty slipped below the 25,950 mark on December 1.",
+    "Mahindra & Mahindra reported a 14% growth in November total sales to 105,000 units.",
+    "Maruti Suzuki recorded a 23% growth in exports for November.",
+    "Larsen & Toubro secured ₹10,000-15,000 crore orders from GRSE for two Navy next-generation corvettes."
   ],
   "stocksInNews": [
     {
-      "symbol": "FORCEMOTORS",
+      "symbol": "M&M",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        2
+        2,
+        6
       ]
     },
     {
-      "symbol": "ASHOKLEY",
+      "symbol": "MARUTI",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        3
+        6
       ]
     },
     {
-      "symbol": "TECHM",
-      "sentiment": "Negative",
+      "symbol": "LT",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        5
+        7
       ]
     },
     {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Negative",
+      "symbol": "GRSE",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        5
+        7
       ]
     },
     {
-      "symbol": "BPCL",
+      "symbol": "RADICO",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        9
+      ]
+    },
+    {
+      "symbol": "MCDOWELL-N",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
@@ -60,92 +69,92 @@
       ]
     }
   ],
-  "summary": "Sensex and Nifty slipped sharply on December 1 as profit-booking and pressure on IT and banking stocks dragged indices down. Tech Mahindra and Sun Pharma were among the main laggards as Nifty dropped below 25,900. Meanwhile, Force Motors registered 24% growth in November wholesales, and Ashok Leyland launched a new armoured vehicle.",
-  "updatedAt": "2026-12-01T07:31:25.887Z",
+  "summary": "Indian equities saw sharp selling pressure on December 1 as profit-booking and F&O volatility pulled the Sensex down over 600 points.\nAuto stocks remained in focus as Mahindra & Mahindra and Maruti Suzuki reported strong sales growth for November.\nLarsen & Toubro scored a major defense order worth up to ₹15,000 crore from GRSE for Navy next-gen corvettes.",
+  "updatedAt": "2026-12-01T08:01:42.853Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-01",
   "articleKeys": [
-    "stock market live sensex drops 600 pts nifty below 25900 it banks weigh",
-    "nomura pegs india 2027 gdp growth at 68 warns of inflation risk",
-    "force motors domestic wholesales rise 24 in november to 3418 units",
-    "ashok leyland rolls out 28seater armoured vehicle for counterinsurgency operations",
-    "salman khan reacts to question about career pressure what point of career",
-    "stock market today sensex sheds 700 points nifty falls 1 to 25892 tech mahindra sun pharma top losers",
-    "why markets are falling today sensex sheds 700 points nifty near 25900 on decembers first trading day five reasons",
-    "ppf vs nsc vs kvp where will rs 5 lakh grow the most over 10 years after tax",
-    "delhi nursery admissions 202728 begin today key dates age criteria and rules parents should know",
-    "bpcl motilal oswal sees limited rerating potential despite expansion plans heres why",
+    "stock market live sensex drops 600 pts nifty below 26000 nifty auto down nearly 2",
+    "upi transactions ease from festive high to 3113 lakh crore in november",
+    "mahindra sales rise 14 to 105k units in nov suv sales reach 56424 units",
+    "success story indore man who lost eyesight as infant cracks upsc in first attempt",
+    "blackrock buys 067 stake in shadowfax for 123 crore via nse bulk deal",
+    "i quit my rs 24 lpa job how an entrepreneur built a gifting business from scratch with rs 20000",
+    "november auto sales live maruti suzuki exports climb 23 mm sales jump 14",
+    "lt bags 1000015000 cr orders from grse for two navy nextgen corvettes",
+    "parliament delimitation bill live updates kanimozhi supriya sule in attack mode amit shah hails sharad pawar mk stalin",
+    "radico khaitan united spirits tilaknagar delhis liquor policy reset may change the game after 10 years",
     "share market news sensex soars 1000 points 5 reasons behind stock market rally today ndtv",
-    "stock market today live december 1 sensex falls 721 points nifty slips below 25900 on profitbooking businessline",
+    "stock market today live december 1 sensex falls 629 points nifty slips below 25950 as profitbooking and fo volatility weigh businessline",
     "stock market today highlights bse sensex jumps over 1600 points nifty50 tops 25950 the times of india",
     "stock market outlook today1 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market highlights nifty closes at highest level since january 6 turns positive for 2026 cnbc tv18",
     "stock market today highlights nov 30 sensex rallies 1200 pts nifty up 13 led by it stocks banks businessline",
     "stock market outlook today30 novsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market close sensex ends volatile session marginally higher nifty at 25299 realty up 4 business standard",
     "stock market highlights november 20 sensex rises 897 pts nifty ends at 25800 sees largest single day gain in a month businessline",
-    "why is the stock market up today bse sensex soars over 750 points nifty 50 above 25800 kotak neo"
+    "why is the stock market up today bse sensex soars over 750 points nifty 50 above 25800 kotak neo",
+    "sensex nifty slip ahead of rbi policy despite strong gdp hdfc sky"
   ],
   "articles": [
     {
-      "title": "Stock Market LIVE: Sensex drops 600 pts, Nifty below 25,900, IT & banks weigh",
+      "title": "Stock Market LIVE: Sensex drops 600 pts; Nifty below 26,000; Nifty Auto down nearly 2%",
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:50 +0530"
+      "publishedAt": "Tue, 01 Dec 2026 12:53:36 +0530"
     },
     {
-      "title": "Nomura pegs India 2027 GDP growth at 6.8%; warns of inflation risk",
+      "title": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/news/nomura-pegs-india-2027-gdp-growth-at-6-8-warns-of-inflation-risk-126120100322_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 11:47:11 +0530"
+      "link": "https://www.thehindu.com/business/Economy/upi-transactions-ease-from-festive-high-to-3113-lakh-crore-in-november/article71764209.ece",
+      "publishedAt": "Tue, 01 Dec 2026 12:52:28 +0530"
     },
     {
-      "title": "Force Motors domestic wholesales rise 24% in November to 3,418 units",
+      "title": "Mahindra sales rise 14% to 105k units in Nov, SUV sales reach 56,424 units",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/force-motors-domestic-wholesales-rise-24-in-november-to-3-418-units-126120100261_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 11:42:57 +0530"
+      "link": "https://www.business-standard.com/companies/news/mahindra-sales-rise-14-to-105k-units-in-nov-suv-sales-reach-56-424-units-126120100398_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 12:47:24 +0530"
     },
     {
-      "title": "Ashok Leyland rolls out 28-seater armoured vehicle for counter-insurgency operations",
+      "title": "Success Story: Indore Man Who Lost Eyesight As Infant Cracks UPSC In First Attempt",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/ashok-leyland-rolls-out-28-seater-armoured-vehicle-for-counter-insurgency-operations/article71763939.ece",
-      "publishedAt": "Tue, 01 Dec 2026 11:42:18 +0530"
+      "link": "https://www.ndtvprofit.com/education/success-story-indore-man-who-lost-eyesight-as-infant-cracks-upsc-in-first-attempt-12400447#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 12:43:42 +0530"
     },
     {
-      "title": "Salman Khan Reacts To Question About Career Pressure: 'What Point Of Career?'",
+      "title": "BlackRock buys 0.67% stake in Shadowfax for ₹123 crore via NSE bulk deal",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/salman-khan-reacts-to-question-about-career-pressure-what-point-of-career-what-pressure-12399841#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:41:34 +0530"
+      "link": "https://www.business-standard.com/companies/news/blackrock-buys-0-67-stake-in-shadowfax-for-123-crore-via-nse-bulk-deal-126120100392_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 12:41:08 +0530"
     },
     {
-      "title": "Stock Market Today: Sensex Sheds 700 Points, Nifty Falls 1% To 25,892; Tech Mahindra, Sun Pharma Top Losers",
+      "title": "'I Quit My Rs 24 LPA Job’: How An Entrepreneur Built A Gifting Business From Scratch With Rs 20,000",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:40:55 +0530"
+      "link": "https://www.ndtvprofit.com/trending/i-quit-my-rs-24-lpa-job-how-an-entrepreneur-built-a-gifting-business-from-scratch-with-rs-20-000-12400397#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 12:40:16 +0530"
     },
     {
-      "title": "Why Markets Are Falling Today? Sensex Sheds 700 Points, Nifty Near 25,900 On December's First Trading Day; Five Reasons",
+      "title": "November Auto Sales Live: Maruti Suzuki Exports Climb 23%; M&M Sales Jump 14%",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/why-markets-are-falling-today-sensex-today-sheds-700-points-nifty-near-25-900-on-decembers-first-trading-day-five-reasons-sbi-infosys-it-stocks-auto-s-12400076#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:38:07 +0530"
+      "link": "https://www.ndtvprofit.com/business/november-auto-sales-live-updates-sml-mahindra-ather-energy-hero-motocorp-maruti-suzuki-toyota-bajaj-auto-eicher-tata-motors-mahindra-hyundai-ola-elect-12399327#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 12:37:00 +0530"
     },
     {
-      "title": "PPF vs NSC vs KVP: Where Will Rs 5 Lakh Grow The Most Over 10 Years After Tax?",
+      "title": "L&T bags ₹10,000-15,000 cr orders from GRSE for two Navy next-gen corvettes",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/ppf-vs-nsc-vs-kvp-where-will-rs-5-lakh-grow-the-most-over-10-years-after-tax-12399906#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:37:54 +0530"
+      "link": "https://www.business-standard.com/companies/news/l-t-bags-10-000-15-000-cr-orders-from-grse-for-two-navy-next-gen-corvettes-126120100390_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 12:36:34 +0530"
     },
     {
-      "title": "Delhi Nursery Admissions 2027-28 Begin Today: Key Dates, Age Criteria And Rules Parents Should Know",
+      "title": "Parliament Delimitation Bill Live Updates: Kanimozhi, Supriya Sule In Attack Mode; Amit Shah Hails Sharad Pawar, M.K. Stalin",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/delhi-nursery-admissions-2027-28-begin-today-key-dates-age-criteria-and-rules-parents-should-know-12400169#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:35:09 +0530"
+      "link": "https://www.ndtvprofit.com/india/parliament-delimitation-bill-live-updates-narendra-modi-to-pass-delimitation-lok-sabha-voting-congress-oppose-dmk-ncp-12399952#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 12:35:36 +0530"
     },
     {
-      "title": "BPCL: Motilal Oswal Sees Limited Re-Rating Potential Despite Expansion Plans; Here's Why",
+      "title": "Radico Khaitan, United Spirits, Tilaknagar: Delhi's Liquor Policy Reset May Change The Game After 10 Years",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/bpcl-motilal-oswal-sees-limited-re-rating-potential-despite-expansion-plans-heres-why-12400137#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 11:34:35 +0530"
+      "link": "https://www.ndtvprofit.com/markets/liquor-stocks-radico-khaitan-united-spirits-tilaknagar-delhis-liquor-policy-excise-duty-reset-may-change-the-game-10-years-alcohol-stocks-nse-bse-sens-12400327#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 12:34:52 +0530"
     },
     {
       "title": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
@@ -154,10 +163,10 @@
       "publishedAt": "Mon, 30 Nov 2026 06:21:12 GMT"
     },
     {
-      "title": "Stock Market Today Live, December 1: Sensex falls 721 points, Nifty slips below 25,900 on profit-booking - BusinessLine",
+      "title": "Stock Market Today Live, December 1: Sensex falls 629 points, Nifty slips below 25,950 as profit-booking and F&O volatility weigh - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY1hSY3VuNmk0b2NrT0g4enpvR2tKSDRucGRNQW1qT09wbjVMdjVxWW91Yl9Hb3l3ZW9ad0Rnd0JqYjc1WURkZHh1MEY2X0ZtbVh3QkJTelh0VHJzTVUzS205cGNMMnNmdU5YSjdXTnF0VlY0V3VDUzdsaFlkakhxbU5QbU9SUFJhZkd6NjJrclFnR0paMUR5WG5OM29vUXh3S2RsVElXUjFWMm9QU0tXX1FCaHoxOFB3RFJnRG5Bc01CbzNlSlBFUdIBzwFBVV95cUxOZ2JaLW1IeU9qNDNFdGRadFc1MXBhenBJaVBDMnBDc3Zvd01mSUVtVTBWMzBoaHlXNHJnWnR5NHlVUklXdW52NmJPdUI0UTBmY0lzQjFsNkE0bTlBTHl2X1c4cXBQZjB3T1lNVFdnbjBrT05RRUNjSmJsRW5tbFBjRmg3N3dyQUEtcmM0RGMtMndHTlVTQkQzdmw3UkpnQjV1Tlc5ZHVUamFiLVQ5X3ZLYzNyUktYQ0FaVFNkOXc4XzNoZDk3U3RGOUlOTm52bEk?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 07:27:28 GMT"
+      "publishedAt": "Tue, 01 Dec 2026 07:55:10 GMT"
     },
     {
       "title": "Stock Market Today Highlights: BSE Sensex jumps over 1600 points; Nifty50 tops 25,950 - The Times of India",
@@ -170,12 +179,6 @@
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbnFLOG5SbjFsYlY4WWE5UGJXTll1MVFJQ2U4aDFuUXZvTEZVMDdrc056alNOYk9CWGpMU3J2QW1XUGZhbzVsMExPZk9zUWhyN0o2b3JFYnRsdEtsUHA0blBQSnk4a040VVQ1TUlTOXdmZ2lfUjJjUmFoSFM4VllHMktYd25Md2tQS0d3YWozVEFJZ3RQV001MjBCSzdzbjcwVFR5MklNTHF0cUtFUVdWWTgtcDdRWE1nSHBTYUZpcnVVeC1PbkUwUkRuQVdZSzNCY1pxelQzdEQxYTNZTW1xRWw4ci16V0tyVlRPV3FBNEdhVWp5cFcwR2U4MjdFNk5HMG81bW1UV3BUd9IBjwJBVV95cUxPUHI0SUJscWVQU0ROOGE0TlN0LVFDQkZTNU1peXN0NVJXMVVIaEtYQms4NWFKTzgtVG5tZHJaYXpjRURJd2wzUkJKLU01T3p0amtDdmdOM1Q0S2hNZUZBUzU1YktEQ24tRXU1N1gzdVozS09rcTBSdzFwUTdiZEdCanMtLVpmc1BvckViUnBKelQ0eUdhSERKc01fNUd0bzRRQ3ZndEVDeUI4eGRfMlZ1dzNxRmhCSlRQTUNJSlNsZ2dqT0hRZmhZbGlROWYtOGs2OGRuWWdBTHNjeDQ3VGsxSGE3ZzF3cE5DYm04bTd5VUlNZTM1MGNDWjdPWUNONVdRd1BoclRFVWsxR2NaNFVB?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 01:05:37 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Nifty closes at highest level since January 6, turns positive for 2026 - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdEJySDM3aHdSYkl3TEtYMlpTbHBIcWRWQWE5M1BzYy1IY2pURUFCVmZ0Zjc4WFNxTHVEempqa2tRZWw1djhEVFpoSGtZTF95UXQ0cWpBWmk0UEJteUZpOS03Z0g4VTFkai1KRlFtazdzRmR4MkJVN3NBV2RDeW5aV2xYTmxGU1ZQRGQydWluTkkyNDdUWGlWNzJQM0Z3MnBMRGtfUHM2R1JZRmZWTEZNSXBIc19SYWd3MGc0YzBBSHhaeldkY0VpbFdKendFV0tnczJQOGFyVWVCOHRkZjd4YXN3R2NFSnpiZ2wxRW5SbV9ERVpCenFsMDJ6OHPSAYICQVVfeXFMTkJOSTRELUJ6MUVXRFFpbF9UTjlPUkx5UC00VThGV2ZpSWZzMm55R0JjdDZ2aGJqdlltSFdIX09BcWVwSk5xVk84cUV0VjlBckpCWGJZS21fR1pSUWNvM1lMWENzaEo2RDVDQ1pOREl6azRLT3JFUW9iU2Q0UHF6T1RDNm5ZVHptV3pEcWh5ZWszbDhmMzJvS3V1XzlQX2swRjVac2RObnF3MFVFb1plQkFPS0NNejF1TGVIU1ItQkY4YkdwR05YYkc2MzZNMlBuU2dxd2FkamdobmFVbVA0ZkYtb01Bb2RoMXkwWlk2R08zZnYwcUpMUDhINjhZRnloQ2ln?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 10:14:35 GMT"
     },
     {
       "title": "Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine",
@@ -206,6 +209,12 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 04:46:15 GMT"
+    },
+    {
+      "title": "Sensex, Nifty Slip Ahead of RBI Policy Despite Strong GDP - HDFC Sky",
+      "source": "HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTHJWWnh6c0ZvSF9ZQmE1b2tNZF9QNndBeFFydTBRS3huM2d3UHBNMUVOYjlvb21YTG0zcFhCd1ptUUJFY0FQZVh2MXV6QjJjWWRrVDhWdWQwQ0RxUHdDc0UxQUg1cXFTT2lDY2pyRkxGSlFZekY0NVpyYVgyZllHaE9PN3kzelJxU0hsZF9qVk1nc2p5MTFIY0pnczdkQ0t3cWdWanNqQm5tN3Z5bkdrZFcyQWpKNTVXVFdiQy1MLWpHRFZhUGVxUW40YlE2cFcyUFZmNTUyek1reVhQYlBYaGZfREd2S2tBOTM2MlQwWVcyRVZMcVM4eVZQWmwzMVBBTEE?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 04:45:02 GMT"
     }
   ]
 }
