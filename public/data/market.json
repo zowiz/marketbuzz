@@ -1,203 +1,133 @@
 {
-  "headline": "Sensex Falls 538 Points Amid Profit-Taking; Dr. Reddy's and Aditya Birla Capital Gain on Positive News",
+  "headline": "NMDC and Coal India report strong November growth; MTNL asset monetisation approved while IDBI Bank faces strike",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
     "message": "Market is open for trading today.",
-    "nextOpen": "2026-12-02 09:15:00"
+    "nextOpen": ""
   },
   "why": [
-    "Profit-taking by investors following a significant market rally in November",
-    "Heavy selling pressure in the auto and banking sectors weighed on the indices",
-    "The Nifty Auto Index dropped by 1.96%, contributing to the broader market decline",
-    "Tata Steel's decision to scrap a major ₹28,000-crore business transfer deal"
+    "NMDC reported a 20% increase in iron ore production and an 8% rise in sales for November",
+    "Coal India's supplies to the power sector surged 12% in November due to elevated festive demand",
+    "Global oil prices jumped nearly 5% following reports of potential Israeli strikes on Iran",
+    "The Cabinet panel approved the monetisation of MTNL assets worth ₹1,162 crore"
   ],
   "whatHappening": [
-    "The Sensex dropped 538 points while the Nifty 50 slipped below the 25,900 mark",
-    "Dr. Reddy’s resumed commercial supplies of semaglutide, a key pharmaceutical product",
-    "Aditya Birla Capital reported ₹120 crore in AI-led cost savings for the first half of FY27",
-    "Singapore Airlines announced a $936 million investment into Air India to maintain its stake"
+    "IDBI Bank employees and officers are scheduled to strike on December 3 to protest against privatisation",
+    "India's petrol demand rose 9.7% in November, while diesel consumption saw a 3.2% decline",
+    "Parliament passed the Delimitation Bill with 363 MPs voting in favour of the legislation",
+    "Singapore Airlines committed ₹8,700 crore in funding to support Air India's operations"
   ],
   "stocksInNews": [
     {
-      "symbol": "DRREDDY",
+      "symbol": "NMDC",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        0
+        6
       ]
     },
     {
-      "symbol": "TATASTEEL",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        5
-      ]
-    },
-    {
-      "symbol": "APLAPOLLO",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        5
-      ]
-    },
-    {
-      "symbol": "ABCAPITAL",
+      "symbol": "COALINDIA",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        7
+        9
+      ]
+    },
+    {
+      "symbol": "MTNL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "IDBI",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        3
       ]
     }
   ],
-  "summary": "The Indian stock market faced a sharp correction on December 1, with the Sensex falling 538 points due to profit-taking in auto and banking sectors. Despite the decline, Dr. Reddy's and Aditya Birla Capital saw positive developments regarding product supplies and cost efficiencies. Tata Steel and APL Apollo remained in focus after a major business transfer deal was scrapped.",
-  "updatedAt": "2026-12-01T16:31:55.405Z",
+  "summary": "NMDC and Coal India reported strong operational growth for November, driven by high industrial and festive demand. MTNL received a boost from government approval for asset monetisation, while IDBI Bank faces a planned strike over privatisation. Global oil prices jumped 5% amid Middle East tensions, impacting the broader energy sector.",
+  "updatedAt": "2026-12-01T17:03:57.465Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-01",
   "articleKeys": [
-    "dr reddys resumes commercial supplies of semaglutide",
-    "energyefficient buildings can cut power bills by 40 saintgobain india ceo",
-    "singapore airlines to inject up to 936 million into air india to maintain stake",
-    "sampp 500 nasdaq rise as ai stocks extend rebound kicking off december higher",
-    "india breaks into high human development league for the first time",
-    "tata steel scraps 28000crore business transfer scales back apl apollo deal",
-    "delimitation bill passed in lok sabha amid uproar 362 vote in favour",
-    "aditya birla capital reports 120 crore in ailed cost savings in h1 fy27",
-    "us stock market today sp 500 dow in green nasdaq rises as nvidia other chip stocks surge up to 4",
-    "injured congress mp prashant padoles flight gets atc nod after delimitation vote begins misses crucial poll",
-    "stock market today sensex falls 538 points nifty slips below 25900 amid selling in auto and banking stocks howllink",
-    "stock market update 1 december 2026 sensex down by over 200 pts nifty 50 close to 26000 in early trading kotak neo",
-    "stock markets decline amid profittaking after november rally sensex falls 538 points the hindu",
-    "sensex surges 863 points nifty near 25860 on strong asia hdfc sky",
-    "sensex today tanks 538 points nifty below 26000 nifty auto index down 196 equitymaster",
-    "sensex nifty50 fall 1 as auto it stocks drag 5 factors behind the decline on tuesday upstox",
-    "stock market holiday 2026 nse and bse to remain closed on december 25 for christmas check december trading schedule kotak neo",
-    "share market news sensex soars 1000 points 5 reasons behind stock market rally today ndtv",
-    "stock market update 30 november 2026 sensex gains over 650 pts nifty 50 above 25800 in early trading kotak neo",
-    "stock market today sensex soars over 1600 points nifty logs best month in 6 years top reasons behind the times of india"
+    "singapore airlines commits 8700 crore to air india funding",
+    "parliament delimitation bill updates delimitation bill passed 363 mps vote in favour 166 vote against",
+    "diesel consumption falls 32 in november petrol demand rises 97",
+    "idbi bank employees officers to strike on december 3 over privatisation",
+    "cabinet panel approves monetisation of mtnl assets worth 1162 crore",
+    "triple h recalls terrifying heart condition that forced him to retire from wrestling",
+    "nmdcs iron ore output rose 20 in nov sales 8",
+    "israel was a step away from striking iran oil just jumped nearly 5",
+    "rinku singhpriya saroj wedding kkr stars haldi has it all chikankari look dance bigday cheer",
+    "coal indias powersector supplies surge 12 in november amid elevated festive demand"
   ],
   "articles": [
     {
-      "title": "Dr. Reddy’s resumes commercial supplies of semaglutide",
+      "title": "Singapore Airlines commits ₹8,700 crore to Air India funding",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece",
-      "publishedAt": "Tue, 01 Dec 2026 21:07:36 +0530"
+      "link": "https://www.thehindu.com/business/Industry/singapore-airlines-commits-8700-crore-to-air-india-funding/article71766366.ece",
+      "publishedAt": "Tue, 01 Dec 2026 22:11:27 +0530"
     },
     {
-      "title": "Energy-efficient buildings can cut power bills by 40%: Saint-Gobain India CEO",
+      "title": "Parliament Delimitation Bill Updates: Delimitation Bill Passed, 363 MPs Vote In Favour, 166 Vote Against",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/energy-efficient-buildings-can-cut-power-bills-by-40-saint-gobain-india-ceo/article71765918.ece",
-      "publishedAt": "Tue, 01 Dec 2026 20:59:40 +0530"
+      "link": "https://www.ndtvprofit.com/india/parliament-delimitation-bill-live-updates-narendra-modi-to-pass-delimitation-lok-sabha-voting-congress-oppose-dmk-ncp-12399952#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 21:55:57 +0530"
     },
     {
-      "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+      "title": "Diesel consumption falls 3.2% in November; petrol demand rises 9.7%",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
-      "publishedAt": "Tue, 01 Dec 2026 20:38:51 +0530"
+      "link": "https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece",
+      "publishedAt": "Tue, 01 Dec 2026 21:51:43 +0530"
     },
     {
-      "title": "S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+      "title": "IDBI Bank employees, officers to strike on December 3 over privatisation",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
-      "publishedAt": "Tue, 01 Dec 2026 20:37:29 +0530"
+      "link": "https://www.business-standard.com/companies/news/idbi-bank-employees-officers-to-strike-on-december-3-over-privatisation-126120101372_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 21:51:12 +0530"
     },
     {
-      "title": "India breaks into high human development league for the first time",
+      "title": "Cabinet panel approves monetisation of MTNL assets worth ₹1,162 crore",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/india-breaks-into-high-human-development-league-for-the-first-time-126120101256_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 20:31:29 +0530"
+      "link": "https://www.business-standard.com/companies/news/cabinet-panel-approves-monetisation-of-mtnl-assets-worth-1-162-crore-126120101369_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 21:43:40 +0530"
     },
     {
-      "title": "Tata Steel scraps ₹28,000-crore business transfer, scales back APL Apollo deal",
+      "title": "Triple H Recalls Terrifying Heart Condition That Forced Him To Retire From Wrestling",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/tata-steel-scraps-28000-crore-business-transfer-scales-back-apl-apollo-deal/article71765935.ece",
-      "publishedAt": "Tue, 01 Dec 2026 20:24:15 +0530"
+      "link": "https://www.ndtvprofit.com/sports/triple-h-recalls-terrifying-heart-condition-that-forced-him-to-retire-from-wrestling-12403307#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 21:38:48 +0530"
     },
     {
-      "title": "Delimitation Bill passed in Lok Sabha amid uproar; 362 vote in favour",
+      "title": "NMDC’s iron ore output rose 20% in Nov., sales 8%",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/parliament-session-delimitation-bill-debate-women-reservation-lok-sabha-126120100212_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 20:13:01 +0530"
+      "link": "https://www.thehindu.com/business/Industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece",
+      "publishedAt": "Tue, 01 Dec 2026 21:37:22 +0530"
     },
     {
-      "title": "Aditya Birla Capital reports ₹120 crore in AI-led cost savings in H1 FY27",
+      "title": "Israel Was 'A Step Away' From Striking Iran. Oil Just Jumped Nearly 5%",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/aditya-birla-capital-reports-120-crore-in-ai-led-cost-savings-in-h1-fy27-126120101223_1.html",
-      "publishedAt": "Tue, 01 Dec 2026 20:12:37 +0530"
+      "link": "https://www.ndtvprofit.com/markets/israel-was-a-step-away-from-striking-iran-oil-just-jumped-nearly-5-12403178#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 21:37:08 +0530"
     },
     {
-      "title": "US Stock Market Today: S&P 500, Dow In Green; Nasdaq Rises As Nvidia, Other Chip Stocks Surge Up To 4%",
+      "title": "Rinku Singh-Priya Saroj Wedding: KKR Star's Haldi Has It All — Chikankari Look, Dance & Big-Day Cheer",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/us-stock-market-today-s-p-500-dow-in-green-nasdaq-rises-as-nvidia-other-chip-stocks-surge-up-to-4-12402851#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 20:09:05 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/rinku-singh-priya-saroj-wedding-kkr-star-haldi-has-it-all-chikankari-look-dance-and-big-day-cheer-12403134#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 21:36:46 +0530"
     },
     {
-      "title": "Injured Congress MP Prashant Padole's Flight Gets ATC Nod After Delimitation Vote Begins, Misses Crucial Poll",
+      "title": "Coal India’s power-sector supplies surge 12% in November amid elevated festive demand",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/injured-congress-mp-prashant-padoles-flight-gets-atc-nod-after-delimitation-vote-begins-misses-crucial-poll-12402759#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 20:03:47 +0530"
-    },
-    {
-      "title": "Stock Market Today: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks - Howl.Link",
-      "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMeU1qOTZ5U0Z4ckN0LW9IbUdSR1lGc3Q5TXU0R0dMS3BKcFpQTlpfSzVSWjZTUHJRVjFr?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 12:46:00 GMT"
-    },
-    {
-      "title": "Stock Market Update 1 December 2026: Sensex Down by Over 200 Pts; Nifty 50 Close to 26,000 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUcyTFQxV05VT3lxUWo4MjVNX1MySnp1Z1BQUTA5WDZvc0xFQ3ZvR1lqN1c0UUxJX2tjeGRkYUFnbF91Nzg1MWtYU0Vydy0xY0pJTXFrMVk2WWl4VVV6XzA5aXVWODZGcVA2T2I4X3dzSHYzcVVwa0dOZF9XTWM5b2VyX09Id0F4RXB5bld0X2RaNk83WWc?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 04:08:31 GMT"
-    },
-    {
-      "title": "Stock markets decline amid profit-taking after November rally, Sensex falls 538 points - The Hindu",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzJHbVh2cjJYUjZSMUVFX2kzWmxJNG5wZ1g4QU9maXpjUjJaWHc5VmNSdDlwWTl6OTNzTUlCMExPLWJrQkkzSnJXVTZNYkNWbDRaZTYzM2IzN3Y3dk01aGVXYi12WnBTcm5CbXBaaWs0VHF0VzUyUmxsMjZ2OUYyeHh4RmM4RnBtY2xZbzNoM2tyS2U3Y1RYVUFNcVRuUUR3VVhkWjEwek1wdjViTThpVzJlWUZpaWxSeUREQmxRRHRYNE1CRWJncC1TOVdsUll3UTZHLVJyNml1TUpTRjFNaA?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 11:15:53 GMT"
-    },
-    {
-      "title": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMlVfNDlUNGVVSXprVEVtdGVpTFptS2RLcHZXTHlVeW5RYmdNcFpXMTNGT055SUgzamdaWENfVkJpRUJlWE1DTkNvUnBPQ1g0Wm05UjRaMzhtUEJ2WGs3QWtYNEdKd25WUlZGYVVBWjNocUJrOUJBTGZRVHJXVGpJTHV0Z1JubnR1VVU1bF9SR2htam1oa3Q1V1FwRzlqUDExZWFUcHUtUG1vZm50SG50VUxTMGd1eFF0Wm9KSmE2Z2U4SHh4Q0tNMk1odnV4MHRlMU9nMmRSZWtfaXdzSkxQczdIcUFEUkRFdGlEWG9lQUtuODJ1ZGR5aFlXRG5VRlJJLXM4?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 04:43:15 GMT"
-    },
-    {
-      "title": "Sensex Today Tanks 538 Points | Nifty Below 26,000 | Nifty Auto Index Down 1.96% - Equitymaster",
-      "source": "Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVEJLeVVyRHh0MEdvUWVzVVZFUmY3bVBZWVlwUEtOTXlWRlRpTkJEblQ5aDBQVG1NX2pFWFRJRDdaX0g0TmVWUXRDSXBaMzc3TzczYzRIcVlOaWYzSnM1QTYtbHB2NmNnQzVSU0ltdk1IdHJuZjFiWU1YdkRVbWhRNTA3WTZwd2d2Q3hPRlFqVURFalRsSUIyUDNyQTJHOWdGanE1Snl5Yk5mUU1LMVJ5XzRuQ0lEZ1A0TERLOC04VzdNdXZYWDBiZGVCYmctLUlVX0xaajBqdW1DeHY3ZnZaTmNINThOMjR3U2wwVmhVNU9ESlpobUZwWHNFYzFSUDJwNkl4a0NHVGY2Z1A1UWJPYjl4QWs3SENuUGtHeWl4WnBPZkFraUNkUE9DY2VGYVhQYWVhN01n?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 10:52:35 GMT"
-    },
-    {
-      "title": "SENSEX, NIFTY50 fall 1% as auto, IT stocks drag; 5 factors behind the decline on Tuesday - Upstox",
-      "source": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWTBfdE84aWdZZHZReEUtajlfcHNYR25PSml0LWhUWTRKQ3NuTHFvRnRjVllSeWVMaWpWREs2Qzd3TW1fdmNXRTh4Wmo0WXhkamFBU2dQQ051Z1RGZk1nZmdRUVNfZ3BKd0R1WlZBS293ajBSZ0tEZ09lUzd2aFJUX1h1TVNjV1ZOZ3F2S3RNbXZ4UmdTYmxBT0t3N0tRZmthZWtIbzZFRFZkUDdVTTcxc1dKaUgteTQtT29sTkNuRUEteVdMTzBKSHJhSTVRQlo3SUZMSjN0M0pqR192?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 09:12:14 GMT"
-    },
-    {
-      "title": "Stock Market Holiday 2026: NSE and BSE to Remain Closed on December 25 for Christmas; Check December Trading Schedule - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1h1eW8xOGI5ZEt6dmF3U0N2SnFTYmh0YzZZS0pheXlIVWRZZ1ZBT0hjTEhNbzZCY19GOEd1bl9oQ0Q5MlJ4bGpub2d0ODV2ZG9xUGgwUGJNamFXTXNpNkRMdmtwSHpFRTJFMHY2Q3gwaE9hQmI3SGVvV0liUnR5Q1NmNW44OEF4MmQ1NERkczRPWjRwWndKTzliSlNuVlBPY0hPNFhNaDAtREVMMF9ySWMwTV91SS1KbVZBYzdWeEtac0Y1a3dfWnVDYlBXaWJfWHNLcg?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 11:19:59 GMT"
-    },
-    {
-      "title": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHladld4RVpOd09iQjYxSFFELUlOZWZQSC1wRWhLZkxpQ0ppZldTaUNJOXgwQm9LcDBEV0xoTk9nLXJZTmh4ZDhCRk00TlRycHNWTkRyQm5PNDR3OHllVFVNcGl3ZzdGOGkyUml1a0NEZ0ZQQU9lLWdDRmpLd2duWjdwajZaTi14dXpJbmNGd2gtemtpYWlhb3RNREtlQzRtUURpYlhOZmI1SE5EV1Rfc0h1alJ2SjdmVGRrSVFMRdIBxwFBVV95cUxQLTJzNFpFNjMyVGFsSTlPWk5xNXNkZEp2TUdvR01PQXhGS1lBbjRvNUhGRTN5QXBQMG5MNWVkMVhJc1lrdU9WZGhEYWRnbnRiRk9FdlZtRzRncDdHSHZfOERjWVliTkFrTlptZzJXTkdfR3B5UklOZ0lzbHpFWVFlUjNxbEljX2VYaHprd0ZRM3d4TE92MFBXV0ZQd0FLZXQyazRiWFRmT0tiT3FyZlZNWGIyeldrOEdVRUFjblJfbXEtUUN1eVhZ?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 06:21:12 GMT"
-    },
-    {
-      "title": "Stock Market Update 30 November 2026: Sensex Gains Over 650 Pts, Nifty 50 Above 25,800 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajJFdGhSYTBlNnRsVTN4eFVoLWdzQjMwaVBLUUpiWm0tNHVLbFpfTTViaWVxNUJHZUk1RjJPcEtqYk1Ub2psX0c2WF9rMmo3SHByVTZzWW1ZWnRDcGxPeDhaRjhRN091dk1PV20tSUJZRGpZYml2WVNvU1Eydlp3YVdjWTdYTmlVajBlUWtIMTdxcDNzeGxv?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 04:03:07 GMT"
-    },
-    {
-      "title": "Stock market today: Sensex soars over 1,600 points, Nifty logs best month in 6 years; top reasons behind - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQS1lcHd2cTdTb2JMbzQ4ajVqVGJTMmFUU19pczNEcUs3TmxXOF8tOTBscE81X1M5dDJYbHpJbmVGRXlkY2IwRW5SZ1hDVkdCbG5mcnl4N0tSMnpNckdqaHFpTzM1eFBzNXVsdUFQOTlpU041NUpBMG02WTcyVGk3OFdFZlZGM002c1Q2TDEySXBlTS1xYlB0ZDFURlh6NTREWFJFa0J6ZVFXcmNIU1F1bEZSZTdmWFZrMUphVTg1MkRPQlZ6MER3T21zc2pqWXREcEVVMDdnem12WG5vMTQyMDk2NEtFem5Zc0JuZHB4MEZVWlBUTzNVRjJ0OGtad3pveEpIbWpyWEVtRy1mUllB0gGUAkFVX3lxTE10TEkwRUdLcXZaRmVIMjNBWmJvMk5XM0o1UHYzeXBXV0xaV3lvT1lDVFBpd3NmYmQ0Z1E3Z3pvVDNENTRFT0t3d21yYXhmdVUzMjVkWERqODZPekNaME82Zl9mN3lKcmNSQVEtdGY4aTZIWU82UmUzTU5wbGdTT1gxVWZUMEtRUVRSUi15QkMyWG1SVks4Qy1XMzc0SDBmM0djQ1FTZmFKNC11TEdhWURqTVJfSy16a2Q1N2gzT0tVdmo2MUJPRVp5U0pGN1ZSeTFKdV9jSEdqeWZsNWF0aGZhY29Kamo2LXJ0QUNPNWdtUWQtVUdrejF5SkY1N0JtclU1Uk9oMDk2ZV9saklUZXA5ZjhSag?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 08:26:00 GMT"
+      "link": "https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece",
+      "publishedAt": "Tue, 01 Dec 2026 21:33:20 +0530"
     }
   ]
 }
