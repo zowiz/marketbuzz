@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty rally as Tata Sons plans major investments and realty stocks surge",
+  "headline": "Sensex and Nifty decline on profit-booking after record November rally; Tata stocks buck the trend",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,177 +7,162 @@
     "nextOpen": ""
   },
   "why": [
-    "Tata Sons Board approved Rs 30,000 crore investments in group companies to bolster growth",
-    "Realty stocks surged 21% in November, marking their second-best monthly performance in five years",
-    "Strong performance in IT and Banking sectors led a significant market rally on the previous trading day",
-    "Bernstein suggests a repo rate pause by the RBI in December, citing no signs of economic overheating"
+    "Profit-booking by investors after the Nifty's best monthly performance in over six years",
+    "Significant selling pressure in major IT stocks including Tech Mahindra and Infosys",
+    "Sharp decline in promoter holdings for prominent companies like Reliance and Adani Power",
+    "Market caution following hikes in commercial LPG and aviation turbine fuel prices"
   ],
   "whatHappening": [
-    "The BSE Sensex jumped over 1,600 points while the Nifty50 topped the 25,950 mark",
-    "Monomark Engineering IPO is scheduled to open for subscription on December 2",
-    "India's Nifty 50 has turned positive for the year 2026 after its best month in over six years",
-    "Ather Energy is among the stocks that closed more than 2.5% above their Volume Weighted Average Price"
+    "The Sensex fell over 400 points, while the Nifty 50 slipped below the 26,000 mark in early trade",
+    "The Indian Rupee strengthened by 70 paise to reach 91.70 against the U.S. Dollar",
+    "Tata Investment and Tata Chemicals shares rallied, gaining 12% and 7% respectively",
+    "GDP growth data provided some support to investor sentiment despite the broader market decline"
   ],
   "stocksInNews": [
     {
-      "symbol": "ATHER ENERGY",
+      "symbol": "TATAINVEST",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
-        0
+        1,
+        8
       ]
     },
     {
-      "symbol": "TATA SONS",
+      "symbol": "TATACHEM",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
-        5
+        1,
+        8
       ]
     },
     {
-      "symbol": "MONOMARK",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/9 sources",
+      "symbol": "TECHM",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 2/10 sources",
+      "articleIds": [
+        7,
+        14
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
         6
       ]
     }
   ],
-  "summary": "The Indian stock market entered December with strong momentum following a massive rally where the Sensex gained over 1,600 points. Investor sentiment is bolstered by Tata Sons' Rs 30,000 crore investment plan and a stellar 21% monthly gain in the realty sector. Analysts are also eyeing a potential RBI rate pause as the Nifty 50 turns positive for 2026.",
-  "updatedAt": "2026-12-01T04:31:40.307Z",
+  "summary": "The Indian stock market opened lower on December 1 as investors booked profits following a historic rally in November. While the Sensex and Nifty slipped below key levels due to IT sector weakness, Tata Group stocks showed resilience with significant gains. Additionally, the Rupee strengthened against the dollar despite a hike in commercial LPG prices.",
+  "updatedAt": "2026-12-01T04:54:51.511Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-01",
   "articleKeys": [
-    "ather energy among 4 stocks to close over 25 above vwap",
-    "gold starts december on weak note silver steady as dollar strengthens gold silver rates live updates",
-    "positive breakout as these 4 stocks close above their 200dma",
-    "maatrubhumi advance booking salman khan film records rs 137 crore gross across three show dates",
-    "rbi policy bernstein makes case for repo rate pause in december says no overheating that needs cooling",
-    "tata sons board approves rs 30000 crore investments in group companies",
-    "monomark engineering ipo opens on dec 02 10 key things to know before you subscribe",
-    "om operation mole box office collection day 11 dhanush starrer slows down nears rs 100 crore india gross",
-    "who was abhijit gangopadhyay bjp lok sabha mp excalcutta hc judge passes away in delhi",
-    "realty stocks surge 21 in november secondbest month in 5 years is there more upside",
-    "stock market today highlights bse sensex jumps over 1600 points nifty50 tops 25950 the times of india",
-    "share market news sensex soars 1000 points 5 reasons behind stock market rally today ndtv",
-    "stock market today highlights nov 30 sensex rallies 1200 pts nifty up 13 led by it stocks banks businessline",
-    "stock market outlook today1 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market outlook today30 novsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market close sensex ends volatile session marginally higher nifty at 25299 realty up 4 business standard",
-    "stock market highlights nov 17 sensex nifty close at highest since february on record foreign inflows businessline",
-    "why is the stock market up today bse sensex soars over 750 points nifty 50 above 25800 kotak neo",
+    "rupee strengthens 70 paise to 9170 against us dollar",
+    "stock market live sensex down 200 pts nifty around 26000 most tata group shares advance",
+    "commercial lpg prices hiked 10cylinder atf hiked 137litre",
+    "commercial lpg prices hiked aviation fuel rates cut from december 1",
+    "commercial cylinder prices hiked from december 1 check rates in your city",
+    "breakthrough in mahim jewellery shop firing mumbai crime branch arrests man from surat",
+    "reliance adani power among 10 stocks with sharpest fall in promoter holdings in q2 own any",
+    "stock market today sensex loses over 400 points nifty slips below 26000 tech mahindra top loser",
+    "tata stocks rally tata investment surges 12 tata chemicals up 7 whats fueling the rise",
+    "rs 50 lakh in india or 10 million in japan reddit user asks if moving abroad is worth the risk",
+    "stock market update 1 december 2026 sensex nifty 50 trade lower after market opening kotak neo",
     "indias nifty 50 turns positive for 2026 after best month in over six years reuters",
-    "sensex surges 863 points nifty near 25860 on strong asia hdfc sky"
+    "sensex nifty decline in early trade on profitbooking after november rally psu watch",
+    "sensex surges 863 points nifty near 25860 on strong asia hdfc sky",
+    "sensex today trades lower nifty below 26000 tech mahindra infosys top losers equitymaster",
+    "stock market today sensex jumps 1682 points nifty surges above 26150 banking it stocks lead rally apac media",
+    "stock market update 30 november 2026 sensex gains over 650 pts nifty 50 above 25800 in early trading kotak neo",
+    "share market news sensex soars 1000 points 5 reasons behind stock market rally today ndtv",
+    "stock market today nifty faces test at 26000 as gdp growth lifts investor sentiment businessline",
+    "stock market today sensex soars over 1600 points nifty logs best month in 6 years top reasons behind the times of india"
   ],
   "articles": [
     {
-      "title": "Ather Energy among 4 stocks to close over 2.5% above VWAP",
+      "title": "Rupee strengthens 70 paise to 91.70 against U.S. dollar",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ather-energy-among-4-stocks-to-close-over-2-5-above-vwap/slideshow/136312663.cms",
-      "publishedAt": "Tue, 01 Dec 2026 09:04:49 +0530"
+      "link": "https://www.thehindu.com/business/markets/rupee-strengthens-70-paise-to-9170-against-us-dollar/article71763804.ece",
+      "publishedAt": "Tue, 01 Dec 2026 10:02:10 +0530"
     },
     {
-      "title": "Gold starts December on weak note, silver steady as dollar strengthens: Gold Silver Rates Live Updates",
+      "title": "Stock Market LIVE: Sensex down 200 pts, Nifty around 26,000; most Tata Group shares advance",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-1st-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136312470.cms",
-      "publishedAt": "Tue, 01 Dec 2026 09:02:25 +0530"
+      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 09:48:58 +0530"
     },
     {
-      "title": "Positive breakout as these 4 stocks close above their 200-DMA",
+      "title": "Commercial LPG prices hiked ₹10/cylinder; ATF hiked ₹1.37/litre",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-as-these-4-stocks-close-above-their-200-dma/slideshow/136312586.cms",
-      "publishedAt": "Tue, 01 Dec 2026 09:00:07 +0530"
+      "link": "https://www.thehindu.com/business/Industry/commercial-lpg-prices-hiked-by-around-10-per-cylinder/article71652063.ece",
+      "publishedAt": "Tue, 01 Dec 2026 09:45:56 +0530"
     },
     {
-      "title": "Maatrubhumi Advance Booking: Salman Khan Film Records Rs 1.37 Crore Gross Across Three Show Dates",
+      "title": "Commercial LPG prices hiked; aviation fuel rates cut from December 1",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-advance-booking-salman-khan-film-records-rs-1-37-crore-gross-across-three-show-dates-12399247#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:46:43 +0530"
+      "link": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece",
+      "publishedAt": "Tue, 01 Dec 2026 09:38:17 +0530"
     },
     {
-      "title": "RBI Policy: Bernstein Makes Case For Repo Rate Pause In December, Says 'No Overheating That Needs Cooling'",
+      "title": "Commercial cylinder prices hiked from December 1: Check rates in your city",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/rbi-policy-bernstein-makes-case-for-repo-rate-pause-in-december-says-no-overheating-that-needs-cooling-12399497#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:37:34 +0530"
+      "link": "https://www.business-standard.com/economy/news/commercial-cylinder-prices-hiked-from-december-1-check-rates-in-your-city-126120100160_1.html",
+      "publishedAt": "Tue, 01 Dec 2026 09:38:06 +0530"
     },
     {
-      "title": "Tata Sons Board Approves Rs 30,000 Crore Investments In Group Companies",
+      "title": "Breakthrough In Mahim Jewellery Shop Firing, Mumbai Crime Branch Arrests Man From Surat",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/tata-sons-board-approves-rs-30-000-crore-investments-in-group-companies-12399479#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:36:07 +0530"
+      "link": "https://www.ndtvprofit.com/india/breakthrough-in-mahim-jewellery-shop-firing-mumbai-crime-branch-arrests-man-from-surat-12399638#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 09:36:30 +0530"
     },
     {
-      "title": "Monomark Engineering IPO Opens On Dec. 02: 10 Key Things To Know Before You Subscribe",
+      "title": "Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/monomark-engineering-ipo-opens-on-dec-02-10-key-things-to-know-before-you-subscribe-12399451#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:35:43 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-adani-power-among-10-stocks-with-sharpest-fall-in-promoter-holdings-in-q2-own-any/slideshow/136313419.cms",
+      "publishedAt": "Tue, 01 Dec 2026 09:34:16 +0530"
     },
     {
-      "title": "O.M: Operation Mole Box Office Collection Day 11: Dhanush Starrer Slows Down, Nears Rs 100 Crore India Gross",
+      "title": "Stock Market Today: Sensex Loses Over 400 Points, Nifty Slips Below 26,000; Tech Mahindra Top Loser",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/o-m-operation-mole-box-office-collection-day-11-dhanush-starrer-slows-down-nears-rs-100-crore-india-gross-check-monday-earnings-12399442#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:23:17 +0530"
+      "link": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-opens-120-points-lower-nifty-at-26-032-95-tech-mahindra-top-loser-12399626#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 09:33:10 +0530"
     },
     {
-      "title": "Who Was Abhijit Gangopadhyay? BJP Lok Sabha MP & Ex-Calcutta HC Judge Passes Away In Delhi",
+      "title": "Tata Stocks Rally: Tata Investment Surges 12%, Tata Chemicals Up 7% | What's Fueling The Rise?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/abhijit-gangopadhyay-no-more-bjp-lok-sabha-mp-ex-calcutta-hc-judge-passes-away-in-delhi-12399427#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:23:07 +0530"
+      "link": "https://www.ndtvprofit.com/markets/tata-stocks-rally-tata-investment-surges-12-tata-chemicals-up-7-whats-fueling-the-rise-12399681#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 09:32:15 +0530"
     },
     {
-      "title": "Realty Stocks Surge 21% In November, Second-Best Month In 5 Years: Is There More Upside?",
+      "title": "Rs 50 Lakh In India Or 10 Million In Japan? Reddit User Asks If Moving Abroad Is Worth The Risk",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/realty-stocks-surge-21-percent-in-november-second-best-month-in-5-years-is-there-more-upside-lodha-prestige-estates-dlf-oberoi-realty-geopolitical-ris-12399445#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 08:21:10 +0530"
+      "link": "https://www.ndtvprofit.com/trending/earning-rs-50-lakh-in-india-or-10-million-in-japan-reddit-user-asks-if-moving-abroad-is-worth-the-risk-12399625#publisher=newsstand",
+      "publishedAt": "Tue, 01 Dec 2026 09:30:21 +0530"
     },
     {
-      "title": "Stock Market Today Highlights: BSE Sensex jumps over 1600 points; Nifty50 tops 25,950 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdkpKZy00ZkZPdGp2QWpwdFlwMS0tdU5VNlRUUVp6blliTkd0UVhtUXpmNkJzdnVsVWJoX1BzM09OWFVmdmk3b1VFV0dpMjNjZWxUcktQRmlGeXpXemRjdGMxX2NQbmNLRzVpaDJKLWVUMC1MSnBxUUVvU2o2SXg2cGZWWnQwNHdaZmxCeWZDWGYyY2VrSGowdmpLNmpoU0JQa3k1N1VxNWd4b0JBc2ZZeG9ZUE5ja2t0cHFuUFFVQjUxbi1EMUVKZG1PdDJhd3VROHQwX256UU1mWUZBLUtrbUs2WTBNb2ptRXhEaGdROEVRTjBSYTFtaWZJNWxFWVRYYzgxMVktYUdmYkE0VmVUa2tqOF9QZkZRc3FXWUVpVTFLbkxVU3lCTXNRRGM5eHpDejJxdTJR0gG7AkFVX3lxTE4ybUxYX0RDNGFPZ19feTRBeU9VdFRNaGRWU2FCV3NYN1JyR3JMS2RTUXdTSmh0S0RNUVpfSmNwdDdVdDhuMmRaa24xMmlRSml0ODdUUWczUHlGVlk2bzI3ak5xMGZITU1LOW50UHVueklxZXBRdGhWS2lTOVJTQ2hYcmFxWE5SR3dsYno2ZFV3eXE5UGFEeml5N2tIMWx6ZEpieWRjcmNqMUhpSWx3Z1FjTzdlOFFUbnpwa1B3NGxaMFlzbEZUaGdtcjhhTDA3NVF0eFBXdGxFVmRXeDNMeUJpTDZGcWRQb1Y3NzROX2RKUEtud2FTSllkcmQwaHhBQjFPWEU1ZmxMbVQ4ZWNCbWRUcUJWTzJYZG9COXFpRUp4azAxSEQ1U0tYWWZkM2lZMnJJTnFRUlcxdFlZZw?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 10:53:04 GMT"
-    },
-    {
-      "title": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHladld4RVpOd09iQjYxSFFELUlOZWZQSC1wRWhLZkxpQ0ppZldTaUNJOXgwQm9LcDBEV0xoTk9nLXJZTmh4ZDhCRk00TlRycHNWTkRyQm5PNDR3OHllVFVNcGl3ZzdGOGkyUml1a0NEZ0ZQQU9lLWdDRmpLd2duWjdwajZaTi14dXpJbmNGd2gtemtpYWlhb3RNREtlQzRtUURpYlhOZmI1SE5EV1Rfc0h1alJ2SjdmVGRrSVFMRdIBxwFBVV95cUxQLTJzNFpFNjMyVGFsSTlPWk5xNXNkZEp2TUdvR01PQXhGS1lBbjRvNUhGRTN5QXBQMG5MNWVkMVhJc1lrdU9WZGhEYWRnbnRiRk9FdlZtRzRncDdHSHZfOERjWVliTkFrTlptZzJXTkdfR3B5UklOZ0lzbHpFWVFlUjNxbEljX2VYaHprd0ZRM3d4TE92MFBXV0ZQd0FLZXQyazRiWFRmT0tiT3FyZlZNWGIyeldrOEdVRUFjblJfbXEtUUN1eVhZ?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 06:21:12 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 11:06:40 GMT"
-    },
-    {
-      "title": "Stock market outlook today,1 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbnFLOG5SbjFsYlY4WWE5UGJXTll1MVFJQ2U4aDFuUXZvTEZVMDdrc056alNOYk9CWGpMU3J2QW1XUGZhbzVsMExPZk9zUWhyN0o2b3JFYnRsdEtsUHA0blBQSnk4a040VVQ1TUlTOXdmZ2lfUjJjUmFoSFM4VllHMktYd25Md2tQS0d3YWozVEFJZ3RQV001MjBCSzdzbjcwVFR5MklNTHF0cUtFUVdWWTgtcDdRWE1nSHBTYUZpcnVVeC1PbkUwUkRuQVdZSzNCY1pxelQzdEQxYTNZTW1xRWw4ci16V0tyVlRPV3FBNEdhVWp5cFcwR2U4MjdFNk5HMG81bW1UV3BUd9IBjwJBVV95cUxPUHI0SUJscWVQU0ROOGE0TlN0LVFDQkZTNU1peXN0NVJXMVVIaEtYQms4NWFKTzgtVG5tZHJaYXpjRURJd2wzUkJKLU01T3p0amtDdmdOM1Q0S2hNZUZBUzU1YktEQ24tRXU1N1gzdVozS09rcTBSdzFwUTdiZEdCanMtLVpmc1BvckViUnBKelQ0eUdhSERKc01fNUd0bzRRQ3ZndEVDeUI4eGRfMlZ1dzNxRmhCSlRQTUNJSlNsZ2dqT0hRZmhZbGlROWYtOGs2OGRuWWdBTHNjeDQ3VGsxSGE3ZzF3cE5DYm04bTd5VUlNZTM1MGNDWjdPWUNONVdRd1BoclRFVWsxR2NaNFVB?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 01:05:37 GMT"
-    },
-    {
-      "title": "Stock market outlook today,30 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYmlZTnZ6UGFqdklYbEp2Wk81Mm1JWU1lWklyYm10WTA5Yk9KTWV0Nnd1RnY5RTFZNGJlalRXdG13VHc4WTZBWnZmdkZtd3lFX3Itd1pKcmNNaFcyWWlwNzJ3NEVhTzlxcW4yVEpMV19vekRxeUFkUk93SVg2UzBGWlhBOUdsZ2FvSkRrYVM3YmxYTjl2T0tSZ1hXNjNycThOZXFPNUJjemprektuRHdUTG5DX1FXNkM3UGtYNDd0cjhKa2FwZEl4RjNhYWFMSGJKU3k3WTByYV9ELUxQdXEzZUNqWWh4Q1B3cGc0VTJQOXcyTnFJWnVfNnltSVRsQUJIeUF2ODNGYTdxN0nSAZACQVVfeXFMTzFKWng5V3d4NllBeU1GTVdLdXBnVElhNzBhWWtydUl6ZzRiYU81S0luYmFBYzJ1WXUzbHZNeUlXR0hwM1daUFppS1NsV2hJQ05NQk56bzlCWFlDVXY1T0cyX19IVnpMaFBmZUNhTC1hWnJkTm1jT3VLVmRFeEdsLVZCMjRWZkM0cWxKTlIwSF9ibUw3X3c1Y3BfcHNDZmM3ZnQwY2dKaWV1YmxGR0pycGV5cW5Gd192bmRTV0RkbjJzQTJDblJ4RG84OEd5eTJYREdIYTJFQ2hJTk9iLWZ1RDcwemlwaEJHaFlvWGNUeldyNVVidWFBUmNEYjQwb1VfdUtwM1djemFDckRiaWNBR28?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 01:14:22 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex ends volatile session marginally higher, Nifty at 25,299; realty up 4% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQelAzVkdWckNmb3Azekt3dkttN01WaW9oOEVQWlluTEtVQkUyOUhTZjlNN3JZOXk3dnMxRWN0T2ozRGxRR0tSdlZ0U0NMdTJXUTA4ZkNlU1RPWlFhM1J1RUxORFlYb3VvUTQ1VlRlN1FrYVJVcjkzSUNOQlVWRmNRRm1zOXRuRVlOWG9Eaks3d2lTeDItNXlqcm85VnNMbVhNV3BIdmJyUlktR0d3VThONVo2UUNqbHRzYzNIZjE0MjZuVjF3MF94SEdsS2dYUXJBWTdSeXNuS2VVQkZBY2hGQW1meEZ0RG5sbnUzZjcxZ1ZGd1VfUEFQa2JLdFRCTU3SAYQCQVVfeXFMUGU5VzdWOTJGclZZdlRjYmo2aWpIUHdVVGRndDhCdWVpenI3Ung1NDNMN1F1d1A0RDNrc0Zta0tIMXdKaFFPN0JheExUWFRkTjZCS0hPZUZvOGV5Y1Z3S1I4U1NwTzRlSllnZmJTNTN6bTlhQkQyS3RjeXAyYU9LSl84Q215NzZULWcxUmtDMW5teTJqeENER08tcGRHX2FQeTRucWwwYkJuQXVLREU4cUVUWk5hdkxpSHFubGVEeTBaajhjSF9PdlZHTVp2UWpXY0Q3aTNpU3BtSkRLTzlYUUNRMWpGMGNoMjUzZG5ZdG9ocUVydE5sVU9MNFZvZlFCS2U4ZDc?oc=5",
-      "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Highlights, Nov 17: Sensex, Nifty close at highest since February on record foreign inflows - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVZabWpya243cEtndWEyQnc1TXhYYUhUVUZvRXA5cTcwU1ZtenJqVHhLajNxLWNLLWRVRXE2LWZrRGpCN3duOVNJY1RhSGZYT3c1aWFaalVMcVg2X1M1alNCN0M2VUl0dnV2MmJBZDBoZE5OZDVhY2FRaFZWdm85SFFNT1Zld1YxZk16YjJrV1JvbGhPMHFsekJ1RXZfendZZlF3Vm5rZUNYS2xBTTdzQ1VFRThTQWdvc29Jamd5aUIwbXMtTU1mVlVR0gHQAUFVX3lxTE5UQlZRUzBfYjliTF9iQnBHaXctU1luaEs5cWIyaUxhUWVPTGwtenN1c3BPelpUWGh1UTdFR2toOGNEOEozSVZRSnFsRDNVWS1YaVFYeGFnLTBwSXE4MlF1VkF4bzdHN0d5UmhxRVV5SkpDN2l6cHdjd3hiN0NwQzg1WlRIdGV6TXFwanQ1UV9taTlOU3FFRjVESW1fVldUbXlqMkFGQlRBSk1ac0lNQVBLN2hFZmFFS2h2RVl3dlVybXBfSXpaYVNReUFzODJUQ1k?oc=5",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 - Kotak Neo",
+      "title": "Stock Market Update 1 December 2026: Sensex, Nifty 50 Trade Lower After Market Opening - Kotak Neo",
       "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "publishedAt": "Mon, 30 Nov 2026 20:01:51 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUcyTFQxV05VT3lxUWo4MjVNX1MySnp1Z1BQUTA5WDZvc0xFQ3ZvR1lqN1c0UUxJX2tjeGRkYUFnbF91Nzg1MWtYU0Vydy0xY0pJTXFrMVk2WWl4VVV6XzA5aXVWODZGcVA2T2I4X3dzSHYzcVVwa0dOZF9XTWM5b2VyX09Id0F4RXB5bld0X2RaNk83WWc?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 04:08:31 GMT"
     },
     {
       "title": "India's Nifty 50 turns positive for 2026 after best month in over six years - Reuters",
@@ -186,10 +171,52 @@
       "publishedAt": "Mon, 30 Nov 2026 02:25:00 GMT"
     },
     {
+      "title": "Sensex, Nifty decline in early trade on profit-booking after November rally - PSU Watch",
+      "source": "PSU Watch",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVNmbUp6VzcxdlhVVVF2U2RvdlF2UXFmQVMybVZJNklGRE00ZVZTZHlMNTBoeFBTS3NoUGItdzhTa09jbVo4RWZveGUwYmN6bHpxcmQ2R213Z2s2UjhuUF9kcV9rU3laRnhDTGZrQmhZd0Fkei1vS2Y0QUt2NDFLM2xiQXFHYWhqRzBobTEyNkhRdDRCQ3NPRWxYU21UbXIzajY2dmc2YkQ3di1xVEREZlhEVzh6VUktUGlEQVRoNNIBzAFBVV95cUxNbWl1WVJreVpDQjRFeDhORTIwUm13NHg5S1BTYU1randpZHFySzAzckh5TV8tUDZJWUdKSkQzN3QyUzVIQmd4RGVCbm5YVkNVU1d1WXNOcjBjV0ZRYTZJajY1VGZmemxVZ1pqT3JsR243ZWhVZDJ3aHk1QWs3bmtPQzNDTnZQOXVVVTJlTVFsTGZtUFNZaWRZYmVySDJxSzI3NlI0NkgwZnN2MlliVGM1M2tVdWtCdXJNcHBjSmVXQm8wY1NZcWlKcnVjRkk?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 04:45:20 GMT"
+    },
+    {
       "title": "Sensex Surges 863 Points; Nifty Near 25,860 on Strong Asia - HDFC Sky",
       "source": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMlVfNDlUNGVVSXprVEVtdGVpTFptS2RLcHZXTHlVeW5RYmdNcFpXMTNGT055SUgzamdaWENfVkJpRUJlWE1DTkNvUnBPQ1g0Wm05UjRaMzhtUEJ2WGs3QWtYNEdKd25WUlZGYVVBWjNocUJrOUJBTGZRVHJXVGpJTHV0Z1JubnR1VVU1bF9SR2htam1oa3Q1V1FwRzlqUDExZWFUcHUtUG1vZm50SG50VUxTMGd1eFF0Wm9KSmE2Z2U4SHh4Q0tNMk1odnV4MHRlMU9nMmRSZWtfaXdzSkxQczdIcUFEUkRFdGlEWG9lQUtuODJ1ZGR5aFlXRG5VRlJJLXM4?oc=5",
       "publishedAt": "Mon, 30 Nov 2026 04:43:15 GMT"
+    },
+    {
+      "title": "Sensex Today Trades Lower | Nifty Below 26,000 | Tech Mahindra & Infosys Top Losers - Equitymaster",
+      "source": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPbGFKd0ViaFgtbUFxRkhjLWNkeUNieldycG10NHJ2dEhia01xcG84OThySVZ3eTh1XzFJNGRNeXZwT09UdU4tVDQxcUFZNWNIQ1VtV3N6dW5hOFBXQTZCN1Z5VndMMUgxaWpZOTVQYVNBVklMZEtTMGFjRmFSMHdIdW5JcU8waUJHNmRmNy1JRWdzTlFOMGs2Z0xEck5iR2ZGTDU0aV9nYkQ4SFFpUVB5dF9OUkVXNkQtUEZNanpEcW45MlFqNjUwV19sSHk3a2Vvc1BVbHRFcjg5SzJRRUtMLWJTYXZpbTZFYnVSOXE5UEdrQU1scHlCVVhkMW5kZFJuc1hJWGNNSFNEbjg5Vi1rRlVONTdYYlFLSE1hc0hxRU56a1F3T1JrVnpUYTBBa0c5MUdQNlhYR0FZTXM?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 04:51:11 GMT"
+    },
+    {
+      "title": "Stock Market Today: Sensex Jumps 1,682 Points, Nifty Surges Above 26,150; Banking, IT Stocks Lead Rally - APAC Media",
+      "source": "APAC Media",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXl6NnV1OUJuaFNQT1FKN1gwTkRldjFFVmFCeXg4THdiSF9wS1N1QzRZODExZENPUUE5bnRldUI3NDRNbXZKQjlyYmpLNlZGZkVyRnpENjhDTmhDWFhmVFU3WDlrT3B6UFZJYk00ZjZhcER5MnkzWnlMNmNLRjM2QlpzOWpWOTVEZTlmX1Q3cGtLb0xWNnc?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 10:39:07 GMT"
+    },
+    {
+      "title": "Stock Market Update 30 November 2026: Sensex Gains Over 650 Pts, Nifty 50 Above 25,800 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajJFdGhSYTBlNnRsVTN4eFVoLWdzQjMwaVBLUUpiWm0tNHVLbFpfTTViaWVxNUJHZUk1RjJPcEtqYk1Ub2psX0c2WF9rMmo3SHByVTZzWW1ZWnRDcGxPeDhaRjhRN091dk1PV20tSUJZRGpZYml2WVNvU1Eydlp3YVdjWTdYTmlVajBlUWtIMTdxcDNzeGxv?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 04:03:07 GMT"
+    },
+    {
+      "title": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
+      "source": "NDTV",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHladld4RVpOd09iQjYxSFFELUlOZWZQSC1wRWhLZkxpQ0ppZldTaUNJOXgwQm9LcDBEV0xoTk9nLXJZTmh4ZDhCRk00TlRycHNWTkRyQm5PNDR3OHllVFVNcGl3ZzdGOGkyUml1a0NEZ0ZQQU9lLWdDRmpLd2duWjdwajZaTi14dXpJbmNGd2gtemtpYWlhb3RNREtlQzRtUURpYlhOZmI1SE5EV1Rfc0h1alJ2SjdmVGRrSVFMRdIBxwFBVV95cUxQLTJzNFpFNjMyVGFsSTlPWk5xNXNkZEp2TUdvR01PQXhGS1lBbjRvNUhGRTN5QXBQMG5MNWVkMVhJc1lrdU9WZGhEYWRnbnRiRk9FdlZtRzRncDdHSHZfOERjWVliTkFrTlptZzJXTkdfR3B5UklOZ0lzbHpFWVFlUjNxbEljX2VYaHprd0ZRM3d4TE92MFBXV0ZQd0FLZXQyazRiWFRmT0tiT3FyZlZNWGIyeldrOEdVRUFjblJfbXEtUUN1eVhZ?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 06:21:12 GMT"
+    },
+    {
+      "title": "Stock market today: Nifty faces test at 26,000 as GDP growth lifts investor sentiment - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQmNIeE05MmduZ215cEpxOFg0VUQtc1ZvYUwtcFZ0R2FmSElKaHFFUVlmLWxmWnc3ZURJYnd2Q1h0SVFiWTVUcERqQ1F5RzdyZUY4eVFQYTdCZWJwbTVvOHJ0cmhzU041TDlEWTRXd2pZcFE0YUJrOThMcXBkVTd5VlFLY3B2TnYwbldvMGoyT3FWSW9QRnhrYVlQaEZLLW9EREtrbjQ0RDNXbXBiZkY3UGhHVjRvZkdDTmwwUXg1NGVUX01VTGNubGlfUWtzT0EzMkl0RTJfY9IB3gFBVV95cUxPeHh5VXBwRmVzYUlubTFQUm4xSWY3dzVjeHp5WDlCUmhWRWI1OXUxLUs0Ty1EYXgzc3NIZHdmYWV1UmtaSHRNSWZvX2VpN3pKeTlBQ1RBWTFWMWxhelJDaVBhZ1BBdndaSU04ellVd0Ezb0t0anR6ZE4xNXpSU3FheGU2ZnRXUXJfMzl2RVh3NHFwdGJFeVpVaGNZVGkydlRIQ094ZV9xaWR1OGtWNG9lbVBBSmJ3djZnUUZoRmxEWUZlS0c4eTY2NWJib3RxN1JYbDU3UnFEcnl3V3Y4TVE?oc=5",
+      "publishedAt": "Tue, 01 Dec 2026 02:27:01 GMT"
+    },
+    {
+      "title": "Stock market today: Sensex soars over 1,600 points, Nifty logs best month in 6 years; top reasons behind - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQS1lcHd2cTdTb2JMbzQ4ajVqVGJTMmFUU19pczNEcUs3TmxXOF8tOTBscE81X1M5dDJYbHpJbmVGRXlkY2IwRW5SZ1hDVkdCbG5mcnl4N0tSMnpNckdqaHFpTzM1eFBzNXVsdUFQOTlpU041NUpBMG02WTcyVGk3OFdFZlZGM002c1Q2TDEySXBlTS1xYlB0ZDFURlh6NTREWFJFa0J6ZVFXcmNIU1F1bEZSZTdmWFZrMUphVTg1MkRPQlZ6MER3T21zc2pqWXREcEVVMDdnem12WG5vMTQyMDk2NEtFem5Zc0JuZHB4MEZVWlBUTzNVRjJ0OGtad3pveEpIbWpyWEVtRy1mUllB0gGUAkFVX3lxTE10TEkwRUdLcXZaRmVIMjNBWmJvMk5XM0o1UHYzeXBXV0xaV3lvT1lDVFBpd3NmYmQ0Z1E3Z3pvVDNENTRFT0t3d21yYXhmdVUzMjVkWERqODZPekNaME82Zl9mN3lKcmNSQVEtdGY4aTZIWU82UmUzTU5wbGdTT1gxVWZUMEtRUVRSUi15QkMyWG1SVks4Qy1XMzc0SDBmM0djQ1FTZmFKNC11TEdhWURqTVJfSy16a2Q1N2gzT0tVdmo2MUJPRVp5U0pGN1ZSeTFKdV9jSEdqeWZsNWF0aGZhY29Kamo2LXJ0QUNPNWdtUWQtVUdrejF5SkY1N0JtclU1Uk9oMDk2ZV9saklUZXA5ZjhSag?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:26:00 GMT"
     }
   ]
 }
