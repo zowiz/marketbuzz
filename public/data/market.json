@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Plunges 1,200 Points and Nifty Slips Below 25,600 Amid RBI Rate Concerns and Rising Crude Oil Prices",
+  "headline": "Sensex and Nifty Plunge Over 1,200 Points Amid RBI Rate Concerns and Surging Crude Oil Prices",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,51 +7,42 @@
     "nextOpen": ""
   },
   "why": [
-    "Concerns over upcoming RBI interest rate decisions",
-    "Surge in global crude oil prices impacting market sentiment",
-    "Heavy intraday sell-off by investors",
-    "Negative sentiment carrying over from the previous trading day"
+    "Concerns regarding upcoming RBI interest rate decisions",
+    "Significant surge in global crude oil prices",
+    "Heavy selling pressure in early trading sessions",
+    "Investors' wealth erosion of ₹4 lakh crore within a single hour"
   ],
   "whatHappening": [
-    "BSE Sensex plummeted by more than 1,200 points during intraday trading",
-    "Nifty 50 index dropped below the 25,600 level",
-    "Investors lost approximately Rs 4 lakh crore in wealth within one hour",
-    "Honda launched its first electric SUV manufactured in India"
+    "Sensex crashed by more than 1,200 points during intraday trading",
+    "Nifty 50 index slipped below the 25,600 level",
+    "Brigade Group announced a ₹840 crore housing partnership with IFC",
+    "SEBI flagged risks associated with unregulated foreign securities after account breaches"
   ],
   "stocksInNews": [
     {
-      "symbol": "BSE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 10/11 sources",
+      "symbol": "BRIGADE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/11 sources",
       "articleIds": [
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
+        0
       ]
     }
   ],
-  "summary": "The Indian stock market experienced a major crash on December 2, with the Sensex diving over 1,200 points.\nThe Nifty 50 also slipped below the 25,600 mark as investors lost Rs 4 lakh crore in an hour.\nThe downturn was primarily triggered by RBI interest rate concerns and a surge in global crude oil prices.",
-  "updatedAt": "2026-12-02T15:35:04.531Z",
+  "summary": "Indian stock markets witnessed a major crash today with the Sensex plunging over 1,200 points and Nifty falling below 25,600. The sell-off was driven by concerns over RBI interest rates and rising crude oil prices, leading to a ₹4 lakh crore loss in investor wealth. Amid the downturn, Brigade Group announced a significant ₹840 crore partnership for housing in South India.",
+  "updatedAt": "2026-12-02T16:03:17.986Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-02",
   "articleKeys": [
+    "brigade group ifc announce 840 crore housing partnership in south india",
+    "sebi flags risks of unregulated foreign securities after account breaches",
     "samdish bhatias sri sri ravi shankar interview fearless journalism or youtubedriven provocation",
     "waiting for the xiaomi 18 pro in december xiaomi just confirmed a 2027 launch",
     "wedding gift for rinku singh cricketer set to become regional sports officer in up",
+    "no immediate plan to form an indian ocean command says navy chief",
     "ramayana box office collection day 28 ranbir kapoors epic saga shows no signs of slowing down",
     "trisha krishnan rejects political entry reports says her focus remains in cinema",
     "nokia phone maker launches rs 9999 phone with an indian ai that speaks 22 languages",
-    "up grooms weddingday sherwani shock missing pyjama costs delhi store rs 38500",
-    "honda launches first indiamade electric suv says a variety of powertrains on anvil",
-    "warren buffetts 20ticket advice to optimise your investment decisions",
-    "who is sachin gupta google cloud veteran takes charge as ceo at nvidiabacked ai firm groq",
+    "csm tech wins 810000 malawi contracts to expand ecommerce model",
     "stock market update 2 december 2026 sensex tanks over 900 points nifty 50 below 25650 in early trading kotak neo",
     "sensex falls 896 points nifty slips below 25700 hdfc sky",
     "sensex plunges over 1200 points nifty slips below 25600 whats behind todays selloff fortune india",
@@ -64,6 +55,18 @@
     "sensex plunges 1200 points intraday nifty below 25650 5 reasons business standard"
   ],
   "articles": [
+    {
+      "title": "Brigade Group, IFC announce ₹840 crore housing partnership in South India",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/news/brigade-group-ifc-announce-840-crore-housing-partnership-in-south-india-126120201240_1.html",
+      "publishedAt": "Wed, 02 Dec 2026 20:34:45 +0530"
+    },
+    {
+      "title": "Sebi flags risks of unregulated foreign securities after account breaches",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
+      "publishedAt": "Wed, 02 Dec 2026 20:30:58 +0530"
+    },
     {
       "title": "Samdish Bhatia's Sri Sri Ravi Shankar Interview: Fearless Journalism Or YouTube-Driven Provocation?",
       "source": "Zerodha Pulse",
@@ -81,6 +84,12 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/india/wedding-gift-for-rinku-singh-cricketer-set-to-become-regional-sports-officer-in-up-12408195#publisher=newsstand",
       "publishedAt": "Wed, 02 Dec 2026 19:48:01 +0530"
+    },
+    {
+      "title": "No immediate plan to form an Indian Ocean command, says Navy chief",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/external-affairs-defence-security/news/no-immediate-plan-to-form-an-indian-ocean-command-says-navy-chief-126120201155_1.html",
+      "publishedAt": "Wed, 02 Dec 2026 19:46:59 +0530"
     },
     {
       "title": "Ramayana Box Office Collection Day 28: Ranbir Kapoor's Epic Saga Shows No Signs Of Slowing Down",
@@ -101,28 +110,10 @@
       "publishedAt": "Wed, 02 Dec 2026 19:43:57 +0530"
     },
     {
-      "title": "UP Groom's Wedding-Day Sherwani Shock: Missing Pyjama Costs Delhi Store Rs 38,500",
+      "title": "CSM Tech wins $810,000 Malawi contracts to expand e-commerce model",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/up-grooms-wedding-day-sherwani-shock-missing-pyjama-costs-delhi-store-rs-38-500-12408054#publisher=newsstand",
-      "publishedAt": "Wed, 02 Dec 2026 19:42:45 +0530"
-    },
-    {
-      "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
-      "publishedAt": "Wed, 02 Dec 2026 19:41:17 +0530"
-    },
-    {
-      "title": "Warren Buffett's '20-Ticket' Advice To Optimise Your Investment Decisions",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/warren-buffett-s-20-ticket-advice-to-optimise-your-investment-decisions-12407546#publisher=newsstand",
-      "publishedAt": "Wed, 02 Dec 2026 19:39:25 +0530"
-    },
-    {
-      "title": "Who Is Sachin Gupta? Google Cloud Veteran Takes Charge As CEO At Nvidia-Backed AI Firm Groq",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/who-is-sachin-gupta-google-cloud-veteran-takes-charge-as-ceo-at-nvidia-backed-ai-firm-groq-12408026#publisher=newsstand",
-      "publishedAt": "Wed, 02 Dec 2026 19:34:30 +0530"
+      "link": "https://www.business-standard.com/companies/news/csm-tech-wins-810-000-malawi-contracts-to-expand-e-commerce-model-126120201150_1.html",
+      "publishedAt": "Wed, 02 Dec 2026 19:42:55 +0530"
     },
     {
       "title": "Stock Market Update 2 December 2026: Sensex Tanks Over 900 Points; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
