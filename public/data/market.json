@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex falls 538 points on profit-taking; Tata Group stocks surge on IPO plans and MTAR Technologies gains",
+  "headline": "Sensex and Nifty slip after November rally; markets eye RBI policy amid news of Warren Buffett's passing",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Profit-taking followed a significant market rally in November",
-    "Selling pressure was observed specifically in the auto and banking sectors",
-    "Investors are showing caution ahead of the RBI's upcoming policy decision",
-    "Nifty 50 fell below the 25,900 level during the trading session"
+    "Profit-taking occurred after the Nifty logged its best monthly performance in six years during November",
+    "Significant selling pressure was observed in the automobile and banking sectors on December 1",
+    "Investors are maintaining a cautious stance ahead of the upcoming RBI monetary policy announcement",
+    "Market sentiment is influenced by the passing of legendary Berkshire Hathaway chairman Warren Buffett"
   ],
   "whatHappening": [
-    "Tata Sons' board has reportedly set IPO plans in motion, boosting group stocks",
-    "Hero MotoCorp's November sales declined by 7.8%, while Ashok Leyland's rose by 2%",
-    "Tata Steel has cancelled its business sale to APL Apollo Tubes and trimmed its stake buy",
-    "PhysicsWallah is expanding into online degrees through deals with TeamLease EdTech and College Vidya"
+    "The Sensex dropped 538 points, while the Nifty 50 slipped below the 25,900 level",
+    "Tata Steel has cancelled the sale of its business to APL Apollo Tubes and trimmed its stake purchase",
+    "Analysts have identified Mankind Pharma and Bharat Forge among top stocks to watch for potential buying",
+    "PhysicsWallah is entering the online degree market through deals with College Vidya and TeamLease EdTech"
   ],
   "stocksInNews": [
     {
@@ -24,42 +24,40 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 2/9 sources",
       "articleIds": [
-        2,
-        3,
+        6,
+        7,
         15
       ]
     },
     {
-      "symbol": "MTARTECH",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 2/9 sources",
-      "articleIds": [
-        1,
-        15
-      ]
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        8
-      ]
-    },
-    {
-      "symbol": "ASHOKLEY",
+      "symbol": "MANKIND",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/9 sources",
       "articleIds": [
-        8
+        3
       ]
     },
     {
-      "symbol": "APLAPOLLO",
-      "sentiment": "Negative",
+      "symbol": "BSE",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/9 sources",
       "articleIds": [
-        2,
+        3
+      ]
+    },
+    {
+      "symbol": "TATAELXSI",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "BHARATFORG",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
         3
       ]
     },
@@ -68,8 +66,34 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/9 sources",
       "articleIds": [
-        1,
-        2
+        5,
+        6
+      ]
+    },
+    {
+      "symbol": "MTARTECH",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/9 sources",
+      "articleIds": [
+        5,
+        15
+      ]
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        6,
+        7
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        5
       ]
     },
     {
@@ -79,47 +103,23 @@
       "articleIds": [
         15
       ]
-    },
-    {
-      "symbol": "TEAMLEASE",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "TECHM",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "PAYTM",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        2
-      ]
     }
   ],
-  "summary": "The Sensex fell 538 points as investors engaged in profit-taking following a strong November rally, with Nifty slipping below 25,900. Tata Group stocks bucked the trend, rising up to 12% on news of Tata Sons' IPO plans. Mixed auto sales and caution ahead of the RBI policy also influenced market sentiment.",
-  "updatedAt": "2026-12-01T23:31:37.132Z",
+  "summary": "The Indian market faces volatility as the Sensex dropped 538 points following a record-breaking November rally. Investors are cautious ahead of the RBI policy meeting while mourning the death of investing legend Warren Buffett. Specific stocks like Tata Steel and MTAR Technologies showed resilience despite broader selling in auto and banking sectors.",
+  "updatedAt": "2026-12-02T00:02:10.865Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-02",
   "articleKeys": [
+    "warren buffett passes away billionaire legendary investor of berkshire hathaway dies at 96",
+    "warren buffett investing titan who appealed to the masses dies at 96",
+    "stock market today all you need to know going into trade on dec 2",
+    "six stocks to buy mankind pharma bse tata elxsi bharat forge and more",
     "walmarts nicholas joins flipkart leaders to bid farewell to krishnamurthy",
     "buy sell or hold canara bank mtar technologies infosys varun beverages maruti suzuki ask profit",
     "stocks to watch today tata steel tech mahindra paytm apl apollo canara bank more",
     "tata steel drops sale of biz to apl apollo tubes trims stake buy",
     "physicswallah eyes online degree crown with college vidya teamlease edtech deals",
     "jensen huang in garam masala 2 akshay kumars unexpected pick has ajay devgn confused",
-    "tata group stocks rise up to 12 after tata sons board sets ipo plan in motion",
-    "youtube rolls out ask youtube ai for live streams how the new feature works",
-    "november auto sales highlights hero motocorp sales slip 78 ashok leyland sales up 2",
-    "unforgettable day for nari shakti pm modi hails lok sabha passage of delimitation womens reservation bills",
     "stock market today sensex falls 538 points nifty slips below 25900 amid selling in auto and banking stocks howllink",
     "stock market holiday 2026 nse and bse to remain closed on december 25 for christmas check december trading schedule kotak neo",
     "sensex nifty slip ahead of rbi policy despite strong gdp hdfc sky",
@@ -132,6 +132,30 @@
     "stock market today sensex soars over 1600 points nifty logs best month in 6 years top reasons behind the times of india"
   ],
   "articles": [
+    {
+      "title": "Warren Buffett Passes Away: Billionaire Legendary Investor Of Berkshire Hathaway Dies At 96",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/warren-buffett-passes-away-billionaire-legendary-investor-of-berkshire-hathaway-dies-at-96-12404483#publisher=newsstand",
+      "publishedAt": "Wed, 02 Dec 2026 05:09:30 +0530"
+    },
+    {
+      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+      "publishedAt": "Wed, 02 Dec 2026 05:03:58 +0530"
+    },
+    {
+      "title": "Stock Market Today: All You Need To Know Going Into Trade On Dec 2",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-2-12403981#publisher=newsstand",
+      "publishedAt": "Wed, 02 Dec 2026 05:00:01 +0530"
+    },
+    {
+      "title": "Six Stocks To Buy: Mankind Pharma, BSE, Tata Elxsi, Bharat Forge, And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/six-stocks-to-buy-mankind-pharma-bse-gland-pharma-graphite-india-tata-elxsi-bharat-forge-12404042#publisher=newsstand",
+      "publishedAt": "Wed, 02 Dec 2026 04:55:25 +0530"
+    },
     {
       "title": "Walmart's Nicholas joins Flipkart leaders to bid farewell to Krishnamurthy",
       "source": "Zerodha Pulse",
@@ -167,30 +191,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/jensen-huang-in-garam-masala-2-akshay-kumars-unexpected-pick-has-ajay-devgn-confused-12403794#publisher=newsstand",
       "publishedAt": "Tue, 01 Dec 2026 23:33:05 +0530"
-    },
-    {
-      "title": "Tata Group stocks rise up to 12% after Tata Sons board sets IPO plan in motion",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/tata-group-stocks-rise-up-to-12-after-tata-sons-board-sets-ipo-plan-in-motion/article71766659.ece",
-      "publishedAt": "Tue, 01 Dec 2026 23:31:49 +0530"
-    },
-    {
-      "title": "YouTube Rolls Out Ask YouTube AI For Live Streams: How The New Feature Works",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/youtube-rolls-out-ask-youtube-ai-for-live-streams-how-the-new-feature-works-12403963#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 23:31:20 +0530"
-    },
-    {
-      "title": "November Auto Sales Highlights: Hero MotoCorp Sales Slip 7.8%, Ashok Leyland Sales Up 2%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/november-auto-sales-live-updates-sml-mahindra-ather-energy-hero-motocorp-maruti-suzuki-toyota-bajaj-auto-eicher-tata-motors-mahindra-hyundai-ola-elect-12399327#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 23:30:31 +0530"
-    },
-    {
-      "title": "'Unforgettable Day For Nari Shakti': PM Modi Hails Lok Sabha Passage Of Delimitation, Women's Reservation Bills",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/unforgettable-day-for-nari-shakti-pm-modi-hails-lok-sabha-passage-of-delimitation-womens-reservation-bills-12403730#publisher=newsstand",
-      "publishedAt": "Tue, 01 Dec 2026 23:27:04 +0530"
     },
     {
       "title": "Stock Market Today: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks - Howl.Link",
