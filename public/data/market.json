@@ -1,68 +1,87 @@
 {
-  "headline": "Sensex and Nifty Snap Losing Streak to Close High as Markets Rally Over 550 Points",
+  "headline": "Markets closed for weekend; RBI eases debt rules while global chip stocks face sharp AI sell-off",
   "marketStatus": {
-    "isClosed": false,
+    "isClosed": true,
     "isMuhuratTrading": false,
-    "message": "Market is open for trading today.",
-    "nextOpen": ""
+    "message": "Market is closed today because it is a weekend. It will reopen on Monday, 7 December.",
+    "nextOpen": "Monday, 7 December 2026"
   },
   "why": [
-    "Sensex and Nifty snapped their losing streak to close on a high.",
-    "BSE Sensex soared over 550 points with Nifty 50 nearing the 25,750 mark.",
-    "Indian stocks rose as the market digested RBI's jumbo hike to fight inflation.",
-    "Broad market indices traded consistently in green throughout the trading session."
+    "RBI introduced limit-free debt rules for NRIs, OCIs, and global funds without lock-in periods or FPI tags.",
+    "Global chipmakers Broadcom and AMD fell 8% while CoreWeave plunged 11% amid concerns over the AI boom.",
+    "Bitcoin dropped 18% to a two-year low near $50,000 driven by quantum computing concerns.",
+    "Carlsberg highlighted long-term growth potential in India, citing per capita beer consumption of just 3 litres compared to 66 litres in Europe."
   ],
   "whatHappening": [
-    "SpiceJet announced a temporary pause in its flight operations.",
-    "GE Vernova T&D India fell 3.5% bucking the broader positive market trend.",
-    "FSSAI discovered expired flavouring ingredients at a Campa bottling plant in Karnataka.",
-    "BSE Sensex surged past 550 points as benchmark indices ended their losing streak."
+    "RBI's regulatory change simplifies foreign and non-resident debt investments into Indian markets.",
+    "US tech sector experienced a severe sell-off led by major semiconductor and AI infrastructure stocks.",
+    "Cryptocurrency markets faced heavy liquidations as Bitcoin tumbled from $97,000 to $50,000.",
+    "NDTV announced nominees for its Deep Tech Champion and Business Leader awards for Indian of the Year 2026."
   ],
   "stocksInNews": [
     {
-      "symbol": "SPICEJET",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "symbol": "NDTV",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        8
-      ]
-    },
-    {
-      "symbol": "GET&D",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        16
+        0,
+        7
       ]
     }
   ],
-  "summary": "Indian equities rallied on 4 December 2026, with the Sensex soaring over 550 points and Nifty 50 nearing 25,750 to snap a losing streak. The market rose despite an RBI jumbo rate hike aimed at combating inflation. In stock-specific news, SpiceJet paused flight services while GE Vernova T&D India slipped 3.5%.",
-  "updatedAt": "2026-12-04T18:02:06.113Z",
+  "summary": "Indian stock markets are closed on Saturday for the weekend and will reopen on Monday, 7 December. In major global news, chip stocks and Bitcoin suffered steep declines while RBI unveiled liberalised debt investment rules for foreign funds and NRIs. Domestic news remains focused on regulatory changes and corporate award announcements ahead of the next trading session.",
+  "updatedAt": "2026-12-04T19:01:54.177Z",
   "source": "zerodha-pulse",
-  "dateChecked": "2026-12-04",
+  "dateChecked": "2026-12-05",
   "articleKeys": [
+    "pixxel to skyroot aeropsace here are ndtv indian of the years deep tech champion nominees",
+    "97000 to 50000 bitcoin sinks 18 to hit two year low on quantum fears what should traders do",
+    "ipl 2027 auction who are the oldest and youngest players in the shortlist",
+    "no lockins no fpi tag what rbis limitfree debt rule means for nris ocis and global funds",
+    "indias beer consumption at 3 litres per person vs 66 in europe carlsberg sees growth potential",
+    "nine confirmed missing 122 still on the front mea gives major update on indians in russian military",
     "xiaomi 18 pro india launch two colour options teased ahead of 2027 debut",
     "ndtv indian of the year 2026 meet the final nominees in business leader category",
     "is ai boom hitting a wall broadcom amd fall 8 as nvidia leads chip rout coreweave down 11",
-    "yeh prem mol liya box office collection day 8 ayushmann khurranasharvari film continues run check earnings",
-    "my heart is full of pride madhuri dixit nenes sons startup bags investment from y combinator",
-    "maatrubhumi court orders removal of salman khans madirapan song sets december 11 hearing",
-    "trump saw nothing criminal in jensen huangs senate testimony urges congress to end hearings",
-    "rinku singh priya saroj tie the knot share dreamy pictures from lucknow wedding",
-    "spicejet announces temporary pause in flight services",
-    "fssai finds expired flavouring ingredients at campa bottling plant in karnataka",
-    "why is the stock market up today bse sensex soars over 550 points nifty 50 nears 25750 kotak neo",
-    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse",
-    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
-    "stock markets today sensex nifty trading in green rediffcom",
-    "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
-    "sensex nifty rally why is the stock market rising today india today",
-    "ge vernova td india share price falls 35 despite sensex and nifty gains equitypandit",
-    "stock market update 4 december 2026 sensex nifty 50 trade in mixed directions in early trading kotak neo",
-    "sensex nifty open lower amid weak global cues dd news",
-    "closing bell 4 december 2026 sensex and nifty snap losing streak close on a high kotak neo"
+    "yeh prem mol liya box office collection day 8 ayushmann khurranasharvari film continues run check earnings"
   ],
   "articles": [
+    {
+      "title": "Pixxel To Skyroot Aeropsace: Here Are NDTV Indian Of The Year's Deep Tech Champion Nominees",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/pixxel-to-skyroot-aeropsace-here-are-ndtv-indian-of-the-years-deep-tech-champion-nominees-12419517#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:59:56 +0530"
+    },
+    {
+      "title": "$97,000 To $50,000: Bitcoin Sinks 18% To Hit Two Year Low On Quantum Fears; What Should Traders Do?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/97-000-to-50-000-bitcoin-sinks-18-to-hit-two-year-low-on-quantum-fears-what-should-traders-do-12419476#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:48:24 +0530"
+    },
+    {
+      "title": "IPL 2027 Auction: Who Are The Oldest And Youngest Players In The Shortlist?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/ipl-2027-auction-who-are-the-oldest-and-youngest-players-in-the-shortlist-12419411#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:25:22 +0530"
+    },
+    {
+      "title": "No Lock-Ins, No FPI Tag: What RBI's Limit-Free Debt Rule Means For NRIs, OCIs, And Global Funds",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/no-lock-ins-no-fpi-tag-what-rbis-limit-free-debt-rule-means-for-nris-ocis-and-global-funds-12419403#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:21:25 +0530"
+    },
+    {
+      "title": "India's Beer Consumption At 3 Litres Per Person Vs 66 In Europe; Carlsberg Sees Growth Potential",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/indias-beer-consumption-at-3-litres-per-person-vs-66-in-europe-carlsberg-sees-growth-potential-12419402#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:21:20 +0530"
+    },
+    {
+      "title": "Nine Confirmed Missing, 122 Still On The Front: MEA Gives Major Update On Indians In Russian Military",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/nine-confirmed-missing-122-still-on-the-front-mea-gives-major-update-on-indians-in-russian-military-12419373#publisher=newsstand",
+      "publishedAt": "Fri, 04 Dec 2026 23:14:43 +0530"
+    },
     {
       "title": "Xiaomi 18 Pro India Launch: Two Colour Options Teased Ahead Of 2027 Debut",
       "source": "Zerodha Pulse",
@@ -86,102 +105,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/yeh-prem-mol-liya-box-office-collection-day-8-ayushmann-khurrana-sharvari-film-continues-run-check-earnings-12419313#publisher=newsstand",
       "publishedAt": "Fri, 04 Dec 2026 22:56:01 +0530"
-    },
-    {
-      "title": "'My Heart Is Full Of Pride': Madhuri Dixit Nene's Son's Startup Bags Investment From Y Combinator",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/my-heart-is-full-of-pride-madhuri-dixit-nenes-sons-startup-bags-investment-from-y-combinator-12419077#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 22:51:17 +0530"
-    },
-    {
-      "title": "Maatrubhumi: Court Orders Removal Of Salman Khan's Madirapan Song, Sets December 11 Hearing",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-court-orders-removal-of-salman-khans-madirapan-song-sets-december-11-hearing-12419168#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 22:48:02 +0530"
-    },
-    {
-      "title": "Trump Saw 'Nothing Criminal’ In Jensen Huang’s Senate Testimony, Urges Congress To End Hearings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/trump-saw-nothing-criminal-in-jensen-huang-s-senate-testimony-urges-congress-to-end-hearings-12418976#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 22:38:06 +0530"
-    },
-    {
-      "title": "Rinku Singh, Priya Saroj Tie The Knot, Share Dreamy Pictures From Lucknow Wedding",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/lifestyle/rinku-singh-priya-saroj-tie-the-knot-share-dreamy-pictures-from-lucknow-wedding-12419172#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 22:21:06 +0530"
-    },
-    {
-      "title": "SpiceJet announces ‘temporary pause’ in flight services",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/news/national/spicejet-announces-temporary-pause-in-flight-services/article71778440.ece",
-      "publishedAt": "Fri, 04 Dec 2026 22:16:27 +0530"
-    },
-    {
-      "title": "FSSAI Finds Expired Flavouring Ingredients At Campa Bottling Plant In Karnataka",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/fssai-finds-expired-flavouring-ingredients-at-campa-bottling-plant-in-karnataka-12419129#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 22:10:03 +0530"
-    },
-    {
-      "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:09:30 GMT"
-    },
-    {
-      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-      "source": "NSE",
-      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 06:31:04 GMT"
-    },
-    {
-      "title": "Stock Markets Today: Sensex, NIfty trading in green - Rediff.com",
-      "source": "Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3haOGRUWnNGZV9RR3dpR0RmYzR2UzhZeU0wSXJxVWpFTURDQ0M1cnB4ZnYzT2RYWGNOSTc0Z2MzdklLeFhja2tYcVQ1eTRJYlVGNDFiTUNKOE84M3RHeFZoUHZ2TW9LVEMyMjZ1YWF3c0diemp0eWU2Vi1uSERGNTEwaVZaMC1BWjBGN0ExcnBBb0dXa25xVWVBMFJMVlZZdHU5UlUtbXZEakxibVd1NzVWcGTSAbcBQVVfeXFMTnA5V0hHdk5TY3VWRGFDTGlrMkIwUEZYdnM5QkUyRDNFVG56aGdQcEdUYjhrbjA5ZlUyRWRhNUFOVURlbXQ2dXVpekdZNEdObGZnX2RNeW9hLUhsZWRiYzVYRlBVOXdCZFdOTTFfdzgxNFJyeEZla1NTSk5UU0hIMzVLMUxSLUtwaGR4MnY0TjF0c1dLZWJzajBGeE5RalB3eXYzenJmX2RCMFBGdGdOQmJ1aXNaV0tn?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 05:48:21 GMT"
-    },
-    {
-      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 10:43:47 GMT"
-    },
-    {
-      "title": "Sensex, Nifty rally: Why is the stock market rising today? - India Today",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbVBkUkhwaEp4aGFSdHZ5Q2JXM2ItWDZzVDdBdlh3emF5c2NOQVc4RWoxTzZoQ3hOUExVYUd4SDhPS205d1BsWUdOUDJoYWxEZ2RVM3d1emZmeTBiMy0wZ1VVZzkxUTNDb3FxdlVtc1pZcXFnU3NEeXdydVkzZDktSFZ6UzJGcXM4ajZJRVFSakgtZGhkSHI4VllZNDVmd0Z6NlFudTNTQ09Mc1lGbkl2OXFDX1ZiZHI4ZWZqd2ZwbTdYTDZEMEZ2Wlc1MmdXQU55MERyR3J3Z9IB3AFBVV95cUxOMHBOOW85T2xDelR6R2I4cmI0MkstbGUyNWV6QkFTX0hpRndGRE5GMDFma2xXV1hoVFRhLVdwMEpQcHlOSHVUWUxLNkpJQmszOGUyX0d1TTlMNUZsNEdRbVR1bXAyVnR6V2pHdW93Tnoyem1sLUZnd2hubWJEN0h1ZE9jc1dQekltaG41TlJzNUxhanloZjBYTGxXWkxqbUg2MzFUdk9PQlNXVkFkdmVFLWtKT2h6Nl8yQm9DQWx1b2lNU0xkbHZvZjU2Vmk5LV9YbGdrZFZQNzBvMkdN?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 06:26:11 GMT"
-    },
-    {
-      "title": "GE Vernova T&D India Share Price Falls 3.5% Despite Sensex and Nifty Gains - Equitypandit",
-      "source": "Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1RNTTJjRDFsTjZqX2g0NHFkVnc5MnU1ekdjZF85MkZIRW80aFRXamxtVnFNUmdkZXlyYm9USjBvYTFyeUc3ZmNvUXFaYUhHOVhrMmt2RGh0YzNCZnRXWUVSWndSZEhjWkZoQzhpc24weG5MaTBJQWVINVQxMU91TC1yVlp5N1YzLTRyMHptNlhNUnlXdTJLYWxqWmo0QXY5ejU0Ng?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 08:21:00 GMT"
-    },
-    {
-      "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 04:10:22 GMT"
-    },
-    {
-      "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
-    },
-    {
-      "title": "Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1NoZnVqajRNTGl3a2RIWDBZSjZIN0UtUnJ3WFhDS195c3E1QUJFeHVpTGxQR1FHTTRxLVNYQU4tOGdLQjM0dXN4YXYzdzlCSC1VWmpqQWRmT0oxcWl5M2VZYXRpeHBJQU1CcS1xNlpyTGlQemlOQTdlNkNNU0p0WFN3aGhjV3Z2ZnRib0xBbE9WbEk1T3JrUUNaWjh5SEpYSlE?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 11:11:33 GMT"
     }
   ]
 }
