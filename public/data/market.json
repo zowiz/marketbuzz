@@ -1,49 +1,66 @@
 {
-  "headline": "Last session: Sensex and Nifty snapped losing streak to close higher as BSE Sensex soared over 550 points.",
+  "headline": "Last session: Sensex soared 550 points and Nifty neared 25,750 as RBI raised repo rate to 6%.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 7 December.",
-    "nextOpen": "Monday, 7 December 2026"
+    "nextOpen": "Monday, 7 December"
   },
   "why": [
-    "Sensex and Nifty snapped their losing streak during the last session to close on a high.",
-    "BSE Sensex gained over 550 points, pushing Nifty 50 close to the 25,750 level.",
-    "Indian equities saw positive momentum despite RBI intensifying its inflation fight with a jumbo rate hike.",
-    "RBI introduced limit-free debt rules for NRIs, OCIs, and global funds."
+    "The Reserve Bank of India raised the repo rate to 6% in a jumbo hike to combat inflation.",
+    "BSE Sensex gained over 550 points as markets reacted positively to the central bank's policy stance.",
+    "Nifty 50 approached the 25,750 level during the final trading session of the week.",
+    "Rising geopolitical tensions in the Middle East caused early session volatility and downward pressure."
   ],
   "whatHappening": [
-    "Indian equity markets are closed today, 5 December 2026, on account of the weekend.",
-    "In the previous trading session on 4 December 2026, markets traded in green and closed on a strong note.",
-    "Global and domestic debt updates were highlighted after RBI revised investment limit rules for foreign and overseas investors.",
-    "Regular market trading will resume on Monday, 7 December 2026."
+    "Indian benchmark indices closed in the green on Friday despite a mixed start and global headwinds.",
+    "Deep tech firms Pixxel and Skyroot Aerospace were recognized as nominees for the Indian of the Year awards.",
+    "Bitcoin prices plummeted 18% to $50,000 amid concerns over quantum computing developments.",
+    "Indian bond prices fell as the RBI intensified its fight against inflation with a significant rate hike."
   ],
-  "stocksInNews": [],
-  "summary": "On the last trading day, Indian benchmark indices Sensex and Nifty snapped their losing streak to end significantly higher, with Sensex jumping over 550 points. The market displayed positive undertones even as the RBI intensified its inflation fight with a jumbo rate hike. Equity markets remain closed today for the weekend and will reopen on Monday, 7 December.",
-  "updatedAt": "2026-12-05T00:31:15.193Z",
+  "stocksInNews": [
+    {
+      "symbol": "PIXXEL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        7
+      ]
+    },
+    {
+      "symbol": "SKYROOT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        7
+      ]
+    }
+  ],
+  "summary": "On the last trading day, the Sensex surged over 550 points while the Nifty 50 approached 25,750. This rally occurred despite the RBI raising the repo rate to 6% to tackle inflation. Markets remained resilient even as global factors like Middle East tensions and a cryptocurrency crash created early volatility.",
+  "updatedAt": "2026-12-05T01:04:45.734Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-05",
   "articleKeys": [
     "crypto rout unlikely to fuel unwind of stablecoin treasury holdings",
     "carl icahns firm hits record low after report bondholders hire advisers amid debt selloff",
     "oracles fiveyear cds widens to new peak bond yield hits record high",
+    "loans to turn costlier as rbi raises repo rate to 6",
     "outgoing ecb chief lagarde named world economic forum chief",
     "150 hot dogs beat europes top ai firm costcos staple made double of mistrals 2025 revenue",
     "the case for a better bargain on ai investments in india",
     "pixxel to skyroot aeropsace here are ndtv indian of the years deep tech champion nominees",
     "97000 to 50000 bitcoin sinks 18 to hit two year low on quantum fears what should traders do",
     "ipl 2027 auction who are the oldest and youngest players in the shortlist",
-    "no lockins no fpi tag what rbis limitfree debt rule means for nris ocis and global funds",
     "why is the stock market up today bse sensex soars over 550 points nifty 50 nears 25750 kotak neo",
-    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
+    "indian stock markets fall due to rising tensions in the middle east dd news",
     "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
     "stock markets today sensex nifty trading in green rediffcom",
+    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "stock market update 4 december 2026 sensex nifty 50 trade in mixed directions in early trading kotak neo",
-    "sensex nifty open lower amid weak global cues dd news",
     "investors lose rs 4 lakh crore in an hour why are stock markets crashing today ndtv",
+    "sensex nifty open lower amid weak global cues dd news",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
-    "stock market update 3 december 2026 sensex nifty 50 trade higher after market opening kotak neo",
-    "closing bell 4 december 2026 sensex and nifty snap losing streak close on a high kotak neo"
+    "stock market update 3 december 2026 sensex nifty 50 trade higher after market opening kotak neo"
   ],
   "articles": [
     {
@@ -63,6 +80,12 @@
       "source": "Zerodha Pulse",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
       "publishedAt": "Sat, 05 Dec 2026 01:53:42 +0530"
+    },
+    {
+      "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+      "publishedAt": "Sat, 05 Dec 2026 01:10:52 +0530"
     },
     {
       "title": "Outgoing ECB chief Lagarde named World Economic Forum chief",
@@ -101,22 +124,16 @@
       "publishedAt": "Fri, 04 Dec 2026 23:25:22 +0530"
     },
     {
-      "title": "No Lock-Ins, No FPI Tag: What RBI's Limit-Free Debt Rule Means For NRIs, OCIs, And Global Funds",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/no-lock-ins-no-fpi-tag-what-rbis-limit-free-debt-rule-means-for-nris-ocis-and-global-funds-12419403#publisher=newsstand",
-      "publishedAt": "Fri, 04 Dec 2026 23:21:25 +0530"
-    },
-    {
       "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:09:30 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 22:25:04 GMT"
     },
     {
-      "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+      "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
       "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 06:31:04 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWcwRTVyZVl3YU9jUnAwVGEtSWhQZUJlUEJYSGZvanhNQ2d4UFV3N2wtaDRLVnM4M01DTGxlSHUtdng1QXpJQXhjS1Rsb1l3dl9XM21tVVdmT0NfdGpWdXN1dmMzeklYMEVBU0R2dVkxVldFOFNuUGN2aWRCR3E4a0JKLVpPYkdhWGpRYXJ2alFKSTFDUmh4eG5QaWxMQktXQ1ZpT29HM3VBVjRWZW9ZZE1xLVVyX1BpQTEyZVozSEkzRkxOQUtZUHAyMjgxenMzM2pB?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:08:37 GMT"
     },
     {
       "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
@@ -131,22 +148,28 @@
       "publishedAt": "Fri, 04 Dec 2026 05:48:21 GMT"
     },
     {
+      "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 06:31:04 GMT"
+    },
+    {
       "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
       "publishedAt": "Fri, 04 Dec 2026 04:10:22 GMT"
     },
     {
-      "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
-    },
-    {
       "title": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today? - NDTV",
       "source": "NDTV",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU19fV1k4SmJwOWdXS2NxV19acXdTSG9BUVNYVl83aWt0QUdmd1pUUkJhdGVFb1ZZTnctcTBVamJhcVA4TmNyM215SS1HRFBwaE1KTlJsU05iX0hLR1RoUWlLTFJNZXhKQnMxMTFpZGpmeG9oOUpzdDdJcUtaTGJib3BCOFBnQ2dCQXdQVG5pdEFWUUNJa1VPaFBXRERmd0Rkdi01VlVROEZNNFg2RVZCX0VRRUlnMFhlNV9UUtIBxAFBVV95cUxObnJKeHczUmhjblBQN05jdHdQQ3ZtUDl6dGN5aTlSeFhnMnJZWms1WmRiQVRMRnpPREdpUEIzMVFDUWE0V3Q1MEE0bURiZEZTdEh4OUczWlZXczY2dVNRaVlNWFo0XzJYQkZ2SlRWYmJuWHhSTWlaY2Q5Zi1JN1dpVzRRUzZjdC1HRnZxYkVhWDRYTXpZMWNDbEpTalZWWTQwamlkYkdCc2RDNDZSN1BPQ1hDQmtfTmZpZFRlYkZiNVU3Uzh0?oc=5",
       "publishedAt": "Wed, 02 Dec 2026 04:33:09 GMT"
+    },
+    {
+      "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
     },
     {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
@@ -159,12 +182,6 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 04:20:56 GMT"
-    },
-    {
-      "title": "Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1NoZnVqajRNTGl3a2RIWDBZSjZIN0UtUnJ3WFhDS195c3E1QUJFeHVpTGxQR1FHTTRxLVNYQU4tOGdLQjM0dXN4YXYzdzlCSC1VWmpqQWRmT0oxcWl5M2VZYXRpeHBJQU1CcS1xNlpyTGlQemlOQTdlNkNNU0p0WFN3aGhjV3Z2ZnRib0xBbE9WbEk1T3JrUUNaWjh5SEpYSlE?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 11:11:33 GMT"
     }
   ]
 }
