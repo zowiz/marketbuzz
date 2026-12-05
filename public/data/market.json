@@ -1,54 +1,55 @@
 {
-  "headline": "Last session: Sensex and Nifty snapped losing streak to close higher as RBI hiked repo rate to 6%",
+  "headline": "Last session: BSE Sensex soared over 550 points on Friday as Indian stocks rallied following RBI rate hike",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 7 December.",
-    "nextOpen": "Monday, 7 December"
+    "nextOpen": "Monday, 7 December 2026"
   },
   "why": [
-    "The RBI raised the repo rate to 6% in a jumbo hike to combat inflation",
-    "The Sensex and Nifty snapped a multi-day losing streak to close on a high",
-    "Market sentiment turned positive as the Sensex soared over 550 points",
-    "Benchmarks recovered from early mixed trading to end the session strongly"
+    "In the last trading session, Sensex soared over 550 points with Nifty 50 nearing 25,750.",
+    "Indian stocks rose as markets digested RBI intensifying its inflation fight by raising the repo rate to 6%.",
+    "IDFC First Bank announced plans to raise ₹7,500 crore in capital.",
+    "Tata Steel and APL Apollo featured in corporate deal news."
   ],
   "whatHappening": [
-    "Tata Steel and APL Apollo have entered into a new business deal",
-    "TVS Group is currently dealing with internal corporate drama",
-    "US markets experienced a slide due to tech sector worries and weak payroll data",
-    "Gold prices rose as investors analyzed the Fed's rate path following US jobs data"
+    "The Indian stock market is closed today, Saturday, 5 December 2026, for the weekend.",
+    "On the last trading day, 4 December 2026, benchmark indices traded strongly in the green.",
+    "RBI raised the repo rate to 6%, leading to expectations of costlier loans while bonds fell.",
+    "Global cues showed US stocks sliding due to tech worries and weak payrolls data."
   ],
   "stocksInNews": [
     {
-      "symbol": "TATASTEEL",
+      "symbol": "IDFCFIRSTB",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
       ]
     },
     {
       "symbol": "APLAPOLLO",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        0
-      ]
-    },
-    {
-      "symbol": "TVSMOTOR",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        0
+        1
       ]
     }
   ],
-  "summary": "On the last trading session, Indian markets snapped a losing streak with the Sensex surging 550 points. The rally followed the RBI's jumbo repo rate hike to 6% to tackle inflation. Meanwhile, global markets were pressured by weak US jobs data and a tech-led decline.",
-  "updatedAt": "2026-12-05T02:04:46.568Z",
+  "summary": "On the last trading day, Indian benchmark indices ended sharply higher, with the Sensex soaring over 550 points and Nifty 50 approaching 25,750. The market gain occurred as investors responded to RBI raising the repo rate to 6% in its inflation fight. The Indian stock market is closed today for the weekend and will reopen on Monday, 7 December 2026.",
+  "updatedAt": "2026-12-05T03:01:44.117Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-05",
   "articleKeys": [
+    "idfc first bank to raise 7500 crore",
     "tvs group drama the tata steelapl apollo deal more",
     "bank holiday today are banks open or closed on saturday december 5",
     "us stocks slide on tech worries weak payrolls data markets wrap",
@@ -58,7 +59,6 @@
     "oracles fiveyear cds widens to new peak bond yield hits record high",
     "loans to turn costlier as rbi raises repo rate to 6",
     "outgoing ecb chief lagarde named world economic forum chief",
-    "150 hot dogs beat europes top ai firm costcos staple made double of mistrals 2025 revenue",
     "why is the stock market up today bse sensex soars over 550 points nifty 50 nears 25750 kotak neo",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
@@ -68,9 +68,15 @@
     "investors lose rs 4 lakh crore in an hour why are stock markets crashing today ndtv",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "stock market update 3 december 2026 sensex nifty 50 trade higher after market opening kotak neo",
-    "closing bell 4 december 2026 sensex and nifty snap losing streak close on a high kotak neo"
+    "stock market update 2 december 2026 sensex tanks over 900 points nifty 50 below 25650 in early trading kotak neo"
   ],
   "articles": [
+    {
+      "title": "IDFC First Bank to raise ₹ 7,500 crore",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/idfc-first-bank-to-raise-7500-crore/article71777540.ece",
+      "publishedAt": "Sat, 05 Dec 2026 07:28:56 +0530"
+    },
     {
       "title": "TVS Group drama, the Tata Steel-APL Apollo deal, & more…",
       "source": "Zerodha Pulse",
@@ -126,16 +132,10 @@
       "publishedAt": "Sat, 05 Dec 2026 00:26:57 +0530"
     },
     {
-      "title": "$1.50 Hot Dogs Beat Europe's Top AI Firm: Costco's Staple Made Double Of Mistral's 2025 Revenue",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/mistral-vs-costco-how-a-1-50-hot-dog-combo-made-double-of-europes-biggest-ai-firms-revenue-12419558#publisher=newsstand",
-      "publishedAt": "Sat, 05 Dec 2026 00:16:50 +0530"
-    },
-    {
       "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 13:09:30 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 22:25:04 GMT"
     },
     {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
@@ -186,10 +186,10 @@
       "publishedAt": "Thu, 03 Dec 2026 04:20:56 GMT"
     },
     {
-      "title": "Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo",
+      "title": "Stock Market Update 2 December 2026: Sensex Tanks Over 900 Points; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1NoZnVqajRNTGl3a2RIWDBZSjZIN0UtUnJ3WFhDS195c3E1QUJFeHVpTGxQR1FHTTRxLVNYQU4tOGdLQjM0dXN4YXYzdzlCSC1VWmpqQWRmT0oxcWl5M2VZYXRpeHBJQU1CcS1xNlpyTGlQemlOQTdlNkNNU0p0WFN3aGhjV3Z2ZnRib0xBbE9WbEk1T3JrUUNaWjh5SEpYSlE?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 11:11:33 GMT"
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcklFY1phbEIxaUFaRjBjOUU2UGZHSUVQb0lua3M5NEVxUVhtRDBNZzRRSUVPb3ZIbjZhdFlNYm1sME5DeXVoQzFoaVFfY29wMFBBYm0xV001eDJvc245S2JJN0poRG5aVTdBVlRsdXJXSXNPMnNmRWVNZ1pxLUJLcC1RbGZ2a19yeEFmUlN2TnJkazhDV0E?oc=5",
+      "publishedAt": "Wed, 02 Dec 2026 04:11:21 GMT"
     }
   ]
 }
