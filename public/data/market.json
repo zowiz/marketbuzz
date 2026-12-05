@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading day: Sensex and Nifty posted weekly gains as banking stocks rallied.",
+  "headline": "Last session: Sensex and Nifty posted modest weekly gains supported by a rebound in banking stocks.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": "Monday, 7 December 2026"
   },
   "why": [
-    "Banking stocks rallied, driving a weekly rebound in Nifty50 and Sensex.",
-    "Profit-booking capped higher gains after Sensex soared over 550 points in session trading.",
-    "Smallcap index outperformed main benchmark indices during the weekly wrap.",
-    "Market sentiment was balanced amid Middle East tensions and RBI inflation containment measures."
+    "Market is closed today due to the weekend and will reopen on Monday, 7 December.",
+    "In the last trading sessions, Sensex and Nifty posted modest weekly gains driven by a rally in banking stocks.",
+    "RBI's jumbo rate hike to combat inflation influenced stock and bond market movements.",
+    "Profit-booking and Middle East geopolitical tensions capped further gains across benchmark indices."
   ],
   "whatHappening": [
-    "Dr. Reddy's received approval from the U.S. FDA for two biosimilars.",
-    "Reliance announced plans to expand its product lineup for hair-styling brand Brylcreem.",
+    "Reliance plans to expand the product lineup for hair-styling brand Brylcreem.",
+    "Dr. Reddy's Laboratories secured U.S. FDA approvals for two biosimilars.",
     "IRDAI levied a ₹3 crore penalty on Cholamandalam MS General Insurance.",
-    "The domestic textile sector is witnessing a revival in investment activity."
+    "NIFTY Smallcap 100 outperformed benchmark indices during the weekly session."
   ],
   "stocksInNews": [
     {
       "symbol": "RELIANCE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         7
       ]
@@ -30,14 +30,22 @@
     {
       "symbol": "DRREDDY",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         8
       ]
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        5
+      ]
     }
   ],
-  "summary": "The Indian stock market capped the week with modest gains led by a strong rally in banking stocks and smallcaps. Volatility remained present due to geopolitical headlines in the Middle East and domestic policy actions. Key company highlights include US FDA approvals for Dr. Reddy's and Reliance expanding its consumer brand portfolio.",
-  "updatedAt": "2026-12-05T19:31:21.219Z",
+  "summary": "Indian equities concluded the week with modest gains, supported by a rebound in banking stocks and strong outperformance in smallcaps. Market sentiment remained cautious due to RBI's jumbo interest rate hike, Middle East geopolitical concerns, and profit-booking. Key corporate updates included FDA approvals for Dr. Reddy's, brand expansion plans by Reliance, and a regulatory penalty for Cholamandalam MS.",
+  "updatedAt": "2026-12-05T20:31:21.737Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-06",
   "articleKeys": [
@@ -55,12 +63,12 @@
     "stock market weekly recap sensex nifty post modest gains as profitbooking caps rally the times of india",
     "why is the stock market up today bse sensex soars over 550 points nifty 50 nears 25750 kotak neo",
     "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
-    "market weekly wrap nifty50 sensex rebound as banking stocks rally nifty smallcap 100 outperforms check top movers upstox",
     "stock markets today sensex nifty trading in green rediffcom",
+    "sensex nifty rally why is the stock market rising today india today",
     "indian stock markets fall due to rising tensions in the middle east dd news",
     "stock market update 3 december 2026 sensex nifty 50 pare early gains to trade lower in early trading kotak neo",
-    "sensex nifty open lower amid weak global cues dd news",
-    "stock market update 4 december 2026 sensex nifty 50 trade in mixed directions in early trading kotak neo"
+    "market weekly wrap nifty50 sensex rebound as banking stocks rally nifty smallcap 100 outperforms check top movers upstox",
+    "sensex nifty open lower amid weak global cues dd news"
   ],
   "articles": [
     {
@@ -148,16 +156,16 @@
       "publishedAt": "Fri, 04 Dec 2026 10:43:47 GMT"
     },
     {
-      "title": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
-      "source": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 05:31:40 GMT"
-    },
-    {
       "title": "Stock Markets Today: Sensex, NIfty trading in green - Rediff.com",
       "source": "Rediff.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3haOGRUWnNGZV9RR3dpR0RmYzR2UzhZeU0wSXJxVWpFTURDQ0M1cnB4ZnYzT2RYWGNOSTc0Z2MzdklLeFhja2tYcVQ1eTRJYlVGNDFiTUNKOE84M3RHeFZoUHZ2TW9LVEMyMjZ1YWF3c0diemp0eWU2Vi1uSERGNTEwaVZaMC1BWjBGN0ExcnBBb0dXa25xVWVBMFJMVlZZdHU5UlUtbXZEakxibVd1NzVWcGTSAbcBQVVfeXFMTnA5V0hHdk5TY3VWRGFDTGlrMkIwUEZYdnM5QkUyRDNFVG56aGdQcEdUYjhrbjA5ZlUyRWRhNUFOVURlbXQ2dXVpekdZNEdObGZnX2RNeW9hLUhsZWRiYzVYRlBVOXdCZFdOTTFfdzgxNFJyeEZla1NTSk5UU0hIMzVLMUxSLUtwaGR4MnY0TjF0c1dLZWJzajBGeE5RalB3eXYzenJmX2RCMFBGdGdOQmJ1aXNaV0tn?oc=5",
       "publishedAt": "Fri, 04 Dec 2026 05:48:21 GMT"
+    },
+    {
+      "title": "Sensex, Nifty rally: Why is the stock market rising today? - India Today",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbVBkUkhwaEp4aGFSdHZ5Q2JXM2ItWDZzVDdBdlh3emF5c2NOQVc4RWoxTzZoQ3hOUExVYUd4SDhPS205d1BsWUdOUDJoYWxEZ2RVM3d1emZmeTBiMy0wZ1VVZzkxUTNDb3FxdlVtc1pZcXFnU3NEeXdydVkzZDktSFZ6UzJGcXM4ajZJRVFSakgtZGhkSHI4VllZNDVmd0Z6NlFudTNTQ09Mc1lGbkl2OXFDX1ZiZHI4ZWZqd2ZwbTdYTDZEMEZ2Wlc1MmdXQU55MERyR3J3Z9IB3AFBVV95cUxOMHBOOW85T2xDelR6R2I4cmI0MkstbGUyNWV6QkFTX0hpRndGRE5GMDFma2xXV1hoVFRhLVdwMEpQcHlOSHVUWUxLNkpJQmszOGUyX0d1TTlMNUZsNEdRbVR1bXAyVnR6V2pHdW93Tnoyem1sLUZnd2hubWJEN0h1ZE9jc1dQekltaG41TlJzNUxhanloZjBYTGxXWkxqbUg2MzFUdk9PQlNXVkFkdmVFLWtKT2h6Nl8yQm9DQWx1b2lNU0xkbHZvZjU2Vmk5LV9YbGdrZFZQNzBvMkdN?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 06:26:11 GMT"
     },
     {
       "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
@@ -172,16 +180,16 @@
       "publishedAt": "Thu, 03 Dec 2026 04:20:56 GMT"
     },
     {
+      "title": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
+      "publishedAt": "Sat, 05 Dec 2026 05:31:40 GMT"
+    },
+    {
       "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
-    },
-    {
-      "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-      "publishedAt": "Fri, 04 Dec 2026 04:10:22 GMT"
     }
   ]
 }
