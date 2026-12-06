@@ -1,22 +1,22 @@
 {
-  "headline": "On last trading day, Sensex and Nifty rallied as RBI's jumbo rate hike bolstered investor sentiment.",
+  "headline": "On last trading day, Sensex and Nifty rallied following RBI's jumbo rate hike to fight inflation.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Tuesday, 8 December.",
-    "nextOpen": "Tuesday, 8 December 2026"
+    "nextOpen": "Tuesday, 8 December"
   },
   "why": [
-    "RBI's jumbo rate hike to combat inflation significantly boosted investor sentiment in the last session.",
-    "Market experts anticipated a range-bound movement with a positive undertone for Indian equities.",
-    "Three primary factors were identified as key drivers behind the Friday market rally.",
-    "Modest weekly gains were secured for the major indices despite late-session profit-booking."
+    "RBI intensified its inflation fight with a jumbo interest rate hike",
+    "Positive undertone persisted despite early morning range-bound trading",
+    "Rising tensions in the Middle East initially weighed on market sentiment",
+    "Profit-booking at higher levels capped the weekly gains for major indices"
   ],
   "whatHappening": [
-    "Nifty faces a technical hurdle at 25,800 as bulls attempt to negate bearish signals.",
-    "A dramatic 30% crash in gold prices has raised concerns over pledged jewellery auctions.",
-    "Indian Railways successfully tested a Ro-Ro freight service to improve goods transit to Manipur.",
-    "Commerce Minister Piyush Goyal reported a positive update on the first tranche of India-US trade."
+    "Nifty 50 faces a technical hurdle at the 25,800 mark for the next session",
+    "Indian Railways completed its first-ever Ro-Ro freight trial in the Northeast",
+    "India and the US provided updates on the first tranche of bilateral trade",
+    "Textile Ministry is encouraging joint ventures with foreign machinery manufacturers"
   ],
   "stocksInNews": [
     {
@@ -26,44 +26,14 @@
       "articleIds": [
         15
       ]
-    },
-    {
-      "symbol": "NIFTY50",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 8/8 sources",
-      "articleIds": [
-        4,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        17,
-        18
-      ]
-    },
-    {
-      "symbol": "SENSEX",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 7/8 sources",
-      "articleIds": [
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        17,
-        18
-      ]
     }
   ],
-  "summary": "On the last trading day, Indian indices rallied as the RBI's jumbo rate hike to control inflation boosted market confidence. While the Sensex and Nifty achieved modest weekly gains, GE Vernova T&D India shares fell 3.5% against the broader trend. Markets are currently closed for the weekend and will reopen on Tuesday.",
-  "updatedAt": "2026-12-06T17:34:37.190Z",
+  "summary": "Indian markets rallied during the last session as investors reacted positively to the RBI's jumbo rate hike aimed at curbing inflation. Despite early volatility from Middle East tensions and a lower start, the Sensex and Nifty closed with gains. The market is currently closed for the weekend and will resume trading on Tuesday.",
+  "updatedAt": "2026-12-06T18:02:29.702Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-06",
   "articleKeys": [
+    "pm modi slams conspiracy over karthigai deepam vows solution for thirupparankundram",
     "textile minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
     "mayan box office collection day 4 jayasuryas horror thriller keeps weekend buzz alive nears rs 15 crore net",
     "train box office collection day 3 vijay sethupathi shruti haasans film picks up crosses rs 5 crore",
@@ -73,19 +43,24 @@
     "alias rukmini box office collection day 3 nithiins film gets a sunday lift as weekend run continues",
     "french teenager allegedly raped by hotel worker in goa zero fir registered",
     "vrushakarma box office day 3 naga chaitanyas fantasy thriller nears rs 25 crore net",
-    "gold prices crash 30 is your pledged jewellery at auction risk fm has a clear message for banks",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "why is the stock market up today 3 reasons driving todays market rally kotak neo",
     "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
     "stock markets today sensex nifty trading in green rediffcom",
     "sensex nifty rally why is the stock market rising today india today",
     "ge vernova td india share price falls 35 despite sensex and nifty gains equitypandit",
-    "sensex nifty open lower amid weak global cues dd news",
+    "indian stock markets fall due to rising tensions in the middle east dd news",
     "stock market update 4 december 2026 sensex nifty 50 trade in mixed directions in early trading kotak neo",
     "stock market weekly recap sensex nifty post modest gains as profitbooking caps rally the times of india",
-    "stock market update 3 december 2026 sensex nifty 50 pare early gains to trade lower in early trading kotak neo"
+    "sensex nifty open lower amid weak global cues dd news"
   ],
   "articles": [
+    {
+      "title": "PM Modi Slams 'Conspiracy' Over Karthigai Deepam, Vows Solution For Thirupparankundram",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/politics/pm-modi-slams-conspiracy-to-scuttle-karthigai-deepam-lamp-lighting-pledges-solution-for-thirupparankundram-issue-12426138#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 21:53:20 +0530"
+    },
     {
       "title": "Textile Minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
       "source": "Zerodha Pulse",
@@ -141,12 +116,6 @@
       "publishedAt": "Sun, 06 Dec 2026 20:50:41 +0530"
     },
     {
-      "title": "Gold Prices Crash 30%: Is Your Pledged Jewellery At Auction Risk? FM Has A Clear Message For Banks",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-prices-crash-30-will-lenders-auction-your-pledged-jewellery-fm-sitharaman-has-a-clear-message-for-banks-12425947#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 20:37:15 +0530"
-    },
-    {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
@@ -183,10 +152,10 @@
       "publishedAt": "Fri, 04 Dec 2026 08:21:00 GMT"
     },
     {
-      "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
+      "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
       "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWcwRTVyZVl3YU9jUnAwVGEtSWhQZUJlUEJYSGZvanhNQ2d4UFV3N2wtaDRLVnM4M01DTGxlSHUtdng1QXpJQXhjS1Rsb1l3dl9XM21tVVdmT0NfdGpWdXN1dmMzeklYMEVBU0R2dVkxVldFOFNuUGN2aWRCR3E4a0JKLVpPYkdhWGpRYXJ2alFKSTFDUmh4eG5QaWxMQktXQ1ZpT29HM3VBVjRWZW9ZZE1xLVVyX1BpQTEyZVozSEkzRkxOQUtZUHAyMjgxenMzM2pB?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:08:37 GMT"
     },
     {
       "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
@@ -201,10 +170,10 @@
       "publishedAt": "Sat, 05 Dec 2026 14:18:00 GMT"
     },
     {
-      "title": "Stock Market Update 3 December 2026: Sensex, Nifty 50 Pare Early Gains to Trade Lower in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 04:20:56 GMT"
+      "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 06:25:01 GMT"
     }
   ]
 }
