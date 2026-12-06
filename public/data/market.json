@@ -1,24 +1,32 @@
 {
-  "headline": "Last session: Sensex and Nifty posted modest gains as profit-booking capped the overall market rally",
+  "headline": "Last session: Sensex and Nifty rallied amid positive momentum, though profit-booking capped weekly gains",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Tuesday, 8 December.",
-    "nextOpen": "Tuesday, 8 December"
+    "nextOpen": "Tuesday, 8 December 2026"
   },
   "why": [
-    "Foreign Portfolio Investors (FPIs) injected Rs 12,733 crore into Indian equities over four days in December.",
-    "RBI intensified its fight against inflation with a jumbo rate hike, influencing market undertones.",
-    "Profit-booking capped gains near higher levels, keeping broader market movement range-bound.",
-    "Global cues initially created mixed sentiments, leading to range-bound trading with a positive bias."
+    "Indian stocks rose while bonds fell following RBI's jumbo hike to fight inflation.",
+    "Positive undertone and market drivers pushed Sensex and Nifty higher during trading.",
+    "Profit-booking capped weekly rally after early range-bound movement.",
+    "Weak global cues initially caused mixed directions in early trading before markets recovered."
   ],
   "whatHappening": [
-    "On the last trading day, benchmark indices Sensex and Nifty traded in the green despite early volatility.",
-    "GE Vernova T&D India shares dropped 3.5% despite positive momentum in broader market indices.",
-    "FPI net buying momentum continued strongly into the first week of December.",
-    "Standard Chartered faced a mass outage triggered by newly implemented security curbs."
+    "Sensex and Nifty posted modest weekly gains as profit-booking capped the overall rally.",
+    "GE Vernova T&D India fell 3.5% on the last trading day despite gains in the benchmark indices.",
+    "Sukhjit Starch announced a share buyback among other upcoming corporate actions next week.",
+    "RBI intensified its fight against inflation with a jumbo rate hike influencing equities and bonds."
   ],
   "stocksInNews": [
+    {
+      "symbol": "SUKHJITS",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        3
+      ]
+    },
     {
       "symbol": "GET&D",
       "sentiment": "Negative",
@@ -28,21 +36,21 @@
       ]
     }
   ],
-  "summary": "On the last trading day, Indian benchmark indices ended with modest gains despite initial weak global cues.\nFPI inflows remained strong with over Rs 12,733 crore brought in over four sessions as RBI hiked rates to curb inflation.\nGE Vernova T&D India stock fell 3.5% against the overall market trend, while markets remained range-bound.",
-  "updatedAt": "2026-12-06T14:59:36.035Z",
+  "summary": "On the last trading session, Indian benchmark indices logged gains supported by positive market momentum despite early mixed cues.\nRBI's jumbo rate hike and ongoing inflation fight influenced equity markets while profit-booking capped broader weekly gains.\nIndividual stock movements saw GE Vernova T&D India drop 3.5%, while Sukhjit Starch announced an upcoming share buyback.",
+  "updatedAt": "2026-12-06T16:01:38.316Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-06",
   "articleKeys": [
+    "textile minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
+    "uppsc prelims 2026 applicants flag difficult questions over 55 lakh candidates skip exam",
+    "the rs 1000 expense trap how microspending wrecks your monthly budget",
+    "corporate actions next week sukhjit starch buyback stock splits and more",
+    "cleantech bets backfire as investors navigate ai recalibration",
+    "h1b visa audit why has us launched audit of perm what indians must know",
+    "h1b visa update us orders green card labour certification audit over bias against american workers",
+    "pilot made all announcements air india refutes x users claims over kolkatadelhi flight cites record",
     "ladakh polls congress wins big with 50 seats in eight councils bjp loses to independents",
     "working from home can you claim any tax benefits on internet rent and electricity expenses",
-    "karnataka revives plan to reserve jobs for kannadigas in private sector report",
-    "rs 12733 crore in four days can fpis keep indias worldbeating rally alive in december",
-    "inside chinas newest 12000tonne warship hull 183 opens to public for the first time",
-    "ramayana box office collection day 32 nitesh tiwaris epic refuses to slow down in week 5 check earnings",
-    "maatrubhumi box office collection day 3 film holds its ground as opening weekend comes to an end",
-    "rs 10000 to rs 15 lakh monthly how a delivery riders earnings jumped 15x in just one year",
-    "yearend flagship rush iqoo 16 oneplus turbo 7 and vivo s70 lead december launches",
-    "standard chartered suffers mass outage after security curbs",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "why is the stock market up today 3 reasons driving todays market rally kotak neo",
     "indian stocks rise bonds fall as rbi intensifies inflation fight with jumbo hike reuters",
@@ -56,6 +64,54 @@
   ],
   "articles": [
     {
+      "title": "Textile Minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-minister-calls-upon-textile-machinery-manufacturers-to-go-in-for-joint-ventures-with-foreign-companies/article71784463.ece",
+      "publishedAt": "Sun, 06 Dec 2026 21:10:28 +0530"
+    },
+    {
+      "title": "UPPSC Prelims 2026: Applicants Flag Difficult Questions; Over 5.5 Lakh Candidates Skip Exam",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/uppsc-prelims-2026-applicants-flag-difficult-questions-over-5-5-lakh-candidates-skip-exam-12425844#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 20:09:05 +0530"
+    },
+    {
+      "title": "The Rs 1,000 Expense Trap: How Micro-Spending Wrecks Your Monthly Budget",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/personal-finance/the-rs-1-000-expense-trap-how-micro-spending-wrecks-your-monthly-budget-12397360#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 20:00:01 +0530"
+    },
+    {
+      "title": "Corporate Actions Next Week: Sukhjit Starch Buyback, Stock Splits And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/corporate-actions-next-week-sukhjit-starch-buyback-stock-splits-and-more-dividend-indian-stock-market-bse-nse-nifty-sensex-12425727#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 19:41:57 +0530"
+    },
+    {
+      "title": "Clean-Tech Bets Backfire As Investors Navigate AI Recalibration'",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration-12425751#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 19:39:38 +0530"
+    },
+    {
+      "title": "H-1B Visa Audit: Why Has US Launched Audit Of PERM? What Indians Must Know",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/world/h-1b-visa-audit-why-has-us-launched-audit-of-perm-what-indians-must-know-12425735#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 19:33:02 +0530"
+    },
+    {
+      "title": "H-1B Visa Update: US Orders Green Card Labour Certification Audit Over Bias Against American Workers",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/h-1b-visa-update-us-orders-green-card-labour-certification-audit-over-bias-against-american-workers-12425720#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 19:28:25 +0530"
+    },
+    {
+      "title": "'Pilot Made All Announcements': Air India Refutes X User's Claims Over Kolkata-Delhi Flight, Cites Record",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/air-india-refutes-x-users-viral-post-on-kolkata-delhi-flight-cites-records-pilot-announcements-12425677#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 19:25:07 +0530"
+    },
+    {
       "title": "Ladakh Polls: Congress Wins Big With 50 Seats In Eight Councils, BJP Loses To Independents",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/india/ladakh-polls-congress-wins-big-with-50-seats-in-eight-councils-bjp-loses-to-independents-12425636#publisher=newsstand",
@@ -66,54 +122,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/personal-finance/working-from-home-can-you-claim-any-tax-benefits-on-internet-rent-and-electricity-expenses-12420934#publisher=newsstand",
       "publishedAt": "Sun, 06 Dec 2026 19:00:01 +0530"
-    },
-    {
-      "title": "Karnataka Revives Plan To Reserve Jobs For Kannadigas In Private Sector: Report",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/karnataka-revives-plan-to-reserve-jobs-for-kannadigas-in-private-sector-report-12425633#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:59:27 +0530"
-    },
-    {
-      "title": "Rs 12,733 Crore In Four Days: Can FPIs Keep India's World-Beating Rally Alive In December?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/rs-12-733-crore-in-four-days-can-fpis-keep-indias-world-beating-rally-alive-in-december-12425628#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:56:53 +0530"
-    },
-    {
-      "title": "Inside China's Newest 12,000-Tonne Warship: Hull 183 Opens To Public For The First Time",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/inside-chinas-newest-12-000-tonne-warship-hull-183-opens-to-public-for-the-first-time-12425605#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:49:34 +0530"
-    },
-    {
-      "title": "Ramayana Box Office Collection Day 32: Nitesh Tiwari's Epic Refuses To Slow Down In Week 5, Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-32-nitesh-tiwari-s-epic-refuses-to-slow-down-in-week-5-check-earnings-12425584#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:44:49 +0530"
-    },
-    {
-      "title": "Maatrubhumi Box Office Collection Day 3: Film Holds Its Ground As Opening Weekend Comes To An End",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-3-film-holds-its-ground-as-opening-weekend-comes-to-an-end-12425489#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:41:08 +0530"
-    },
-    {
-      "title": "Rs 10,000 To Rs 1.5 Lakh Monthly: How A Delivery Rider's Earnings Jumped 15x In Just One Year",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/rs-10-000-to-rs-1-5-lakh-monthly-how-a-delivery-riders-earnings-jumped-15x-in-just-one-year-12425527#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:36:19 +0530"
-    },
-    {
-      "title": "Year-End Flagship Rush: iQOO 16, OnePlus Turbo 7, And Vivo S70 Lead December Launches",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/year-end-flagship-rush-iqoo-16-oneplus-turbo-7-and-vivo-s70-lead-december-launches-12425441#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:25:08 +0530"
-    },
-    {
-      "title": "Standard Chartered Suffers Mass Outage After Security Curbs",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/standard-chartered-suffers-mass-outage-after-security-curbs-12425467#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 18:12:33 +0530"
     },
     {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
