@@ -1,39 +1,56 @@
 {
-  "headline": "Last session: Sensex and Nifty ended week with modest gains as profit-booking capped the rally",
+  "headline": "On last trading day, Sensex and Nifty posted modest gains following the RBI's jumbo repo rate hike.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 7 December.",
-    "nextOpen": "Monday, 7 December 2026"
+    "nextOpen": "Monday, 7 December"
   },
   "why": [
-    "Sensex and Nifty posted modest weekly gains as profit-booking capped the rally.",
-    "The RBI intensified its inflation fight with a jumbo rate hike, lifting stocks while bonds fell.",
-    "Rising tensions in the Middle East caused episodic stock market declines during the week.",
-    "Weak global cues contributed to lower market openings in recent sessions."
+    "RBI's 50 bps repo rate hike to intensify the fight against inflation",
+    "Profit-booking by investors which capped the weekly market rally",
+    "Rising geopolitical tensions in the Middle East impacting investor sentiment",
+    "Mixed global cues and weak early trading performance"
   ],
   "whatHappening": [
-    "Indian stock markets experienced mixed directions and range-bound trading across recent sessions.",
-    "Stock benchmark indices posted modest weekly gains overall despite profit-booking.",
-    "RBI's jumbo interest rate hike boosted equity sentiment while bond prices fell.",
-    "Geopolitical concerns in the Middle East and global cues added volatility to Indian equities."
+    "SpiceJet reported a net loss of over Rs 1,800-crore for the 2026 fiscal year",
+    "Empower India was among penny stocks that crashed up to 71% in six months",
+    "The RBI's jumbo rate hike is expected to increase EMIs for car and personal loans",
+    "Sensex and Nifty maintained a positive undertone despite opening lower in the last session"
   ],
-  "stocksInNews": [],
-  "summary": "In the last trading week, Indian benchmark indices Sensex and Nifty recorded modest gains as profit-booking limited further upside. Indian equities saw positive momentum following a jumbo rate hike by the RBI, though bond prices dropped. Rising Middle East tensions and weak global cues also led to periods of market weakness during the week.",
-  "updatedAt": "2026-12-06T04:02:03.505Z",
+  "stocksInNews": [
+    {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        5
+      ]
+    },
+    {
+      "symbol": "EMPOWER",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        1
+      ]
+    }
+  ],
+  "summary": "The Indian stock market is closed for the weekend after the Sensex and Nifty recorded modest weekly gains.\nThe last session was marked by the RBI's 50 bps rate hike and volatility from Middle East tensions.\nCorporate highlights include SpiceJet's significant FY26 loss and a major crash in Empower India's stock.",
+  "updatedAt": "2026-12-06T05:04:30.295Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-06",
   "articleKeys": [
+    "wall streets 23hour trading shift opportunity or a risky bet",
+    "empower india among 4 penny stocks that crashed up to 71 in six months",
+    "could india build 1000 dubais nikhil kamath asks what rest of india stands to lose",
+    "who will look after you in old age heres why you may need to save for a caregiver",
+    "pm modis tamil nadu visit today darshan at subramaniya swami temple in madurai",
+    "spicejet results embattled airline slips into over rs 1800crore loss in fy26",
+    "car loan personal loan emis to rise how the rbis 50 bps repo rate hike affects borrowers",
     "vrushakarma box office collection day 2 naga chaitanya starrer crosses rs 20 crore india gross",
     "who was nidal hasan former army major executed in first us military execution since 1961",
     "wife transfers money to husbands account for investment who pays income tax on earnings gains",
-    "matrubhumi vs eetha vs vrushakarma box office collection which film scored big on day 2",
-    "eetha day 2 box office collection shraddha kapoor starrer jumps over 50 on saturday check earnings",
-    "your childs college education a rs 20 lakh course could cost rs 111 crore in 18 years",
-    "pentagon official puts 45 billion price tag on munitions gap",
-    "maatrubhumi box office collection day 2 salman khan starrer holds its ground mints this much",
-    "anthropic openai vow to speed up encryption shift on cyber risk",
-    "iran to lose all oil revenue by end of year cia chief says",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "stock market weekly recap sensex nifty post modest gains as profitbooking caps rally the times of india",
     "why is the stock market up today 3 reasons driving todays market rally kotak neo",
@@ -46,6 +63,48 @@
     "stock market update 3 december 2026 sensex nifty 50 pare early gains to trade lower in early trading kotak neo"
   ],
   "articles": [
+    {
+      "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
+      "publishedAt": "Sun, 06 Dec 2026 10:00:00 +0530"
+    },
+    {
+      "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+      "publishedAt": "Sun, 06 Dec 2026 09:57:33 +0530"
+    },
+    {
+      "title": "Could India Build 1,000 Dubais? Nikhil Kamath Asks What Rest of India Stands To Lose",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/could-india-build-1-000-dubais-nikhil-kamath-asks-what-rest-of-india-stands-to-lose-12423897#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 09:19:03 +0530"
+    },
+    {
+      "title": "Who Will Look After You In Old Age? Here's Why You May Need To Save For A Caregiver",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/personal-finance/who-will-look-after-you-in-old-age-heres-why-you-may-need-to-save-for-a-caregiver-12423003#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 09:15:37 +0530"
+    },
+    {
+      "title": "PM Modi’s Tamil Nadu Visit Today: Darshan At Subramaniya Swami Temple In Madurai",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/pm-modi-s-tamil-nadu-visit-today-darshan-at-subramaniya-swami-temple-in-madurai-12423803#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 09:03:29 +0530"
+    },
+    {
+      "title": "SpiceJet Results: Embattled Airline Slips Into Over Rs 1,800-Crore Loss In FY26",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/spicejet-results-embattled-airline-slips-into-over-rs-1-800-crore-loss-in-fy26-12423871#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 09:02:22 +0530"
+    },
+    {
+      "title": "Car Loan, Personal Loan EMIs To Rise? How The RBI's 50 Bps Repo Rate Hike Affects Borrowers",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/personal-finance/car-loan-personal-loan-emis-to-rise-how-the-rbi-s-50-bps-repo-rate-hike-affects-borrowers-12416442#publisher=newsstand",
+      "publishedAt": "Sun, 06 Dec 2026 09:00:54 +0530"
+    },
     {
       "title": "Vrushakarma Box Office Collection Day 2: Naga Chaitanya Starrer Crosses Rs 20 Crore India Gross",
       "source": "Zerodha Pulse",
@@ -63,48 +122,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/personal-finance/wife-transfers-money-to-husbands-account-for-investment-who-pays-income-tax-on-earnings-gains-12420885#publisher=newsstand",
       "publishedAt": "Sun, 06 Dec 2026 08:28:14 +0530"
-    },
-    {
-      "title": "Matrubhumi vs Eetha vs Vrushakarma Box Office Collection: Which Film Scored Big On Day 2?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/matrubhumi-vs-eetha-vs-vrushakarma-box-office-collection-which-film-scored-big-on-day-2-12423768#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 08:22:15 +0530"
-    },
-    {
-      "title": "Eetha Day 2 Box Office Collection: Shraddha Kapoor Starrer Jumps Over 50% On Saturday; Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/eetha-day-2-box-office-collection-shraddha-kapoor-starrer-jumps-on-saturday-check-earnings-12423733#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 08:13:03 +0530"
-    },
-    {
-      "title": "Your Child's College Education? A Rs 20 Lakh Course Could Cost Rs 1.11 Crore In 18 Years",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/your-childs-college-education-a-rs-20-lakh-course-could-cost-rs-1-11-crore-in-18-years-12422882#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 08:00:01 +0530"
-    },
-    {
-      "title": "Pentagon Official Puts $45 Billion Price Tag On Munitions Gap",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/pentagon-official-puts-45-billion-price-tag-on-munitions-gap-12423752#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 07:57:17 +0530"
-    },
-    {
-      "title": "Maatrubhumi Box Office Collection Day 2: Salman Khan Starrer Holds Its Ground, Mints This Much",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-salman-khan-s-war-drama-holds-its-ground-crosses-rs-23-crore-worldwide-12423703#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 07:51:12 +0530"
-    },
-    {
-      "title": "Anthropic, OpenAI Vow To Speed Up Encryption Shift On Cyber Risk",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/anthropic-openai-vow-to-speed-up-encryption-shift-on-cyber-risk-12423721#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 07:40:36 +0530"
-    },
-    {
-      "title": "Iran To Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says-12423705#publisher=newsstand",
-      "publishedAt": "Sun, 06 Dec 2026 07:39:16 +0530"
     },
     {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
