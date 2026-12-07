@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty trade higher led by IT stocks while realty index declines",
+  "headline": "Sensex and Nifty trade higher led by strong gains in IT stocks, Nifty holds above 25,700",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,45 +7,62 @@
     "nextOpen": ""
   },
   "why": [
-    "Nifty IT index surged up to 4.4%, driving market gains.",
-    "BSE Sensex and NSE Nifty traded higher, staying above the 25,700 level.",
-    "Investor sentiment was supported by hopes surrounding an India-US trade deal.",
-    "Realty stocks experienced selling pressure, dropping over 2%."
+    "IT stocks led the market rally with Nifty IT surging up to 4.3% during today's trading session.",
+    "Positive broader market momentum pushed Nifty above 25,700 and Sensex up by over 200 points.",
+    "Market sentiment is supported by hopes of upcoming trade deals, including India-Canada and India-US talks.",
+    "Key stock-specific triggers such as ONGC leadership change and ITC value unlocking plans provided support."
   ],
   "whatHappening": [
-    "Sunil Kumar officially assumed charge as the new Chairman of ONGC.",
-    "Sensex pared early gains of 200 points to trade marginally higher in range-bound trade.",
-    "Nifty IT index jumped between 1.93% and 3.57% during morning trade.",
-    "Realty sector slid over 2% despite broader market strength."
+    "Sensex surged over 0.36% to touch 84,100 while Nifty rose above the 25,800 mark in morning trade.",
+    "Sunil Kumar officially assumed charge as the new Chairman of Oil and Natural Gas Corporation (ONGC).",
+    "ITC outlined plans to unlock further value from its ₹3,500 crore CPP acquisition.",
+    "Realty stocks faced selling pressure, sliding over 2% despite overall market strength."
   ],
   "stocksInNews": [
     {
-      "symbol": "ONGC",
-      "sentiment": "Neutral",
+      "symbol": "ITC",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/10 sources",
       "articleIds": [
-        0
+        1
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        3
       ]
     }
   ],
-  "summary": "Indian stock markets traded higher on December 7 with Nifty staying above 25,700.\nIT stocks led the market rally with Nifty IT gaining significantly, while realty stocks lagged.\nIn key corporate developments, Sunil Kumar assumed charge as the new Chairman of ONGC.",
-  "updatedAt": "2026-12-07T09:31:53.506Z",
+  "summary": "Indian benchmark indices opened higher on December 7, with Nifty holding above 25,700 driven by a sharp rally in IT stocks.\nSunil Kumar took charge as ONGC Chairman, while ITC announced strategic plans for its ₹3,500 crore CPP acquisition.\nGlobal cues remain in focus as markets await the US Federal Reserve's rate decision later this week.",
+  "updatedAt": "2026-12-07T10:02:18.607Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-07",
   "articleKeys": [
+    "india canada set to finalise ambitious trade deal during modicarney talks this week",
+    "itc plans to unlock more value from 3500 cr cpp acquisition",
     "sunil kumar assumes charge as new ongc chairman",
+    "ongc coal india among top 10 dividendyield stocks do you own any",
     "telangana global summit 2026 rajnath singh unveils missile startup village in hyderabad to boost indigenous defence rd",
     "fed rate decision will gold silver decline further as markets expect 025 rate hike",
     "want a rs 20000 monthly pension how to build a lowrisk corpus that that beats inflation",
     "eetha success shraddha kapoor breaks down during surprise theatre visit fans say national award awaiting",
     "821 is the lopsided goldsilver ratio signalling a massive buy opportunity for 2027",
     "from ryan nene to vedaant madhavan celebrity kids who blazed their own trail outside bollywood",
-    "gold silver rates live updates check 24k 22k 18k gold prices in mumbai delhi chennai hyderabad bengaluru",
-    "sourav joshi apologises after cousin pushes grandfather into pool considers quitting daily vlogging",
-    "from turkey to the us family behind jersey kebab faces uncertain future ahead of deportation hearing",
-    "stock market today live december 7 sensex stuck in rangebound trade nifty rises 25770 led by it stocks businessline",
     "stock market today live updates bse sensex jumps 200 points nse nifty50 remains above 25700 the times of india",
-    "sensex today stock market live sensex pares gains to 100 pts nifty slips below 25750 it surges 44 realty slides over 2 moneycontrolcom",
+    "stock market today live december 7 sensex surges 036 to 8410065 nifty rises 1103 points to 2581020 led by it stocks businessline",
+    "sensex today stock market live nifty above 25800 sensex gains 4310 pts it surges 43 realty slides over 2 moneycontrolcom",
     "stock market outlook today 7 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "indian stock market outlook next week 711 dec sensex nifty may extend gains amid indiaus trade deal hopes goodreturns",
     "stock market close sensex ends volatile session marginally higher nifty at 25299 realty up 4 business standard",
@@ -56,10 +73,28 @@
   ],
   "articles": [
     {
+      "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786419.ece",
+      "publishedAt": "Mon, 07 Dec 2026 15:07:21 +0530"
+    },
+    {
+      "title": "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/itc-mulls-tweaks-to-raise-output-of-cpp-unit-enhance-quality/article71780961.ece",
+      "publishedAt": "Mon, 07 Dec 2026 14:30:07 +0530"
+    },
+    {
       "title": "Sunil Kumar assumes charge as new ONGC Chairman",
       "source": "Zerodha Pulse",
       "link": "https://www.thehindu.com/business/Industry/sunil-kumar-assumes-charge-as-new-ongc-chairman/article71786305.ece",
       "publishedAt": "Mon, 07 Dec 2026 14:08:46 +0530"
+    },
+    {
+      "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
+      "publishedAt": "Mon, 07 Dec 2026 14:00:26 +0530"
     },
     {
       "title": "Telangana Global Summit 2026: Rajnath Singh Unveils Missile Start-Up Village In Hyderabad To Boost Indigenous Defence R&D",
@@ -98,40 +133,22 @@
       "publishedAt": "Mon, 07 Dec 2026 13:16:54 +0530"
     },
     {
-      "title": "Gold, Silver Rates Live Updates: Check 24K, 22K, 18K Gold Prices In Mumbai, Delhi Chennai, Hyderabad, Bengaluru",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-december-7-mcx-open-higher-gold-rates-in-mumbai-delhi-chennai-hyderabad-bengaluru-and-kolkata-12427232#publisher=newsstand",
-      "publishedAt": "Mon, 07 Dec 2026 13:15:40 +0530"
-    },
-    {
-      "title": "Sourav Joshi Apologises After Cousin Pushes Grandfather Into Pool, Considers Quitting Daily Vlogging",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/sourav-joshi-breaks-silence-on-grandfather-pool-controversy-says-ab-soch-raha-hoon-video-na-upload-karun-12427922#publisher=newsstand",
-      "publishedAt": "Mon, 07 Dec 2026 13:09:29 +0530"
-    },
-    {
-      "title": "From Turkey To The US: Family Behind Jersey Kebab Faces Uncertain Future Ahead Of Deportation Hearing",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/from-turkey-to-the-us-family-behind-jersey-kebab-faces-uncertain-future-ahead-of-deportation-hearing-12427941#publisher=newsstand",
-      "publishedAt": "Mon, 07 Dec 2026 13:08:36 +0530"
-    },
-    {
-      "title": "Stock Market Today Live, December 7: Sensex stuck in range-bound trade, Nifty rises 25,770 led by IT stocks - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhhZURBRUNiaVRiR3Ntc0kyeDRReDZuUkZ2RGh3Z2NZRWZXaFRQVXRpU3czNmlpQXlJQUxPUWhsQWFmZlppLW55YW90SWJEOG0yVUpvN0NPWC00dEFLenFkMGptbG1OWnNiY1NZZG5RMkhwM2hldjVOMDQxbUNTb2V3b0J0Z2o3OG1jbkVwc1BLQmt0Y1FhWVBBVjR6dnhSVWZSRmd0UGZsOEQzNEhBb3Bad3RKS056WDh6YmUyNkx3RWZ4OXc?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 09:21:47 GMT"
-    },
-    {
       "title": "Stock Market Today Live Updates: BSE Sensex jumps 200 points, NSE Nifty50 remains above 25,700 - The Times of India",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR0gG7AkFVX3lxTFBONEhGSDhOS2cwZFdOUklQVXYwOUlrMVo2RXV0RzZFdlYyQjdRR3ByUWI0UEZVR1kzS24xLTV6RVZmX2xkSXdNdEIyV2RHRTJUWnVDQUg1X0dhby1KR19kZUtPRjA5akZpY2FoQmxTM1ZtTHhwZEgyQ3JUV2k0RWxEUXZxOHhmS3RkZDdxWUVGalJjTXJWVW96TnNmMUVqTGVVM1dSYWNCRWRKUkZTbTR3TVgwT09Yc1hUb2JiV0I1a3lXM29zck5JMUpFLS0ta2p1VFMyaW91clpPZEVjQmI5WWRYNFVOV2ZoSFhaN0o1N01rQWhZLXZaaEJvZjRCTEJ1YXdhOGVvLTZ1WWpJRi1yTG5rUGxYaDlIU1I0QlcydEhpWVRmVDhHM1o0ZnUwaE4xbE13QjY5YVpHMA?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 08:35:28 GMT"
     },
     {
-      "title": "Sensex Today | Stock Market Live: Sensex pares gains to 100 pts, Nifty slips below 25,750; IT surges 4.4%, realty slides over 2% - Moneycontrol.com",
+      "title": "Stock Market Today Live, December 7: Sensex surges 0.36% to 84,100.65, Nifty rises 110.3 points to 25,810.20 led by IT stocks - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHhhZURBRUNiaVRiR3Ntc0kyeDRReDZuUkZ2RGh3Z2NZRWZXaFRQVXRpU3czNmlpQXlJQUxPUWhsQWFmZlppLW55YW90SWJEOG0yVUpvN0NPWC00dEFLenFkMGptbG1OWnNiY1NZZG5RMkhwM2hldjVOMDQxbUNTb2V3b0J0Z2o3OG1jbkVwc1BLQmt0Y1FhWVBBVjR6dnhSVWZSRmd0UGZsOEQzNEhBb3Bad3RKS056WDh6YmUyNkx3RWZ4OXfSAcwBQVVfeXFMT3ZZQXQ4NzRZUTk2SHBFbG9faVV4Z2tOU3gtNTFzQkxXOURyQjhLQ0ZOZXFaMGowTV9pVlg2SUJGMWNSc2xVajlKRzNHa3JnWjhhSWNhS1FGMmEtbVFFakFQZ3Z5UW5JbENyR2dwVDZPQ050d01GSjdrZVM0SU83ZjBGV3FtY2JpUlNhMmo2cmo4TDFGTHRtSUJ0anY1U2VzUDlEbUF5SE1heHdhNTRYcm13WUo0MnVTSTBGQjlkNm9CZGlYOHBkelVXMlFC?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 09:36:50 GMT"
+    },
+    {
+      "title": "Sensex Today | Stock Market Live: Nifty above 25,800, Sensex gains 4310 pts; IT surges 4.3%, realty slides over 2% - Moneycontrol.com",
       "source": "Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 09:15:36 GMT"
+      "publishedAt": "Mon, 07 Dec 2026 09:57:13 GMT"
     },
     {
       "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
