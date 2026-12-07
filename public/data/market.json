@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex surges 684 points led by rally in IT stocks; Nifty nears 25,950",
+  "headline": "Sensex Rises Over 680 Points Led by IT Stocks as Nifty Nears 25,950",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,32 +7,42 @@
     "nextOpen": ""
   },
   "why": [
-    "Strong buying interest in IT and tech stocks drove a final-hour bull run on D-Street.",
-    "Sensex surged over 680 points as Nifty IT index jumped up to 3.57%.",
-    "Investors tracked positive momentum for a second consecutive day along with global market cues.",
-    "Rising bets on RBI cash infusion as Indian bonds tracked US Treasuries higher supported sentiment."
+    "Strong buying interest in IT stocks propelled market gains for the second consecutive day.",
+    "A final-hour bull run led by tech stocks buoyed benchmark indices.",
+    "Investors tracked global cues and upcoming US Federal Reserve policy decisions.",
+    "Expectations and bets of RBI cash infusion increased sentiment across Indian markets."
   ],
   "whatHappening": [
-    "Sensex rose by 684 points to trade near 25,950, while Nifty traded above 25,700.",
-    "Nifty IT index registered strong gains of over 3.5% during the trading session.",
-    "Oyo announced its Rs 3,350 crore IPO is set to launch on the Indian stock market this week.",
-    "Indian government bond prices rose as market participants anticipated potential liquidity infusion by the RBI."
+    "Sensex surged over 680 points to close higher while Nifty approached the 25,950 level.",
+    "The Nifty IT index rallied, jumping over 3.5% during the trading session.",
+    "Chemplast Sanmar announced plans to exit commodity chemicals and acquire control of a fumed silica maker.",
+    "SpiceJet's auditors resigned citing delays and lack of required audit information."
   ],
   "stocksInNews": [
     {
-      "symbol": "OYO",
-      "sentiment": "Neutral",
+      "symbol": "CHEMPLAST",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/9 sources",
+      "articleIds": [
+        0
+      ]
+    },
+    {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/9 sources",
       "articleIds": [
         1
       ]
     }
   ],
-  "summary": "Indian stock markets rallied for a second straight session on December 7, 2026, driven by a powerful surge in IT stocks. Sensex jumped 684 points while Nifty moved near the 25,950 mark following late-hour buying. Meanwhile, Oyo's Rs 3,350 crore IPO is set to hit D-Street this week.",
-  "updatedAt": "2026-12-07T14:36:23.520Z",
+  "summary": "Indian stock markets rallied for the second straight day as strong buying in IT stocks drove Sensex up over 680 points and pushed Nifty towards 25,950. A final-hour surge in tech shares led the broader market gains alongside positive global cues. In corporate news, Chemplast Sanmar announced a strategic exit from commodity chemicals while SpiceJet auditors resigned due to audit delays.",
+  "updatedAt": "2026-12-07T15:01:46.352Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-07",
   "articleKeys": [
+    "chemplast sanmar to exit commodity chemicals acquire control of fumed silica maker",
+    "spicejet auditors resign citing delays and lack of audit information",
     "spacex tesla terminated discussions on merger",
     "oyos rs 3350 crore ipo set to hit dstreet this week check all key details",
     "propstack inks pact with knight frank india to provide data on office warehousing assets",
@@ -41,20 +51,30 @@
     "mumbai police bust drug trafficking operation in dahisar seize 1327 kg ketamine worth nearly rs 40 crore",
     "bpsc recruitment for art and culture officers to begin on dec 23 check salary and other details",
     "after nvidia another workplace romance scandal accenture fires its americas ceo",
-    "musks megamerger is off tesla walks away from spacex deal shares crash 9",
-    "nvidia micron sandisk fall up to 5 whats the bearish bernstein view spooking chip investors",
     "stock market today sensex rises 684 points nifty nears 25950 hdfc sky",
     "stock market update 7 december 2026 sensex nifty 50 trade higher after market opening kotak neo",
     "sensex today trades marginally higher nifty above 25700 nifty it index up 357 equitymaster",
     "sensex nifty open flat with modest gains as investors track global cues fed policy decision chinimandi",
     "indian markets rally 2nd day on it stocks sensex jumps 681 pts rediff moneywiz",
+    "tech stocks champion finalhour bullrun at sensex nifty the week",
     "sensex nifty open lower amid weak global cues dd news",
     "markets climb in early trade on buying in it stocks the new indian express",
-    "tech stocks champion finalhour bullrun at sensex nifty the week",
     "sensex nifty open higher nifty it jumps 193 hdfc sky",
     "why is the stock market up today 3 reasons driving todays market rally kotak neo"
   ],
   "articles": [
+    {
+      "title": "Chemplast Sanmar to exit commodity chemicals, acquire control of fumed silica maker",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/chemplast-sanmar-to-exit-commodity-chemicals-acquire-control-of-fumed-silica-maker/article71787865.ece",
+      "publishedAt": "Mon, 07 Dec 2026 20:11:17 +0530"
+    },
+    {
+      "title": "SpiceJet auditors resign citing delays and lack of audit information",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/spicejet-auditors-resign-citing-delays-and-lack-of-audit-information/article71787576.ece",
+      "publishedAt": "Mon, 07 Dec 2026 20:05:26 +0530"
+    },
     {
       "title": "SpaceX, Tesla ‘terminated discussions’ on merger",
       "source": "Zerodha Pulse",
@@ -104,18 +124,6 @@
       "publishedAt": "Mon, 07 Dec 2026 17:41:08 +0530"
     },
     {
-      "title": "Musk's Mega-Merger Is Off: Tesla Walks Away From SpaceX Deal, Shares Crash 9%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/musks-mega-merger-is-off-tesla-walks-away-from-spacex-deal-shares-crash-9-12429577#publisher=newsstand",
-      "publishedAt": "Mon, 07 Dec 2026 17:39:44 +0530"
-    },
-    {
-      "title": "Nvidia, Micron, Sandisk Fall Up To 5%. What's The Bearish Bernstein View Spooking Chip Investors?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/nvidia-micron-sandisk-fall-up-to-5-whats-the-bearish-bernstein-view-spooking-chip-investors-12429475#publisher=newsstand",
-      "publishedAt": "Mon, 07 Dec 2026 17:39:12 +0530"
-    },
-    {
       "title": "Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky",
       "source": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3c2Q29jbnljU0duekFLNVh4NTlwWGptRWxoYkN2MFVoUFRnUWN0Z1BHRGttTWtKS3I4TndEd0lLd1M3UW1GY1lHRlRqS1R2T3JwX2ZaUDBFZE9BMUxTT0dnU2tGbGhSSGJ5bjREWDlzUldpdFc1UG5HVUpCMjI4T0k0Ym9OZlVhSVBhbEFGZlNXT2VXaWtVazJYNUxUWEY4YzFobTUxaEZ3UzBCWWJaVlJmcGNqVXFiLXc?oc=5",
@@ -146,6 +154,12 @@
       "publishedAt": "Mon, 07 Dec 2026 10:48:25 GMT"
     },
     {
+      "title": "Tech stocks champion final-hour bull-run at Sensex, Nifty - The Week",
+      "source": "The Week",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWJCQ2FEaEJWMzVvQXVxMkFFcmVvcks2d1kzNHFXdW1fSVpmd1BOMVZTUzlNUlJNZGxFYjlhNEpPYTZxQUNlcmFWcVdKYTVUcUJES2hIb3p4VGhuV2w4QlJSOGVPd1JrZW5sYW1KRkZfb0hYWE51VnFqX3RPUWtacHVHWUFjXzJqVmJoNF9RamVad1pxWlFLZzBFdUJXODlpLXBhM1dkU2zSAa4BQVVfeXFMTjlEdXZIa0x6blkxWEtMOGxHTnRZMW90MFJtRnI0VGc1V255cFZpeHlDTzl3WGdXQUg2RmpFbU45ZE0xQzJyOXoxMm5nY0JpdFI1blQ0WEd0ZWZSTzFEMWxsWUc5QmNYa0p2RnMtSzJFbFBiWW82SkpaS0Zlc3JZYVpFeG9PTF9lMzZVeHA0Nnkyc0hRN0d3Vnk5Z1lMYkF6T3JROVFwUFEzc1V6ZWRR?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 10:45:00 GMT"
+    },
+    {
       "title": "Sensex, Nifty Open lower amid weak global cues - DD News",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oNlFZOW5WenNDQlVKMUp4Z29Pcmt1OVFFaWlaM05mWThWa3dwVFVGQUpQbDNSaVZTS25HdlNFZEU5eTk1SF9MT2tsMTdDTXF0LXMzVzVvNTBkdHpWZDVQYnh5UXl1ZGZqRW1JTW5NYXdhaF9ueGJnT0FqTndBZw?oc=5",
@@ -156,12 +170,6 @@
       "source": "The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JLNF9OUEhiNVdaeU9wQkowQVlvaDBmWFlpOVcyQkZQSWFBMW1ROGhrdG81c2NOaGdhdko1UnZFM1MzNFBSZkVzRWowSFh6b0RZdFpMMDNBY0VTa0pyeUxXOENLOUp6Wkx0a0g3TGRiM2hjUFplUnk0RGZIbWU5d2N0RWFLanR6UjUybV9fU2ZMR1JkY2lVVl9mRkYydWJqVmFnY3B6c0fSAbYBQVVfeXFMUDFLSjJOLXZaWk5kWHV3cDB2SUo0R1A1bGJtcXZ1dVlWT21XUE9QZzViR0FRY2xfY3JlNnFkUHhyQXB6MFdXbTYwVDNLQlNkeUJybEsyZ0MyZmZqRGhrR3Jwdy1TR0VLTXVudWU1NjUya2NzblpWaGpaYmdxQk5qQ2wzemdEeXU5UkQ3Y3FoeWdVMUJHWnZEUW1PZThGSzgxYXpUX1hUX2x3MENhY21OSkdOb2d6blE?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 04:43:22 GMT"
-    },
-    {
-      "title": "Tech stocks champion final-hour bull-run at Sensex, Nifty - The Week",
-      "source": "The Week",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMWJCQ2FEaEJWMzVvQXVxMkFFcmVvcks2d1kzNHFXdW1fSVpmd1BOMVZTUzlNUlJNZGxFYjlhNEpPYTZxQUNlcmFWcVdKYTVUcUJES2hIb3p4VGhuV2w4QlJSOGVPd1JrZW5sYW1KRkZfb0hYWE51VnFqX3RPUWtacHVHWUFjXzJqVmJoNF9RamVad1pxWlFLZzBFdUJXODlpLXBhM1dkU2zSAa4BQVVfeXFMTjlEdXZIa0x6blkxWEtMOGxHTnRZMW90MFJtRnI0VGc1V255cFZpeHlDTzl3WGdXQUg2RmpFbU45ZE0xQzJyOXoxMm5nY0JpdFI1blQ0WEd0ZWZSTzFEMWxsWUc5QmNYa0p2RnMtSzJFbFBiWW82SkpaS0Zlc3JZYVpFeG9PTF9lMzZVeHA0Nnkyc0hRN0d3Vnk5Z1lMYkF6T3JROVFwUFEzc1V6ZWRR?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:45:00 GMT"
     },
     {
       "title": "Sensex, Nifty Open Higher; Nifty IT Jumps 1.93% - HDFC Sky",
