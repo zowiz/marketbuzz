@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex rallies driven by fall in oil prices and FII buying, while India VIX drops",
+  "headline": "Sensex and Nifty rise as IT stocks shine and oil prices decline",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,70 +7,86 @@
     "nextOpen": ""
   },
   "why": [
-    "Fall in oil prices and FII buying helped drive market gains.",
-    "India VIX fell 3.61% to 14.41 amid Nifty options expiry and Sensex recovery.",
-    "IT stocks provided strong support to the benchmarks during recent trading sessions.",
-    "Optimism around India-US trade deal hopes supported market outlook for the week."
+    "Falling oil prices and foreign institutional investor (FII) buying are driving market momentum.",
+    "Hopes around potential India-US trade deal talks are supporting market sentiment.",
+    "Strong performance in IT stocks has boosted benchmark indices.",
+    "Positive undertone remains in place despite range-bound expectations."
   ],
   "whatHappening": [
-    "UPL scrapped its demerger plan following shareholder backlash, opting for a simpler restructuring.",
-    "Godrej announced a Rs 10,000-crore realty push in Telangana targeting 4,000+ jobs over six years.",
-    "The Indian government is setting up a special cell to resolve pending refunds for SpiceJet passengers.",
-    "November fuel consumption data showed petrol usage rising while diesel demand fell."
+    "BSE Sensex rallied 681 points while NSE Nifty settled above the 25,900 mark.",
+    "TTK Prestige announced a ₹500 crore expansion plan with a target operating margin of 17.9%.",
+    "UPL scrapped its demerger plan after shareholder backlash and opted for simpler restructuring.",
+    "Atomberg Technologies announced a ₹1,330-crore initial public offering."
   ],
   "stocksInNews": [
     {
-      "symbol": "UPL",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        0
-      ]
-    },
-    {
-      "symbol": "SPICEJET",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "GODREJPROP",
+      "symbol": "TTKPRESTIGE",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        7
+        3
+      ]
+    },
+    {
+      "symbol": "UPL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        4
       ]
     }
   ],
-  "summary": "Indian stock markets traded with positive momentum supported by falling crude oil prices and FII inflows. Key corporate developments include UPL canceling its demerger proposal after shareholder pushback and Godrej expanding its real estate presence in Telangana with a Rs 10,000-crore plan. Meanwhile, the government is intervening to help stranded SpiceJet passengers obtain ticket refunds.",
-  "updatedAt": "2026-12-08T15:31:26.281Z",
+  "summary": "Indian markets rallied with the Nifty closing above 25,900 and Sensex gaining 681 points, boosted by IT stocks and lower oil prices. Key corporate news includes TTK Prestige's ₹500 crore expansion plan and UPL's revised restructuring strategy after pulling its demerger plan. Overall market undertone remains positive amid FII buying and trade deal hopes.",
+  "updatedAt": "2026-12-08T15:51:11.288Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-08",
   "articleKeys": [
+    "sebi meta roll out whatsapp scam alert to shield investors",
+    "airlines face a turbulent 2027 as fuel bill hits record 438 billion profits plunge 36 iata",
+    "atomberg technologies unveils 1330crore ipo",
+    "ttk prestige bets 500 crore on expansion targets 179 operating margin",
     "upl scraps demerger plan after shareholder backlash opts for simpler restructuring",
     "indiacanada trade deal talks may miss modi visit deadline",
     "12yearold bhopal boy learns coding wins ai competition in russia with tool to process public complaints",
     "it has been so liberating mindy kaling opens up about using glp1 drugs for weight loss",
     "same vaibhav sooryavanshis brother says he bats as fast as him his reply wins hearts",
     "petrol use up diesel down what novembers fuel data says about indias economy",
-    "stuck with a spicejet ticket govt is setting up a special cell for refunds",
-    "godrej bets big on telangana with rs 10000crore realty push eyes 4000 jobs in six years",
-    "slipping beyond control microsoft wants govts to put limits on ai including its own industrys",
-    "caught talking to boyfriend up teen swallows phone to stop mother from taking it",
     "stock market today highlights bse sensex rallies 681 points nse nifty settles at 25921 the times of india",
-    "closing bell nifty above 25900 sensex rises 681 pts it stocks shine realty drag moneycontrolcom",
     "stock market outlook today 8 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "closing bell nifty above 25900 sensex rises 681 pts it stocks shine realty drag moneycontrolcom",
     "indian stock market outlook next week 711 dec sensex nifty may extend gains amid indiaus trade deal hopes goodreturns",
     "stock market outlook today 7 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
     "stock market today highlights nov 30 sensex rallies 1200 pts nifty up 13 led by it stocks banks businessline",
     "stock market highlights november 25 sensex surges 1502 points nifty reclaims 25800 as rupee hits eightmonth high businessline",
     "why is the stock market up today fall in oil prices and fii buying among others are driving todays market rally kotak neo",
-    "india vix falls 361 to 1441 amid nifty options expiry and sensex recovery hdfc sky"
+    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news"
   ],
   "articles": [
+    {
+      "title": "SEBI, Meta roll out WhatsApp scam alert to shield investors",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/markets/sebi-meta-roll-out-whatsapp-scam-alert-to-shield-investors/article71792384.ece",
+      "publishedAt": "Tue, 08 Dec 2026 20:49:28 +0530"
+    },
+    {
+      "title": "Airlines face a turbulent 2027 as fuel bill hits record $438 billion, profits plunge 36%: IATA",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/airlines-face-a-turbulent-2027-as-fuel-bill-hits-record-438-billion-profits-plunge-36-iata/article71792275.ece",
+      "publishedAt": "Tue, 08 Dec 2026 20:33:40 +0530"
+    },
+    {
+      "title": "Atomberg Technologies unveils ₹1,330-crore IPO",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/atomberg-technologies-unveils-1330-crore-ipo/article71792312.ece",
+      "publishedAt": "Tue, 08 Dec 2026 20:30:22 +0530"
+    },
+    {
+      "title": "TTK Prestige bets ₹500 crore on expansion, targets 17.9% operating margin",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+      "publishedAt": "Tue, 08 Dec 2026 20:14:49 +0530"
+    },
     {
       "title": "UPL scraps demerger plan after shareholder backlash, opts for simpler restructuring",
       "source": "Zerodha Pulse",
@@ -108,46 +124,22 @@
       "publishedAt": "Tue, 08 Dec 2026 18:46:07 +0530"
     },
     {
-      "title": "Stuck With A SpiceJet Ticket? Govt Is Setting Up A Special Cell For Refunds",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/stuck-with-a-spicejet-ticket-govt-is-setting-up-a-special-cell-for-refunds-12434512#publisher=newsstand",
-      "publishedAt": "Tue, 08 Dec 2026 18:43:09 +0530"
-    },
-    {
-      "title": "Godrej Bets Big On Telangana With Rs 10,000-Crore Realty Push, Eyes 4,000+ Jobs In Six Years",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/godrej-bets-big-on-telangana-with-rs-10-000-crore-realty-push-eyes-4-000-jobs-in-six-years-12435036#publisher=newsstand",
-      "publishedAt": "Tue, 08 Dec 2026 18:40:52 +0530"
-    },
-    {
-      "title": "'Slipping Beyond Control': Microsoft Wants Govts To Put Limits On AI, Including Its Own Industry's",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/slipping-beyond-control-microsoft-wants-govts-to-put-limits-on-ai-including-its-own-industrys-12434763#publisher=newsstand",
-      "publishedAt": "Tue, 08 Dec 2026 18:38:42 +0530"
-    },
-    {
-      "title": "Caught Talking To Boyfriend, UP Teen Swallows Phone To Stop Mother From Taking It",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/caught-talking-to-boyfriend-up-teen-swallows-phone-to-stop-mother-from-taking-it-12434867#publisher=newsstand",
-      "publishedAt": "Tue, 08 Dec 2026 18:37:13 +0530"
-    },
-    {
       "title": "Stock Market Today Highlights: BSE Sensex rallies 681 points, NSE Nifty settles at 25,921 - The Times of India",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR0gG7AkFVX3lxTFBONEhGSDhOS2cwZFdOUklQVXYwOUlrMVo2RXV0RzZFdlYyQjdRR3ByUWI0UEZVR1kzS24xLTV6RVZmX2xkSXdNdEIyV2RHRTJUWnVDQUg1X0dhby1KR19kZUtPRjA5akZpY2FoQmxTM1ZtTHhwZEgyQ3JUV2k0RWxEUXZxOHhmS3RkZDdxWUVGalJjTXJWVW96TnNmMUVqTGVVM1dSYWNCRWRKUkZTbTR3TVgwT09Yc1hUb2JiV0I1a3lXM29zck5JMUpFLS0ta2p1VFMyaW91clpPZEVjQmI5WWRYNFVOV2ZoSFhaN0o1N01rQWhZLXZaaEJvZjRCTEJ1YXdhOGVvLTZ1WWpJRi1yTG5rUGxYaDlIU1I0QlcydEhpWVRmVDhHM1o0ZnUwaE4xbE13QjY5YVpHMA?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 10:09:26 GMT"
     },
     {
-      "title": "Closing Bell: Nifty above 25,900, Sensex rises 681 pts; IT stocks shine, realty drag - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:49:55 GMT"
-    },
-    {
       "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5",
       "publishedAt": "Tue, 08 Dec 2026 01:08:14 GMT"
+    },
+    {
+      "title": "Closing Bell: Nifty above 25,900, Sensex rises 681 pts; IT stocks shine, realty drag - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 10:49:55 GMT"
     },
     {
       "title": "Indian Stock Market Outlook Next Week, 7-11 Dec: Sensex, Nifty May Extend Gains Amid India-US Trade Deal Hopes - Goodreturns",
@@ -186,10 +178,10 @@
       "publishedAt": "Tue, 08 Dec 2026 10:52:15 GMT"
     },
     {
-      "title": "India VIX Falls 3.61% to 14.41 Amid Nifty Options Expiry and Sensex Recovery - HDFC Sky",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcERzNmR6aTZ5QVIxMHdkbkNPZGJ4N0UyNVNrTFA1SEdtQ29admRFdVNIN1pEZVgyWUNLMjJVUkxVMi1UVHlESk1pSXlZajYxS0JOc2p1ODBQdG5KczJyZFpOZXpycG9ocVIyenRjWHFndnNGUDY0MUhacUk0SlNTbHVRdlU5NV9Rc2JjVmx0SE1fRFhaVlZzZThxUkd4dmo5N0ZtemRCaXBWVV8tTVREUkJZNTNfUDFXdVE?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 10:33:07 GMT"
+      "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 08:20:42 GMT"
     }
   ]
 }
