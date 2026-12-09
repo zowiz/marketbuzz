@@ -1,5 +1,5 @@
 {
-  "headline": "Indian Markets Show Resilience Amid Positive Bank Sector Outlook and Falling Oil Prices",
+  "headline": "Market open as banks eye margin growth while Orkla India faces valuation concerns from JPMorgan",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,20 +7,89 @@
     "nextOpen": ""
   },
   "why": [
-    "Macquarie predicts margin improvements and stronger profitability for Indian banks starting Q4.",
-    "Falling global oil prices and continued FII buying are providing support to the market.",
-    "The IT sector has shown strong performance, leading recent rallies in major indices.",
-    "Geopolitical tensions in the Middle East are causing volatility and cautious investor sentiment."
+    "Macquarie expects Indian banks to see margin improvement from Q4 and stronger profitability by FY28.",
+    "JPMorgan set a low target price for Orkla India due to limited room for valuation upside.",
+    "Oil prices are declining following an increase in US crude and fuel inventories.",
+    "Recent rallies in the Indian market were driven by IT stocks and FII buying despite mixed global signals."
   ],
   "whatHappening": [
-    "Indian markets closed mixed on Tuesday, with the Sensex dropping 71 points and Nifty gaining 14.",
-    "The Nifty 50 recently reclaimed the 25,900 level while the Sensex saw a significant 681-point rally.",
-    "JPMorgan has issued a cautious outlook and low target price for MTR owner Orkla India.",
-    "Global tech markets are reacting to Samsung's $14.5 billion acquisition and widespread Apple service outages."
+    "The Indian stock market is open for trading today, December 9, 2026, following a mixed session on Tuesday.",
+    "Banking sector stocks are in focus after Macquarie projected margin improvements and stronger profitability for the sector.",
+    "Orkla India is facing negative sentiment after JPMorgan issued its lowest target price yet for the company.",
+    "Global markets are reacting to junk bond losses, tech outages at Apple, and US AI chip export concerns."
   ],
-  "stocksInNews": [],
-  "summary": "Indian markets ended mixed on Tuesday but remain supported by positive banking sector forecasts and IT strength. While falling oil prices and FII buying provide tailwinds, geopolitical tensions in the Middle East introduce ongoing volatility. Investors are currently monitoring global tech developments and commodity price shifts as the market opens today.",
-  "updatedAt": "2026-12-09T03:02:46.384Z",
+  "stocksInNews": [
+    {
+      "symbol": "ORKLA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/8 sources",
+      "articleIds": [
+        1,
+        14
+      ]
+    },
+    {
+      "symbol": "NIFTYIT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/8 sources",
+      "articleIds": [
+        11,
+        14
+      ]
+    },
+    {
+      "symbol": "NIFTYREALTY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        11
+      ]
+    },
+    {
+      "symbol": "NIFTY50",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 7/8 sources",
+      "articleIds": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "symbol": "SENSEX",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 7/8 sources",
+      "articleIds": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "summary": "Indian markets are open today with a focus on the banking sector's long-term growth prospects and margin improvements.\nOrkla India is under pressure following a negative valuation report from JPMorgan, while oil prices edge lower globally.\nRecent market performance has been characterized by strong IT sector gains and mixed results for major indices.",
+  "updatedAt": "2026-12-09T03:34:51.075Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-09",
   "articleKeys": [
@@ -35,14 +104,14 @@
     "chinese executive diverted ai chips for megaspeed us says",
     "oil edges lower as us crude and fuel inventories rise",
     "stock market today highlights bse sensex rallies 681 points nse nifty settles at 25921 the times of india",
-    "stock market outlook today 8 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "closing bell nifty above 25900 sensex rises 681 pts it stocks shine realty drag moneycontrolcom",
+    "stock market outlook today 8 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
     "stock market today highlights nov 30 sensex rallies 1200 pts nifty up 13 led by it stocks banks businessline",
     "stock market highlights november 25 sensex surges 1502 points nifty reclaims 25800 as rupee hits eightmonth high businessline",
     "stock market highlights november 20 sensex rises 897 pts nifty ends at 25800 sees largest single day gain in a month businessline",
     "why is the stock market up today fall in oil prices and fii buying among others are driving todays market rally kotak neo",
-    "indian stock markets fall due to rising tensions in the middle east dd news",
+    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "indian markets close mixed on tuesday sensex drops 71 points nifty gains 14 the new indian express"
   ],
   "articles": [
@@ -109,20 +178,20 @@
     {
       "title": "Stock Market Today Highlights: BSE Sensex rallies 681 points, NSE Nifty settles at 25,921 - The Times of India",
       "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR0gG7AkFVX3lxTFBONEhGSDhOS2cwZFdOUklQVXYwOUlrMVo2RXV0RzZFdlYyQjdRR3ByUWI0UEZVR1kzS24xLTV6RVZmX2xkSXdNdEIyV2RHRTJUWnVDQUg1X0dhby1KR19kZUtPRjA5akZpY2FoQmxTM1ZtTHhwZEgyQ3JUV2k0RWxEUXZxOHhmS3RkZDdxWUVGalJjTXJWVW96TnNmMUVqTGVVM1dSYWNCRWRKUkZTbTR3TVgwT09Yc1hUb2JiV0I1a3lXM29zck5JMUpFLS0ta2p1VFMyaW91clpPZEVjQmI5WWRYNFVOV2ZoSFhaN0o1N01rQWhZLXZaaEJvZjRCTEJ1YXdhOGVvLTZ1WWpJRi1yTG5rUGxYaDlIU1I0QlcydEhpWVRmVDhHM1o0ZnUwaE4xbE13QjY5YVpHMA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 10:09:26 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 01:08:14 GMT"
     },
     {
       "title": "Closing Bell: Nifty above 25,900, Sensex rises 681 pts; IT stocks shine, realty drag - Moneycontrol.com",
       "source": "Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmpVTU1seC04WFRRRC1YT0g0YmU4RFBfY0RXRjl0bTBsU0dqZkRzUmJPOEVRRVpDTFpQVGtUdmE5NlYxelVCZUJGVzVCSFNzVzRjZFlZcW9DVE1pV3poMVNKTk1IVmRQXzZFSlppbmJBRExCWnF2OEppMjY5ekNfcFpnUjRKQzJYTVVUMzJ5M043S0NFVXFqdTQ2Qmk3Y1dzMnJsWmZEY0hNckRza3pOUzZPTUFsLTFnVmpCQzJrdEJTRmswc2hWWWJWWXVCejhoV2h0WF9DVkoySmZMTmlzTTBRQktsbFBQRjZ3emEtNVVKanlWdjVwXzlHX2xqZFFtbldsZnZGYU52Y1JYcloxbGR5R0tJV0ppaGZwU0ZjWTMyZDZXZms3ZzBZczJyRkHSAbQCQVVfeXFMUFBDalFWcjd1T1VTbzhGd2xETFlMWi04YzNvZkhhcWdXdk1ydkN1Rmd5Sm0xTnBqM2VPU09JekZXYjF3QXF5eUJKZDk5TkdTWnVYVWdyMVZ4VUtVdXdRdDkydE05eGpwRkpXTkloVm9lcll6UkttLWhobHdTTWlsWEEycjFuMjZJNURncTlPb1dKSlpSSVZJUDJITHJQd3V1bUFkdXZWZkFfVEhUcU1nd3Y4TFl4YkxvNVEzNU80Y2U5NTdiM2kzTXRONHh6dXpORi0zRERZOHljajExRFprMmdrSV9TRTJYUGNQTDhSZENaZ3BUUVU2azF4Vks4VVdpZ1pLdXU1NVBWUkpTeHN4RjZkc2E1RUhXdG9PejhvQXplMmRNMVY0alI3RnVNbVl0aTRHMmo?oc=5",
       "publishedAt": "Mon, 07 Dec 2026 10:49:55 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5",
+      "publishedAt": "Tue, 08 Dec 2026 01:08:14 GMT"
     },
     {
       "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
@@ -155,10 +224,10 @@
       "publishedAt": "Tue, 08 Dec 2026 18:29:29 GMT"
     },
     {
-      "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
+      "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
       "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWcwRTVyZVl3YU9jUnAwVGEtSWhQZUJlUEJYSGZvanhNQ2d4UFV3N2wtaDRLVnM4M01DTGxlSHUtdng1QXpJQXhjS1Rsb1l3dl9XM21tVVdmT0NfdGpWdXN1dmMzeklYMEVBU0R2dVkxVldFOFNuUGN2aWRCR3E4a0JKLVpPYkdhWGpRYXJ2alFKSTFDUmh4eG5QaWxMQktXQ1ZpT29HM3VBVjRWZW9ZZE1xLVVyX1BpQTEyZVozSEkzRkxOQUtZUHAyMjgxenMzM2pB?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 08:45:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 08:20:42 GMT"
     },
     {
       "title": "Indian markets close mixed on Tuesday; Sensex drops 71 points, Nifty gains 14 - The New Indian Express",
