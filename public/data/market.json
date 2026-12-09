@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Climbs to 84,512 and Nifty Reaches 25,963 Supported by FII Buying and Easing Oil Prices",
+  "headline": "Sensex gains to 84,512 and Nifty reaches 25,963 driven by oil price dip and FII buying",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,48 +7,51 @@
     "nextOpen": ""
   },
   "why": [
-    "Indian stock market rallied on December 9 with Sensex closing at 84,512.45 and Nifty 50 touching 25,963.35.",
-    "A drop in crude oil prices provided strong support to domestic equity market sentiment.",
-    "Foreign Institutional Investor (FII) buying helped drive the broader market rally.",
-    "RBI is contemplating durable liquidity tools as core surplus narrowed toward ₹2 trillion."
+    "A decline in crude oil prices provided support to market sentiment on December 9.",
+    "Strong institutional buying by Foreign Institutional Investors (FIIs) helped fuel the market rally.",
+    "Investors maintained a watchful stance ahead of the US Federal Reserve's final policy decision of 2026.",
+    "RBI is contemplating durable liquidity tools as core surplus is projected to narrow to ₹2 trillion."
   ],
   "whatHappening": [
-    "The government is reportedly planning to divest a SAIL stake worth up to $462 million via an OFS.",
-    "Ashok Leyland partnered with MobiLane to establish an electric truck charging infrastructure.",
-    "Allcargo Logistics featured among stocks with strong 12-month forward upside potential according to market data.",
-    "Global equities monitored Wall Street developments ahead of the US Federal Reserve policy outcome."
+    "Sensex settled at 84,512.45 while Nifty 50 ended higher at 25,963.35 on December 9.",
+    "The government is reportedly planning an OFS to sell up to $462 million worth of stake in SAIL.",
+    "Ashok Leyland partnered with MobiLane to establish an electric truck charging network.",
+    "Gland Pharma is recalling two batches of Phytonadione injectable emulsion in the United States."
   ],
   "stocksInNews": [
-    {
-      "symbol": "SAIL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        0
-      ]
-    },
     {
       "symbol": "ASHOKLEY",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        1
+        4
       ]
     },
     {
-      "symbol": "ALLCARGO",
-      "sentiment": "Positive",
+      "symbol": "SAIL",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        7
+        3
+      ]
+    },
+    {
+      "symbol": "GLAND",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
       ]
     }
   ],
-  "summary": "Indian benchmark indices closed higher on December 9 with Nifty approaching 25,963 and Sensex reaching 84,512.\nMarket gains were fueled by lower oil prices and positive FII buying momentum.\nKey corporate actions include the government's proposed SAIL OFS and Ashok Leyland's EV charging partnership.",
-  "updatedAt": "2026-12-09T15:02:29.310Z",
+  "summary": "Indian benchmark indices moved higher on December 9 as Sensex closed at 84,512.45 and Nifty rose to 25,963.35.\nThe day's gains were supported by lower oil prices and active FII buying alongside strategic stock-specific news.\nNotable corporate updates included Ashok Leyland's partnership for EV charging infrastructure and government plans for a SAIL stake sale.",
+  "updatedAt": "2026-12-09T16:01:42.945Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-09",
   "articleKeys": [
+    "nse to introduce fampo contracts on seven individual securities from december 30",
+    "gland pharma recalling 2 batches of phytonadione injectable emulsion in us",
+    "irdai imposes 189 cr penalty on generali central insurance company",
     "govt to sell sail stake worth up to 462 million via ofs report",
     "ashok leyland mobilane partner to build electric truck charging network",
     "rbi eyes durable liquidity tools as core surplus seen narrowing to 2 trillion",
@@ -56,9 +59,6 @@
     "i had zero rupees aaryamann sethi on claims labelling fiancee yogita bihani gold digger",
     "what is a death cross why wall street is watching for one on fed decision day",
     "us fed meeting live updates wall street jittery ahead of warshled fomcs last policy verdict of 2026",
-    "allcargo logistics among 5 stocks with high 12month forward upside data shows",
-    "ramayana box office collection day 35 ranbiryash starrer remains steady check earnings",
-    "avengers doomsday fever grips india advance bookings surge to nearly rs 150 crore",
     "stock market today highlights bse sensex rallies 681 points nse nifty settles at 25921 the times of india",
     "stock market today live december 9 sensex closed at 8451245 nifty 50 was up to 2596335 businessline",
     "closing bell markets end flat after profit booking realty shines media stocks drag moneycontrolcom",
@@ -71,6 +71,24 @@
     "why is the stock market up today fall in oil prices and fii buying among others are driving todays market rally kotak neo"
   ],
   "articles": [
+    {
+      "title": "NSE to introduce F&amp;O contracts on seven individual securities from December 30",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms",
+      "publishedAt": "Wed, 09 Dec 2026 21:01:44 +0530"
+    },
+    {
+      "title": "Gland Pharma recalling 2 batches of Phytonadione injectable emulsion in U.S.",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/gland-pharma-recalling-2-batches-of-phytonadione-injectable-emulsion-in-us/article71796495.ece",
+      "publishedAt": "Wed, 09 Dec 2026 20:56:10 +0530"
+    },
+    {
+      "title": "IRDAI imposes ₹1.89 cr penalty on Generali Central Insurance Company",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/irdai-imposes-189-cr-penalty-on-generali-central-insurance-company/article71796456.ece",
+      "publishedAt": "Wed, 09 Dec 2026 20:49:55 +0530"
+    },
     {
       "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
       "source": "Zerodha Pulse",
@@ -112,24 +130,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/us-fed-meeting-live-updates-us-fed-rate-decision-today-kevin-warshs-speech-2027-rate-outlook-in-focus-12440521#publisher=newsstand",
       "publishedAt": "Wed, 09 Dec 2026 19:14:18 +0530"
-    },
-    {
-      "title": "AllCargo Logistics among 5 stocks with high 12-month forward upside, data shows",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
-      "publishedAt": "Wed, 09 Dec 2026 19:12:53 +0530"
-    },
-    {
-      "title": "Ramayana Box Office Collection Day 35: Ranbir-Yash Starrer Remains Steady; Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/cinema-bollywood-movie-ramayana-box-office-collection-day-35-ranbir-kapoor-yash-sai-pallavi-nitesh-tiwari-film-wednesday-earnings-12440386#publisher=newsstand",
-      "publishedAt": "Wed, 09 Dec 2026 19:06:58 +0530"
-    },
-    {
-      "title": "Avengers: Doomsday Fever Grips India: Advance Bookings Surge To Nearly Rs 150 Crore",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/hollywood-movie-avengers-doomsday-advance-bookings-pre-release-india-ticket-sales-surge-to-nearly-rs-150-crore-marvel-cinematic-universe-mcu-film-12440195#publisher=newsstand",
-      "publishedAt": "Wed, 09 Dec 2026 18:55:12 +0530"
     },
     {
       "title": "Stock Market Today Highlights: BSE Sensex rallies 681 points, NSE Nifty settles at 25,921 - The Times of India",
