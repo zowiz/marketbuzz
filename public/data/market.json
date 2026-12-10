@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Rises 100 Points Following US Fed Rate Hike; HDFC Bank and Coforge on Brokerage Radar",
+  "headline": "Sensex Trades Choppy as SpiceJet Suspended on BSE and Rupee Gains Against US Dollar",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,32 +7,41 @@
     "nextOpen": ""
   },
   "why": [
-    "The US Federal Reserve delivered a hawkish rate hike, influencing global market sentiment.",
-    "Domestic indices showed resilience with the Sensex rising 100 points in early trade.",
-    "The Indian rupee is supported by capital flows despite a retreat in US yields.",
-    "Brokerages have highlighted specific stocks like HDFC Bank and Coforge for today's trading session."
+    "Sensex traded choppy and down 100 points in early trade following global cues.",
+    "US Fed interest rate hikes created cautious sentiment across markets.",
+    "Rupee appreciated by 12 paise to 92.46 against the US dollar in early trade.",
+    "India-US trade deal progress is reported as 'very close' by US officials."
   ],
   "whatHappening": [
-    "Sensex gained 100 points while the Nifty 50 index traded near the 25,950 level.",
-    "Gold prices retreated from a three-week high as markets reacted to the Fed's decision.",
-    "India and Canada are nearing trade and defense pacts ahead of PM Modi's visit.",
-    "Nvidia CEO Jensen Huang's salary was reportedly cut to $1 in a recent compensation update."
+    "BSE suspended trading in SpiceJet shares due to non-compliance.",
+    "Motilal Oswal issued a 'Buy' call for Maruti Suzuki, citing market share recovery and new launches.",
+    "Godrej Industries showed upward RSI momentum among key stock technical indicators.",
+    "IRCTC revised its catering policy, allowing Vande Bharat passengers to opt out of meals on 39 trains."
   ],
   "stocksInNews": [
     {
-      "symbol": "COFORGE",
-      "sentiment": "Positive",
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        4
+        0,
+        1
       ]
     },
     {
-      "symbol": "HDFCBANK",
+      "symbol": "GODREJIND",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        4
+        3
+      ]
+    },
+    {
+      "symbol": "IRCTC",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        5
       ]
     },
     {
@@ -40,128 +49,104 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        4
+        7
       ]
     },
     {
-      "symbol": "SHOPERSTOP",
+      "symbol": "MARUTI",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        4
+        9
       ]
     }
   ],
-  "summary": "The Indian stock market opened higher with the Sensex gaining 100 points after a hawkish US Fed rate hike. Brokerages have identified stocks like HDFC Bank and Coforge as key picks, while the rupee remains supported by inflows. Gold prices slipped as investors processed the latest global economic data.",
-  "updatedAt": "2026-12-10T04:31:49.049Z",
+  "summary": "Indian markets opened choppy on December 10 as Sensex slipped 100 points amid a US Fed interest rate hike.\nSpiceJet made headlines after being suspended from trading on the BSE due to non-compliance issues.\nMaruti Suzuki, Godrej Industries, and JSW Infrastructure saw positive movement supported by bullish signals and analyst recommendations.",
+  "updatedAt": "2026-12-10T05:01:38.427Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-10",
   "articleKeys": [
-    "positive breakout these 4 stocks close above their 200 dma",
-    "rupee buoyed by flows retreat in us yields despite hawkish fed",
-    "gold slips from 3week high as markets assess fed decision",
-    "us dollar jumps against yen after fed delivers hawkish rate hike",
-    "stock picks today coforge hdfc bank jsw infra shoppers stop and more on brokerages radar",
-    "stock market today all you need to know before going into trade on dec 10",
-    "jensen huangs nvidia salary cut to 1 heres what other executives will earn",
-    "india canada near trade defense pacts ahead of pm modi visit",
-    "sensex today nifty 50 stock market live updates gift nifty signals a negative start asian shares trade higher",
-    "gold rate today check 24k 22k gold prices in mumbai delhi chennai kolkata bengaluru on december 10",
-    "stock market today live sensex rises 100 pts nifty near 25950 after us fed hikes rates businessline",
-    "us fed meeting what fomc rate outcome means for sensex nifty gold silver rates in india check targets stoploss livemint",
-    "closing bell markets end flat after profit booking realty shines media stocks drag moneycontrolcom",
-    "stock market today highlights bse sensex rallies 681 points nse nifty settles at 25921 the times of india",
+    "spicejet shares suspended from trading on bse for noncompliance",
+    "stock market live sensex trades choppy down 100 pts spicejet suspended from trading on bse",
+    "rupee rises 12 paise to 9246 against us dollar in early trade",
+    "godrej industries among 5 stocks showing rsi trending up",
+    "tata sons to tell rbi it will list within 6 months of shareholder approval",
+    "vande bharat passengers can opt out of meals as irctc revises catering policy for 39 trains",
+    "gold and silver rates live updates on december 10 gold silver prices fall check 18k 24k 22k gold prices in metro cities",
+    "jsw infrastructure among 5 stocks that rose above their vwaps",
+    "indiaus trade deal very close marco rubio gives update on progress heres what he said",
+    "maruti suzuki market share recovery to new launches key reasons behind motilal oswals buy call",
     "stock market today live december 9 sensex closed at 8451245 nifty 50 was up to 2596335 businessline",
     "stock market outlook today 10 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "how us fed rate hike decision will impact sensex nifty what recent fomc outcomes suggest for indian stock markets livemint",
+    "stock market today highlights bse sensex rallies 681 points nse nifty settles at 25921 the times of india",
     "stock market outlook today 9 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market outlook today 8 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
+    "stock market crash today investors lose over rs 6 lakh crore as sensex ends over 1400 points down top the times of india",
+    "stock market today highlights nov 30 sensex rallies 1200 pts nifty up 13 led by it stocks banks businessline",
+    "stock market highlights november 20 sensex rises 897 pts nifty ends at 25800 sees largest single day gain in a month businessline",
+    "stock market highlights november 25 sensex surges 1502 points nifty reclaims 25800 as rupee hits eightmonth high businessline",
+    "stock market live updates sensex today markets likely to open in red us fed hikes interest rate ndtv"
   ],
   "articles": [
     {
-      "title": "Positive breakout: These 4 stocks close above their 200 DMA",
+      "title": "SpiceJet shares suspended from trading on BSE for non-compliance",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-close-above-their-200-dma/slideshow/136609533.cms",
-      "publishedAt": "Thu, 10 Dec 2026 08:24:23 +0530"
+      "link": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
+      "publishedAt": "Thu, 10 Dec 2026 10:03:22 +0530"
     },
     {
-      "title": "Rupee buoyed by flows, retreat in US yields despite hawkish Fed",
+      "title": "Stock Market LIVE: Sensex trades choppy, down 100 pts; SpiceJet suspended from trading on BSE",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-buoyed-by-flows-retreat-in-us-yields-despite-hawkish-fed/articleshow/136609171.cms",
-      "publishedAt": "Thu, 10 Dec 2026 07:58:54 +0530"
+      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
+      "publishedAt": "Thu, 10 Dec 2026 10:00:27 +0530"
     },
     {
-      "title": "Gold slips from 3-week high as markets assess Fed decision",
+      "title": "Rupee rises 12 paise to 92.46 against US dollar in early trade",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms",
-      "publishedAt": "Thu, 10 Dec 2026 07:39:25 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms",
+      "publishedAt": "Thu, 10 Dec 2026 09:54:05 +0530"
     },
     {
-      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
+      "title": "Godrej Industries among 5 stocks showing RSI Trending Up",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/articleshow/136608890.cms",
-      "publishedAt": "Thu, 10 Dec 2026 07:35:38 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/godrej-industries-among-5-stocks-showing-rsi-trending-up/slideshow/136610353.cms",
+      "publishedAt": "Thu, 10 Dec 2026 09:19:25 +0530"
     },
     {
-      "title": "Stock Picks Today: Coforge, HDFC Bank, JSW Infra, Shoppers Stop, And More On Brokerages' Radar",
+      "title": "Tata Sons to tell RBI it will list within 6 months of shareholder approval",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/stock-picks-today-coforge-hdfc-bank-jsw-infra-adani-power-chalet-hotels-shoppers-stop-bharti-airtel-and-more-on-brokerages-radar-12442432#publisher=newsstand",
-      "publishedAt": "Thu, 10 Dec 2026 07:20:42 +0530"
+      "link": "https://www.business-standard.com/companies/news/tata-sons-to-tell-rbi-it-will-list-within-6-months-of-shareholder-approval-126120900974_1.html",
+      "publishedAt": "Thu, 10 Dec 2026 09:16:27 +0530"
     },
     {
-      "title": "Stock Market Today: All You Need To Know Before Going Into Trade On Dec 10",
+      "title": "Vande Bharat Passengers Can Opt Out Of Meals As IRCTC Revises Catering Policy For 39 Trains",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-dec-10-12441727#publisher=newsstand",
-      "publishedAt": "Thu, 10 Dec 2026 07:12:04 +0530"
+      "link": "https://www.ndtvprofit.com/india/vande-bharat-passengers-can-opt-out-of-meals-as-irctc-revises-catering-policy-for-39-trains-12442604#publisher=newsstand",
+      "publishedAt": "Thu, 10 Dec 2026 09:15:20 +0530"
     },
     {
-      "title": "Jensen Huang's Nvidia Salary Cut To $1; Here's What Other Executives Will Earn",
+      "title": "Gold And Silver Rates Live Updates On December 10: Gold, Silver Prices Fall; Check 18K, 24K, 22K Gold Prices In Metro Cities",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/jensen-huangs-nvidia-salary-cut-to-1-heres-what-other-executives-will-earn-12442489#publisher=newsstand",
-      "publishedAt": "Thu, 10 Dec 2026 07:11:20 +0530"
+      "link": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-10-check-18k-24k-22k-gold-prices-in-mumbai-chennai-bengaluru-delhi-and-other-cities-mcx-gold-silver-commod-12442550#publisher=newsstand",
+      "publishedAt": "Thu, 10 Dec 2026 09:12:41 +0530"
     },
     {
-      "title": "India, Canada Near Trade, Defense Pacts Ahead Of PM Modi Visit",
+      "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/india-canada-near-trade-defense-pacts-ahead-of-pm-narendra-modi-visit-12442480#publisher=newsstand",
-      "publishedAt": "Thu, 10 Dec 2026 07:09:28 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+      "publishedAt": "Thu, 10 Dec 2026 09:12:19 +0530"
     },
     {
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher",
+      "title": "India-US Trade Deal: 'Very Close', Marco Rubio Gives Update On Progress. Here's What He Said",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
-      "publishedAt": "Thu, 10 Dec 2026 07:08:03 +0530"
+      "link": "https://www.ndtvprofit.com/world/india-us-trade-deal-very-close-marco-rubio-gives-update-on-progress-heres-what-he-said-12442760#publisher=newsstand",
+      "publishedAt": "Thu, 10 Dec 2026 09:11:34 +0530"
     },
     {
-      "title": "Gold Rate Today: Check 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru On December 10",
+      "title": "Maruti Suzuki: Market Share Recovery To New Launches, Key Reasons Behind Motilal Oswal's 'Buy' Call",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-on-december-10-12442435#publisher=newsstand",
-      "publishedAt": "Thu, 10 Dec 2026 07:07:44 +0530"
-    },
-    {
-      "title": "Stock Market Today Live: Sensex rises 100 pts, Nifty near 25,950 after US Fed hikes rates - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 04:23:38 GMT"
-    },
-    {
-      "title": "US Fed meeting: What FOMC rate outcome means for Sensex, Nifty, gold, silver rates in India? Check targets, stop-loss - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSW15UjRxSFdHY3prT3IyM3RObnNmb3pydTRWeTFoQU5xcllEdkF1b1RaOExlT1JBVm5ZNUNycWxyN01xM2dGVmx6UklXN1RsUFZsc3JhQlFVNU9YaVZ1VXYySUVRc2c3RUUwZjB4azVRbURKaFR0ZjRJRWJWU2NpaHlibEZ3TVBMUHBZbnd5RFZEYW40NDdxLWwtemNKWFc0WTFUUGlRTFFZYlpwM2djOFExTzFpNzlGRTc1RmR1SWJod2czTmJnaTVHRkpVYUpBWDlfSkxGeUJWTkthQTZqNDl2ZjYwb3FLVkllWXdkeXRrMkprZjJmd3JEZnBUNDQ4Mi05M25IZG5PeGFF0gGSAkFVX3lxTE9oQ3BtQkswVF9zTHFkZzVNWkUwRXVpTmgwSzNUUUhWYnpSelZla3BiclQ5cTRYTHp4cjVCd2g0WU1ERUoyWklFSkgxRnphOERjVTZfMkRDdjEzbEIta3A2RDE1UXhRZ2pUT05GZFVBcXRfV3NMQUJndk85eE1PVHlkTUszeU5SLWozT2JaN29sMGdGT3FfNHJ3UE0waERHQ3BudEszVnV0YTZhNHIteUJKTFo4cXdIQmM5Xy03NTA1bDJPa1k1cTV2dTROaksxeXZWMzZUeEQ1R1UwV3QtbG1RQURSbUVUeGI0NnpDS2otbjd1NUE4T3hlaGhBOTl3d3FFT3pBMTBaVHJhZlFqd01HRVE?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 19:57:49 GMT"
-    },
-    {
-      "title": "Closing Bell: Markets end flat after profit booking; realty shines, media stocks drag - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRDNHQ1VhbXJRSXRLR0RPS0JjaHN6cDVnZFo5cTBIRXpwVEc4QkpoemNaQjJFa3VNR0ctQnlIZWdVMWpFamxYTjlFMTdFOW5Fb1Baa0l1VkcyVE9GYWJBRk9IYTZPTDBNWkp0ZEcyX213ZVZxbHF5c3VqVElOVVo2T0plamF5cWhHNlJHUWFfVEF4YTJ4YnE1QmpRVEc2QUxpZHRvSm9PS2tRNEE4eElBSlpOVVprV0R6eW5LcFBJa2hsWlB3WVcwdXY3cnFBcTlZQjk0U1pYaWtPN1lXUzFSVEM3QnRULUU2S0VqbnA5QloxNTRYVUtnOExNeHdEY3lxT2laYW5WUG1WMDFDVURsZjFCNXV5UjJRRW5QbmozVzFGR3fSAagCQVVfeXFMT1JqWm1wbjNkSjVYc3V6TGJRMDR2azlMOFdZUDRpUnlseTctVTNlT1NoR1VDYXB2QlNqdGRCR2htU0ZJYU15UFFzeFVWbktPTm9sNU5pSlNRUl8xNEVCQXI0ZzNxZWh4S21HMlhPWXVob2FIZVdyTVpEQUxWWFA2anBsZXJfVmt6Ny1OR0dKcHZ1QVJhemU2RHhUeFdlM3FwSjJsR2R2YU8tN1hTV0xGbWVEci15ZWFCUEkwSEt1NzA1YXRmZWJkb3dwYjV2cUxhSzg3b0REY3RFOFZJRWpLaGZ0YjRFQmhDZlNkaGFsV1EweEVZVHNWUDdldTY1djZNbnpTZmFxZkx5UWpPUXkwaTJWY0tiX0hCeDlfMlQ0NFcyam9hamZaLUo?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 10:38:11 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: BSE Sensex rallies 681 points, NSE Nifty settles at 25,921 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR0gG7AkFVX3lxTFBONEhGSDhOS2cwZFdOUklQVXYwOUlrMVo2RXV0RzZFdlYyQjdRR3ByUWI0UEZVR1kzS24xLTV6RVZmX2xkSXdNdEIyV2RHRTJUWnVDQUg1X0dhby1KR19kZUtPRjA5akZpY2FoQmxTM1ZtTHhwZEgyQ3JUV2k0RWxEUXZxOHhmS3RkZDdxWUVGalJjTXJWVW96TnNmMUVqTGVVM1dSYWNCRWRKUkZTbTR3TVgwT09Yc1hUb2JiV0I1a3lXM29zck5JMUpFLS0ta2p1VFMyaW91clpPZEVjQmI5WWRYNFVOV2ZoSFhaN0o1N01rQWhZLXZaaEJvZjRCTEJ1YXdhOGVvLTZ1WWpJRi1yTG5rUGxYaDlIU1I0QlcydEhpWVRmVDhHM1o0ZnUwaE4xbE13QjY5YVpHMA?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 10:09:26 GMT"
+      "link": "https://www.ndtvprofit.com/markets/maruti-suzuki-from-market-share-recovery-to-new-launches-key-reasons-behind-mofsls-buy-call-12442741#publisher=newsstand",
+      "publishedAt": "Thu, 10 Dec 2026 09:07:54 +0530"
     },
     {
       "title": "Stock Market Today Live, December 9: Sensex closed at 84,512.45; Nifty 50 was up to 25,963.35 - BusinessLine",
@@ -176,10 +161,10 @@
       "publishedAt": "Thu, 10 Dec 2026 01:10:26 GMT"
     },
     {
-      "title": "How US Fed rate hike decision will impact Sensex, Nifty? What recent FOMC outcomes suggest for Indian stock markets - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVGs3LU1hbmVoYURTUzZSYWNWUXQ0cGJXUERvbkxsdmFzSEpaUm1yRzE4SnJOVXFsVGoxSl9ZYlljRmNjNWozU2UyQW5zcFI4enVNNWRoemtKa2dxVExRMG1BcE5kZjl3WUh3UHdHUVduX1hzTTNGUXl5U0NUYkVuLXZnc2tTUWJjRTFHd1pjWkJnSkMzdUI3S2R6XzNzby1YUURCWHdHR2Q1NDQycE9BQ204U1lPcXdwTnNmdVJ1MWVsUUtMTndqLU1mYTdFSERlVmcwY1AtQ2o2dDdPNkdTcTRQeUVmRWpFR2FaOTFQYTA2N0JXb2psUktGTjZHcGFTMFBwTG9SU3FTT092SVdqbNIBlgJBVV95cUxPaG1rc0k5Q0Q4cXFKNm9aS0dmTmZKOFhmRjVLWUVpWUZxS3dBN2c4VnlyVDRuSm02dkRxRVJzNWdyaDcxRHc3cDJieWZ1NXc1NzBJTUt2eGoySGVRZ2dCbkhSdmJRX1FWd0ZOV1p1MDBlZWJFdHozVnprUTZRSTZtOHNlWHItRHdNN1liM29NVWlmcjRhRlpBTEc3OTlDQ1JFTnZDc2lDWUxqT0lmVGhNb1RxOEdURENsSmxreTEyb2V3SGxGQ05JakMwQk1IRFpuR014U21Ed0szcFh1QXVJdnRsTlJRYTUyTmROaUNwUFRLNXFvejByWHRfWmNIVkI1b0pSR2tGM1JOQjRzRVB4ZlN0RGFudw?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 09:09:07 GMT"
+      "title": "Stock Market Today Highlights: BSE Sensex rallies 681 points, NSE Nifty settles at 25,921 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQbEhpTDYtaDU2T19XallIRE53b18tUkd6NHhwWExsVGxNdGxPSFhsVGx1SC1xT2FFNXc1Z0VEMEpEOVJuNi1kSWRwcV9XR1I4YW5lQzh5Mko3UmRxaHNVclFPVlZuN3ZFRWl4cVlVWF8wUm44WXl2VmhhajgwSUFJNG1CbjAxYmhPVC1KbktkX1hLNWEwMUVNbkp1cFFUbGs3VkJ5QlVfMWZUUHVlQVdBeFp1dTI0dzJ0bWRZRWZaWGRhZ2xuNklTYUV3ZFY5VVNKVHdfVG1Oc0xDV2ZLNWg4ZlpUU1VMTHVpQWxiVXRvS3RvdjNvWTY5S2s1NllyN2ZWRngtbGdaQjB5amZfbXhUTVlEekV0SUh0RHU5b2xMVXh1WWNtai1pY3BZc2ZMWE5yVmJ3cjhR0gG7AkFVX3lxTFBONEhGSDhOS2cwZFdOUklQVXYwOUlrMVo2RXV0RzZFdlYyQjdRR3ByUWI0UEZVR1kzS24xLTV6RVZmX2xkSXdNdEIyV2RHRTJUWnVDQUg1X0dhby1KR19kZUtPRjA5akZpY2FoQmxTM1ZtTHhwZEgyQ3JUV2k0RWxEUXZxOHhmS3RkZDdxWUVGalJjTXJWVW96TnNmMUVqTGVVM1dSYWNCRWRKUkZTbTR3TVgwT09Yc1hUb2JiV0I1a3lXM29zck5JMUpFLS0ta2p1VFMyaW91clpPZEVjQmI5WWRYNFVOV2ZoSFhaN0o1N01rQWhZLXZaaEJvZjRCTEJ1YXdhOGVvLTZ1WWpJRi1yTG5rUGxYaDlIU1I0QlcydEhpWVRmVDhHM1o0ZnUwaE4xbE13QjY5YVpHMA?oc=5",
+      "publishedAt": "Mon, 07 Dec 2026 10:09:26 GMT"
     },
     {
       "title": "Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -188,16 +173,40 @@
       "publishedAt": "Wed, 09 Dec 2026 01:06:35 GMT"
     },
     {
-      "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5",
-      "publishedAt": "Tue, 08 Dec 2026 01:08:14 GMT"
-    },
-    {
       "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 10:55:32 GMT"
+    },
+    {
+      "title": "Stock market crash today: Investors lose over Rs 6 lakh crore as Sensex ends over 1,400 points down; top - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWHZoNmRPemJnbmYtV1JXbWFJOVEwcG1MX1FZbzBRZnVEUFk4b19fQnZIcG1wTlplWm00QndHZUI2U3JBT01WMHY3ZmFSVWp5ZG43Wm16WENFQVJWRnEzMzcxLWdETEl3WG40MHJESkdabTFyWVo4YVJMZHd4dTBNRlNIa1Y5MWdUY3owcHNaTHVQZV81WFl6NnVfdTdhSm0tcHdnXzU1YkZzVWx6eVc1VWVlcE8wWUZyM29ka2R6eExQRjFXQmo3U3FHbkpCelpjWFVCYUpqbVV4RlptTURxVWY0VTVVVVpyNFNfWVBBcVZvMkpQZTdXTXZ6a2xUa202ZDkyVmFwUGRmVHdvYklvTUZ2b0TSAZoCQVVfeXFMUEpGd0dab3dCMlB0TVhZWk5vTkFQaHRxcVRiWWw3ZUxpOWxLQWt2cE5KODBSdDFPTnBQekdHYVFpSTZ5LWNBM0l3RUFBVE1WbnhYbEtRSUN6RFl2Y2tpaEdQTEk2SjdqRDA5MWlNRUJrMU9TcUd2TlpIVDhoSWVoRjBqQ29yQmtyS2FreV9XVkZ2NkhxV2toQW81MTlSQ2tFYlAyVm8xTzVfWGNKVENDRVhUN09MZk1mcWo1S0QzY3VCVkpOTFFVVHVPcmM1R2hKV0F6aEEza2Nmekl3TVExZERBeTVCUGZtRXd4XzhFb3BHWXFxT3VIM0tKRnUxU2dEQUFBVnhwNVJ2WXQ0TzhSODFvUWlIMTlNWlNn?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3VHdWo2S0NnYmd2VjEzTXFxX0NyMTNwdjZkeUw2RzBEYWVrel9VSTM0eXJ1bmVPSHcwNk00ZF81MURFdV83MzMxYzJQMjdqRVljQXBycGd3WUZESGktYnRPRXFSaVZGZDFiNUxNbmlta2NwVHBsME9feFJXZXQ1TDVCNTgtQ2dVb2tvYVZzVTJ5VlJvblFFZmw5YndpVG44YWxPNmRJZ3VnYmdtX3VTdWdGUllUb3liSlNhUF8tMllFdWZGa0dv0gHOAUFVX3lxTE9taEExYURBZVp5TW1MSXVuZTJRY01fcVNWWnNTX01qLVNzWVFhYzJ5cDBjRzNlQmlSS1BlTEtXT050WklqMDFObjNBSWdfREhUNXZJMmhWOG0xN0dTUlF0azFrV05DbjF0X0pGWUJaOC1YWGhacVRIRklIejEyN2xnTDJsUWpZOFpNd2NyREZjMHVmdEdZbThaY0lhZ01jbjZHRVFfR0RSbFQzS01UUGRLWWx2Sk80WHQwX2RJd0VlM2lVLWxxUUZvbG9qa1hR?oc=5",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Highlights, November 20: Sensex rises 897 pts, Nifty ends at 25,800, ₹ sees largest single day gain in a month - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFRlRVl2Z3JvQi1qMjV5R1h3WFNwdDJfQTB2bk9pdGh1RFFfdGhPTzRCWjd5cnlFUnZZVFFpSU1mbmFnV0ZRdW1SNDJXOVFqdXVsZ0dfMkR3QmY5UXlrWVIzb25GVl9hMjdPRzRtUC1SQ0c0RWZ3aTdHbHY4UDNteTQyRmFTd21hUmxwZ1hRNXdBQy1HSTlHTTRyTzVUaTFYeXZUQzdqUC1TMTRtNFFiNTNEM0txT24wT2duRFdfSUI4RXBwU195Umpn0gHQAUFVX3lxTFBOamlIUVZ4aTNfVFBtcng1bkd5Y2JaRWNDVUE2RFhfekgweksxOXVTOHAtTDAwWkl2N3Ywd0ZzQjBpRU9sNXdyaHQ1NXlMTWRjRXhYWXBTTE5LSTNwTTRzRjMwa1pSYjBDcUh4Vm4wUGpNakxNTlNSTGxwWVBKTThSQ2JKNHlkY0NFa1g2YjhndFo0M29rYV9raEFFbWdidUxCRmhHLWs0aWpxT0lPLW4xb3JWeDMtQWlJandyaGwzdWRJT2RzRm4xM1V5ZTBUVmI?oc=5",
+      "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Highlights, November 25: Sensex surges 1,502 points, Nifty reclaims 25,800 as rupee hits eight-month high - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVRqeE9tV1V3RE9xTm5TRnZnd2hNUkRleld1VjRsTEpFN25zTWhOUDcxNU95OWVqUFU0OU54bEdYNmNTZ1N1eU5veTVTbEU2RGhYUU1BZGJiRVA5Q2xBOWlBamZMRXlncHhScmFrNnNlemNwV3AxYWhhRHVnazhiTmhUYXFPdE1CN296NzdFLXhBbkZjTmRKOG9oYjlja2ozWC04UjNSQ1d6QnBTUkxxSUdEQWYtSVVKblI1ZXBNVjlWNFdobWF30gHOAUFVX3lxTE8wU25yb0dlNmhNbXUtRE5fX0xvNGNOWlh0RkZMYU8yd2tIOF9vN0V0U0pjTnVWWVVETF9yQkNnXzB5YkFTcG0wTkVHNElWMU1Sak4xQzZseC1DUEZ6SFdxRzhrSDlDYkl4OUprQnhVN01oQ3drU2JVMkNzSTA5YjRzZzZJWGdtUXpRb0cxUExZVjlDVHpULWE2blV5b0ZoenBSQ3U3U3FOZHRweWFzQTZ1ZTBZYkdCV3U4WDJrS2Vpd1lvbmJlemxPMTJ1VkNB?oc=5",
+      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open In Red, US Fed Hikes Interest Rate - NDTV",
+      "source": "NDTV",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 03:19:48 GMT"
     }
   ]
 }
