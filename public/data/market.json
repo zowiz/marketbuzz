@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex surges 765 points as Nifty reclaims 25,900 led by broad market gains",
+  "headline": "Sensex rallies over 765 points as Nifty crosses 25,900 driven by strong market gains",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,40 +7,32 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex rallied 765.42 points to close at 84,605.19 following strong buying support.",
-    "Nifty 50 rebounded above the 25,900 mark during the trading session.",
-    "Bank credit growth crossed 20% for the first time in 32 months, outpacing deposit growth.",
-    "Positive corporate developments and strategic deals boosted investor confidence."
+    "Sensex surged 765.42 points to settle at 84,605.19 following positive market momentum.",
+    "Nifty climbed back above the key 25,900 level to close around 25,920.",
+    "Positive global cues as Wall Street ended in the green with Dow and Nasdaq rising on AI trade recovery.",
+    "Strong gains in key stocks like IndiGo and TMPV supported the benchmark indices."
   ],
   "whatHappening": [
-    "Sun Pharma finished its $11.75 billion acquisition of Organon and shifted focus to integration.",
-    "Wipro consolidated its marketing and digital experience functions under Designit.",
-    "Coca-Cola India partnered with Mankind to enter the wellness market by launching Nyte Don.",
-    "IndiGo witnessed gains of up to 3% during market trading."
+    "GQG Partners sold a 1% stake in JSW Energy for Rs 713 crore.",
+    "Wipro consolidated its marketing and digital experience capabilities under its brand Designit.",
+    "RBI tightened ownership rules for NBFCs, putting trust structures under scanner.",
+    "IndiGo and TMPV recorded gains of up to 3% during the trading session."
   ],
   "stocksInNews": [
+    {
+      "symbol": "JSWENERGY",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        5
+      ]
+    },
     {
       "symbol": "WIPRO",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        0
-      ]
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "MANKIND",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
+        7
       ]
     },
     {
@@ -50,23 +42,31 @@
       "articleIds": [
         12
       ]
+    },
+    {
+      "symbol": "TMPV",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        12
+      ]
     }
   ],
-  "summary": "Indian equities surged on December 11 as the Sensex gained over 765 points to close at 84,605.19 and the Nifty crossed 25,900. Key corporate news included Sun Pharma's completion of its $11.75 billion Organon buyout and Wipro unifying digital capabilities under Designit. Meanwhile, bank credit growth reached a 32-month high of over 20%.",
-  "updatedAt": "2026-12-11T15:31:35.076Z",
+  "summary": "Indian benchmark equity indices rebounded strongly on December 11, with the Sensex jumping over 765 points and Nifty ending above 25,900. Key stock gainers included IndiGo and TMPV, while global sentiment improved due to an AI-led recovery on Wall Street. In corporate news, GQG Partners pared a stake in JSW Energy, and Wipro restructured its digital experience capabilities.",
+  "updatedAt": "2026-12-11T16:03:16.801Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-11",
   "articleKeys": [
+    "rbi tightens grip on nbfc ownership puts trust structures under scanner",
+    "tukaram mundhes focus shifting somewhere else congress mla on fdas actions on celebrityowned restaurants",
+    "vrushakarma box office collection day 8 naga chaitanyas film faces weekday test after strong opening",
+    "us stock market today wall street in green as dow nasdaq rise on ai trade recovery",
+    "biryani lost the top spot this everyday dish was indias mostsearched chatgpt recipe in 2026",
+    "gqg partners pares 1 stake in jsw energy for rs 713 crore",
+    "maatrubhumi box office collection day 8 salman khanbacked war drama begins second week quietly",
     "wipro unifies its marketing digital experience capabilities under designit",
-    "agrum foods plans to raise rs 180200 cr via ipo",
-    "sun pharma completes 1175 bn organon buyout focus shifts to integration",
-    "cocacola india enters wellness segment with mankind launches nyte don",
-    "no off switch for ai bill gates says ai must be regulated to fight weekly hacker surges",
-    "citis biggestever india bet why the wall street bank pumped a record 24 billion into india ops",
-    "bihars rs 16 lakh touch the car challenge only 10 contestants remain after seven days",
-    "bank credit growth tops 20 for first time in 32 months outpaces deposits",
-    "hyderabad horror class 10 student dies after allegedly being forced to do 30 squats for arriving late",
-    "nv group to invest 400 crore in up ethanol distillery eyes fy28 ipo",
+    "digital gold vs real gold bitcoins 68 crash tests chris woods famous portfolio split what changed",
+    "eetha box office collection day 8 shraddha kapoors film sees another weekday dip mints this much",
     "stock market today live updates sensex rises 76542 points to settle at 8460519 nifty above 25920 the times of india",
     "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
     "stock market live highlights sensex rallies 765 pts nifty ends above 25900 tmpv indigo jump up to 3 the economic times",
@@ -80,64 +80,64 @@
   ],
   "articles": [
     {
+      "title": "RBI tightens grip on NBFC ownership, puts Trust structures under scanner",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece",
+      "publishedAt": "Fri, 11 Dec 2026 20:58:42 +0530"
+    },
+    {
+      "title": "'Tukaram Mundhe's Focus Shifting Somewhere Else': Congress MLA On FDA's Actions On Celebrity-Owned Restaurants",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/tukaram-mundhes-focus-shifting-somewhere-else-congress-mla-aslam-shaikh-reacts-to-fdas-actions-on-celebrity-owned-restaurants-12451324#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:34:12 +0530"
+    },
+    {
+      "title": "Vrushakarma Box Office Collection Day 8: Naga Chaitanya's Film Faces Weekday Test After Strong Opening",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/vrushakarma-box-office-collection-day-8-naga-chaitanyas-film-faces-weekday-test-after-strong-opening-12451268#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:32:20 +0530"
+    },
+    {
+      "title": "US Stock Market Today: Wall Street In Green As Dow, Nasdaq Rise On AI Trade Recovery",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/us-stock-market-today-wall-street-in-green-as-dow-nasdaq-rise-on-ai-trade-recovery-12451295#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:30:05 +0530"
+    },
+    {
+      "title": "Biryani Lost The Top Spot: This Everyday Dish Was India's Most-Searched ChatGPT Recipe In 2026",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/trending/biryani-lost-the-top-spot-this-everyday-dish-was-indias-most-searched-chatgpt-recipe-in-2026-12451151#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:18:54 +0530"
+    },
+    {
+      "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+      "publishedAt": "Fri, 11 Dec 2026 20:12:25 +0530"
+    },
+    {
+      "title": "Maatrubhumi Box Office Collection Day 8: Salman Khan-Backed War Drama Begins Second Week Quietly",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-8-salman-khan-backed-war-drama-begins-second-week-quietly-12451150#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:02:42 +0530"
+    },
+    {
       "title": "Wipro unifies its marketing, digital experience capabilities under Designit",
       "source": "Zerodha Pulse",
       "link": "https://www.thehindu.com/business/wipro-unifies-its-marketing-digital-experience-capabilities-under-designit/article71804624.ece",
       "publishedAt": "Fri, 11 Dec 2026 20:02:15 +0530"
     },
     {
-      "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
+      "title": "Digital Gold Vs Real Gold: Bitcoin's 68% Crash Tests Chris Wood's Famous Portfolio Split — What Changed?",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
-      "publishedAt": "Fri, 11 Dec 2026 19:51:07 +0530"
+      "link": "https://www.ndtvprofit.com/markets/digital-gold-vs-real-gold-bitcoins-68-crash-tests-chris-woods-famous-portfolio-split-what-changed-12451181#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 20:01:57 +0530"
     },
     {
-      "title": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
+      "title": "Eetha Box Office Collection Day 8: Shraddha Kapoor's Film Sees Another Weekday Dip, Mints This Much",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html",
-      "publishedAt": "Fri, 11 Dec 2026 19:46:24 +0530"
-    },
-    {
-      "title": "Coca-Cola India enters wellness segment with Mankind, launches Nyte Don",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/coca-cola-india-enters-wellness-segment-with-mankind-launches-nyte-don-126121101145_1.html",
-      "publishedAt": "Fri, 11 Dec 2026 19:46:02 +0530"
-    },
-    {
-      "title": "No 'Off Switch' For AI: Bill Gates Says AI Must Be Regulated To Fight Weekly Hacker Surges",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/no-off-switch-for-ai-bill-gates-says-defenders-must-regulate-ai-to-fight-weekly-hacker-surges-12450791#publisher=newsstand",
-      "publishedAt": "Fri, 11 Dec 2026 19:32:47 +0530"
-    },
-    {
-      "title": "Citi’s Biggest-Ever India Bet: Why The Wall Street Bank Pumped A Record $2.4 Billion Into India Ops",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/citi-s-biggest-ever-india-bet-why-the-wall-street-bank-pumped-a-record-2-4-billion-into-india-ops-12451059#publisher=newsstand",
-      "publishedAt": "Fri, 11 Dec 2026 19:31:26 +0530"
-    },
-    {
-      "title": "Bihar's Rs 16 Lakh 'Touch The Car' Challenge: Only 10 Contestants Remain After Seven Days",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/bihars-rs-16-lakh-touch-the-car-challenge-only-10-contestants-remain-after-seven-days-12451053#publisher=newsstand",
-      "publishedAt": "Fri, 11 Dec 2026 19:29:46 +0530"
-    },
-    {
-      "title": "Bank credit growth tops 20% for first time in 32 months, outpaces deposits",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/finance/news/bank-credit-growth-tops-20-for-first-time-in-32-months-outpaces-deposits-126121101040_1.html",
-      "publishedAt": "Fri, 11 Dec 2026 19:06:34 +0530"
-    },
-    {
-      "title": "Hyderabad Horror: Class 10 Student Dies After Allegedly Being Forced To Do 30 Squats For Arriving Late",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/hyderabad-horror-class-10-student-dies-after-allegedly-being-forced-to-do-30-squats-for-arriving-late-12450901#publisher=newsstand",
-      "publishedAt": "Fri, 11 Dec 2026 19:06:07 +0530"
-    },
-    {
-      "title": "NV Group to invest ₹400 crore in UP ethanol distillery, eyes FY28 IPO",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/nv-group-to-invest-400-crore-in-up-ethanol-distillery-eyes-fy28-ipo/article71804183.ece",
-      "publishedAt": "Fri, 11 Dec 2026 19:05:51 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-8-shraddha-kapoors-film-sees-another-weekday-dip-mints-this-much-12450999#publisher=newsstand",
+      "publishedAt": "Fri, 11 Dec 2026 19:56:47 +0530"
     },
     {
       "title": "Stock Market Today Live Updates: Sensex rises 765.42 points to settle at 84,605.19; Nifty above 25,920 - The Times of India",
