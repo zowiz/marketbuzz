@@ -1,44 +1,53 @@
 {
-  "headline": "Last session: Sensex and Nifty traded under pressure amid US Fed interest rate hike concerns",
+  "headline": "Last session: Indian equity markets remained under pressure amid US Fed rate hike concerns and global weakness.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
-    "message": "Market is closed today because it is a weekend. It will reopen on Monday, 14 December.",
-    "nextOpen": "Monday, 14 December 2026"
+    "message": "Market is closed today because it is a weekend. It will reopen on Tuesday, 15 December.",
+    "nextOpen": "Tuesday, 15 December"
   },
   "why": [
-    "US Fed interest rate hikes sparked investor fears and pressured benchmark indices.",
-    "Gift Nifty indicated weak opening signals ahead of recent trading sessions.",
-    "Early trading on December 11 saw Sensex drop over 250 points with Nifty below 25,650.",
-    "Broader markets remained under pressure with range-bound undertones."
+    "US Fed interest rate hikes created fear and pressure across global equity markets.",
+    "Broader domestic markets faced selling pressure during recent trading sessions.",
+    "Investors maintained a cautious approach keeping benchmark indices range-bound.",
+    "Strong domestic buying helped Indian markets hold firm despite persistent global headwinds."
   ],
   "whatHappening": [
-    "On December 11, Sensex and Nifty 50 traded in the red during midday trading.",
-    "US Fed rate action caused benchmark indices Sensex and Nifty to close in the red in recent sessions.",
-    "Marriott is among the investors in OYO parent Prism's proposed Rs 3,350-crore IPO.",
-    "The Indian stock market remains closed on Saturday, December 12, for the weekend."
+    "Sensex fell over 250 points while Nifty 50 traded below the 25,650 level on December 11.",
+    "Titan Company announced plans to raise Rs 2,500 crore through Non-Convertible Debentures.",
+    "SEBI disposed of 5,077 investor complaints during November as pending cases rose marginally.",
+    "Global market volatility continued to impact investor sentiment across major asset classes."
   ],
-  "stocksInNews": [],
-  "summary": "The Indian stock market is closed today, December 12, 2026, for the weekend. In the last trading session, benchmark indices Sensex and Nifty traded under pressure following concerns over US Fed interest rate hikes and broader market headwinds. Trading will resume on Monday, December 14.",
-  "updatedAt": "2026-12-12T12:31:25.747Z",
+  "stocksInNews": [
+    {
+      "symbol": "TITAN",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        0
+      ]
+    }
+  ],
+  "summary": "Indian benchmark indices experienced selling pressure in recent sessions following US Fed rate hike concerns.\nDomestic buying continued to cushion the downside compared to weaker global peers.\nThe stock market is closed today for the weekend and will resume trading next week.",
+  "updatedAt": "2026-12-12T13:01:29.202Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-12",
   "articleKeys": [
+    "titan company to raise rs 2500 crore through ncds",
+    "sebi disposes of 5077 investor complaints in november pending cases rise marginally",
     "avengers doomsday release what is infinity vision heres all about disneys bigscreen initiative",
+    "indigenous ak203 rifle unveiled but army trials are still pending",
     "mahhi vij on her eviction from bigg boss 20 was doing better than kanika mann and gullu",
     "the worst may be over should you buy gold now what 2027 price forecasts show",
     "dune part three advance booking crosses rs 2 crore in india imax drives 94 sales",
     "increase your emergency fund to three years reddit users warn indias middle class for 2027",
     "us work visa is there a minimum salary to get an h1b new rule can make hiring foreigners costlier",
     "shubman gills big selection call ishan kishan at no 4 no place for shreyas iyer",
-    "marriott among investors in oyo parent prisms rs 3350crore ipo report",
-    "kerala super league 2026 final live streaming when and where to watch calicut fc vs forca kochi fc",
-    "iit madras extends gate 2027 exam schedule from 4 to 6 days heres why",
     "why is the stock market up today bse sensex soars over 700 points nifty over 25900 kotak neo",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "stock market today sensex nifty fall on fed fears hdfc sky",
     "stock market live updates sensex today sensex nifty close in red as us fed hikes interest rate ndtv",
-    "sensex jumps 800 points 3 reasons why stock market is rising today india today",
+    "weekly review global equity markets under pressure india holds firm on domestic buying the new indian express",
     "stock market update 11 december 2026 sensex fell over 250 pts nifty 50 below 25650 in early trading kotak neo",
     "share market today dec 10 sensex up nifty down at open hdfc sky",
     "market midday 11 december 2026 sensex and nifty 50 trade in red broader markets also under pressure kotak neo",
@@ -47,10 +56,28 @@
   ],
   "articles": [
     {
+      "title": "Titan Company to raise Rs 2,500 crore through NCDs",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
+      "publishedAt": "Sat, 12 Dec 2026 17:43:14 +0530"
+    },
+    {
+      "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
+      "publishedAt": "Sat, 12 Dec 2026 17:08:44 +0530"
+    },
+    {
       "title": "Avengers: Doomsday Release: What Is Infinity Vision? Here's All About Disney's Big-Screen Initiative",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/hollywood-movie-avengers-doomsday-release-what-is-infinity-vision-disney-screen-sound-projection-brightness-marvel-cinematic-universe-mcu-film-12453981#publisher=newsstand",
       "publishedAt": "Sat, 12 Dec 2026 17:00:01 +0530"
+    },
+    {
+      "title": "Indigenous AK-203 rifle unveiled, but Army trials are still pending",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/external-affairs-defence-security/news/indigenous-ak-203-rifle-unveiled-but-army-trials-are-still-pending-126121200651_1.html",
+      "publishedAt": "Sat, 12 Dec 2026 16:59:40 +0530"
     },
     {
       "title": "Mahhi Vij On Her Eviction From Bigg Boss 20: 'Was Doing Better Than Kanika Mann And Gullu'",
@@ -89,24 +116,6 @@
       "publishedAt": "Sat, 12 Dec 2026 16:45:50 +0530"
     },
     {
-      "title": "Marriott Among Investors In OYO Parent Prism's Rs 3,350-crore IPO: Report",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/marriott-among-investors-in-oyo-parent-prisms-rs-3-350-crore-ipo-report-12454272#publisher=newsstand",
-      "publishedAt": "Sat, 12 Dec 2026 16:20:36 +0530"
-    },
-    {
-      "title": "Kerala Super League 2026 Final Live Streaming: When And Where To Watch Calicut FC vs Forca Kochi FC",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/kerala-super-league-2026-final-live-streaming-when-and-where-to-watch-calicut-fc-vs-forca-kochi-fc-12453864#publisher=newsstand",
-      "publishedAt": "Sat, 12 Dec 2026 16:15:58 +0530"
-    },
-    {
-      "title": "IIT Madras Extends GATE 2027 Exam Schedule From 4 To 6 Days: Here's Why",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/iit-madras-extends-gate-2027-exam-schedule-to-6-days-heres-why-12454218#publisher=newsstand",
-      "publishedAt": "Sat, 12 Dec 2026 16:09:22 +0530"
-    },
-    {
       "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
@@ -131,10 +140,10 @@
       "publishedAt": "Thu, 10 Dec 2026 03:19:48 GMT"
     },
     {
-      "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:59:17 GMT"
+      "title": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying - The New Indian Express",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZaN1RLRXJ2WE1pVDNYdVRLd295WmdFYVF5RG9MSExJRFR6aEdCM29GQkV0bVRnVFNuZVVHN2cySXVaNmp3b3FOeS1BVUMyTHNCeDQwbzdYd01XX0hoMlh3YzhkSmdXQWs2WmlfdkdDTGoxUjlSdHpVUlR6UHViWnRUdTVCcHVMemFKT3F0VVVmQk9pWTY3VUN5MF9sRlNNcE8zbElqQUtSN2RsWFBBcDVDZENkdlh5WjdWQzBTMGtWMUdac3dFdHVCSmlYNHN3UDdoX3RzY9IB5AFBVV95cUxNeHpjaEZERmx6UDlkNkFLTnJ1eDVnVXJCMkc5Z04yRFg5RFV5X2dpTWJRZWJiOWlhSDM0YzZONGo2ZW1udjlNb3hoRWhIMzVDRjFNSW1FVE85OVZFYVB3aEIyMUlWWFFfWHBVcC1BSTBFYkZBRXBhblBsVWtkN2dRM0h4N3I0TGdybW9kYkN4azhYX2Uzd216NmdLSHlnMmV0U2dmQlZKcDJqLVpSMmlveUxPQklyN2ViR0t2WEtTSnNEQWxJZ2daU05vWEdWeFV4SUhxUkRLQ3ljZFFGdVZpVlJyVnU?oc=5",
+      "publishedAt": "Sat, 12 Dec 2026 11:44:35 GMT"
     },
     {
       "title": "Stock Market Update 11 December 2026: Sensex Fell Over 250 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
