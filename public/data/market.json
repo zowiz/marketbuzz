@@ -1,62 +1,56 @@
 {
-  "headline": "Last session: Sensex jumped 765 points and Nifty ended above 25,900 despite early volatility and Fed fears",
+  "headline": "Last session: Sensex and Nifty traded in the red as Fed fears and broader market pressure dampened sentiment.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Tuesday, 15 December.",
-    "nextOpen": "Tuesday, 15 December 2026"
+    "nextOpen": "Tuesday, 15 December"
   },
   "why": [
-    "Recovery from early morning losses triggered by global Fed fears",
-    "Strong buying interest in banking and automotive sectors during the final hours",
-    "Positive market undertone despite expert predictions of range-bound movement",
-    "Gains led by heavyweights including Tata Motors, Axis Bank, and IndiGo"
+    "Fed fears triggered selling pressure during the last trading session",
+    "Broader markets faced pressure, keeping the major indices in the red",
+    "Investors remained cautious while monitoring global cues and upcoming domestic inflation data",
+    "Range-bound movement was observed with a cautious outlook from market experts"
   ],
   "whatHappening": [
-    "The Sensex surged over 765 points to close at a significantly higher level on Friday",
-    "Nifty 50 successfully reclaimed and finished above the 25,900 mark",
-    "TVS Motor announced targets for 40% global sales share and flex-fuel bike launches by FY28",
-    "Discussions on India-Canada CEPA suggest potential duty cuts for agricultural and mineral imports"
+    "Bajaj Finance and Shriram Finance increased their fixed deposit interest rates by up to 40 basis points",
+    "TVS Motor announced plans to achieve a 40% global sales share by the end of the decade",
+    "The India-Canada CEPA is expected to provide zero-duty access for the textile and apparel sectors",
+    "Market participants are awaiting CPI and WPI inflation reports to guide trends for the upcoming week"
   ],
   "stocksInNews": [
     {
-      "symbol": "TVSMOTOR",
+      "symbol": "BAJFINANCE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         1
       ]
     },
     {
-      "symbol": "TATAMOTORS",
+      "symbol": "SHRIRAMFIN",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        15
+        1
       ]
     },
     {
-      "symbol": "AXISBANK",
+      "symbol": "TVSMOTOR",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "INDIGO",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        15
+        3
       ]
     }
   ],
-  "summary": "The Indian stock market ended the last session on a high note, with the Sensex gaining 765 points and Nifty closing above 25,900. Although the day began with losses due to global cues and Fed fears, a strong recovery in the afternoon was driven by the banking and auto sectors. Key gainers included Tata Motors, Axis Bank, and IndiGo, while TVS Motor announced ambitious global expansion plans.",
-  "updatedAt": "2026-12-13T16:01:46.893Z",
+  "summary": "On the last trading day, Indian indices faced pressure from global Fed concerns and broader market weakness, ending the session in the red. Meanwhile, Bajaj Finance and Shriram Finance hiked FD rates, and TVS Motor set ambitious global expansion targets. Investors are now looking ahead to upcoming inflation data and the benefits of the India-Canada trade pact.",
+  "updatedAt": "2026-12-13T17:01:43.981Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-13",
   "articleKeys": [
+    "textile apparel sector welcome zero duty access to canada",
+    "bajaj finance shriram finance raise fd rates by up to 40 basis points",
     "mohammedan sporting club seeks crowdfunding urges football fraternity to save 135year legacy",
     "tvs motor eyes 40 global sales share by decadeend flexfuel bikes to hit roads in fy28",
     "budget 2027 expect stt ltcg tax review and strategic divestment push says kotak amcs nilesh shah",
@@ -65,20 +59,30 @@
     "indiacanada cepa may ease yellow pea lentil imports through duty cuts",
     "indiacanada cepa opens avenues for wider cooperation in critical minerals",
     "indianorigin teens ai app checks food freshness from a photo it won him 7000 us innovation prize",
-    "maatrubhumi box office collection day 10 salman khan starrer holds steady in week 2",
-    "end of nineday scare runaway maneating tiger tranquillised safely caged at chennai zoo",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "why is the stock market up today bse sensex soars over 700 points nifty over 25900 kotak neo",
     "stock market today sensex nifty fall on fed fears hdfc sky",
-    "sensex jumps 800 points 3 reasons why stock market is rising today india today",
-    "stock market today sensex jumps 765 points nifty ends above 25900 tata motors pv axis bank indigo lead gains ndtv profit",
-    "sensex nifty turn flat after falling in early trade the new indian express",
+    "stock market outlook today 10 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market update 11 december 2026 sensex fell over 250 pts nifty 50 below 25650 in early trading kotak neo",
     "share market today dec 10 sensex up nifty down at open hdfc sky",
+    "stock market outlook today 11 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "cpi wpi inflation crude oil prices fii flows to guide markets this week business standard",
     "market midday 11 december 2026 sensex and nifty 50 trade in red broader markets also under pressure kotak neo"
   ],
   "articles": [
+    {
+      "title": "Textile, apparel sector welcome zero duty access to Canada",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-apparel-sector-welcome-zero-duty-access-to-canada/article71811393.ece",
+      "publishedAt": "Sun, 13 Dec 2026 21:14:53 +0530"
+    },
+    {
+      "title": "Bajaj Finance, Shriram Finance raise FD rates by up to 40 basis points",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/finance/news/bajaj-finance-shriram-finance-raise-fd-rates-by-up-to-40-basis-points-126121300797_1.html",
+      "publishedAt": "Sun, 13 Dec 2026 20:56:58 +0530"
+    },
     {
       "title": "Mohammedan Sporting Club Seeks Crowdfunding, Urges Football Fraternity To 'Save' 135-Year Legacy",
       "source": "Zerodha Pulse",
@@ -128,18 +132,6 @@
       "publishedAt": "Sun, 13 Dec 2026 19:45:42 +0530"
     },
     {
-      "title": "Maatrubhumi Box Office Collection Day 10: Salman Khan Starrer Holds Steady In Week 2",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-10-salman-khan-starrer-holds-steady-in-week-2-12458261#publisher=newsstand",
-      "publishedAt": "Sun, 13 Dec 2026 19:44:19 +0530"
-    },
-    {
-      "title": "End Of Nine-Day Scare: Runaway Man-Eating Tiger Tranquillised, Safely Caged At Chennai Zoo",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/tamil-nadu-tiger-hunt-chennais-runaway-man-eating-tranquilised-safely-caged-after-nine-day-chase-12458368#publisher=newsstand",
-      "publishedAt": "Sun, 13 Dec 2026 19:31:52 +0530"
-    },
-    {
       "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
       "source": "NSE India",
       "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
@@ -164,22 +156,10 @@
       "publishedAt": "Fri, 11 Dec 2026 05:05:32 GMT"
     },
     {
-      "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:59:17 GMT"
-    },
-    {
-      "title": "Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU4tOFlHQkNsQXhMdVYtWUlLZHRjOUZyWE1yWHlkSDB4MFJBelc2cWw1ME9Ob01kaTYzVUoyZm5LcFI4R0U2VmUwd1FaZEpIVHB0TXpnMEZXVXhWRjRJWGQ5Nkp3djU5dVBZY0dRRmRZb09xc05DWWRubWJYb0RvS3dCTDhJNzhDZmFnWU12aGVJOVdvalY0blNJM3YzSXpycUNJWWw5aEhOZ1ktS3BtNTFCOXJoTVJUZGQtbDlBUVVVLTJ2R2t2RExPV0JZdTBBMmpyYzlyX3F2VGQ2dWhwNFk3SjZSQTDSAe8BQVVfeXFMTlNDdDZMRXZJa1puVUhZVmtiMVAybl9seXR0NDBoX0k1dUh1R0d0UEpTS0Y0WkhicmtmZkFWd1dRNmJrbUd2V2R1VmxFUlpHejZIdVhjWnd3RnVoTEptTWE4RUlRYTVfeGg0cGYwMzVZSDU4UGNmWUJzT2t3MHpNMXhZcnZMS3VwWEE1cGN5NnJzbEo4NVp6aDB4U3dlVWhzSnlnM1JkUC1QVnhEeHBNbExBaFdBLXp6SUZ5VS00djRSVUN0RGgtNW5XRkhUS29mSnBsNDVwUzRNY1lSN1FvX2hkNm5rQ1lZSWlNRi1ZdVk?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 10:24:58 GMT"
-    },
-    {
-      "title": "Sensex, Nifty turn flat after falling in early trade - The New Indian Express",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHV1dHp6RTBwR3RUVXdpSjY1M2NvY1VUbFg2al9ONWstU24wbjBtSzZ2TGRNdjNrNnJDUnV5a091cXNpU2JuVXBBaXFyTVRwOTN2R0NzZW1RS3JienlhNFNuWXpyRGlwNDlEY0JaSExsRFZ6bzhkeER2OWFlb2ZkdGFmN1RNSElWQzFwbzFjSllFZkMySnZldTB3aHJZWlVOVndQVmI3cXpqQ03SAbgBQVVfeXFMUEVnRnpkVEFKbEZkdG5PUnRJTnZpUkdEb0ZlenlKa2Myd0dSVExjNEllWVZTY25teGF4YUpEUjFjdWx2eVExbW56QUZMSWFpdTY0dlJhMHBoWGhRV05ocldCSjhkREx5cjBNaEJIbS1hX1dXUzc4aHdpSDQ4anVpdjhzNUlaeEltc3Fkal9MZHBGajN0TmpnMkdUWm4tQXRTUzFiX3BUNDlDUXJEaV9ramJXUjVnT3dXeA?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 05:18:16 GMT"
+      "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDRwcHRvZ2FTdXE2LWhSMU1ZbkMtOHlRMmRuOW8xeWJqc2lvczkyMXZCWmhXNW1nMGY3TFJIcUUwUElMR3psRFhxTUhFdzRiT0w4NVNRVkxsSWpYMDdGMXpxa3FLR25FMk41Sm1telczYzk1dEsycm9tSE9ybnNDdEMwazhnUE9RMkV6dlVSaUdQbHZoMDk4ZVZsVEw1Y2hQN3RzZTlWbUpjWVNqY3MwX25nTExtQjNRcVJqTU44U1hrRHhQSzlOa01DcVlqTUJsOE90VGMycFBpU0p1QzR2LVBUVk9RRWlpdHNOOGZobkVrNF9zcHdNZnlDTHl4SXJwekZpaXViWHlVUdIBjwJBVV95cUxQeHNfU3FLRVVYNC1kOXhpemd2UTgzQTNoUzNwc0RZNDF5WVF5NmQtV3dadDhUamt5aTJ0NElmMmZ3anRhbTNVcy1jb0xVVmE0Z2lyNm9TZm43QlpUd25laHNZeG4wX1R4dXpFWGtFWlVTTFNKN1d0dDE3VjR5MExGSmNoZHV2V1dUb2FPSDZvSWR1Z2xTanNkNUpFLWFCTF9LQ1E5NnBkb0daWFQ1X1E2TEZuZk1LclU0UExFSkVHblczdTZ0VkpyczZSZ2RLWUdLdkV1ZjRRSUN0ZGRwUXBhS2xvSXF5Z08yRVlaM2tPM29KLU1jcWhLeFlOOWFTc3AtRmhkUGRWWFg1WWY1UVow?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 01:10:26 GMT"
     },
     {
       "title": "Stock Market Update 11 December 2026: Sensex Fell Over 250 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
@@ -192,6 +172,18 @@
       "source": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlJjdUNIVGtwZEF0UktmWUo1bkFZeU9jMDVnQzhZaTJ5RHFfc1JwQW5KZi0xb0k0bTVHOXBCZWc4THhKVi0zNHlDazQ2cjB6bk4tZE9udnM0eTFXV0ZXN0NrZmhEbG53bTFYcy1QUng4MmlHMGJyQ0IwM1NzUF9aUENNbnc3Xy1zSXVrc0VSUVhwWTFnSjM4YkpLS0o5WXZBYVFOdzNGdkZYR2pkM1NqQjdNZW9UUk04VUR5R1hTeURlUQ?oc=5",
       "publishedAt": "Thu, 10 Dec 2026 04:43:02 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQU3hrcmtucWw5ai12VVJuMEYtZzhCZDZfT2RrVFgwUUFQdFNaWkdvbFBlMFhvcFhQT05CSXRncEk5cDRxb2k3UU5kRld2QmJzQ2l4UXg3ZE9Ka1NXcG5DSDZ1MEM4MUJqWFliRmxqNDhvUS1CMGtZYzN3WVpqdFRKSzAwUjQtSWN6aE9wVW1SSFlhWXhVYVpHcVd0QktaWjNfLXV5RkpveXBTSTNscGxwdEgxbUNNT3pLVXdLeWlzYVA1Z3pUMmRfSDNiSklBQmlYamo0RDdQVWpObmY5TVR0ZWVjSUhteWhYaHczZ1p5Ynd6N3JqeHFqTmtDVURVZlNqUlI1c28wWmpZd9IBjwJBVV95cUxNSWo1Y1cyTVVVZ043T2JCN0FzZndxU1lyV05hU0dWZHdLTXdjRmZPVi1sU0xvZ2pqRDJ0RkVmWEtIRXdWc1dHb3FldV83bzJQX2RJaXJnSXlrNUxMVmdFWEN5X3VHcTZSVFlCMEx4M015TDFndkV6MUJXMVZvWkdTc3FxXzJWWXk0S0RVb1NTM1N0b3hNcHRhblhaMnNiMEhlbldIZGFGelg4aFpRNDF1R0JVVjFfWDZFZEZ4c0VHWFREZGxRc00xVG40YW5HMmFQbkhlajZCbzNnTjkzQ1lSWFVydXNNRXR5Y1hWa3FSV3BieEEzaGdoUWlNZXFRd0dOeFlsS19LZjlFQThXN3Vv?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 01:09:53 GMT"
+    },
+    {
+      "title": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMU9oZjZvQTZrTW4yZF9PbWdVdlRRMHVpcHBScW1JQl9IMFpiTFhHVGZBWmd1UVdNWDNQMUJuMjlQeUZFNldMUkZFUy0xb3A5cmNDTUJSQmtkd1dsT3RfWGcyMDZNdmRDX0tMSTNsXzhxVUluMTBQeXVyclgtSWRNMEhjS2x0NVZ4VG9BSmUxUnlwWkpNdW1oai10Q3hkYnpFeGVvZXNYakw5UjFrRDV1bElCbVhiTEZfeGY2OHAxb1BTZ01qV19kY2NsaWlybS1HQXk4V9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+      "publishedAt": "Sun, 13 Dec 2026 09:18:40 GMT"
     },
     {
       "title": "Market Midday, 11 December 2026: Sensex and Nifty 50 Trade in Red; Broader Markets Also Under Pressure - Kotak Neo",
