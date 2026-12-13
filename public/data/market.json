@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading day, Sensex rallied over 750 points while Nifty reclaimed the 25,900 mark",
+  "headline": "Last session: Sensex rallied over 700 points while Nifty reclaimed 25,900 level",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,20 +7,36 @@
     "nextOpen": "Monday, 14 December 2026"
   },
   "why": [
-    "On the last trading session, Sensex soared over 700-800 points driven by a strong market rally.",
-    "Nifty reclaimed the key level of 25,900 after recovering from early session pressure.",
-    "Large-cap stocks flashed buy signals beneath broad market optimism according to analysts.",
-    "Early trading weakness caused by US Fed rate hike fears was overtaken by buying momentum."
+    "Market witnessed positive undertone following recovery from US Fed rate hike concerns.",
+    "BSE Sensex surged over 700 points backed by strong buying in key benchmark stocks.",
+    "ONGC settled its 13-year-old gas dispute.",
+    "Fastest midcap wealth creators like Adani Power and Oil India highlighted strong multi-year performance."
   ],
   "whatHappening": [
-    "ITC is expanding its Dark Fantasy brand beyond metros and leveraging quick commerce channels.",
-    "AstraZeneca is nearing a $10 billion deal to acquire obesity drugmaker Rhythm Pharma.",
-    "Venu Srinivasan exited Sir Ratan Tata Trust following the expiry of his term.",
-    "OpenAI's Asia-Pacific Managing Director Kiran Mani stepped down after less than six months in the role."
+    "Markets are closed today, Sunday, 13 December 2026, due to the weekend.",
+    "In the last trading session, Sensex rallied over 760 points to push Nifty back above 25,900.",
+    "ITC is leveraging quick commerce channels to expand its Dark Fantasy brand beyond metro cities.",
+    "Adani Power and Oil India were listed among the top 10 fastest midcap wealth creators over 5 years."
   ],
   "stocksInNews": [
     {
-      "symbol": "ITC",
+      "symbol": "ADANIPOWER",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "OIL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "ONGC",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -28,29 +44,29 @@
       ]
     },
     {
-      "symbol": "ASTRAZEN",
+      "symbol": "ITC",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        6
+        8
       ]
     }
   ],
-  "summary": "On the last trading day, Indian markets staged a major comeback with the Sensex jumping over 750 points and Nifty reclaiming 25,900. Corporate developments saw ITC expanding its Dark Fantasy range into quick commerce and AstraZeneca pursuing a major drugmaker acquisition. The stock market is closed today for the weekend and will resume trading on Monday.",
-  "updatedAt": "2026-12-13T08:01:40.586Z",
+  "summary": "Indian benchmark indices saw significant buying interest in the last session, with the Sensex rallying over 700 points. Key corporate updates included ONGC resolving a long-standing 13-year gas dispute and ITC expanding quick commerce distribution. The stock market is closed today for the weekend and will reopen on Monday, 14 December.",
+  "updatedAt": "2026-12-13T09:00:03.133Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-13",
   "articleKeys": [
+    "market outlook can nifty bulls reclaim 26300 this week",
+    "adani power oil india among 10 fastest midcap wealth creators over 5 years",
     "indiacanada mobility pact what it means for students skilled workers and professionals",
+    "sc liberty to reapproach nclat cannot extend ibc appeal beyond 45 days",
+    "from electionday petition to settlement ongcs 13 yr gas dispute ends",
     "up pgt admit card 2026 released for 2607 vacancies check exam schedule and download link",
     "who is kiran mani openais asiapacific managing director exits in less than six months",
     "venu srinivasan exits sir ratan tata trust following expiry of his term",
     "itc takes dark fantasy beyond metros taps quick commerce for growth",
     "makkal kaavalan box office collection day 9 earnings jump over 60 on saturday",
-    "astrazeneca nears deal to buy obesity drugmaker rhythm pharma for 10 bn",
-    "487 job applications 11 months of silence and one offer laid off employee shares emotional journey",
-    "niftys contrarian play why large caps are flashing a buy signal beneath broad market optimism",
-    "up to 99 cagr in 5 years here are the markets 10 fastest wealth creators from 20212026",
     "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "why is the stock market up today bse sensex soars over 700 points nifty over 25900 kotak neo",
     "stock market today sensex nifty fall on fed fears hdfc sky",
@@ -64,10 +80,34 @@
   ],
   "articles": [
     {
+      "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+      "publishedAt": "Sun, 13 Dec 2026 14:01:16 +0530"
+    },
+    {
+      "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+      "publishedAt": "Sun, 13 Dec 2026 13:11:18 +0530"
+    },
+    {
       "title": "India-Canada Mobility Pact: What It Means For Students, Skilled Workers And Professionals",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/education/india-canada-mobility-pact-what-it-means-for-students-skilled-workers-and-professionals-12457178#publisher=newsstand",
       "publishedAt": "Sun, 13 Dec 2026 13:00:59 +0530"
+    },
+    {
+      "title": "SC liberty to reapproach NCLAT cannot extend IBC appeal beyond 45 days",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/sc-liberty-to-reapproach-nclat-cannot-extend-ibc-appeal-beyond-45-days-126121300272_1.html",
+      "publishedAt": "Sun, 13 Dec 2026 12:58:38 +0530"
+    },
+    {
+      "title": "From election-day petition to settlement: ONGC's 13 yr gas dispute ends",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/from-election-day-petition-to-settlement-ongc-s-13-yr-gas-dispute-ends-126121300287_1.html",
+      "publishedAt": "Sun, 13 Dec 2026 12:39:34 +0530"
     },
     {
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
@@ -98,30 +138,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/makkal-kaavalan-box-office-collection-day-9-earnings-jump-over-60-per-cent-on-saturday-12457027#publisher=newsstand",
       "publishedAt": "Sun, 13 Dec 2026 12:08:13 +0530"
-    },
-    {
-      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm Pharma for $10 bn",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-pharma-for-10-bn-126121300277_1.html",
-      "publishedAt": "Sun, 13 Dec 2026 12:02:09 +0530"
-    },
-    {
-      "title": "487 Job Applications, 11 Months Of Silence And One Offer: Laid Off Employee Shares Emotional Journey",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/487-job-applications-11-months-of-silence-and-one-offer-laid-off-employee-shares-emotional-journey-12457033#publisher=newsstand",
-      "publishedAt": "Sun, 13 Dec 2026 12:02:04 +0530"
-    },
-    {
-      "title": "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/niftys-contrarian-play-why-large-caps-are-flashing-a-buy-signal-beneath-broad-market-optimism-12457031#publisher=newsstand",
-      "publishedAt": "Sun, 13 Dec 2026 12:01:35 +0530"
-    },
-    {
-      "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
-      "publishedAt": "Sun, 13 Dec 2026 11:52:35 +0530"
     },
     {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
