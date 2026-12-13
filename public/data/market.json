@@ -1,26 +1,43 @@
 {
-  "headline": "Last session: Sensex rallied 760 points and Nifty reclaimed 25,900 despite early volatility from Fed rate hike fears",
+  "headline": "On last trading day, Sensex and Nifty witnessed volatility amid Fed rate hike fears and global trade developments.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 14 December.",
-    "nextOpen": "Monday, 14 December 2026"
+    "nextOpen": "Monday, 14 December"
   },
   "why": [
-    "The Sensex rallied 760 points in the last session, allowing the Nifty to reclaim the 25,900 level",
-    "Market sentiment recovered after an initial slump caused by US Federal Reserve interest rate hike concerns",
-    "Global oil prices dropped 6% to their lowest since August as war concerns in Iran eased",
-    "Positive developments in India-Canada trade negotiations boosted outlooks for industrial and textile exports"
+    "US Federal Reserve interest rate hikes and associated investor fears",
+    "Rising geopolitical tensions in the Middle East",
+    "Easing concerns regarding the Iran war leading to a slump in oil prices",
+    "Progress on the India-Canada Comprehensive Economic Partnership Agreement"
   ],
   "whatHappening": [
-    "The Indian stock market is currently closed for the weekend and will resume trading on Monday",
-    "Gold and silver prices are being updated across major cities with 24K gold rates monitored in Mumbai and Delhi",
-    "India and Canada are working toward signing a Comprehensive Economic Partnership Agreement by 2027",
-    "Investors are assessing the impact of lower crude oil prices on the broader economy during the market break"
+    "Sensex and Nifty experienced a volatile session with early losses followed by mixed movements",
+    "NSE's own share price gained 2%, extending its rally to 52% from October lows",
+    "Global oil prices dropped 6% to their lowest levels since August",
+    "India and Canada are strengthening ties in nuclear energy and uranium supplies"
   ],
-  "stocksInNews": [],
-  "summary": "The Indian stock market ended the last trading session with strong gains, as the Sensex surged 760 points. This recovery followed early-session weakness triggered by concerns over a US Federal Reserve interest rate hike. Currently, markets are closed for the weekend, with attention turning to falling oil prices and trade developments.",
-  "updatedAt": "2026-12-13T05:02:33.543Z",
+  "stocksInNews": [
+    {
+      "symbol": "NSE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "MCX",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        5
+      ]
+    }
+  ],
+  "summary": "The Indian market is closed for the weekend following a volatile session where indices faced pressure from US Fed rate hikes. While the Sensex and Nifty saw early declines, the NSE's own share price continued its strong rally. Investors are also tracking a significant slump in oil prices and progress on the India-Canada trade agreement.",
+  "updatedAt": "2026-12-13T05:31:33.618Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-13",
   "articleKeys": [
@@ -34,16 +51,16 @@
     "indiacanada fta modi carney push for stronger nuclear energy ties expanded uranium supplies",
     "indiacanada trade agreement here are the highlights",
     "emergency fund vs health insurance what young earners should prioritise first",
-    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
     "why is the stock market up today bse sensex soars over 700 points nifty over 25900 kotak neo",
+    "nifty sensex open lower market to stay rangebound with positive undertone experts dd news",
+    "stock market outlook today 11 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today sensex nifty fall on fed fears hdfc sky",
     "stock market live updates sensex today sensex nifty close in red as us fed hikes interest rate ndtv",
-    "sensex jumps 800 points 3 reasons why stock market is rising today india today",
     "stock market update 11 december 2026 sensex fell over 250 pts nifty 50 below 25650 in early trading kotak neo",
+    "stock market outlook today 10 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "share market today dec 10 sensex up nifty down at open hdfc sky",
-    "market midday 11 december 2026 sensex and nifty 50 trade in red broader markets also under pressure kotak neo",
-    "sensex rallies 760 points nifty reclaims 25900 hdfc sky",
-    "stock market update 10 december 2026 sensex gains over 250 pts nifty 50 above 26000 in early trading kotak neo"
+    "nse share price extends rally gains 2 up 52 from october low business standard",
+    "indian stock markets fall due to rising tensions in the middle east dd news"
   ],
   "articles": [
     {
@@ -107,16 +124,22 @@
       "publishedAt": "Sun, 13 Dec 2026 08:00:01 +0530"
     },
     {
+      "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
       "source": "DD News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5",
       "publishedAt": "Fri, 11 Dec 2026 18:29:41 GMT"
     },
     {
-      "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+      "title": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQU3hrcmtucWw5ai12VVJuMEYtZzhCZDZfT2RrVFgwUUFQdFNaWkdvbFBlMFhvcFhQT05CSXRncEk5cDRxb2k3UU5kRld2QmJzQ2l4UXg3ZE9Ka1NXcG5DSDZ1MEM4MUJqWFliRmxqNDhvUS1CMGtZYzN3WVpqdFRKSzAwUjQtSWN6aE9wVW1SSFlhWXhVYVpHcVd0QktaWjNfLXV5RkpveXBTSTNscGxwdEgxbUNNT3pLVXdLeWlzYVA1Z3pUMmRfSDNiSklBQmlYamo0RDdQVWpObmY5TVR0ZWVjSUhteWhYaHczZ1p5Ynd6N3JqeHFqTmtDVURVZlNqUlI1c28wWmpZd9IBjwJBVV95cUxNSWo1Y1cyTVVVZ043T2JCN0FzZndxU1lyV05hU0dWZHdLTXdjRmZPVi1sU0xvZ2pqRDJ0RkVmWEtIRXdWc1dHb3FldV83bzJQX2RJaXJnSXlrNUxMVmdFWEN5X3VHcTZSVFlCMEx4M015TDFndkV6MUJXMVZvWkdTc3FxXzJWWXk0S0RVb1NTM1N0b3hNcHRhblhaMnNiMEhlbldIZGFGelg4aFpRNDF1R0JVVjFfWDZFZEZ4c0VHWFREZGxRc00xVG40YW5HMmFQbkhlajZCbzNnTjkzQ1lSWFVydXNNRXR5Y1hWa3FSV3BieEEzaGdoUWlNZXFRd0dOeFlsS19LZjlFQThXN3Vv?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 01:09:53 GMT"
     },
     {
       "title": "Stock Market Today: Sensex, Nifty Fall on Fed Fears - HDFC Sky",
@@ -131,16 +154,16 @@
       "publishedAt": "Thu, 10 Dec 2026 03:19:48 GMT"
     },
     {
-      "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 08:59:17 GMT"
-    },
-    {
       "title": "Stock Market Update 11 December 2026: Sensex Fell Over 250 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQnR5Q1lXb09YbkR3dVN2WC1EYUtXcnI4ajBadVRyMWFzRWNMdTRvY0hZZFJURmRMTWZpWjBSckZlbVdKNk5aV3Y0eVRGYzQzTHRKRHhFMjRhZzhHR3duMEhXUWtVNmh4cXJMc0VGVlRjMEpQTGRrSWxFdjRzUk5CNzdGOXFrZGJ0eEVGVkdsU2VnSDd4cEUtUGwwOFk1d1JLRkY4b2w1VHE5QkRMRGxkbDRrLXRqUExrMnR6UWdpXzhOQktIZkZMY0FMcWdaX1pfU3hDT29Gd2dxUQ?oc=5",
       "publishedAt": "Fri, 11 Dec 2026 04:59:30 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDRwcHRvZ2FTdXE2LWhSMU1ZbkMtOHlRMmRuOW8xeWJqc2lvczkyMXZCWmhXNW1nMGY3TFJIcUUwUElMR3psRFhxTUhFdzRiT0w4NVNRVkxsSWpYMDdGMXpxa3FLR25FMk41Sm1telczYzk1dEsycm9tSE9ybnNDdEMwazhnUE9RMkV6dlVSaUdQbHZoMDk4ZVZsVEw1Y2hQN3RzZTlWbUpjWVNqY3MwX25nTExtQjNRcVJqTU44U1hrRHhQSzlOa01DcVlqTUJsOE90VGMycFBpU0p1QzR2LVBUVk9RRWlpdHNOOGZobkVrNF9zcHdNZnlDTHl4SXJwekZpaXViWHlVUdIBjwJBVV95cUxQeHNfU3FLRVVYNC1kOXhpemd2UTgzQTNoUzNwc0RZNDF5WVF5NmQtV3dadDhUamt5aTJ0NElmMmZ3anRhbTNVcy1jb0xVVmE0Z2lyNm9TZm43QlpUd25laHNZeG4wX1R4dXpFWGtFWlVTTFNKN1d0dDE3VjR5MExGSmNoZHV2V1dUb2FPSDZvSWR1Z2xTanNkNUpFLWFCTF9LQ1E5NnBkb0daWFQ1X1E2TEZuZk1LclU0UExFSkVHblczdTZ0VkpyczZSZ2RLWUdLdkV1ZjRRSUN0ZGRwUXBhS2xvSXF5Z08yRVlaM2tPM29KLU1jcWhLeFlOOWFTc3AtRmhkUGRWWFg1WWY1UVow?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 01:10:26 GMT"
     },
     {
       "title": "Share Market Today, Dec 10: Sensex Up, Nifty Down at Open - HDFC Sky",
@@ -149,22 +172,16 @@
       "publishedAt": "Thu, 10 Dec 2026 04:43:02 GMT"
     },
     {
-      "title": "Market Midday, 11 December 2026: Sensex and Nifty 50 Trade in Red; Broader Markets Also Under Pressure - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWVnZ3l1ZGU3UHhNMlU4cFUxSlZwSVB4SnVOSDAzS2lNX3ZJRDg4dl9FaFA1ZE5WRjF0aC1SLTk4bWZJSE54Z2dJSWVHcy1sWWhrRDZLN3BhdDV1SkNIMGtvVmJLUllpMlJQQlpCeDVSMjh5eDZLS1h5ZmhoVUE3dWhsYUxNWnctQjJQdTA2SWxGNjZDSnd4a0dDcVRVMUdWUEtINWt6cE9lbzdWYWJnR21jYXhUbEVjUl9ETEFZX2M1UDJ4bnZmNkw3WWZvRTR2Y1BTeGhGNHVydw?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 07:05:22 GMT"
+      "title": "NSE share price extends rally, gains 2%; up 52% from October low - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDV0Wm5BY1drUWhUcHNCckNvdlVUOENEd2xTUlFzSVdDRkN2VWpUWnlwZ1pMMEFJamhCZ2l0YjJvTHNpQTQ4VTlfZ2M5N0JFM3kySG5WSmpaODh1Z1BycnVnVk9VcVJPeHAyb1Nyd21pSE1GZUlXcE1DSHY1cWo0SV9sVGRxZUQ3UkpUSFJWdldpcnQzQlQ4S3dQV0Y4Rlg5OEpGUWg4MFJxaTlJYjc2TEtWbUlBcGFmbnZUdGY0clBKa1cyRWfSAcsBQVVfeXFMTjlqLWlkZDF6UmI1c3dCY3J3ek5XMy1pTWNpLWJOVE1LUVgwLTZJeFNudm1LbmFERTI1ZVEza19kSTJ2aGZNWHVUMW1TYlBtNkcyU2tWVXE4SWVGTXc3anJSMFJpM1pVOGJnNi1WekVicTdERkdWRW9KbFE2eEJRbHdGMGxLRnZ0c2hONkd0WVhtajJmY0xDV0FwZ1pvQ2hSRzlwakhjOHpPb0QtOGNSVF9jejVYWXhERGhmUlNVSVlYVjg1Um9ydFkzbmM?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 04:43:00 GMT"
     },
     {
-      "title": "Sensex Rallies 760 Points, Nifty Reclaims 25,900 - HDFC Sky",
-      "source": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjJKRTVxX1ZpdkdtdVlZeVBXMGEzUGlteEFRaXpoN29JZkxwbU1UMy1KTFMwWmU2SHZTTVFfYUgwZGVvUlBmR1hsV09BcHZrZTNpN0Q1U1Nna3hPbWlHOWk1eXFRQ0lLZGpFYng1LU1RTlJpUTlOTDNLY0FKNENBQUdsM3dxc0R1RnBaQXZIa25fM1lJYmVrZlRvdzM1RVJEZlpSbHRfZWtSTFJadjY3ZElkMXZPdHlvanJ0bFg5VC1OdjdPOElycA?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 11:06:26 GMT"
-    },
-    {
-      "title": "Stock Market Update 10 December 2026: Sensex Gains Over 250 Pts; Nifty 50 Above 26,000 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVmRFaDk3UmxJMnpFQWdYMlEyelZmWXJ0Q1ZyZG10X3FTQUFoTlFWelhoV3p6YXd0Qzk1dXAyYlQ2aVpDTVlpbmo1cE5ZRzFublplU3UxSHZRQWJRdkUzV3EyWnY0bjdqU0lKeVJEdzVDY3RpdXpNeFYxTDJWN2ZWeV8wWHZEcVpQYUdDNXpPYkppVEk0QVF2TDVHWEFOeHI2ajI5TmJWVHBYdTF4eHp0cjZmeFhDNnAtbWtCaXZORWpYdGFTRGxPeTVxUXQwanZOVkp0dlZRcUpncXM?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 05:06:12 GMT"
+      "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWcwRTVyZVl3YU9jUnAwVGEtSWhQZUJlUEJYSGZvanhNQ2d4UFV3N2wtaDRLVnM4M01DTGxlSHUtdng1QXpJQXhjS1Rsb1l3dl9XM21tVVdmT0NfdGpWdXN1dmMzeklYMEVBU0R2dVkxVldFOFNuUGN2aWRCR3E4a0JKLVpPYkdhWGpRYXJ2alFKSTFDUmh4eG5QaWxMQktXQ1ZpT29HM3VBVjRWZW9ZZE1xLVVyX1BpQTEyZVozSEkzRkxOQUtZUHAyMjgxenMzM2pB?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 09:58:28 GMT"
     }
   ]
 }
