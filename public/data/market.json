@@ -1,100 +1,187 @@
 {
-  "headline": "India-US trade deal optimism and strong auto sales growth highlight market news; HSBC expands GIFT City services.",
+  "headline": "Sensex and Nifty end flat on December 14 as PSU bank stocks drag market performance",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
     "message": "Market is open for trading today.",
-    "nextOpen": "2026-12-15 09:15:00"
+    "nextOpen": ""
   },
   "why": [
-    "Commerce Secretary signals that an India-US trade deal is likely to be announced soon",
-    "Passenger vehicle and three-wheeler wholesales recorded strong growth in November",
-    "States have requested the Centre for GST revenue loss compensation and capex scheme continuation",
-    "NASSCOM reported a decline in the customer experience ranking of India's logistics sector"
+    "Sensex and Nifty ended flat following mixed market triggers.",
+    "PSU bank stocks were the worst hit during today's trading session.",
+    "FMCG and IT sector stocks placed additional downward pressure on indices.",
+    "Nifty managed to hold above the 25,900 mark despite broad sector losses."
   ],
   "whatHappening": [
-    "Midwest Energy is considering a 5,000-tonne rare earth magnet capacity by 2029",
-    "HSBC launched the first multi-currency bank account in GIFT City, India",
-    "Melento acquired AI startup OneCap to expand its finance automation services",
-    "Analysts turned bullish on Anthropic shares post-IPO with target prices up to $175"
+    "Nvidia invested $24 million in the AI infrastructure arm of Larsen & Toubro.",
+    "BSE Sensex ended flat while NSE Nifty 50 closed at 25,931.",
+    "SEBI is considering freezing demat accounts that remain inactive for five years.",
+    "IndiGo faced disruption alongside tech issues impacting Microsoft services."
   ],
-  "stocksInNews": [],
-  "summary": "The Indian market is reacting to news of a potential India-US trade deal and robust November auto sales growth. Fiscal policy discussions regarding GST compensation and a decline in logistics sector rankings are also drawing attention. Corporate moves include HSBC's new GIFT City account and Midwest Energy's expansion into rare earth magnets.",
-  "updatedAt": "2026-12-14T17:05:20.848Z",
+  "stocksInNews": [
+    {
+      "symbol": "LT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        3
+      ]
+    }
+  ],
+  "summary": "Indian benchmark indices Sensex and Nifty ended flat on December 14, with Nifty closing at 25,931.\nMarket performance was dragged down primarily by losses in PSU Bank, FMCG, and IT stocks.\nIn major corporate news, Nvidia announced a $24 million investment in L&T's AI infrastructure unit.",
+  "updatedAt": "2026-12-14T17:55:02.254Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-14",
   "articleKeys": [
-    "midwest energy mulls 5000 tonnes rare earth magnet capacity by 2029",
-    "states ask centre for gst revenue loss compensation continuation of capex scheme",
-    "analysts turn bullish on anthropic shares after ipo set target price up to 175",
-    "indiaus trade deal likely to be announced soon commerce secretary",
-    "indiaus trade deal likely to be announced soon says commerce secretary",
-    "indias logistics sector slips from 3rd to 5th position in customer experience nasscom",
-    "hsbc launches indias first multicurrency bank account at gift city",
-    "pv threewheeler wholesales post strongest november growth 2ws skid",
-    "melento acquires ai startup onecap to expand finance automation offerings",
-    "why us stocks are up today us stocks open muted as ai sector seesaws after losses"
+    "west bengal coal mine blast rescue teams try to pull out trapped workers",
+    "nvidia invests 24 million in ai infrastructure unit of indias lt",
+    "havent used your demat account in five years sebi wants to freeze it",
+    "microsoft down again teams outlook onedrive hit by new azure glitch hours after indigo chaos",
+    "alia bhatt stuns in custom mul chanderi saree and 100carat polki diamonds see her look",
+    "vrushakarma box office collection day 11 naga chaitanyas telugu film inches closer to rs 50 crore net",
+    "volkswagen loses indian court fight over record 12 billion tax bill",
+    "gold silver rates today december 14 live updates check prices in jaipur raipur thrissur mumbai",
+    "mumbai water cut 24hour shutdown in sakinaka nearby areas from december 15",
+    "gold rate today delhi and lucknow are most expensive these three cities offer the cheapest price",
+    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
+    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
+    "stock market outlook today 14 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "market close sensex nifty end flat psu banks worst hit moneycontrolcom",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
+    "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline",
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
+    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
+    "indian stock market outlook for 14 december sensex and nifty 50 expected to open higher india news network",
+    "sensex flat nifty up 10 points as psu banks fall hdfc sky"
   ],
   "articles": [
     {
-      "title": "Midwest Energy mulls 5,000 tonnes rare earth magnet capacity by 2029",
+      "title": "West Bengal coal mine blast: Rescue teams try to pull out trapped workers",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/midwest-energy-mulls-5000-tonnes-rare-earth-magnet-capacity-by-2029/article71814278.ece",
-      "publishedAt": "Mon, 14 Dec 2026 21:18:46 +0530"
+      "link": "https://www.business-standard.com/india-news/west-bengal-chinakuri-coal-mine-explosion-workers-feared-trapped-rescue-operation-126121400178_1.html",
+      "publishedAt": "Mon, 14 Dec 2026 22:41:31 +0530"
     },
     {
-      "title": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
+      "title": "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece",
-      "publishedAt": "Mon, 14 Dec 2026 21:10:10 +0530"
+      "link": "https://www.thehindu.com/business/nvidia-invests-24-million-in-ai-infrastructure-unit-of-indias-lt/article71815350.ece",
+      "publishedAt": "Mon, 14 Dec 2026 22:26:17 +0530"
     },
     {
-      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+      "title": "Haven't Used Your Demat Account In Five Years? SEBI Wants To Freeze It",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
-      "publishedAt": "Mon, 14 Dec 2026 21:07:55 +0530"
+      "link": "https://www.ndtvprofit.com/markets/havent-used-your-demat-account-in-five-years-sebi-wants-to-freeze-it-12463856#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:26:11 +0530"
     },
     {
-      "title": "India-US trade deal likely to be announced soon: Commerce Secretary",
+      "title": "Microsoft Down Again: Teams, Outlook, OneDrive Hit By New Azure Glitch Hours After IndiGo Chaos",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-announced-soon-says-commerce-secretary-126121401343_1.html",
-      "publishedAt": "Mon, 14 Dec 2026 21:03:21 +0530"
+      "link": "https://www.ndtvprofit.com/technology/microsoft-down-again-teams-outlook-onedrive-hit-by-new-azure-glitch-hours-after-indigo-chaos-12463728#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:23:57 +0530"
     },
     {
-      "title": "India-US trade deal likely to be announced soon, says commerce secretary",
+      "title": "Alia Bhatt Stuns In Custom Mul Chanderi Saree And 100-Carat Polki Diamonds: See Her Look",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-announced-soon-says-commerce-secretary-126121401343_1.html",
-      "publishedAt": "Mon, 14 Dec 2026 20:59:55 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/alia-bhatt-stuns-in-custom-mul-chanderi-saree-and-100-carat-polki-diamonds-see-her-look-12463528#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:23:44 +0530"
     },
     {
-      "title": "India’s logistics sector slips from 3rd to 5th position in customer experience: NASSCOM",
+      "title": "Vrushakarma Box Office Collection Day 11: Naga Chaitanya's Telugu Film Inches Closer To Rs 50 Crore Net",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/indias-logistics-sector-slips-from-3rd-to-5th-position-in-customer-experience-nasscom/article71814827.ece",
-      "publishedAt": "Mon, 14 Dec 2026 20:47:38 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/vrushakarma-box-office-collection-day-11-naga-chaitanya-s-telugu-film-inches-closer-to-rs-50-crore-net-12463664#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:21:56 +0530"
     },
     {
-      "title": "HSBC launches India's first multi-currency bank account at GIFT City",
+      "title": "Volkswagen loses Indian court fight over record $1.2 billion tax bill",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html",
-      "publishedAt": "Mon, 14 Dec 2026 20:30:16 +0530"
+      "link": "https://www.thehindu.com/business/volkswagen-loses-indian-court-fight-over-record-12-billion-tax-bill/article71815347.ece",
+      "publishedAt": "Mon, 14 Dec 2026 22:21:17 +0530"
     },
     {
-      "title": "PV, three-wheeler wholesales post strongest November growth; 2Ws skid",
+      "title": "Gold, Silver Rates Today December 14 Live Updates: Check Prices In Jaipur, Raipur, Thrissur, Mumbai",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/pv-three-wheeler-wholesales-post-strongest-november-growth-2ws-skid/article71814683.ece",
-      "publishedAt": "Mon, 14 Dec 2026 20:25:58 +0530"
+      "link": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-14-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-12459701#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:19:08 +0530"
     },
     {
-      "title": "Melento acquires AI startup OneCap to expand finance automation offerings",
+      "title": "Mumbai Water Cut: 24-Hour Shutdown In Sakinaka, Nearby Areas From December 15",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/start-ups/melento-acquires-ai-startup-onecap-to-expand-finance-automation-offerings-126121401257_1.html",
-      "publishedAt": "Mon, 14 Dec 2026 20:09:57 +0530"
+      "link": "https://www.ndtvprofit.com/india/mumbai-water-cut-24-hour-shutdown-in-sakinaka-nearby-areas-from-december-15-12463809#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:19:06 +0530"
     },
     {
-      "title": "Why US stocks are up today: US stocks open muted as AI sector seesaws after losses",
+      "title": "Gold Rate Today: Delhi And Lucknow Are Most Expensive. These Three Cities Offer The Cheapest Price",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
-      "publishedAt": "Mon, 14 Dec 2026 20:09:52 +0530"
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-delhi-and-lucknow-are-most-expensive-these-three-cities-offer-the-cheapest-price-12463536#publisher=newsstand",
+      "publishedAt": "Mon, 14 Dec 2026 22:17:53 +0530"
+    },
+    {
+      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLXF5RHMyREl6U0FPVm9UbjcxZkg5ZTZUREJFUVpJcnlHcDFiV2xmUll1ZExCYkxOMEVBQnpiOW9GVF9kVnBRRWx3aGRDZ1VxQlExZ25mZXhTakRLZjk3bXBsZUJ0RWt6ZFJrRUI4UE5YOXJXMUNManpmMExYTWNLaXVfLUlLc1FzVGZqZHh0MTc4dkg1YTFrbFZNUy0ycEtnM3dCT3dLRzViVUdDXzY1dUIxenRobU5jcUwwT0pGRWxQVHM4c1RXZzN4M2xhR0ljdzY3bHNMbGR4SHVrMUIwMS0xTGVjdHVJR3JMT1RXWTE2WExEdFc4bDU5bk5rdW5rVW9ZM3V5V3fSAY4CQVVfeXFMTWllNDhmSk1Gb1F4NTBlZGdHQ3R5RjF6TENYN1A1VEN5dVhrMDBzUElqSDdmNlBqY09nZXJZU056RVc3dWo1Q0l1SkF3LUx2VFhObjhVQ2hWY2RzajVDbEYxaVNtSHF6QnVzWjlBQUN4NmgyaDBWakNaejJ4U2thckZoQm15cVZiZ3ZDQW1ZUXlNVWxGc2NMWmxVTHBxS1Q2VXU1NlNwYm1odkctSEdkZHZhNXpURWQzTHhtN1dpT3pHN3dPdTdfR1F2VWpNX2pDcHFpUDJYWXhLZkRhNy0tX0l5ZS1PNGViMGdpdk5OSk9tTldUelg1dWgyd0tWdnk1Y2dXZWJMLVZXYmVsdXJR?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 01:26:36 GMT"
+    },
+    {
+      "title": "Market Close | Sensex, Nifty end flat; PSU banks worst hit - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQVlZSaWR6UEpHanlmb21FNjdKTGtXSHVOdG9YTHRrS1dQb0xWWDNLLWg1SU9tTGd4VWZtNWk1NUM2VV9qOEsyZG42WWFCZ2w0UTRwWENKbVNmc2JrRTJ6QUpPMTdsMG5CTHdlUlViRE9JXzltZmVBTUNOM3BRWld6LW9fbUhUekVTeElWd0VjTHc5OU93Vkt1aEVmVGJjempCRjVSLUhHdllydS1YQTJHZnMtRGg1ZzVvRWpwODdLbUMyaXdFNzlydVFLbmJvRGpCcHBHR3hic3QxX1pXRnlheFhCVjVGcFZSTjFGQVJwSGNhWmRhMlcyeWNNd00wYTZfRnVmQzZ5ZWpXbDJ3WFhMRTd3MnVDMlZFY3lyX0JZRWd3aknSAagCQVVfeXFMTm9fVmtkd2ZacVFRS0RHVVRIV2V0OFg2WHNRb0J1ZlB4aGZ6U0hFZTdWMnczR1VpLUNXOU1YX1d4WnlFUHhyald0VFpTU0xDTUQ5NWFSU1k3WElwZVNrOGNjU3R0ZW1EM2FqbzI5LTR1a0gwRXg3eFdsenZId3RxMVlPMjQtVVU2UFBRYlBrbDNUcXQwMkUtdUlrSVJCSTc5V1I4UjN4aHRfOUJBd2RPaEJvVkgyUWxQN2VvbWR1dTBVdjNVN184NVQ5aEpEb3dvbmhoTVlNOTFGbnp3ZURVY3JCQnNpVHpZLWRWTTFBLWNyLUdMQTZoMFVvUUR0N2FDNjJrMm50NXZjRTVrNHBkNE5xbUlJRzd4RjZlQ1hab3QxVmFZc2JKeXY?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:30:09 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 11:03:10 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmdUc3BJLUlscVFoRnk1bkZ3dDFfRjM5b1N6ZTFxYVc4R2xlb29ERjdZb0RxVy02ZXh3OVJNOEotMGpGMDRtcGI2bGRRRFJPTmlOUmFqdnBWYS1XaUFHQlR1SmtaWkRQaTJJWXF2cmtYLVBfeU1JRURXZXA3YWhKbkFxUWp4VHljX0ZiQmpDT29aOUZzVTUtSkxET19ZWGhCcmI4NW0zV3NrS2hTaFgweExiWHNxY0JzbHdvNXZhNmFldTZ1RnNn0gHOAUFVX3lxTE9tNjFSMVhrV2ozUTl2RHc0VFV0ZHd0TW1NNW9xcmFvZG1qWWRaMVQxRzNzOVc5aGJFVUpqQjV6OTZmWWNwNnUyY19VM3M4SkZMUzlPYmhTc2dleFZ3QlVhSjE3RWFfbFZTUGV2WGxNNjhTOTYydk9FalBsYm90d0xsTWRsTEt5Zm5ILWk1bVR6LTRwQjdKM254VEV0YmtnNEYwSmprVjdkbjZRUk84TEdvOVE4TDR2NWVBWVY5RE9QZlUyYVBycDk4TzZ1czBn?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 11:45:26 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
+      "source": "NSE India",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Indian Stock Market Outlook for 14 December: Sensex and Nifty 50 Expected to Open Higher - India News Network",
+      "source": "India News Network",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDFOVHNCSF9wQ3djSzZDQjRycERKMHNpcTNZaUNlRUpvS3VOb2Z2cHExUHQ0QkJISndUNXEydllReXY1d21QY1pfemRuWlVWRVBMdXJLOW9jZmJKMXdaaTZkTzExOWNxOXpPYXpQUEd0YzVobWdrbXBjTFQzM1g3N0FoZUk2dGJTOHpLR3F1X2RVVzhEQWpyXzREMHVCY0hxVWdjN3ZHOGxJZUl6clZJTWo4SEpZMkJrSWpvOEJB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 06:56:29 GMT"
+    },
+    {
+      "title": "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
+      "source": "HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHh4eVFFeDZqLW5JbG9jb0U1dFlIaHFfU2dqQzlranFwVFgxTmJZNmpSZjBhOHR3dFFyZEdqRGlOTHRYaVA2c09yNFNLNEY5S0poeEdXZVJjTERZdjlYUG9SdExkSWhVVTVLbjJxMU8zOGY4ZGNiRWVKcVFKTkxSdkNlQ0U5R1FJaGVELVR3YTZhN0cxSlFBd2pzLS16c1B3dWdSdHpjQU8wMjBSNFV5eWluWnItaVNyb196U0hIQU1CWjZNV09oSlRTdTRSTHdYSGc?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 11:05:54 GMT"
     }
   ]
 }
