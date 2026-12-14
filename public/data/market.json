@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex drops 300 points as capital market stocks slide; Paradeep Phosphates jumps 13% while IndiGo faces disruptions.",
+  "headline": "Sensex Falls as Profit-Taking Hits Capital Market and PSU Bank Shares; Paradeep Phosphates Rallies",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex fell 300 points as capital market stocks like Angel One and BSE saw sharp declines.",
-    "Nifty 50 dropped below the 25,900 mark amid broader market selling pressure.",
-    "A Microsoft Azure outage led to significant operational chaos and stranded passengers for IndiGo.",
-    "Capital market shares fell by up to 6%, weighing heavily on the benchmark indices."
+    "Indian stock markets drifted lower amid profit-taking and upcoming inflation data.",
+    "Selling pressure was witnessed across capital market shares and PSU banking stocks.",
+    "Rising crude oil prices contributed to cautious trading sentiment.",
+    "Pharma stocks like Sun Pharma and Cipla provided modest support against broader market decline."
   ],
   "whatHappening": [
-    "Paradeep Phosphates shares zoomed 13% despite the overall negative market trend.",
-    "Hyundai announced its fourth price hike of the year 2026 across its vehicle range.",
-    "The Bombay High Court upheld a $1.4 billion tax demand against automaker Skoda Volkswagen.",
-    "Subscription for the Atomberg and Oyo IPOs continued into their second day of bidding."
+    "Sensex dropped nearly 200 to 300 points in early trade, with Nifty falling below 25,900.",
+    "Paradeep Phosphates rallied between 10% and 13% during morning trade.",
+    "IndiGo flights faced operational chaos following a Microsoft Azure outage.",
+    "Nifty PSU Bank index slid over 2%, with PNB tumbling around 4%."
   ],
   "stocksInNews": [
     {
       "symbol": "ANGELONE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
         0
       ]
@@ -30,7 +30,7 @@
     {
       "symbol": "BSE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
         0
       ]
@@ -38,30 +38,64 @@
     {
       "symbol": "INDIGO",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
         3
       ]
     },
     {
-      "symbol": "HYUNDAI",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/1 sources",
+      "symbol": "PARADEEP",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/10 sources",
       "articleIds": [
-        6
+        8,
+        18
       ]
     },
     {
-      "symbol": "PARADEEP",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/1 sources",
+      "symbol": "COHANCE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
       "articleIds": [
         8
       ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/10 sources",
+      "articleIds": [
+        14,
+        16
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        16
+      ]
+    },
+    {
+      "symbol": "SWIGGY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "PNB",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/10 sources",
+      "articleIds": [
+        19
+      ]
     }
   ],
-  "summary": "The Indian market indices traded lower as the Sensex fell 300 points, pressured by a 6% drop in capital market stocks. Paradeep Phosphates bucked the trend with a 13% surge, while IndiGo faced service disruptions due to a Microsoft Azure outage. Investors also monitored new safety proposals for two-wheelers and ongoing IPO activity for Oyo and Atomberg.",
-  "updatedAt": "2026-12-14T07:01:44.693Z",
+  "summary": "Indian benchmark indices traded lower on Monday as profit-taking and inflation concerns weighed on investor sentiment. Capital market shares and PSU banks faced selling pressure, with PNB dropping 4%. On the flip side, Paradeep Phosphates soared while pharma majors Sun Pharma and Cipla gained.",
+  "updatedAt": "2026-12-14T07:31:26.341Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-14",
   "articleKeys": [
@@ -74,7 +108,17 @@
     "hyundai cars to get costlier company announces fourth price hike of 2026 check details",
     "gold rate today how much more will prices fall heres what experts say",
     "stock market today sensex falls nearly 200 points nifty 50 below 25900 paradeep phosphates zooms 13 cohance tumbles 6",
-    "can nonworking women secure a government pension of rs 10000 per month"
+    "can nonworking women secure a government pension of rs 10000 per month",
+    "stock market outlook today 14 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
+    "stock market today gift nifty indiacanada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14 ndtv profit",
+    "why is the stock market up today bse sensex soars over 700 points nifty over 25900 kotak neo",
+    "sensex nifty flat as oil prices rise sun pharma gains hdfc sky",
+    "stock markets drift lower in early trade the hindu",
+    "sensex today trades high nifty above 25900 sun pharma cipla top gainer equitymaster",
+    "indian stock markets drift lower amid profittaking inflation data rediff moneywiz",
+    "stock market today sensex volatile nifty near 25850 paradeep phosphates rallies 10 swiggy tumbles 6 ndtv profit",
+    "nifty psu bank index slides over 2 pnb down 4 whats behind the fall business standard"
   ],
   "articles": [
     {
@@ -136,6 +180,66 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/personal-finance/can-non-working-women-secure-a-government-pension-of-rs-10-000-per-month-12460066#publisher=newsstand",
       "publishedAt": "Mon, 14 Dec 2026 11:22:36 +0530"
+    },
+    {
+      "title": "Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLXF5RHMyREl6U0FPVm9UbjcxZkg5ZTZUREJFUVpJcnlHcDFiV2xmUll1ZExCYkxOMEVBQnpiOW9GVF9kVnBRRWx3aGRDZ1VxQlExZ25mZXhTakRLZjk3bXBsZUJ0RWt6ZFJrRUI4UE5YOXJXMUNManpmMExYTWNLaXVfLUlLc1FzVGZqZHh0MTc4dkg1YTFrbFZNUy0ycEtnM3dCT3dLRzViVUdDXzY1dUIxenRobU5jcUwwT0pGRWxQVHM4c1RXZzN4M2xhR0ljdzY3bHNMbGR4SHVrMUIwMS0xTGVjdHVJR3JMT1RXWTE2WExEdFc4bDU5bk5rdW5rVW9ZM3V5V3fSAY4CQVVfeXFMTWllNDhmSk1Gb1F4NTBlZGdHQ3R5RjF6TENYN1A1VEN5dVhrMDBzUElqSDdmNlBqY09nZXJZU056RVc3dWo1Q0l1SkF3LUx2VFhObjhVQ2hWY2RzajVDbEYxaVNtSHF6QnVzWjlBQUN4NmgyaDBWakNaejJ4U2thckZoQm15cVZiZ3ZDQW1ZUXlNVWxGc2NMWmxVTHBxS1Q2VXU1NlNwYm1odkctSEdkZHZhNXpURWQzTHhtN1dpT3pHN3dPdTdfR1F2VWpNX2pDcHFpUDJYWXhLZkRhNy0tX0l5ZS1PNGViMGdpdk5OSk9tTldUelg1dWgyd0tWdnk1Y2dXZWJMLVZXYmVsdXJR?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 01:26:36 GMT"
+    },
+    {
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
+      "source": "NSE India",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today: Gift Nifty, India-Canada Trade Deal To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 14 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlhqN2JCUHczQlIxaG8wUnh2N0ZZQXJhUlVxNE1sVmoxOVotaGZJbGJvNmxGVWZSNkxyMGpIOHNFdWxuUUlURWZic0loNVFJa3Q3eWRkZWFpNlE0aXRFVC1CUTN3VmFMajgxZlU4RmdlZE1KZjhGZG9WXzNhTG1qUjhtNlZ5YmFsLW5WV2hzeGFxVmdzQlBUcTMwbnllLUctSk1LbjJBbDVZNXRId1pacVZSeXZ4d0ZuZC1XWVh1SkVVYTZJMkZ3NWllZElpbFhpRGJXcGVaeDI5cHNlQlBhenBfNnBHZUpzQ2pCcUpBUW1jSdIBjAJBVV95cUxOemVyaEYyclJaRjViaTQ5UUNVRFJQRU84XzJWSjY4bDBvakRYNkNDYVc5VkEwVWJsRVg0TDUtQjFXeGN3Q3hfWE9OQ3J2Uk42SGlWdUd2YTZNdEV1dWVjYVJBeWI4UjdZODJKSS1SRmx4WDhpSWJiU2FxRnVnZ2h0a0s1UzBGZEFUY1BYa1ZYV2NxaldCMzdqNHZ0RDJOc2cxSWRodU1aSWpjMVdwNlVkMEJtczVPQWxDX245OHRJZ0sxaXJOSldJRm5mWl83MlAyQk9HUS0zZS1DcVJNQzIzT1hUc3Z6WXpwdDZ5Mk9Zanp6N2owWmtXOHRiWXN1aHdDTjNmYndYMGc1c3RD?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 01:28:57 GMT"
+    },
+    {
+      "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Sensex, Nifty Flat as Oil Prices Rise; Sun Pharma Gains - HDFC Sky",
+      "source": "HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTI1MzkxSTM1X0hMUTFVTENOcVl0MDhHdmxKMlkwU2R0OWNXVEFya2FsQTBsLW9PQk5maEVydmd6SkhubUFEV01oTjRyYnU3WkQzaUhTUTFpalI1WWthYUI1cnlYdUJlN054dkRKb2FaVmdhQmlsTHJSMlZvZldfUmN0Y09sN1ZTa056UHNpa2ZNSjlNaEVQNHN6NlI0Z05rLVladElLVWVTX2c2VHN5aHNJdGMxOGkwbnF4aWRHZExKcXhiVWZpclFwOFI1UQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 04:52:18 GMT"
+    },
+    {
+      "title": "Stock markets drift lower in early trade - The Hindu",
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFhOcV9LcWVUcU16N016b1A5TWxoaU5qRHNMUkNXU25DMHpOXzJPWmhKek80V1VaYlJ0Q1hHTjBuX2FVTWJkNkROcmZINGpTT3BfTXdTaHY2YkdnMWxiQkV6cjNHdU05TTJocUZic1dNd2NqWHpzb1pkcU9YaU9wLWNwdGVmMkhpWGZ4VGx6X3hCclpNQnNnT1V30gGgAUFVX3lxTE1GemZyaDlDM0FjWmFCUVNJU202YVFfWTJweWx6Y0dHQm5GYUdrNEhCSmFHaVZqR1FNenNfT21BeUVHbk9UYzd6SUtuVUlFM0kzUW4xM0VwMlh3VzB5cU1QczFULVFCbERVbnZzeHM1c3NqSUlpYmtiTEF3OHZJRnJHRmc3OHpuWndsTTc0WmV0VE5yRVQ5WnpzTUhWOGI5cEs?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 05:04:07 GMT"
+    },
+    {
+      "title": "Sensex Today Trades High | Nifty Above 25,900 | Sun Pharma & Cipla Top Gainer - Equitymaster",
+      "source": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2k1SDltUnlhNVp1WnlvTFY4a0Y0ZGJrR2g0YnFnXy1uOFpnRnE0R2ttMkJwLXhCd19Tckw2dGV2SDZhSEVMcHVldS1HdFR5bG11UjJDUS13b292bUpHZ1o2elJLWlZxRDJLQVkzcmt1MU10dmdoQTFwTVEyQ2JGaFp4cURmYTFPaV8xM1N1U2FDVG9ZS0RVUHRfanh3ZFFZNk00MTFFZmxSMkRHNGh3N1BobHZtNWtueXpkUXUtOWwyRlNXM1VjNUZoN01pSk0?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 04:38:13 GMT"
+    },
+    {
+      "title": "Indian Stock Markets Drift Lower Amid Profit-Taking, Inflation Data - Rediff MoneyWiz",
+      "source": "Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONk9qb1pxTVVCMWtfS2hVX3c3SXJiOW1UUU13M2ZsYk10WXNfX1JuSUg5R3NuV0FTMmR6X0F6SWJSWmhUQzlIUHNmNkFOUzd6eElqMS03cDZPT2xXSHprV01waTdOdjd4SW5jZ29udVRpRzhWTWFUY1lscjVUVV9tbXpBYTMxR1NvTVQ5SVdPbzNUdnczMHVJMkRJZW1Vb1ByaG1xNXdVdDFFOV9tcjJmbWoxRjBmeUZBT1E?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 04:29:35 GMT"
+    },
+    {
+      "title": "Stock Market Today: Sensex Volatile, Nifty Near 25,850; Paradeep Phosphates Rallies 10%, Swiggy Tumbles 6% - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 07:16:43 GMT"
+    },
+    {
+      "title": "Nifty PSU Bank index slides over 2%, PNB down 4%: What's behind the fall? - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnI3SE1pZm10RXdpM05uTlcwb0NFZ3lfY2FnMlk3cFVsV2pRQ0h2OUZwQUNsWGZQa2V5dGpURi1qMDJoSUhzY1JkSk01NnlqLXB3S3V2bmhxT3U1VDRtOEJ3LWJiQWhHb011cTE1XzVGU3M3Tk1TaEIyR2xueU5pdTZfelQyanl2VDJYYmxZOEVzV0M4UzdKWHNNdkxGSnJQc3dzSWgwUkdiVnVPbVlndGdTX1FqYldpOGpJWFRrZm5yNEJieWdlalNvREJlZVpy0gHWAUFVX3lxTE9JZ2VfVFBYd0hWOUJiRnlyZlRhdW9zWF9qRnVvQXdKaF9uX0JNUWFsbVhOb216R0FYd1FMUDFrMmM5R010N2FtWFoyaVU2Q0U5dUJCcVVaRWdqZ0xsNUhxZjhtUmN1S3hfQkhkaC1DSXJGR3QxeWxCTEZBVndRVzVLdUoyNnJzZ24yV3prVk9xYThEcGUxRUZXdHNtS3JXM05KZUFNT25aWFJ5N1FSenRtQXctQ3ZwbUxZRjI0TGlTLWtCSHBCRVo1U1dsX3JCZk5nalFoalE?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 06:30:12 GMT"
     }
   ]
 }
