@@ -1,5 +1,5 @@
 {
-  "headline": "UltraTech Cement announces ₹13,779 crore expansion; Bajaj Finance invests in AI technology",
+  "headline": "Inflation hits 25-month high and trade deficit surges while UltraTech Cement plans major capacity expansion",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,24 +7,32 @@
     "nextOpen": ""
   },
   "why": [
-    "UltraTech Cement announced a massive ₹13,779 crore investment to expand its capacity by 30 mtpa",
-    "Bajaj Finance is scaling its multilingual voice technology with a $1 million investment in Vaani AI",
-    "SEBI and AMFI are exploring allowing mutual fund distributors to sell insurance and pension products",
-    "Trade discussions regarding the India-Canada CEPA are gaining attention for their economic consequences"
+    "Retail inflation rose to a 25-month high of 6.2% in November 2026",
+    "India's trade deficit surged by 335% to $33.5 billion due to higher imports",
+    "UltraTech Cement announced a massive ₹13,779 crore investment for capacity expansion",
+    "QatarEnergy plans to significantly reduce LNG supplies to Petronet starting in 2027"
   ],
   "whatHappening": [
-    "UltraTech Cement targets significant production growth through its new multi-crore investment plan",
-    "Bajaj Finance focuses on enhancing customer engagement via AI-driven voice tech solutions",
-    "Regulatory bodies are considering broadening the scope of financial products sold by distributors",
-    "Global cybersecurity concerns rise following an AI hacking wave affecting major US agencies"
+    "Macroeconomic pressures mount as inflation exceeds the RBI's comfort zone",
+    "Trade imbalance widens significantly on the back of oil, gold, and metal imports",
+    "Corporate expansion continues with UltraTech aiming for an additional 30 mtpa capacity",
+    "Bajaj Finance is scaling its tech capabilities through a $1 million investment in AI"
   ],
   "stocksInNews": [
+    {
+      "symbol": "PETRONET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        0
+      ]
+    },
     {
       "symbol": "ULTRACEMCO",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        6
       ]
     },
     {
@@ -32,27 +40,45 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        6
+        9
       ]
     }
   ],
-  "summary": "UltraTech Cement dominates headlines with a ₹13,779 crore expansion plan to boost capacity. Bajaj Finance is investing in AI to enhance its multilingual tech capabilities. Regulatory shifts may soon allow mutual fund distributors to offer a wider range of financial products.",
-  "updatedAt": "2026-12-14T14:03:37.866Z",
+  "summary": "Indian markets face macroeconomic headwinds as retail inflation hits 6.2% and the trade deficit widens to $33.5 billion. UltraTech Cement stands out with a ₹13,779 crore expansion plan, while Bajaj Finance invests in AI technology. Petronet LNG faces future supply concerns as QatarEnergy prepares to cut LNG deliveries by one-third in 2027.",
+  "updatedAt": "2026-12-14T15:01:44.821Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-14",
   "articleKeys": [
+    "qatarenergy to cut lng supplies to petronet by a third in 2027",
+    "retail inflation continues rising hits 25month high of 62 in november 2026",
+    "indias trade deficit jumps 335 to 335 billion in november 2026 on higher oil gold and metal imports",
     "rs 1 crore relief for anushka sharma tribunal allows luxury car expenses italy credit under review",
     "ramayana box office collection day 40 nitesh tiwari film maintains hold in week 6",
     "diljit dosanjh fans face 11month wait as abu dhabi new years eve concert gets postponed heres why",
     "ultratech cement to invest 13779 crore to expand capacity by 30 mtpa",
     "could your mutual fund distributor soon sell insurance and pension plans too heres what amfi sebi say",
     "gurgaon restaurant levies rs 289 service charge gets slapped with rs 20000 fine",
-    "bajaj finance invests 1 mn in vaani ai to scale multilingual voice tech",
-    "ai hacking wave hits nasa nuclear research lab and 80 us agencies via microsoft flaw",
-    "why the indiacanada cepa is consequential for india",
-    "not hackers note azure meta explains what took down whatsapp instagram and facebook"
+    "bajaj finance invests 1 mn in vaani ai to scale multilingual voice tech"
   ],
   "articles": [
+    {
+      "title": "QatarEnergy to cut LNG supplies to Petronet by a third in 2027",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece",
+      "publishedAt": "Mon, 14 Dec 2026 20:06:27 +0530"
+    },
+    {
+      "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+      "publishedAt": "Mon, 14 Dec 2026 19:47:40 +0530"
+    },
+    {
+      "title": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece",
+      "publishedAt": "Mon, 14 Dec 2026 19:30:17 +0530"
+    },
     {
       "title": "Rs 1 Crore Relief For Anushka Sharma? Tribunal Allows Luxury Car Expenses, Italy Credit Under Review",
       "source": "Zerodha Pulse",
@@ -94,24 +120,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/companies/news/bajaj-finance-invests-1-mn-in-vaani-ai-to-scale-multilingual-voice-tech-126121401136_1.html",
       "publishedAt": "Mon, 14 Dec 2026 19:02:44 +0530"
-    },
-    {
-      "title": "AI Hacking Wave Hits NASA, Nuclear Research Lab And 80 US Agencies Via Microsoft Flaw",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/ai-hacking-wave-hits-nasa-nuclear-research-lab-and-80-us-agencies-via-microsoft-flaw-12462654#publisher=newsstand",
-      "publishedAt": "Mon, 14 Dec 2026 19:02:06 +0530"
-    },
-    {
-      "title": "Why The India-Canada CEPA Is Consequential For India",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/why-the-india-canada-cepa-is-consequential-for-india-12462691#publisher=newsstand",
-      "publishedAt": "Mon, 14 Dec 2026 19:00:46 +0530"
-    },
-    {
-      "title": "Not Hackers, Note Azure? Meta Explains What Took Down WhatsApp, Instagram And Facebook",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/not-hackers-note-azure-meta-explains-what-took-down-whatsapp-instagram-and-facebook-12462679#publisher=newsstand",
-      "publishedAt": "Mon, 14 Dec 2026 19:00:16 +0530"
     }
   ]
 }
