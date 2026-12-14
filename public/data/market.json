@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty end flat on December 14 as PSU bank stocks drag market performance",
+  "headline": "Sensex and Nifty end flat as PSU banks and FMCG weigh; Nvidia invests in L&T's AI unit",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex and Nifty ended flat following mixed market triggers.",
-    "PSU bank stocks were the worst hit during today's trading session.",
-    "FMCG and IT sector stocks placed additional downward pressure on indices.",
-    "Nifty managed to hold above the 25,900 mark despite broad sector losses."
+    "FMCG, IT, and PSU Bank stocks weighed on the indices during the previous session",
+    "Sun Pharma and Bajaj Finserv saw gains, providing support to the benchmarks",
+    "Nvidia's $24 million investment in L&T's AI infrastructure unit boosted sentiment for the engineering major",
+    "The Nifty50 managed to close above the 25,900 level despite broader market pressure"
   ],
   "whatHappening": [
-    "Nvidia invested $24 million in the AI infrastructure arm of Larsen & Toubro.",
-    "BSE Sensex ended flat while NSE Nifty 50 closed at 25,931.",
-    "SEBI is considering freezing demat accounts that remain inactive for five years.",
-    "IndiGo faced disruption alongside tech issues impacting Microsoft services."
+    "The BSE Sensex and NSE Nifty50 ended the session flat as sectoral losses offset gains",
+    "SEBI is proposing to freeze demat accounts that have remained inactive for five years",
+    "A Microsoft Azure glitch caused service disruptions for IndiGo and other major platforms",
+    "Volkswagen lost a legal battle in an Indian court over a $1.2 billion tax bill"
   ],
   "stocksInNews": [
     {
@@ -34,12 +34,44 @@
       "articleIds": [
         3
       ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        19
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        19
+      ]
+    },
+    {
+      "symbol": "TRENT",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        19
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        19
+      ]
     }
   ],
-  "summary": "Indian benchmark indices Sensex and Nifty ended flat on December 14, with Nifty closing at 25,931.\nMarket performance was dragged down primarily by losses in PSU Bank, FMCG, and IT stocks.\nIn major corporate news, Nvidia announced a $24 million investment in L&T's AI infrastructure unit.",
-  "updatedAt": "2026-12-14T17:55:02.254Z",
+  "summary": "The Indian stock market ended flat as losses in PSU banks and FMCG sectors were balanced by gains in Sun Pharma and Bajaj Finserv. L&T gained attention after Nvidia announced a $24 million investment in its AI infrastructure unit. Meanwhile, technical glitches at Microsoft impacted IndiGo operations, and SEBI moved to freeze long-inactive demat accounts.",
+  "updatedAt": "2026-12-14T18:31:41.908Z",
   "source": "zerodha-pulse",
-  "dateChecked": "2026-12-14",
+  "dateChecked": "2026-12-15",
   "articleKeys": [
     "west bengal coal mine blast rescue teams try to pull out trapped workers",
     "nvidia invests 24 million in ai infrastructure unit of indias lt",
@@ -59,8 +91,8 @@
     "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline",
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
-    "indian stock market outlook for 14 december sensex and nifty 50 expected to open higher india news network",
-    "sensex flat nifty up 10 points as psu banks fall hdfc sky"
+    "sensex flat nifty up 10 points as psu banks fall hdfc sky",
+    "stock market highlights sensex nifty end flat sun pharma bajaj finserv gain trent itc top drag ndtv profit"
   ],
   "articles": [
     {
@@ -172,16 +204,16 @@
       "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Indian Stock Market Outlook for 14 December: Sensex and Nifty 50 Expected to Open Higher - India News Network",
-      "source": "India News Network",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDFOVHNCSF9wQ3djSzZDQjRycERKMHNpcTNZaUNlRUpvS3VOb2Z2cHExUHQ0QkJISndUNXEydllReXY1d21QY1pfemRuWlVWRVBMdXJLOW9jZmJKMXdaaTZkTzExOWNxOXpPYXpQUEd0YzVobWdrbXBjTFQzM1g3N0FoZUk2dGJTOHpLR3F1X2RVVzhEQWpyXzREMHVCY0hxVWdjN3ZHOGxJZUl6clZJTWo4SEpZMkJrSWpvOEJB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 06:56:29 GMT"
-    },
-    {
       "title": "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
       "source": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHh4eVFFeDZqLW5JbG9jb0U1dFlIaHFfU2dqQzlranFwVFgxTmJZNmpSZjBhOHR3dFFyZEdqRGlOTHRYaVA2c09yNFNLNEY5S0poeEdXZVJjTERZdjlYUG9SdExkSWhVVTVLbjJxMU8zOGY4ZGNiRWVKcVFKTkxSdkNlQ0U5R1FJaGVELVR3YTZhN0cxSlFBd2pzLS16c1B3dWdSdHpjQU8wMjBSNFV5eWluWnItaVNyb196U0hIQU1CWjZNV09oSlRTdTRSTHdYSGc?oc=5",
       "publishedAt": "Mon, 14 Dec 2026 11:05:54 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:18:06 GMT"
     }
   ]
 }
