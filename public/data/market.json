@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Drops 140 Points, Nifty Settles at 25,900 as IT and Banking Drag",
+  "headline": "Sensex and Nifty end lower as IT and banking stocks drag despite historic India-US trade deal",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,25 +7,41 @@
     "nextOpen": ""
   },
   "why": [
-    "FMCG, IT, and Banking sectors dragged benchmark indices lower during the session.",
-    "Indian markets remained in the red despite India and the US signing a historic trade deal.",
-    "Market sentiment was influenced by factors including Gift Nifty cues, CPI inflation data, and global market signals.",
-    "Selling pressure in heavyweights like Infosys, PowerGrid, and BSE pulled the Nifty 50 down to the 25,900 level."
+    "Selling pressure in FMCG, IT, and banking sectors weighed on the benchmark indices",
+    "Investors remained cautious despite the signing of a historic trade deal between India and the US",
+    "Concerns regarding CPI inflation and global market cues influenced trading sentiment",
+    "Profit booking in major stocks like Infosys and PowerGrid contributed to the market decline"
   ],
   "whatHappening": [
-    "Maruti Suzuki announced a car price hike of up to Rs 30,000 starting January 2027 due to rising input costs.",
-    "An alleged Rs 657-crore siphoning of government money involving forged cheques and fake FDs was reported at an IDFC First Bank branch.",
-    "Sun Pharma and SBI Life featured among the top gainers on December 15.",
-    "SEBI proposed introducing uniform dormancy rules for demat and trading accounts."
+    "Maruti Suzuki announced a price hike of up to ₹30,000 across models starting January to offset rising costs",
+    "Sebi proposed new uniform dormancy rules for demat and trading accounts to streamline operations",
+    "SpiceJet extended the suspension of its scheduled flight operations until December 31",
+    "SWELECT Energy Systems partnered with Caelux to develop high-efficiency solar panels"
   ],
   "stocksInNews": [
     {
       "symbol": "MARUTI",
-      "sentiment": "Neutral",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0,
-        7
+        3
+      ]
+    },
+    {
+      "symbol": "SWELECTES",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        2
       ]
     },
     {
@@ -33,7 +49,7 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        6
+        9
       ]
     },
     {
@@ -53,10 +69,11 @@
       ]
     },
     {
-      "symbol": "INFY",
+      "symbol": "INFOSYS",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
+        11,
         13
       ]
     },
@@ -77,11 +94,14 @@
       ]
     }
   ],
-  "summary": "Indian equity markets closed lower on December 15, with the Sensex dropping around 140 points and Nifty 50 ending at 25,900.\nLosses in IT, Banking, and FMCG stocks outweighed bullishness around the India-US trade deal, keeping the indices under pressure.\nSun Pharma and SBI Life were top gainers of the day, while Infosys, PowerGrid, and BSE ended among the top drags.",
-  "updatedAt": "2026-12-15T14:19:30.416Z",
+  "summary": "The Indian stock market closed lower on December 15, with the Nifty ending at 25,900 due to drags in the IT and banking sectors. Despite a historic trade deal with the US, investor sentiment was dampened by inflation concerns and global cues. Individual stock highlights included Maruti Suzuki's price hike and a solar partnership for SWELECT.",
+  "updatedAt": "2026-12-15T15:31:44.118Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-15",
   "articleKeys": [
+    "maruti suzuki to hike prices by up to 30000 from january",
+    "swelect caelux join hands to develop highefficiency solar panels",
+    "spicejet extends suspension of scheduled flights until december 31",
     "maruti suzuki announces fifth car price hike since may amid rising costs",
     "indias sustained comparative advantage to remain even if us changes base tariffs commerce secretary",
     "sebi proposes uniform dormancy rules for demat trading accounts",
@@ -89,9 +109,6 @@
     "supreme courts crocodile tears remark targets tamil nadu officials in deepam row",
     "fire breaks out in khar west building in mumbai 70 rescued woman hospitalised",
     "forged cheques fake fds how rs 657cr govt money was allegedly siphoned from idfc first branch",
-    "planning to buy a maruti prices go up by up to rs 30000 from january 2027",
-    "tamannaah cheers on ananya panday as she wears a signature ring from her jewellery brand",
-    "us stock market live updates us stock futures rise as oracle outlook lifts ai sentiment dow sampp 500 and nasdaq gain",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
     "stock market close sensex ends flat nifty at 25932 realty pharma indices rise 1 each business standard",
@@ -104,6 +121,24 @@
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
+    {
+      "title": "Maruti Suzuki to hike prices by up to ₹30,000 from January",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/maruti-suzuki-to-hike-prices-by-up-to-30000-from-january/article71818282.ece",
+      "publishedAt": "Tue, 15 Dec 2026 20:03:53 +0530"
+    },
+    {
+      "title": "SWELECT, Caelux join hands to develop high-efficiency solar panels",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/swelect-caelux-join-hands-to-develop-high-efficiency-solar-panels/article71818603.ece",
+      "publishedAt": "Tue, 15 Dec 2026 19:49:37 +0530"
+    },
+    {
+      "title": "SpiceJet extends suspension of scheduled flights until December 31",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/aviation/spicejet-extends-suspension-of-scheduled-flights-until-december-31-126121501259_1.html",
+      "publishedAt": "Tue, 15 Dec 2026 19:17:35 +0530"
+    },
     {
       "title": "Maruti Suzuki announces fifth car price hike since May amid rising costs",
       "source": "Zerodha Pulse",
@@ -147,24 +182,6 @@
       "publishedAt": "Tue, 15 Dec 2026 18:43:09 +0530"
     },
     {
-      "title": "Planning To Buy A Maruti? Prices Go Up By Up To Rs 30,000 From January 2027",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/planning-to-buy-a-maruti-prices-go-up-by-up-to-rs-30-000-from-january-2027-12467827#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 18:41:30 +0530"
-    },
-    {
-      "title": "Tamannaah Cheers On Ananya Panday As She Wears A Signature Ring From Her Jewellery Brand",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/tamannaah-cheers-on-ananya-panday-as-she-wears-a-signature-ring-from-her-jewellery-brand-12467911#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 18:41:29 +0530"
-    },
-    {
-      "title": "US Stock Market Live Updates: US stock futures rise as Oracle outlook lifts AI sentiment; Dow, S&amp;P 500 and Nasdaq gain",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
-      "publishedAt": "Tue, 15 Dec 2026 18:40:39 +0530"
-    },
-    {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
@@ -185,7 +202,7 @@
     {
       "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
       "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:25:14 GMT"
     },
     {
