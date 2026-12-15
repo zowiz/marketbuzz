@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty close in red dragged by FMCG, IT, and Banks despite India-US trade deal",
+  "headline": "Sensex drops 140 points while Nifty ends at 25,900 as FMCG, IT, and banking stocks drag",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,40 +7,83 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex closed 140 points lower and Nifty ended around 25,900 as market bulls remained cautious.",
-    "Heavyweight sectors including FMCG, IT, and Banking dragged the benchmark indices lower.",
-    "Traders did not celebrate the historic trade deal signed between India and the US.",
-    "Nifty Pharma gained 1.2% led by strong buying interest in Sun Pharma."
+    "Sensex dropped around 140 points and Nifty 50 closed at 25,900 dragged down by FMCG, IT, and banking sectors.",
+    "Bulls failed to celebrate despite India and the US signing a historic trade deal.",
+    "Key stocks including Infosys, PowerGrid, and BSE acted as major drags on the indices.",
+    "Divergent trends across sectors were visible as realty and pharma indices gained while benchmark indices ended in the red."
   ],
   "whatHappening": [
+    "CCI approved Bank of America's proposal to acquire a 49.9% stake in Jio Credit for ₹18,268 crore.",
+    "HDFC Bank announced the appointment of three new independent directors to its board.",
     "India's sugar production rose 25% to reach 97.75 lakh tonnes by December 15.",
-    "The EU Ambassador urged concluding a Bilateral Investment Treaty alongside the upcoming Free Trade Agreement.",
-    "South India faces potential water shortages as the Northeast monsoon rainfall deficit widened to 32%.",
-    "US markets traded higher after in-line inflation figures and a tech rebound led by Oracle's results."
+    "Sun Pharma and SBI Life featured among the top gainers during the session."
   ],
   "stocksInNews": [
     {
+      "symbol": "HDFCBANK",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        0
+      ]
+    },
+    {
+      "symbol": "JIOFIN",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        11
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        11
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        11
+      ]
+    },
+    {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        12
+        13
       ]
     },
     {
       "symbol": "SBILIFE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        12
+        13
       ]
     }
   ],
-  "summary": "Indian benchmark indices closed lower on December 15 as pressure in FMCG, IT, and banking stocks dragged Nifty to around 25,900 despite the India-US trade deal. Sun Pharma and SBI Life stood out as top gainers during the session as Nifty Pharma gained 1.2%. Meanwhile, domestic sugar output jumped 25% year-to-date while global markets were supported by tech sector gains.",
-  "updatedAt": "2026-12-15T17:32:03.395Z",
+  "summary": "Indian benchmark indices closed lower on December 15 as drag from IT, FMCG, and banking stocks outweighed gains in pharma and realty. Sensex fell 140 points while Nifty 50 ended at 25,900 despite news of a historic India-US trade deal. Stock-specific action was highlighted by corporate updates from HDFC Bank and regulatory clearance for BofA's stake acquisition in Jio Credit.",
+  "updatedAt": "2026-12-15T18:02:08.058Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-15",
   "articleKeys": [
+    "hdfc bank appoints three new independent directors to its board",
+    "cci okays bofas proposal to acquire 499 stake in jio credit for 18268 crore",
+    "indias sustained comparative advantage to remain even if us changes base tariffs commerce secretary",
     "textile industry optimistic of higher market presence in the us with trade agreement",
     "sugar production jumps 25 to 9775 lakh tonnes by december 15",
     "free trade agreement about to be signed eu and india must conclude bilateral investment treaty soon eu ambassador",
@@ -48,13 +91,10 @@
     "us stock market today nasdaq spikes 1 on tech rebound sp 500 dow in green on inline inflation print",
     "kotak neo names its gold buying zone and its just below todays price",
     "budget 2027 why rs 125 lakh taxfree ltcg feels too small for sip investors now",
-    "sebi demands rs 103 cr from avadhut sathe academy over unregistered advisory services",
-    "illegitimate money fixing or bookmaking lalit modi makes big allegation over psls rs 100crore player deals",
-    "us stocks open higher as oracle results rekindle ai trade",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
-    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
+    "stock market highlights sensex drops 142 points nifty 50 ends at 25900 infosys powergrid bse top drags ndtv profit",
+    "stock market close sensex ends flat nifty at 25932 realty pharma indices rise 1 each business standard",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "stock market outlook today 15 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today gift nifty indiacanada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14 ndtv profit",
@@ -63,6 +103,24 @@
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
+    {
+      "title": "HDFC Bank appoints three new independent directors to its board",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
+      "publishedAt": "Tue, 15 Dec 2026 23:03:37 +0530"
+    },
+    {
+      "title": "CCI okays BofA's proposal to acquire 49.9% stake in Jio Credit for ₹18,268 crore",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/cci-okays-bofas-proposal-to-acquire-499-stake-in-jio-credit-for-18268-crore/article71819654.ece",
+      "publishedAt": "Tue, 15 Dec 2026 22:44:10 +0530"
+    },
+    {
+      "title": "India’s ‘sustained comparative advantage’ to remain even if U.S. changes base tariffs: Commerce Secretary",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece",
+      "publishedAt": "Tue, 15 Dec 2026 22:30:36 +0530"
+    },
     {
       "title": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
       "source": "Zerodha Pulse",
@@ -106,46 +164,28 @@
       "publishedAt": "Tue, 15 Dec 2026 20:23:15 +0530"
     },
     {
-      "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
-      "publishedAt": "Tue, 15 Dec 2026 20:21:50 +0530"
-    },
-    {
-      "title": "'Illegitimate Money, Fixing Or Bookmaking': Lalit Modi Makes Big Allegation Over PSL's Rs 100-Crore Player Deals",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/illegitimate-money-fixing-or-bookmaking-lalit-modi-makes-big-allegation-over-psls-rs-100-crore-player-deals-12468455#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 20:09:53 +0530"
-    },
-    {
-      "title": "US stocks open higher as Oracle results rekindle AI trade",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
-      "publishedAt": "Tue, 15 Dec 2026 20:07:53 +0530"
-    },
-    {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
+      "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:25:14 GMT"
+    },
+    {
+      "title": "Stock Market Close: Sensex ends flat, Nifty at 25,932; realty, pharma indices rise 1% each - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdHJwU1VobTllQ2l4ZjktVHlPMnFfemh1M2xJQS1ZZ290MzVFMDFGT2xXUUUxWnRJZTN3NUpoUF9FNG1ZNVlBVGhEd1pCeGwyeVZFR3E5ZFFDSkRoSGhONVdiQzZKMHlIVE41Zk5ULUZ1QXA0dkRzWEFmLVQ5N0xLMjIxN2Z4QjdKQzk3eDlTWm1UWmFqYk5uNlluSWhyeVhOeXpRREM1NUFwbVJ4dVNWQXktNmg2TEJyNHBTT0dkdVJKWjVYOTBieFNCZ0lJRFhIS21qUHFoYTF5QmYxbTZVamFrZDRCS1E5ZmZfaFFwN3haZUlub1dSZ2VXQdIBgAJBVV95cUxOV1daeVROTHI3dXR1aHVISW1fWW5XV3dZVHpGbkJaY24yemswaVhJMElZT0h3eHoxekpsLW9udGZfU0FBeGMyOFlGUHl5TnEzbzhGbkxsU0huOWxKSHREQzBLQTJ1NW5RQm1vRGxGLWNicWplYVdmWmRiN2JYTjc2aU5RMnZNM0VNNXNNZ1FnWGFsMGZrTTNHb1I4dldQWVZTa3hUZzktTU9XNVNTMGdlRVNSWWlDSzA0QXJIUEtfaFNPMmxxaGdZVmNkcl9oZzNsdW9TTGZqWWYyUTd5Q2JDVXMya0ptUHJyVzRneFNvVDlmWGpQeTVHMnJseDBxUWsx?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:24:19 GMT"
     },
     {
       "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
     },
     {
       "title": "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times",
