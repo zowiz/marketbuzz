@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty end lower as IT and banking stocks drag despite a historic India-US trade deal",
+  "headline": "Sensex drops 140 points as FMCG, IT, and banking stocks drag Nifty to 25,900 level",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,26 +7,18 @@
     "nextOpen": ""
   },
   "why": [
-    "Selling pressure in FMCG, IT, and Banking sectors weighed on the indices",
-    "Market bulls remained cautious despite the signing of a historic India-US trade deal",
-    "A 32% deficit in Northeast monsoon rainfall raised concerns over water shortages in South India",
-    "Mixed global cues as US markets saw a tech rebound while domestic sentiment stayed subdued"
+    "Selling pressure in FMCG, IT, and banking sectors weighed down the broad market indices.",
+    "Major heavyweights such as Infosys, PowerGrid, and BSE featured among the top drags on the market.",
+    "Investors remained cautious and bulls held back despite India signing a historic trade deal with the US.",
+    "Pharma and life insurance stocks saw buying interest, offsetting deeper losses for the benchmark indices."
   ],
   "whatHappening": [
-    "The Nifty 50 closed at 25,900 while the Sensex ended approximately 140 points lower",
-    "Maruti Suzuki announced plans to hike vehicle prices by up to ₹30,000 from January 2027",
-    "SEBI demanded ₹10.3 crore from Avadhut Sathe for providing unregistered advisory services",
-    "India and the European Union are working toward concluding a Bilateral Investment Treaty"
+    "Sensex closed down around 140 points while Nifty 50 finished at the 25,900 mark.",
+    "India's sugar production rose 25% year-on-year to 97.75 lakh tonnes by December 15.",
+    "The Indian textile industry expressed optimism over expanding its US market presence following the trade deal.",
+    "South India faces water shortage concerns as the Northeast monsoon rainfall deficit widened to 32%."
   ],
   "stocksInNews": [
-    {
-      "symbol": "MARUTI",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        9
-      ]
-    },
     {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
@@ -68,11 +60,13 @@
       ]
     }
   ],
-  "summary": "Indian benchmark indices closed lower on December 15, with the Nifty 50 finishing at 25,900. Heavyweights in the IT and banking sectors dragged the market down, offsetting the positive sentiment from a new India-US trade deal. Notable stock movements included gains for Sun Pharma and a planned price hike by Maruti Suzuki.",
-  "updatedAt": "2026-12-15T16:04:54.266Z",
+  "summary": "Indian equities closed lower on December 15 with the Sensex dropping over 140 points and Nifty 50 closing at 25,900. FMCG, IT, and banking stocks dragged the benchmarks down despite positive news on the India-US trade deal. Sun Pharma and SBI Life were top gainers, whereas Infosys, PowerGrid, and BSE weighed on the market.",
+  "updatedAt": "2026-12-15T17:03:34.792Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-15",
   "articleKeys": [
+    "textile industry optimistic of higher market presence in the us with trade agreement",
+    "sugar production jumps 25 to 9775 lakh tonnes by december 15",
     "free trade agreement about to be signed eu and india must conclude bilateral investment treaty soon eu ambassador",
     "south india stares at water shortage as northeast monsoon rainfall deficit widens to 32 report",
     "us stock market today nasdaq spikes 1 on tech rebound sp 500 dow in green on inline inflation print",
@@ -81,8 +75,6 @@
     "sebi demands rs 103 cr from avadhut sathe academy over unregistered advisory services",
     "illegitimate money fixing or bookmaking lalit modi makes big allegation over psls rs 100crore player deals",
     "us stocks open higher as oracle results rekindle ai trade",
-    "indiaeu trade deal is on but investment pact hits a wall report",
-    "maruti suzuki to hike prices by up to 30000 from january",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
     "stock market close sensex ends flat nifty at 25932 realty pharma indices rise 1 each business standard",
@@ -92,9 +84,21 @@
     "stock market today gift nifty indiacanada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14 ndtv profit",
     "stock market outlook today 14 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline",
-    "stock market highlights dec 7 sensex rises 681 pts to close at 84478 nifty 50 jumps to 25921 tech mahindra hcl tech top gainers businessline"
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
+    {
+      "title": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
+      "publishedAt": "Tue, 15 Dec 2026 21:58:18 +0530"
+    },
+    {
+      "title": "Sugar production jumps 25% to 97.75 lakh tonnes by December 15",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/sugar-production-jumps-25-to-9775-lakh-tonnes-by-december-15/article71819421.ece",
+      "publishedAt": "Tue, 15 Dec 2026 21:47:24 +0530"
+    },
     {
       "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
       "source": "Zerodha Pulse",
@@ -142,18 +146,6 @@
       "source": "Zerodha Pulse",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
       "publishedAt": "Tue, 15 Dec 2026 20:07:53 +0530"
-    },
-    {
-      "title": "India-EU Trade Deal Is On, But Investment Pact Hits A Wall: Report",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/india-eu-trade-deal-is-on-but-investment-pact-hits-a-wall-report-12468209#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 20:06:48 +0530"
-    },
-    {
-      "title": "Maruti Suzuki to hike prices by up to ₹30,000 from January",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/maruti-suzuki-to-hike-prices-by-up-to-30000-from-january/article71818282.ece",
-      "publishedAt": "Tue, 15 Dec 2026 20:03:53 +0530"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
@@ -210,10 +202,10 @@
       "publishedAt": "Fri, 11 Dec 2026 11:45:26 GMT"
     },
     {
-      "title": "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers - BusinessLine",
+      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ1ZsR0xMWFlwdDlsSWRnbkFpT1FyY3dxUWluMXpCUUtGTWxFU3Nzb0RSNGM0bGpxWm1BSlFhZW1VWGgtT0syOHBGa3RZbHF0c1kyOVRCZFBscFdKLUVYOEdiUU9vRno0dUV0THZGR1FCYnJwRVQyenFNb1IxbXpVWGNFcHdEWkpLcmttX0JsNUhCb0liWHRGcmwtb0VQZDFJVWxaZ0ZfMjA5Q24zWjY1WjYwVlAxXzRFdTM2cWc2YkN1N2_SAcoBQVVfeXFMUFdscEhSRmwtdWpPbGVfM3h1Zy00ZURQQUhqVVdSc3MwYWNsRFZCSHlwYmxteS1zTFBNX3J3U0pXNWs0a1NtQnoxV0lrYXVLRmZyZTVRbmhjcEZya01tLUk5UFhyWmhmM1lrZkFTcDJ0WXRxU0M1dzRDTFdMLU5KekItelhuajh2NzFza2VjWnpTcDBmUmYwMlZYVzRUdEt6ZERiVTk2QVNlRzRDNVN0OW1mdTlvbXpCQllUWlBPOFgxOGxQcGlpV055UQ?oc=5",
-      "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ]
 }
