@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex trades in a range while Nifty holds near 25,900; Tech Mahindra and TCS gain",
+  "headline": "Sensex Range-Bound Near 25,900; Tech Mahindra and TCS Lead Gains Muted by Tariff Uncertainty",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,18 +7,26 @@
     "nextOpen": ""
   },
   "why": [
-    "Indian markets remained range-bound despite the India-U.S. trade deal moving forward.",
-    "Investors are assessing tariff terms and economic cues following recent macroeconomic updates.",
-    "Buying in key IT, Auto, and Life Insurance stocks provided support to benchmark indices.",
-    "Precious metals saw buying interest with MCX Gold and Silver prices rising 1%."
+    "Sensex remains range-bound around the 25,900 mark as small and mid-cap stocks experience declines.",
+    "Muted reaction to the India-U.S. trade deal as specific tariff details remain un-finalized.",
+    "Strong buying momentum in IT and auto majors including Tech Mahindra, TCS, and Bajaj Auto.",
+    "Mcx Gold and Silver prices gained over 1% on domestic commodity exchanges."
   ],
   "whatHappening": [
-    "Sensex recovered from lower levels while Nifty hovered around the 25,900 level.",
-    "Tech Mahindra, TCS, SBI Life, and Bajaj Auto emerged as key gainers during the session.",
-    "NMDC decided to quit an Indian gold mine project while pursuing production in Australia.",
-    "IndiGo and TMPV registered gains of up to 3% in market trading."
+    "BSE Sensex pared early losses and traded in a narrow range around Nifty's 25,900 level.",
+    "India and the U.S. progressed on their trade deal, though overall terms remain largely similar to February.",
+    "NMDC announced exiting its Indian gold mine project to focus on Australian production.",
+    "Leading market gainers for the session include Tech Mahindra, Bajaj Auto, SBI Life, and TCS."
   ],
   "stocksInNews": [
+    {
+      "symbol": "NMDC",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        3
+      ]
+    },
     {
       "symbol": "TECHM",
       "sentiment": "Positive",
@@ -52,24 +60,16 @@
       ]
     },
     {
-      "symbol": "NMDC",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
       "symbol": "INDIGO",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        19
+        18
       ]
     }
   ],
-  "summary": "Indian equities traded in a narrow range as Sensex pared initial losses and Nifty stayed around 25,900.\nStrength in IT, Auto, and financial stocks helped offset cautious sentiment surrounding the India-U.S. trade deal details.\nCommodity markets traded higher with gold and silver recording 1% gains on MCX.",
-  "updatedAt": "2026-12-15T08:02:01.583Z",
+  "summary": "Indian equities traded in a narrow band on December 15, with Nifty holding close to 25,900. While the landmark India-U.S. trade deal made progress, lack of clarity on tariffs kept broader market sentiment subdued. Tech Mahindra, TCS, and Bajaj Auto spearheaded intraday gains, while small and mid-cap stocks saw profit booking.",
+  "updatedAt": "2026-12-15T08:32:10.608Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-15",
   "articleKeys": [
@@ -88,11 +88,11 @@
     "sensex nifty in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "stock market today live sensex rises nifty 50 near 26000 tech mahindra bajaj auto sbi life tcs lead gains ndtv profit",
     "stock market outlook today 15 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market live updates sensex gains over 100 pts nifty above 25950 auto stocks climb the economic times",
     "stock market today gift nifty indiacanada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14 ndtv profit",
     "stock market outlook today 14 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
-    "stock market live highlights sensex rallies 765 pts nifty ends above 25900 tmpv indigo jump up to 3 the economic times"
+    "stock market live highlights sensex rallies 765 pts nifty ends above 25900 tmpv indigo jump up to 3 the economic times",
+    "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline"
   ],
   "articles": [
     {
@@ -177,19 +177,13 @@
       "title": "Stock Market Today LIVE: Sensex Rises, Nifty 50 Near 26,000; Tech Mahindra, Bajaj Auto, SBI Life, TCS Lead Gains - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 07:53:52 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 08:27:55 GMT"
     },
     {
       "title": "Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNenpLUkpMUlhocnc3VFp5cnIzNldZRF9tbWtkbGF0U0VpbmpNVXp2UW1IRDRYUWxocXpKRFBmMjVfVVhaYkpCMVltOGNCc1FkUkp1VzNSdGtJSXczcUVZVWZxbFRHWEhuN1RTR1FiTTZ2bTktN0Q2RUlpbnkzN3drbTMxY0RYa2VmREFWVTBCUkRfcnZsUXdxdEtDSkFjVjNRcTMtSUpDTEhoSzk4QXVDazNzSkdJZHNiMXNiMndRTlRYc1lYTGk1cEQ5YUplQ2RUNU1ZWmV2MW9qUW04alRzQzV4R1VjLWpyeUZZdUN6R2VXX3k5ZVlsejE4M241YnZWa1QxQ9IBigJBVV95cUxQcUZhM1FmN2VzdmVfaWMzTUxaWTNrN2V0VldXSjVjUkFaS2s2alZqYUlTX1B2Q2txX1ZJUEpfM0tPa1lkRVpEYy0xVHdYQllxOUlvd3BxVFpFNzgtZ0lJaGhWNmlTdk1WY3NBQ1hSX1VaUTdyc3dFcGNTOWRlM3BqZEdaa1NMQjVQTjBqcGc1Yl8xMkpHMG9iN1gxcExXcVAzaUpKUElhbzNudjhqbEJrY2tEWlNYMGZoTG9pcTVyMm84SkJKbE56ODdDUU5OY0tDZmJORzRhTzlTUXdFSVRiank2QlF6OVNNa3lBdUhxZ3dTNlZnSTI0ai1ESC1JaGlOMmYzamJ3NklMUQ?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 01:20:00 GMT"
-    },
-    {
-      "title": "Stock Market Live Updates: Sensex gains over 100 pts, Nifty above 25,950; auto stocks climb - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUUY2a3FNb0hwNVkzdlFUemlXbDRlX0FIYk4xVnFTSzcxcmphcmZtQlh0U0lOb3hOVWNzMTV6ZmpKckRQeFh1eGdjbEw1dXMxSi1ieWoxLXNZSDdaUksyQ0JDMllmd3NpOGtYcUtGSWV4SzZYbmZveXhTMGZvdGptazRVa1Y0VFVSN25QRE5NM0d2VzVrMWdUX0pnWGNjcEdvYWJfeUdGM0RQdktWTHlDUXc2MmJKVEdDa2w0Tm1oTHRXeWN2VHRMRTVGZklKT1VmQURXdms1ZUlYelVHSzJOWFFUVUZ5eENGWDhKTXNRaTRvUW1WcVItQ1BSY0hmWjhoUlHSAYcCQVVfeXFMTnE0X2IxcndkX2JYLWJndDhxd2hHWEd3ZHppTnZNS2VvQVloOF9xaE42ZVBobjAweXVDbl93UGtib3plbU9SdjFqU0Q2ajYyY3FSSTh6YTVuTUotS2t2dzd6ZVhxSDUwQm8yaVFRS1liYjdHQjV3enJnMWFacnE4TVBxOFZSY0xwSHdFNHdIVEV6ajI0TG5zajRZTWN5ZWF3WHpadkpDWGJsTFY4NVd0NVVaRGl4ZVhlNWJSR3RadEI5Y3l0YkZnRUt1NjRiWmo5TkRzYXUyMEhteTZhY3pqSEQ2SksyZnBRVlVrRGhsRk9LOHFCMkpHTWMyQUxaUGozSXZuVDJCdnc?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 07:52:00 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-Canada Trade Deal To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 14 - NDTV Profit",
@@ -214,6 +208,12 @@
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOblVIZlpIQmRTWVlicHJ2cGI1ZHQyYmowLVo1QnEyME1FOFNTWXB1eEY5VkhDc2pQdDBNTTU4Zy0xZWxzS0RUMXVFMXBEMVlhbUJsd0M0WFp0Y1lpWnY2WG91V0VpMXlGVG82TmZnVlphb29ENUxPbEZiMXRjREhpTlZtMkd6RmNTQlo5ZG1UUlZOSnBUYllSNC0ybXR3WGZzU0VYVmtodDNBWEJkSDl1THk5UzBzUXRkNE4wbHoyZDFWa1VwNXZDZEFseThSczBYbTFaUW1DbzhoVmlDNzlFVl9kSEo5MnJ1Zks2UXItWWJMdDl0XzZGSkF5SlJaRXU2d2hnZ0xIWEtRLTd1N0ZkT18yLTVDcTVV0gGeAkFVX3lxTE9oUWhXYm1XN01ycFBRc1paNm85ZTBma1pRdThHbU5yY01USkNzZjlhUVhpSUJ1SkxvSjBTZEVHVWJib2lKREhRZGg4UnFQd1l0ZUpHT3UxYVJ0bUxfNXpHajhVdXdlVXAzNkowcUxrMXVadE9rNWJIUjNwY0J5d1ZaSEY2eU5RLVkyY0V5anNEZ2xNemloNXN4N3FwRDd0Qy1nTkkxVkkzRU8zd3pIb2oxWVhzR25rS09tWnZZeDdDTDFieWpURXNQZ3FheUF6SEZ6MnI1cTZNeWtYZnp0RENIZDdwdWZsaG5PSzh6Vm4tbWJXbGFGOUVpLVNoVmh5TVJaM2VBUjQyejFrS3ZrSVVMQlRpd2RZWTY2aG8xWXc?oc=5",
       "publishedAt": "Fri, 11 Dec 2026 10:18:57 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmdUc3BJLUlscVFoRnk1bkZ3dDFfRjM5b1N6ZTFxYVc4R2xlb29ERjdZb0RxVy02ZXh3OVJNOEotMGpGMDRtcGI2bGRRRFJPTmlOUmFqdnBWYS1XaUFHQlR1SmtaWkRQaTJJWXF2cmtYLVBfeU1JRURXZXA3YWhKbkFxUWp4VHljX0ZiQmpDT29aOUZzVTUtSkxET19ZWGhCcmI4NW0zV3NrS2hTaFgweExiWHNxY0JzbHdvNXZhNmFldTZ1RnNn0gHOAUFVX3lxTE9tNjFSMVhrV2ozUTl2RHc0VFV0ZHd0TW1NNW9xcmFvZG1qWWRaMVQxRzNzOVc5aGJFVUpqQjV6OTZmWWNwNnUyY19VM3M4SkZMUzlPYmhTc2dleFZ3QlVhSjE3RWFfbFZTUGV2WGxNNjhTOTYydk9FalBsYm90d0xsTWRsTEt5Zm5ILWk1bVR6LTRwQjdKM254VEV0YmtnNEYwSmprVjdkbjZRUk84TEdvOVE4TDR2NWVBWVY5RE9QZlUyYVBycDk4TzZ1czBn?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 11:45:26 GMT"
     }
   ]
 }
