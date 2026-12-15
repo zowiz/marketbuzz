@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex drops 142 points and Nifty closes near 25,900 amid elevated domestic inflation and weak global trends",
+  "headline": "Sensex and Nifty end lower amid elevated domestic inflation and drag from IT, FMCG, and banking stocks",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "Stock markets ended lower driven by elevated domestic CPI inflation and weak global cues.",
-    "Sensex slipped over 140 points despite India and the U.S. signing a trade deal.",
-    "Major index heavyweights including Infosys, PowerGrid, and BSE pulled the market lower.",
-    "Investors maintained a cautious stance following mixed global signals and domestic inflation data."
+    "Elevated domestic inflation and weak global trends weighed heavily on market sentiment.",
+    "Major drag from FMCG, IT, and banking sector heavyweights pulled the indices into the red.",
+    "Infosys, PowerGrid, and BSE featured among the top draggers during the trading session.",
+    "Market bulls failed to rally despite the signing of a historic India-US trade deal."
   ],
   "whatHappening": [
-    "BSE Sensex dropped around 142-143 points while NSE Nifty 50 settled near 25,901.",
-    "Nifty Pharma sector outperformed the broader market, rising 1.2%.",
-    "The Indian Rupee strengthened by 17 paise to settle at 92 against the U.S. dollar.",
-    "SAT dismissed SpiceJet's appeal seeking relief from trading suspension."
+    "Sensex dropped over 140 points while Nifty 50 settled near the 25,900 level.",
+    "Nifty Pharma bucked the weak trend to gain 1.2%, with Sun Pharma among top gainers.",
+    "SAT dismissed SpiceJet's appeal seeking relief from trading suspension.",
+    "TVS Motor announced plans to invest ₹500 crore in Royal Challengers Bengaluru (RCB)."
   ],
   "stocksInNews": [
     {
       "symbol": "PATANJALI",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
@@ -30,7 +30,7 @@
     {
       "symbol": "SPICEJET",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         3
       ]
@@ -38,15 +38,31 @@
     {
       "symbol": "TVSMOTOR",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         7
       ]
     },
     {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        12
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        12
+      ]
+    },
+    {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -54,7 +70,7 @@
     {
       "symbol": "POWERGRID",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -62,14 +78,14 @@
     {
       "symbol": "BSE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
     }
   ],
-  "summary": "Indian benchmark indices ended lower on December 15 as elevated domestic inflation and weak global trends weighed on sentiment. Nifty 50 closed around 25,901 while Sensex shed over 140 points, led down by drags in Infosys, PowerGrid, and BSE. Meanwhile, the Rupee appreciated to 92 against the U.S. dollar.",
-  "updatedAt": "2026-12-15T12:03:02.735Z",
+  "summary": "Indian equity markets closed lower on December 15 as elevated domestic inflation and weak global cues dampened investor sentiment. The Sensex dropped around 140 points while Nifty 50 settled at the 25,900 mark, weighed down by IT, FMCG, and banking stocks. Sun Pharma and SBI Life were among the top gainers, while Infosys, PowerGrid, and BSE ended as top drags.",
+  "updatedAt": "2026-12-15T12:23:22.882Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-15",
   "articleKeys": [
@@ -84,8 +100,8 @@
     "beyond a single cloud why businesses need to rethink provider dependence",
     "karnataka hc pauses eds show cause notice against sachin bansal myntra",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
-    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
     "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
     "stock market highlights sensex drops 142 points nifty 50 ends at 25900 infosys powergrid bse top drags ndtv profit",
     "sensex nifty in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "stock market outlook today 15 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
@@ -162,16 +178,16 @@
       "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
-    },
-    {
       "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
     },
     {
       "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
