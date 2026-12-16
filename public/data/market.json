@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex plunges over 900 points and Nifty slips below 25,700 amid IT and banking selloff",
+  "headline": "Indian Markets Under Pressure as Sensex Plunges 900 Points; Carlsberg India IPO and Coal India in Focus",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Fears over US Fed rate hikes weighed heavily on IT stock sentiments.",
-    "Concerns mounted across the banking sector leading to broad-based selling.",
-    "Heavyweight stocks including RIL, HCL Tech, Infosys, and Canara Bank dragged down benchmark indices.",
-    "Bears maintained firm control on Dalal Street due to compounding global and domestic headwinds."
+    "Inflation concerns continue to drag Indian markets lower",
+    "Bears took control of D-Street as Sensex and Nifty tumbled due to several headwinds",
+    "Short-term support for Nifty has slipped to the 25,500 level",
+    "The previous session saw a sharp plunge with Sensex losing over 900 points"
   ],
   "whatHappening": [
-    "BSE Sensex plummeted over 900 points while Nifty 50 settled below the 25,700 mark.",
-    "Carlsberg India secured Rs 1,102 crore from anchor investors prior to its IPO opening on December 17.",
-    "India and the EU decoded terms for their FTA including duty-free exports and safety nets.",
-    "Coal India considers borehole drilling following a mine accident where 18 bodies were recovered."
+    "Sensex plunged 923 points while Nifty settled below the 25,700 mark in the last session",
+    "Carlsberg India secured Rs 1,102 crore from anchor investors ahead of its IPO opening",
+    "Coal India is considering borehole drilling at the Chinakuri mine following a tragic blast",
+    "India and the EU are decoding a Free Trade Agreement involving duty-free exports and jobs"
   ],
   "stocksInNews": [
     {
@@ -33,7 +33,8 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        1
+        1,
+        9
       ]
     },
     {
@@ -53,40 +54,24 @@
       ]
     },
     {
-      "symbol": "RELIANCE",
-      "sentiment": "Negative",
+      "symbol": "LLOYDSME",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        13
+        2
       ]
     },
     {
-      "symbol": "HCLTECH",
-      "sentiment": "Negative",
+      "symbol": "ICICIPRULI",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        13
-      ]
-    },
-    {
-      "symbol": "INFY",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        13
-      ]
-    },
-    {
-      "symbol": "CANBK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        13
+        2
       ]
     }
   ],
-  "summary": "Indian benchmark indices suffered a sharp drop as Sensex plunged over 900 points and Nifty broke key support levels below 25,700. Concerns over Fed rate hikes hit IT majors while banking stocks faced significant selling pressure. Market participants now look to key support levels around 25,500 and global triggers for recovery clues.",
-  "updatedAt": "2026-12-16T20:02:33.235Z",
+  "summary": "Indian benchmarks are facing significant downward pressure after the Sensex crashed over 900 points due to rising inflation concerns. \nInvestors are closely watching the Carlsberg India IPO launch and the ongoing rescue operations at Coal India's Chinakuri mine. \nMarket sentiment remains cautious as Nifty struggles to maintain support above the 25,500 level.",
+  "updatedAt": "2026-12-16T20:31:51.636Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
@@ -101,15 +86,15 @@
     "anthropic in talks for 17bn financing to purchase nvidia ai chips",
     "chinakuri mine blast wb govt announces rs 97 lakh compensation for each victims family backs cbi probe",
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
-    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
-    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
-    "stock market crash nifty 50 dips 200 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
-    "why markets are falling today sensex slides over 900 points nifty near 25650 three reasons ndtv profit",
+    "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
+    "why markets are falling today sensex slides over 900 points nifty near 25650 three reasons ndtv profit",
+    "inflation concerns continue to drag indian markets sensex plunges nifty loses 234 points the new indian express",
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "sensex tanks 1000 pts intraday nifty below 25650 top factors behind fall business standard",
-    "ahead of market 10 things that will decide stock market action on thursday the economic times",
-    "closing bell 16 december 2026 bears take control of dstreet as bse sensex and nifty 50 tumble due to several headwinds kotak neo",
-    "indices fall as fed ratehike fears hit it banking sector concerns mount business standard"
+    "stock market crash today bse sensex plunges over 900 points nifty50 goes below 25700 top reasons for the times of india",
+    "closing bell 16 december 2026 bears take control of dstreet as bse sensex and nifty 50 tumble due to several headwinds kotak neo"
   ],
   "articles": [
     {
@@ -179,28 +164,10 @@
       "publishedAt": "Wed, 16 Dec 2026 10:50:05 GMT"
     },
     {
-      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
-    },
-    {
-      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
-    },
-    {
-      "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:23:01 GMT"
-    },
-    {
-      "title": "Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbGNYNW41QmVnZHFibnNJZUhYdGNzdWtBTm1LZ0dRd3o0MjM4YUpGR2dDcnV5cHRxZVdTZVQ2Zjhkb1B0LU85Y2E3dDJPclhwYmVEU1c4RExOVmRPMGFOYjE2aWpvNXdlbDRYUmphTGw2bk4xT0FFcERtSzVUWDg1Ync1R2xHeVN5UGZKNkl5TWtPZ05mR3RyZGNrdnFXSDJFblJ6VUNLY0dwSUR2YWhwX281NjhLaHZ5bEd2V2ZGVTIwdzZGZ2k4U3g2S3M4YmZJenhhemEteUhmenJadzhjMXlFNnFoRHViUHlhZGxqam9LdXRPS2NWQjRDNTA1RHNKZXF0YVBmZ1A3RkJZeGlqYk5XMkRMbXdKZjF1Z2pHNNIBpwJBVV95cUxObE9tV2VoUWt2a1RNVVVjY1JaVzdpUmpmY043VlZDcGdJZDVGMEMwM0I1OEtGWGEtMEdkQko1ZXAtbkFkNUl0S3ZmeDQtb2hVZEszR3RvamRQMXZ0U1BnQm95Mkxib2plUFNiamFUT19tYTAzMlRFY0FieWVYWmlxdWVRX0hubWRITm1fWWNURWc4M2UzQ2MzZGZLVzNFWDhaMTM1dGQzTVBGMGFHSVBoVmd1RGt1eVBhMjlZWlJfREZVUjNRMURDYkVfa1N4ZVdPLXdrMTMteWg3ZUZZeDlVNWs0cnRHT0lJZnBFUkhnejkxYkd2RGhvRWNDczZURFVlSXZBeV9SYkZDMEdhUk1oYlMzYmpWSGNJemtKNDU4dFZQaG0ydlFn?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 04:58:37 GMT"
+      "title": "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmdUc3BJLUlscVFoRnk1bkZ3dDFfRjM5b1N6ZTFxYVc4R2xlb29ERjdZb0RxVy02ZXh3OVJNOEotMGpGMDRtcGI2bGRRRFJPTmlOUmFqdnBWYS1XaUFHQlR1SmtaWkRQaTJJWXF2cmtYLVBfeU1JRURXZXA3YWhKbkFxUWp4VHljX0ZiQmpDT29aOUZzVTUtSkxET19ZWGhCcmI4NW0zV3NrS2hTaFgweExiWHNxY0JzbHdvNXZhNmFldTZ1RnNn0gHOAUFVX3lxTE9tNjFSMVhrV2ozUTl2RHc0VFV0ZHd0TW1NNW9xcmFvZG1qWWRaMVQxRzNzOVc5aGJFVUpqQjV6OTZmWWNwNnUyY19VM3M4SkZMUzlPYmhTc2dleFZ3QlVhSjE3RWFfbFZTUGV2WGxNNjhTOTYydk9FalBsYm90d0xsTWRsTEt5Zm5ILWk1bVR6LTRwQjdKM254VEV0YmtnNEYwSmprVjdkbjZRUk84TEdvOVE4TDR2NWVBWVY5RE9QZlUyYVBycDk4TzZ1czBn?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 11:45:26 GMT"
     },
     {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
@@ -209,28 +176,46 @@
       "publishedAt": "Wed, 16 Dec 2026 13:02:30 GMT"
     },
     {
+      "title": "Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbGNYNW41QmVnZHFibnNJZUhYdGNzdWtBTm1LZ0dRd3o0MjM4YUpGR2dDcnV5cHRxZVdTZVQ2Zjhkb1B0LU85Y2E3dDJPclhwYmVEU1c4RExOVmRPMGFOYjE2aWpvNXdlbDRYUmphTGw2bk4xT0FFcERtSzVUWDg1Ync1R2xHeVN5UGZKNkl5TWtPZ05mR3RyZGNrdnFXSDJFblJ6VUNLY0dwSUR2YWhwX281NjhLaHZ5bEd2V2ZGVTIwdzZGZ2k4U3g2S3M4YmZJenhhemEteUhmenJadzhjMXlFNnFoRHViUHlhZGxqam9LdXRPS2NWQjRDNTA1RHNKZXF0YVBmZ1A3RkJZeGlqYk5XMkRMbXdKZjF1Z2pHNNIBpwJBVV95cUxObE9tV2VoUWt2a1RNVVVjY1JaVzdpUmpmY043VlZDcGdJZDVGMEMwM0I1OEtGWGEtMEdkQko1ZXAtbkFkNUl0S3ZmeDQtb2hVZEszR3RvamRQMXZ0U1BnQm95Mkxib2plUFNiamFUT19tYTAzMlRFY0FieWVYWmlxdWVRX0hubWRITm1fWWNURWc4M2UzQ2MzZGZLVzNFWDhaMTM1dGQzTVBGMGFHSVBoVmd1RGt1eVBhMjlZWlJfREZVUjNRMURDYkVfa1N4ZVdPLXdrMTMteWg3ZUZZeDlVNWs0cnRHT0lJZnBFUkhnejkxYkd2RGhvRWNDczZURFVlSXZBeV9SYkZDMEdhUk1oYlMzYmpWSGNJemtKNDU4dFZQaG0ydlFn?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:58:37 GMT"
+    },
+    {
+      "title": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points - The New Indian Express",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWF2eGNOejZTY3E3U0x0T2pRdmxIYkNCZVZiWlpDRldpSjgwbTRiWFlmNno3N3pyNTJaV1R6NkllTEZycWNVLWQxQjgxZlBBV2R0U1lIZjBrZlp5TzJkSXUwYmdrN1E1NEtSZVlOQ2FhY0xiaWxjdldBUVdvU0t2dDI0Y0F5Y3c2ckZKMlNxdzhMTUVnY19VRWptc1p4TGxzVTNfdHpYd05YMTU4RmVvdEFlblVFSUNQcG91VUFTUG1RRTlCTmJRMlFmenZPbUxINGEtaVB1LVB6d9IB5wFBVV95cUxNNUZqaGJWMjhyRk9tbi0zOWtBWkVPZC14eWtiWmduOFE4TXVCYzk4MVZiRUF6T2xydTdaZmZ1ZzBRVENvVDhDMHNoWVBfeFlVTmVEdmw4Z3o2cW5RVkgzN0piMEVpREtodktpWUwwX2RXTW5oajFlZXVrNUNwNUxMalFzMFVoLUpvNlI3Y1lwLURXeC1nblczQW00YUdDUjhiTjJzc2NJaXZIYTl2YzFkTU10cndOM3IyVVphQlJVMlV3dURuTXVaUy1USFdIcHU5bzU1Wlo2VDRYM2JYMkR2Mks3MjQxcGM?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 13:33:09 GMT"
+    },
+    {
+      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+    },
+    {
+      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
+    },
+    {
       "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard",
       "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R0gHbAUFVX3lxTFBmdDQ0bmV0UUxOS2ttMHVEaDVwNHBTYnAwV0hJRWFJVnU5MW1KNFFyTktoQ1Q1MzRlNFRETVBLeE0xT0JRLTNOM1JEanRfMHRGVXgzVXAwdDFoaHZkUS1JX2dxMEZDZkExa2NkdS0xNVpVb0FzQXBLa0gteFc3bWFjNUZEYXo5M3VYLUVValRDUkxnVlRac1J3TlEtRE91cE93ZjIzUlBaUlVHNmRSdEV3bDlfOEtMSzB3eWZPalAxTXhtZ1h6NF9FR2JCQmtWSU1UNFFlWldmTzVfUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 07:47:33 GMT"
     },
     {
-      "title": "Ahead of Market: 10 things that will decide stock market action on Thursday - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEZzMGc2QWJNRFBFTEFjWVIwYl80NmR1M2dKcy1RcHJESUVsajdEakRFREVFa2tyX0xJRjV0emdMX3JweTBidjdpQWZMVkFKTHQzSnZYci04OUNwYUVDSnRYWkw5MjRENVFwRlk2cVF0NEVmTjFJbVNObUlFUU5xU05XVEhveHRxUjdham92T3VkQ0pEQXEyOXRIcWNsNzdSMUZiaEd6VFpkMUxQRko3WVFwYkJzN1pVNGJDRnNDV0xXdnZmeEtKZ3NYZ0E3UHRRMERkbklKTUJHVkpxcmdPVUVn0gHnAUFVX3lxTE9Zb1RIWVQybW9fUlltaFROWjdiTHkwMXdRWGNLNHhpMURZcWgwcmVBTDVpUGhBaVVLVTN6VmhwZVo2T0pock9PeFozMFV2cXg1cWRVWG96aTlUcFNuaUxMTE9EaUJhanJ3cl9kdFRGUFlBczk3UjhYY1pNTWZLbHJZVHk5NnNzMm9KdG1MMVJ0OEZVYUR0WXkwbkFJLUQyM0JIbnBzcWh5WXl4ZEZ2aUdOUWtaZXpYOTg3NHpGTDVkOE1nSVQzUkYzWkFtblNtMC13cEU2UzdTd0R3SFcxUXRrRDdlTmN6bw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 16:10:34 GMT"
+      "title": "Stock market crash today: BSE Sensex plunges over 900 points, Nifty50 goes below 25,700; top reasons for - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbWZSbC1CRGNnOGVXSS1pT1NtR0lZdXRiNzN2bGhoWFNJY05meWp1OFk5SUtpdjFpR0JiOFBtZnY0d3ZUbFI4bnptSERTX0RKS2VHeWtqVzNpaUo3MnBoQ2lqck9VX3hhVjJpcUprdVN5MlRJNWxVMGd6X2xHNl8yWk1vZC02LUZnYmxmYlcxbzJPeTkyUm9aZ1hXbGJNYVMzWTNVUk92TUZaSzd2Z3MtRUVZeGFVLXdOTzBfVzNXX0hyOUZ2a3FVNUZwTXZxRWNKWi16TkVuYWxOaGQ3SDdqYnhWT2hvQVVDV0ZYSE5zUzNIU1JsUUdyOUhfelJzNXZsdmtHTGNKV3FxQdIBjwJBVV95cUxQczBpY2pFM1VWVm9vbEg3S1EzajZXMkRzdE9aalZzNmc3ejRSWHU2ck8xbVpGelhWMUpFS241YjB0NmdYNnJZY3lkUWt0VWVaWUQ3LVdlR1RpTjJmWE9PVmd3Ujc3eEtCVFdEY0NyMndkY2FyM1Z5Wm9Na3I1VlVSa2tVN2lHamRYUlVvdElXNVJSY1NXY0E1U1BiZWhPNW8tbC1pZVgzRXNYY1BPTjVmVEdWcnhFYTRWcnFiWmtmMTVUN3Nza3ExU0dWdGQ0WS1XaXpwMlNiTnZQRGVqNENfSFhPU2VWNmtSMU8wc3dRWnFieWNKQnJWTEcxTUprXzZnNWo0VXBEcVJ4MWZWU2ZV?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:04:00 GMT"
     },
     {
       "title": "Closing Bell, 16 December 2026: Bears Take Control of D-Street as BSE Sensex and Nifty 50 Tumble Due to Several Headwinds - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeURMVzlobzhCQVVrR3VHZDhoaUdRZ2hab1BtZmhnSm9iQ0JJb2xSeUJMRkkyUnJyOVp4VzdOVExaU1lGZEhpdUtoOVVnY2hLNno4TEQzSzRXQTF1dGRfUVo3XzkyeDc2WlpjZjdHWnRBR0NPdzF0U3N3MWtOSk1HTmpDMTlTYnZ1Wlk0TlN4OFBDekdRcGFPSEowc3lVSE9aSm9DVFBxNWNDRTdWeW9aZWhnby1YczdKeFF1WHJQa3h2S0t0a29fb3c3NVVHSW14clNmd25CTDhBQkhBRDl1TmdCWE5CSTFqMFZITWtmUkpWQ1ZP?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 10:54:19 GMT"
-    },
-    {
-      "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLWdxQ20tSnQzbHdiSncyOWw4T2tuOURkQmFlQUltNmluNUE3eXlVSDJDdHhWRWlvYkNZZjNrWS16dWV5NUIyelZCczFMSzJpclliUUpkSlV6eFNfdmYtMC14VGtwM3RTRGNQa3RHWi11T19ZSUlrdUZYaWZUUm9sRi1nVW55NDdQZEs3UUQyM0pfdW91cmpJajFQWG9PQ0NqUHVkdEIybS1EXzJpTUNWZGtvNkNvamJpOVBQUWN3dDJYNmpPeURCelNJUmUxQzV6eXlYUWln0gHbAUFVX3lxTFBFcndiVGhyMjJOR2l6aXhWVmxycEd2dnkxTl9ndXpsSGttTi1tNFlBRkFXTzJDc2pMUkJSZUNGMGVNb0NfYUVmcFdfQ0xINHRtY3hGX1BsdERiTkQ0a2VEbE9ST2NYamRuN243X0xoaEsyU2FRcXdFVlZYMEhDR2JRNnp0LTBLUUJRalc4VFg5Y3dLaVB3OFJNM2VXRkpORkRGaVU4MEN1U3lFbEE2T2kwb0VwOHVlNjZkR3JjWFdoWUxXUmVJaUlpV3d2QXNNa0l4elVseXRhRWQyaw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 17:11:35 GMT"
     }
   ]
 }
