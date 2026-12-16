@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex plunges over 900 points and Nifty drops below 25,700 as IT and banking stocks drag",
+  "headline": "Sensex plunges over 900 points, Nifty dips below 25,700 as IT and banking stocks drag markets",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,70 @@
     "nextOpen": ""
   },
   "why": [
-    "Heavy drag in IT and banking sector stocks pulled down benchmark indices.",
-    "Persistent inflation concerns continued to weigh on investor sentiment.",
-    "Breaching of key support levels intensified selling pressure during the session.",
-    "Broader market weakness reflected cautious investor sentiment ahead of key economic data."
+    "Fears over US Fed rate hikes severely impacted sentiment in IT stocks",
+    "Mounting concerns surrounding the banking sector triggered widespread selling",
+    "Heavyweight market drags like Reliance, Infosys, and HCL Tech pulled down benchmarks",
+    "Bears took firm control of D-Street amid multiple global and domestic market headwinds"
   ],
   "whatHappening": [
-    "Sensex plunged 923 points while Nifty dropped 234 points to settle below 25,700.",
-    "Intraday trading saw Sensex drop below the 84,000 mark and Nifty test near 25,650.",
-    "L&T Finance announced plans to gain returns on AI investments through cross-selling and cost cuts.",
-    "Lupin and Allied Blenders were featured among recommended stock picks for strong returns."
+    "BSE Sensex plunged over 900 points to trade below key support levels",
+    "Nifty 50 dropped more than 200 points to close below the 25,700 mark",
+    "IT and banking indices led the market decline with significant sell-offs",
+    "Analysts recommended selective buys like Lupin and Allied Blenders for Thursday trading"
   ],
   "stocksInNews": [
     {
-      "symbol": "LTF",
+      "symbol": "RELIANCE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "CANBK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "LUPIN",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        8
+      ]
+    },
+    {
+      "symbol": "ALLIEDBL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        8
+      ]
+    },
+    {
+      "symbol": "LTFINANCE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         0
       ]
@@ -30,30 +78,14 @@
     {
       "symbol": "LT",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         4
       ]
-    },
-    {
-      "symbol": "LUPIN",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        8
-      ]
-    },
-    {
-      "symbol": "ALLIED",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        8
-      ]
     }
   ],
-  "summary": "Indian equities experienced a major sell-off on December 16, 2026, with the Sensex plunging over 900 points and Nifty closing below 25,700. The decline was heavily led by IT and banking stocks amid ongoing inflation concerns dragging market performance. Meanwhile, individual stocks such as Lupin, Allied Blenders, and L&T Finance remained in focus due to stock recommendations and strategic business updates.",
-  "updatedAt": "2026-12-16T17:01:43.679Z",
+  "summary": "Indian stock markets experienced a sharp downturn on December 16, with the Sensex tumbling over 900 points and Nifty dipping below 25,700. The crash was driven primarily by severe sell-offs in IT and banking sector heavyweights amid US Fed rate-hike anxieties. Key drags included Reliance Industries, Infosys, HCL Tech, and Canara Bank.",
+  "updatedAt": "2026-12-16T17:31:47.820Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
@@ -70,13 +102,13 @@
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
+    "stock market crash nifty 50 dips 200 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
     "why markets are falling today sensex slides over 900 points nifty near 25650 three reasons ndtv profit",
-    "inflation concerns continue to drag indian markets sensex plunges nifty loses 234 points the new indian express",
     "sensex plunges 923 points nifty drops 234 points as it bank stocks drag markets telegraph india",
-    "stock market today nifty slips 012 sensex loses 143 points multibagg ai",
     "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
     "sensex tanks 1000 pts intraday nifty below 25650 top factors behind fall business standard",
-    "stock market crash today bse sensex drops below 84000 nifty50 gives up 25800 top reasons for fall the times of india"
+    "closing bell 16 december 2026 bears take control of dstreet as bse sensex and nifty 50 tumble due to several headwinds kotak neo",
+    "indices fall as fed ratehike fears hit it banking sector concerns mount business standard"
   ],
   "articles": [
     {
@@ -158,28 +190,22 @@
       "publishedAt": "Wed, 16 Dec 2026 13:02:30 GMT"
     },
     {
+      "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:23:01 GMT"
+    },
+    {
       "title": "Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbGNYNW41QmVnZHFibnNJZUhYdGNzdWtBTm1LZ0dRd3o0MjM4YUpGR2dDcnV5cHRxZVdTZVQ2Zjhkb1B0LU85Y2E3dDJPclhwYmVEU1c4RExOVmRPMGFOYjE2aWpvNXdlbDRYUmphTGw2bk4xT0FFcERtSzVUWDg1Ync1R2xHeVN5UGZKNkl5TWtPZ05mR3RyZGNrdnFXSDJFblJ6VUNLY0dwSUR2YWhwX281NjhLaHZ5bEd2V2ZGVTIwdzZGZ2k4U3g2S3M4YmZJenhhemEteUhmenJadzhjMXlFNnFoRHViUHlhZGxqam9LdXRPS2NWQjRDNTA1RHNKZXF0YVBmZ1A3RkJZeGlqYk5XMkRMbXdKZjF1Z2pHNNIBpwJBVV95cUxObE9tV2VoUWt2a1RNVVVjY1JaVzdpUmpmY043VlZDcGdJZDVGMEMwM0I1OEtGWGEtMEdkQko1ZXAtbkFkNUl0S3ZmeDQtb2hVZEszR3RvamRQMXZ0U1BnQm95Mkxib2plUFNiamFUT19tYTAzMlRFY0FieWVYWmlxdWVRX0hubWRITm1fWWNURWc4M2UzQ2MzZGZLVzNFWDhaMTM1dGQzTVBGMGFHSVBoVmd1RGt1eVBhMjlZWlJfREZVUjNRMURDYkVfa1N4ZVdPLXdrMTMteWg3ZUZZeDlVNWs0cnRHT0lJZnBFUkhnejkxYkd2RGhvRWNDczZURFVlSXZBeV9SYkZDMEdhUk1oYlMzYmpWSGNJemtKNDU4dFZQaG0ydlFn?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 04:58:37 GMT"
     },
     {
-      "title": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points - The New Indian Express",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWF2eGNOejZTY3E3U0x0T2pRdmxIYkNCZVZiWlpDRldpSjgwbTRiWFlmNno3N3pyNTJaV1R6NkllTEZycWNVLWQxQjgxZlBBV2R0U1lIZjBrZlp5TzJkSXUwYmdrN1E1NEtSZVlOQ2FhY0xiaWxjdldBUVdvU0t2dDI0Y0F5Y3c2ckZKMlNxdzhMTUVnY19VRWptc1p4TGxzVTNfdHpYd05YMTU4RmVvdEFlblVFSUNQcG91VUFTUG1RRTlCTmJRMlFmenZPbUxINGEtaVB1LVB6d9IB5wFBVV95cUxNNUZqaGJWMjhyRk9tbi0zOWtBWkVPZC14eWtiWmduOFE4TXVCYzk4MVZiRUF6T2xydTdaZmZ1ZzBRVENvVDhDMHNoWVBfeFlVTmVEdmw4Z3o2cW5RVkgzN0piMEVpREtodktpWUwwX2RXTW5oajFlZXVrNUNwNUxMalFzMFVoLUpvNlI3Y1lwLURXeC1nblczQW00YUdDUjhiTjJzc2NJaXZIYTl2YzFkTU10cndOM3IyVVphQlJVMlV3dURuTXVaUy1USFdIcHU5bzU1Wlo2VDRYM2JYMkR2Mks3MjQxcGM?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 13:33:09 GMT"
-    },
-    {
       "title": "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
       "source": "Telegraph India",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0E2amxBTWtNeVBKbDl1OVgwVVdHYVR5d05rcUNBUGl0OW9xNTQ4LUczTVJCeVFwNk1vWVB6QVc5R0cwR2FmMFdjb1IzckpuZkZmT1dnUDQ1blNvdjFJNllaNnN1LWg3UFhLcXdjWEYzUzlMMnpRVVRjd08yNDRsSU5fcnpnd29HNVRzMEFna1VxbHEtRXlfdEctaTRyN2ZsLWpRN05lM23SAa4BQVVfeXFMT080SzdTWDN1QzFFU1R5UHFCeWYtSm4tZXVKVVY3WVR4MW9aRnplOFMzaHJ5b1Z4bTlJM3JRVkYwMFhOYkYwOTFsWm5ZdlpOWDV6LWlISFhNRGdBVGJRN3l4cUQ0LTFST3JVOG5oWmdGYkFwMlNCWnlOS2Z0VlhjS1lzblE0aWFLX1cxeXpPUmtVYnlWc1VxRWVYdUlLV1Vfc1dLTmUwa0dYX1cwM2Z3?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 10:29:29 GMT"
-    },
-    {
-      "title": "Stock Market Today: Nifty slips 0.12%, Sensex loses 143 points - Multibagg AI",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObm1LX05vdFFxM2JScGJRWEMtbEJ5b0UzWUFyRHdwbzlNb01ySkNsQXcyQTBrMWcyZThrZndWckx2S1hNcVdYcTExdDByU3VYS1FZbkVjaUhNVjJmQkVYblQ4ZmdlV1JuTm1qQ0VGdU9MT1pKSGZ1THhHYWVoTFNoaW1xVWxwVThj?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 11:00:26 GMT"
     },
     {
       "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
@@ -194,10 +220,16 @@
       "publishedAt": "Wed, 16 Dec 2026 07:47:33 GMT"
     },
     {
-      "title": "Stock market crash today: BSE Sensex drops below 84,000, Nifty50 gives up 25,800; top reasons for fall - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbWZSbC1CRGNnOGVXSS1pT1NtR0lZdXRiNzN2bGhoWFNJY05meWp1OFk5SUtpdjFpR0JiOFBtZnY0d3ZUbFI4bnptSERTX0RKS2VHeWtqVzNpaUo3MnBoQ2lqck9VX3hhVjJpcUprdVN5MlRJNWxVMGd6X2xHNl8yWk1vZC02LUZnYmxmYlcxbzJPeTkyUm9aZ1hXbGJNYVMzWTNVUk92TUZaSzd2Z3MtRUVZeGFVLXdOTzBfVzNXX0hyOUZ2a3FVNUZwTXZxRWNKWi16TkVuYWxOaGQ3SDdqYnhWT2hvQVVDV0ZYSE5zUzNIU1JsUUdyOUhfelJzNXZsdmtHTGNKV3FxQdIBjwJBVV95cUxQczBpY2pFM1VWVm9vbEg3S1EzajZXMkRzdE9aalZzNmc3ejRSWHU2ck8xbVpGelhWMUpFS241YjB0NmdYNnJZY3lkUWt0VWVaWUQ3LVdlR1RpTjJmWE9PVmd3Ujc3eEtCVFdEY0NyMndkY2FyM1Z5Wm9Na3I1VlVSa2tVN2lHamRYUlVvdElXNVJSY1NXY0E1U1BiZWhPNW8tbC1pZVgzRXNYY1BPTjVmVEdWcnhFYTRWcnFiWmtmMTVUN3Nza3ExU0dWdGQ0WS1XaXpwMlNiTnZQRGVqNENfSFhPU2VWNmtSMU8wc3dRWnFieWNKQnJWTEcxTUprXzZnNWo0VXBEcVJ4MWZWU2ZV?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:04:00 GMT"
+      "title": "Closing Bell, 16 December 2026: Bears Take Control of D-Street as BSE Sensex and Nifty 50 Tumble Due to Several Headwinds - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeURMVzlobzhCQVVrR3VHZDhoaUdRZ2hab1BtZmhnSm9iQ0JJb2xSeUJMRkkyUnJyOVp4VzdOVExaU1lGZEhpdUtoOVVnY2hLNno4TEQzSzRXQTF1dGRfUVo3XzkyeDc2WlpjZjdHWnRBR0NPdzF0U3N3MWtOSk1HTmpDMTlTYnZ1Wlk0TlN4OFBDekdRcGFPSEowc3lVSE9aSm9DVFBxNWNDRTdWeW9aZWhnby1YczdKeFF1WHJQa3h2S0t0a29fb3c3NVVHSW14clNmd25CTDhBQkhBRDl1TmdCWE5CSTFqMFZITWtmUkpWQ1ZP?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:54:19 GMT"
+    },
+    {
+      "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLWdxQ20tSnQzbHdiSncyOWw4T2tuOURkQmFlQUltNmluNUE3eXlVSDJDdHhWRWlvYkNZZjNrWS16dWV5NUIyelZCczFMSzJpclliUUpkSlV6eFNfdmYtMC14VGtwM3RTRGNQa3RHWi11T19ZSUlrdUZYaWZUUm9sRi1nVW55NDdQZEs3UUQyM0pfdW91cmpJajFQWG9PQ0NqUHVkdEIybS1EXzJpTUNWZGtvNkNvamJpOVBQUWN3dDJYNmpPeURCelNJUmUxQzV6eXlYUWln0gHbAUFVX3lxTFBFcndiVGhyMjJOR2l6aXhWVmxycEd2dnkxTl9ndXpsSGttTi1tNFlBRkFXTzJDc2pMUkJSZUNGMGVNb0NfYUVmcFdfQ0xINHRtY3hGX1BsdERiTkQ0a2VEbE9ST2NYamRuN243X0xoaEsyU2FRcXdFVlZYMEhDR2JRNnp0LTBLUUJRalc4VFg5Y3dLaVB3OFJNM2VXRkpORkRGaVU4MEN1U3lFbEE2T2kwb0VwOHVlNjZkR3JjWFdoWUxXUmVJaUlpV3d2QXNNa0l4elVseXRhRWQyaw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 17:11:35 GMT"
     }
   ]
 }
