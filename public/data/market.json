@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex tanks over 700 points as IT, Auto, and PSU Bank stocks drag market lower",
+  "headline": "Sensex and Nifty tumble over 800 points as IT and PSU banks bleed despite India-US trade deal",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,20 +7,20 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex tumbled over 700 points and Nifty fell below 25,700 during trade on December 16.",
-    "Nifty IT sector slipped 2%, leading market losses alongside Auto and PSU Bank stocks.",
-    "Bank of Maharashtra cracked 10% and Syngene dropped 5% in early trading.",
-    "BSE Sensex dropped up to 800 points as broad market selling pressure intensified."
+    "Sensex and Nifty are experiencing a sharp sell-off with the Nifty IT index slipping 2%",
+    "PSU bank stocks are bleeding, contributing significantly to the intraday market downturn",
+    "Market bulls are not celebrating despite a historic India-US trade deal signed recently",
+    "Heavyweight stocks like Infosys and PowerGrid have emerged as top drags on the indices"
   ],
   "whatHappening": [
-    "Sensex and Nifty face severe selling pressure, dropping below major support levels of 25,800 and 25,700.",
-    "India-US deal provides a 17% tariff edge to export-focused companies like Bharat Forge, Dixon, and Polycab.",
-    "Motilal Oswal maintains a bullish stance on L&T Finance citing AI-led growth prospects.",
-    "In the previous trading session, Sun Pharma and SBI Life emerged as top gainers while Infosys and PowerGrid dragged."
+    "Sensex slumped over 800 points in intraday trade, falling below the 25,800 level",
+    "Bank of Maharashtra shares crashed 10% while Syngene fell by 5% in today's session",
+    "Exporters like Bharat Forge and Dixon stand to gain a 17% tariff edge from the India-US deal",
+    "Nifty 50 dropped below the 25,700 mark as volatility remains high in early trade"
   ],
   "stocksInNews": [
     {
-      "symbol": "MAHABANK",
+      "symbol": "BANKMAHT",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "symbol": "LTF",
+      "symbol": "L&TFH",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
@@ -68,27 +68,11 @@
       ]
     },
     {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        11
-      ]
-    },
-    {
-      "symbol": "SBILIFE",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        11
-      ]
-    },
-    {
       "symbol": "INFY",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        14
+        10
       ]
     },
     {
@@ -96,12 +80,30 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        14
+        10
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        10
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 3/8 sources",
+      "articleIds": [
+        13,
+        14,
+        15
       ]
     }
   ],
-  "summary": "Indian equity benchmarks witnessed sharp selling on December 16, with the Sensex slumping over 700 points and Nifty breaking below 25,700. IT, Auto, and PSU Banking stocks led the market decline, with heavy losses in Bank of Maharashtra and Syngene. However, export-driven stocks like Bharat Forge and Dixon gained attention due to favorable tariff developments in the India-US trade deal.",
-  "updatedAt": "2026-12-16T07:08:12.444Z",
+  "summary": "The Indian stock market is witnessing a major crash today, with the Sensex dropping over 800 points and Nifty falling below 25,700. While IT and PSU banks are leading the decline, exporters like Bharat Forge and Dixon are in focus due to a new India-US trade deal. Despite the broader market weakness, analysts remain bullish on specific stocks like L&T Finance for AI-led growth.",
+  "updatedAt": "2026-12-16T07:31:38.793Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
@@ -115,15 +117,15 @@
     "lt finance shares ailed growth opportunities keep motilal oswal bullish check target price",
     "ipl auction 2027 live updates bidding begins 10 teams gear up for big buys",
     "nvidia stock outlook 2027 why wall street is turning cautious",
-    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "sensex today stock market live sensex tanks 770 pts nifty below 25700 as auto it psu bank stocks drag moneycontrolcom",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "stock market highlights sensex drops 142 points nifty 50 ends at 25900 infosys powergrid bse top drags ndtv profit",
-    "stock market live updates sensex tumbles over 800 pts nifty below 25700 it psu bank stocks bleed the economic times",
     "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
+    "stock market live updates sensex tumbles over 800 pts nifty below 25700 it psu bank stocks bleed the economic times",
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
+    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "sensex today stock market highlights sensex ends 143 pts lower nifty holds just above 25900 oil gas media drag pharma auto gain moneycontrolcom",
+    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
+    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
+    "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit"
   ],
   "articles": [
@@ -188,40 +190,10 @@
       "publishedAt": "Wed, 16 Dec 2026 11:09:52 +0530"
     },
     {
-      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
-    },
-    {
-      "title": "Sensex Today | Stock Market Live: Sensex tanks 770 pts, Nifty below 25,700 as auto, IT, PSU Bank stocks drag - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQjJMejJfR1pSWDRnaUk3Wk1pQk1hbmdPUkpQSkp4czNwWGxFY3NpSlhwNG9IZDYyNUEwQmhyaER2ZTNTWTJPVUwyVXdySHVRUHBrall2QnplR25UZWxLb3YxTmdLcFNTSzlJV1hlLTh1dHk3aVZlRDJvblNaVDZybVdYaTVzWmFJQ3hWU2xEQWhnQ3djYV9lS0ppaTk2MjlQRjJwb2dmTlk0Z2IxdUVIbkxRZGhjMXJpVlRHQXlnTzE4SlN2OUxxRWNJNnBNb3EycFNkNVV6c1pRS1JMUmdtdVVEU216NlhwOW00X2tMQ1d1VEN2WTc4NS1GaGhHWUNwcmIwQm52Vl9vU1ZMS2dnNi02VEZqWlVNb3FDSHdaNFhzbzA?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 07:04:05 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
-    },
-    {
       "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:25:14 GMT"
-    },
-    {
-      "title": "Stock Market Live Updates: Sensex tumbles over 800 pts, Nifty below 25,700; IT, PSU bank stocks bleed - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNN2VtWTBBVmZ2a21VUDhTd0dtS2x0M2NaSkpXOXJwbl9aT3o2VmZYV3Q0SlRzVklCaUpFR2ExRzF6Sng5c21TRHR3SmtzQ2twY1lra2VwQjdtNkNVWmhXMkVuRVhZVTJtWkliMXdMOUFIRGRFUllLOVNxUjBjRUxwX0NyNWx0UUZfS0RuVV93ZXVaQlZwUjJGblpzamtCVHlNRHVxSGRLSElnSTUtV0RmQ2hhTUZoSE5NWmZCN1NUQzctRXU3N3M4UXlmTHg2RHZTRVdwMmNPZVRsbDAtWFBTV2RfMG1WTG5iRXpVcGNQRFk0R3c2X05qSTRxeDdYZzZfdE9NenRKVjdJdDBaRnlKZdIBlgJBVV95cUxNSzRGT0ljMHF0Q0NLSTVsTFdUNF92SEZ2QjVXXzVxTUJjUFRIbTRfcmtodk5OV3FHWVMxLW1qbUplbzBFTHZNNlJGYTg1dWg3R2JORml6QS16N0doLTNRLWhUQWxJYXFCTjNveHo2Z0ozank5WE05aURyX2FYOGdxRHIyRjNNN1lRZzJUZzBzTEYyUndZTWw5X21vWkpfSWU0YVNEMC04Y1JETy15LU9vQk9rbHRWYklKczdhMElJUnJCbVM5bTFVYU9rQldrMF9FLXRIV2tpZ2RFZmV1OGFRVERBajN3T2pwNU9ydVplQ1ZkQVlyUE1TSGZhaFNxaG4xWHV6Mnhha3VVQ2hKaVp6bll4YktkUQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 07:03:45 GMT"
     },
     {
       "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -230,16 +202,46 @@
       "publishedAt": "Wed, 16 Dec 2026 01:23:07 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "title": "Stock Market Live Updates: Sensex tumbles over 800 pts, Nifty below 25,700; IT, PSU bank stocks bleed - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNN2VtWTBBVmZ2a21VUDhTd0dtS2x0M2NaSkpXOXJwbl9aT3o2VmZYV3Q0SlRzVklCaUpFR2ExRzF6Sng5c21TRHR3SmtzQ2twY1lra2VwQjdtNkNVWmhXMkVuRVhZVTJtWkliMXdMOUFIRGRFUllLOVNxUjBjRUxwX0NyNWx0UUZfS0RuVV93ZXVaQlZwUjJGblpzamtCVHlNRHVxSGRLSElnSTUtV0RmQ2hhTUZoSE5NWmZCN1NUQzctRXU3N3M4UXlmTHg2RHZTRVdwMmNPZVRsbDAtWFBTV2RfMG1WTG5iRXpVcGNQRFk0R3c2X05qSTRxeDdYZzZfdE9NenRKVjdJdDBaRnlKZdIBlgJBVV95cUxNSzRGT0ljMHF0Q0NLSTVsTFdUNF92SEZ2QjVXXzVxTUJjUFRIbTRfcmtodk5OV3FHWVMxLW1qbUplbzBFTHZNNlJGYTg1dWg3R2JORml6QS16N0doLTNRLWhUQWxJYXFCTjNveHo2Z0ozank5WE05aURyX2FYOGdxRHIyRjNNN1lRZzJUZzBzTEYyUndZTWw5X21vWkpfSWU0YVNEMC04Y1JETy15LU9vQk9rbHRWYklKczdhMElJUnJCbVM5bTFVYU9rQldrMF9FLXRIV2tpZ2RFZmV1OGFRVERBajN3T2pwNU9ydVplQ1ZkQVlyUE1TSGZhaFNxaG4xWHV6Mnhha3VVQ2hKaVp6bll4YktkUQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 07:14:39 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
+    },
+    {
+      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
     },
     {
       "title": "Sensex Today | Stock Market Highlights: Sensex ends 143 pts lower, Nifty holds just above 25,900; oil & gas, media drag; pharma, auto gain - Moneycontrol.com",
       "source": "Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSGEwRUVGRUtUVkhnRjd6MnBwaUFLRWMwRHZMNVBmMUFERm8zMTMzS2NONWp0YnY0b0h2akFSNG5UNzl3UUxVTGZKRWpHZkRUVmFQVU9Yel9aMF9DdkNHVzI5WEZmMXB6YjR3T1FBdGZxd2tmTDI2NWU3bUhyc1VEdDA3OWxzdGtWSW5fTVBpZVJZYktJeXAyVmRBSG1IWUY1ODBCT1A5SEowengwd3c2azVnZDkzd2p0TEo0VEVNTlAzc292RkRZZVc2N0pCSGo4N1FlQUJFbjlrb3ljb3ZvaHlaOHBCb200QUhxcTNqellxM2Y2ZUhoY0lpcHVMZkhobWhVcXhUOTl4VlI1Vkx0WHJPMG5FeUFlLW1UQzI0NEcwaHfSAagCQVVfeXFMT0QtLWUtX3NkdUlYZXd0Tldzc3NKWEVlb3BsZ3J6OXNZZnlPaDdWTlM2cGFyNVBUTGhteHRKT1k4eUJncHl4ZEZfeV9BT3dGRjBsWUNJYkZ5ZkQ4cG96YmlrNG1Lb3J1MngzWFEydjVqal9OS0syWnpzZkNmaXVhT1llREpOY25mRGsxRHlLajlrLVBrR0NWUkN3UTlHczdKYllsNkg1NXU2V2xaNjFJaEt6bzEzUlNqMnpKWVN4VHVsdUZvYXlxLWpDeTRkLXRQVmZYSVUtb2NVcmRIakQ3UVBfM0JlcHBhTFdOX1ZDVVBBblBaakJybERaUFhzbUd1enc4ZXlEdHV3NjdmTmJlMFVrU3pkVUdMZGgtYnpKb1FyanJNVjZEMTM?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:19:03 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
+    },
+    {
+      "title": "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLTVBTl9WOWtmd1BnWXdqNk5uMHdheFlUOENvYnBpLVFQZFJITmF3NHlEQ18xbWszRU1LMjl0UTFpOVVwZFA2dC1IemNlYm55cG9DcExCMGZ1NENSTFVXbnl6d0RGUUQ4ZnNTUHRKMHBSQzgyTlRoUklrT0VXNWt4cG5xWGFYZWt3QXhlaGRvbnVpbjlpc0Z3VkZCY0pJN3c3ZmZkNHpqUzY3WWkxR1p3a1NJS0ItRHZ0UXc2RDZadk9JX2lxQjhad2NSQmJyVkdfRk5ZVEFzaDJ6X3VfNWtuSkhFZkhoSnpfcmJ0dEw2LWN3Zk5oR0Y1a3A4WDhDOU5KWmfSAYcCQVVfeXFMT0pYZWktejE5a1hBbjJIT1dFbW9Xb2VKajd5a2RWWkdJZEk5b0xBbDUzSG10SzZPZmtEaE53YzAtZmRaUExFWGUxeUNVcXRhcUozeXpTazBnbWF2cXl5R1ozWlhqXzVScHNUMlZ6VHZjZnJYZnBvcHp4VEZKTWNwdEVCUHpRd3I0Q2w0a3FkeHJxRW1hRHlKTjByRFlUZFFmM29rdDdXQ3UwUEhaRkwtWW1GcjFPNXZlODNwUi1HMVRPRHZac0hwcG4tRld4S0VNcTNUMzVkX2dXVHlsYzRpMHNYUTV6T0VDT0RBeUx4dmN4VWQ0dm5DdXdFLTAxMlFGYmZDN0RfQWc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 04:26:21 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
