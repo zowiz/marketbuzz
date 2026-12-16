@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty tumble as IT and PSU bank stocks drag; Bank of Maharashtra tanks 10%",
+  "headline": "Sensex slides 500 points as IT stocks and Bank of Maharashtra drag; Data Patterns surges on dividend news",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,30 +7,60 @@
     "nextOpen": ""
   },
   "why": [
-    "Nifty IT index slipped by 2% dragging the broader market sentiment",
-    "PSU bank stocks witnessed a significant crash of 2-3% in early trade",
-    "The Indian Rupee fell by 11 paise to 92.10 against the U.S. dollar",
-    "Heavyweight technology stocks like Infosys and HCLTech acted as top drags on the indices"
+    "Significant decline in IT heavyweights including Infosys and HCL Technologies",
+    "Bank of Maharashtra shares crashed 10% following early trading sessions",
+    "The Indian Rupee weakened to a low of 92.10 against the U.S. dollar",
+    "Weak global cues and a negative opening indicated by GIFT Nifty"
   ],
   "whatHappening": [
-    "Sensex dropped over 550 points while Nifty fell below the 25,800 mark",
-    "India's flash composite PMI rose to 58.2 in December indicating strong order growth",
-    "Aditya Birla Renewables is set to receive an additional ₹1,500 crore investment from BlackRock",
-    "Gold and silver prices saw a sharp decline, with gold falling by ₹1,100 per 10 grams"
+    "The Sensex dropped over 500 points, falling below the 84,000 mark in early trade",
+    "India's flash composite PMI rose to 58.2 in December, indicating strong order growth",
+    "Data Patterns bucked the market trend, surging 7% on consistent dividend growth news",
+    "HDFC Bank and Maruti Suzuki were highlighted with fresh buy calls offering significant upside"
   ],
   "stocksInNews": [
     {
       "symbol": "MAHABANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
     },
     {
+      "symbol": "DATAPATTNS",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        5,
+        15
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 3/6 sources",
+      "articleIds": [
+        6,
+        9,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 3/6 sources",
+      "articleIds": [
+        6,
+        12,
+        16
+      ]
+    },
+    {
       "symbol": "HDFCBANK",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
@@ -38,46 +68,47 @@
     {
       "symbol": "MARUTI",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
     },
     {
-      "symbol": "DATAPATTNS",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        5
-      ]
-    },
-    {
-      "symbol": "INFY",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "HCLTECH",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
       "symbol": "TRENT",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        6
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        12
+      ]
+    },
+    {
+      "symbol": "CANBK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        12
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        9
       ]
     }
   ],
-  "summary": "The Indian stock market faced a sharp decline today, with the Sensex falling over 550 points and Nifty slipping below 25,800. The downturn was led by a crash in IT and PSU bank stocks, despite positive flash PMI data showing economic expansion. Individual stocks like Bank of Maharashtra saw double-digit losses, while some blue-chips received fresh buy calls.",
-  "updatedAt": "2026-12-16T06:16:29.658Z",
+  "summary": "Indian markets faced heavy selling pressure on December 16, with the Sensex dropping 500 points driven by a slump in IT stocks and a 10% crash in Bank of Maharashtra. Despite the broader downturn, Data Patterns surged 7% on positive dividend news and India's flash PMI showed robust economic activity at 58.2. Investors remain cautious as the rupee hit 92.10 and global cues remained weak.",
+  "updatedAt": "2026-12-16T06:31:52.474Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
@@ -90,16 +121,16 @@
     "stock market today sensex slides 500 points nifty 50 near 25750 infosys hcltech trent among top drags",
     "can gpt63 astra guess your phone password viral x video sparks buzz",
     "gold silver lose shine yellow metal prices fall by rs 1100 white metal rates slump by rs 3200",
-    "stock market today highlights bse sensex ends session flat nse nifty50 closes above 25900 the times of india",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "sensex today stock market live sensex tanks 550 pts nifty below 25800 psu banks it crash 23 auto stocks drag moneycontrolcom",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "stock market highlights sensex drops 142 points nifty 50 ends at 25900 infosys powergrid bse top drags ndtv profit",
-    "stock market live updates sensex drops over 550 pts nifty below 25800 it psu bank stocks bleed the economic times",
-    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
-    "sensex today stock market highlights sensex ends 143 pts lower nifty holds just above 25900 oil gas media drag pharma auto gain moneycontrolcom",
-    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit"
+    "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "stock market crash nifty 50 dips 125 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
+    "premarket 16 december 2026 gift nifty points to weak start indiaeu fta crude oil and global cues remain in focus kotak neo",
+    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
+    "data patterns surges 7 in weak market whats driving defence stock business standard",
+    "stock market today sensex slides 500 points nifty 50 near 25750 infosys hcltech trent among top drags ndtv profit",
+    "closing bell 15 december 2026 bse sensex and nifty 50 end in negative broader markets finish mixed kotak neo",
+    "stock market outlook today 15 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
   ],
   "articles": [
     {
@@ -157,64 +188,64 @@
       "publishedAt": "Wed, 16 Dec 2026 10:21:55 +0530"
     },
     {
-      "title": "Stock Market Today Highlights: BSE Sensex ends session flat, NSE Nifty50 closes above 25,900 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQUVTb3FGblFETFJ6b0lsOTgzQ1pvU3JQV0VmRHh3YTV0TnlOcDY2VjVNN29jSUE1QTliaXIzNXBxanFDbldRYjJxWWEwTUlIb0ZodkFvWTgtYVk0TE5HLUtkU3paM1dfSWdCa1B4OGNuSGwxQlpaeDd4NThPalY5dXpyU3pCLVJzRVdNVGxvcmFoemJNWTVZWXlacm1GeXRlcm9KaEVvYVJvb0dScHV1RmVGT2lHREI0bDl5d2FGbzhrSVhDUGFwNmJBVG9DOHJVa3ROTzJjRmt6MkV0emhuT1prSWc5X1BmeE1yVG1DSzVPLVRKRnNJM2pjaENoN21Vd0xHeG00WnJzMlR5XzMyR3Y1dVdUS0FONDlsLTFoNmw4dkwyWG14eHJVSTM2V2JHOV8ycHRn0gG7AkFVX3lxTFA4NGtxTU45dkVJZHJBMUxvU3NVV3hXcUZhSi1jNzNvZDF6RGVUZ085a0g0ZzJPVkpaWmEzU0RFZjBGU1MxNmE0TzdfS2ZIQlJKdnlmUlVnSmFSd3V2SXZqR0RMa08wTWxDUlotaDRjdXJsZnpLeTY5dDFwRTE1Q2VOdFdSUVJzVUZYeDlJOFI3dnVMZ2JEWGIxVFV5SGtEQ25VR0FjM3dycTBsR2NRNVU3LXhFN3VZcWoyUmJjZzg0M04wTUV4U0NYTkJIRjdEQnNFTmJEUUNBUnFZTHllRzZLUm5QNFVRcnZfWFNxWXFkcHBZcVJsTGdNWHdMZWtfakV2dC11N21BYXFMZk9GYXc1d3NyVFFxTDVqZ0FiUzBWeXJwS3JyT0VBeXNlck16Rm1tNzdjaTNkTWdUQQ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 10:38:25 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
-    },
-    {
-      "title": "Sensex Today | Stock Market Live: Sensex tanks 550 pts, Nifty below 25,800; PSU banks, IT crash 2-3%; auto stocks drag - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQjJMejJfR1pSWDRnaUk3Wk1pQk1hbmdPUkpQSkp4czNwWGxFY3NpSlhwNG9IZDYyNUEwQmhyaER2ZTNTWTJPVUwyVXdySHVRUHBrall2QnplR25UZWxLb3YxTmdLcFNTSzlJV1hlLTh1dHk3aVZlRDJvblNaVDZybVdYaTVzWmFJQ3hWU2xEQWhnQ3djYV9lS0ppaTk2MjlQRjJwb2dmTlk0Z2IxdUVIbkxRZGhjMXJpVlRHQXlnTzE4SlN2OUxxRWNJNnBNb3EycFNkNVV6c1pRS1JMUmdtdVVEU216NlhwOW00X2tMQ1d1VEN2WTc4NS1GaGhHWUNwcmIwQm52Vl9vU1ZMS2dnNi02VEZqWlVNb3FDSHdaNFhzbzDSAagCQVVfeXFMUHhaaUFhNlZPa09tVm1UWUZmWGFxVEIwUWp1azBEZDFVdVN6anljSm41NnBOSW5tNHpiaXNzMWlTOU9OajVKajFraEpLZFNBTVI4Y2VMUDNpTWgweG9uX19rVThNd3dZY0ZwLURvRXhmQ2VlQlk2d0hhRWtQWno5cnpVeVRZZ0lxaHBOQ1IwZHpRUUhMUzNuZVpnWWFNdGZtNkFFOTE5OWtNVUxuOEgxLVFnNU9zVUdkU0VUcWVJekhZLVJ6clE2QTZfdG04SDRXZXdnYjFFNE52NVhSY3M1T1JaRnVNLWhDdExnRXdwY29SWm1UTUNwR0FOc3hFRW56NXpCNF9kajlTSG40czRqYWdHclNqT1RqcEtkd1NoMGlkU1drWDdnVkM?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 06:12:26 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
-    },
-    {
       "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:25:14 GMT"
     },
     {
-      "title": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,800; IT, PSU bank stocks bleed - The Economic Times",
+      "title": "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times",
       "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNN2VtWTBBVmZ2a21VUDhTd0dtS2x0M2NaSkpXOXJwbl9aT3o2VmZYV3Q0SlRzVklCaUpFR2ExRzF6Sng5c21TRHR3SmtzQ2twY1lra2VwQjdtNkNVWmhXMkVuRVhZVTJtWkliMXdMOUFIRGRFUllLOVNxUjBjRUxwX0NyNWx0UUZfS0RuVV93ZXVaQlZwUjJGblpzamtCVHlNRHVxSGRLSElnSTUtV0RmQ2hhTUZoSE5NWmZCN1NUQzctRXU3N3M4UXlmTHg2RHZTRVdwMmNPZVRsbDAtWFBTV2RfMG1WTG5iRXpVcGNQRFk0R3c2X05qSTRxeDdYZzZfdE9NenRKVjdJdDBaRnlKZdIBlgJBVV95cUxNSzRGT0ljMHF0Q0NLSTVsTFdUNF92SEZ2QjVXXzVxTUJjUFRIbTRfcmtodk5OV3FHWVMxLW1qbUplbzBFTHZNNlJGYTg1dWg3R2JORml6QS16N0doLTNRLWhUQWxJYXFCTjNveHo2Z0ozank5WE05aURyX2FYOGdxRHIyRjNNN1lRZzJUZzBzTEYyUndZTWw5X21vWkpfSWU0YVNEMC04Y1JETy15LU9vQk9rbHRWYklKczdhMElJUnJCbVM5bTFVYU9rQldrMF9FLXRIV2tpZ2RFZmV1OGFRVERBajN3T2pwNU9ydVplQ1ZkQVlyUE1TSGZhaFNxaG4xWHV6Mnhha3VVQ2hKaVp6bll4YktkUQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 06:08:42 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLTVBTl9WOWtmd1BnWXdqNk5uMHdheFlUOENvYnBpLVFQZFJITmF3NHlEQ18xbWszRU1LMjl0UTFpOVVwZFA2dC1IemNlYm55cG9DcExCMGZ1NENSTFVXbnl6d0RGUUQ4ZnNTUHRKMHBSQzgyTlRoUklrT0VXNWt4cG5xWGFYZWt3QXhlaGRvbnVpbjlpc0Z3VkZCY0pJN3c3ZmZkNHpqUzY3WWkxR1p3a1NJS0ItRHZ0UXc2RDZadk9JX2lxQjhad2NSQmJyVkdfRk5ZVEFzaDJ6X3VfNWtuSkhFZkhoSnpfcmJ0dEw2LWN3Zk5oR0Y1a3A4WDhDOU5KWmfSAYcCQVVfeXFMT0pYZWktejE5a1hBbjJIT1dFbW9Xb2VKajd5a2RWWkdJZEk5b0xBbDUzSG10SzZPZmtEaE53YzAtZmRaUExFWGUxeUNVcXRhcUozeXpTazBnbWF2cXl5R1ozWlhqXzVScHNUMlZ6VHZjZnJYZnBvcHp4VEZKTWNwdEVCUHpRd3I0Q2w0a3FkeHJxRW1hRHlKTjByRFlUZFFmM29rdDdXQ3UwUEhaRkwtWW1GcjFPNXZlODNwUi1HMVRPRHZac0hwcG4tRld4S0VNcTNUMzVkX2dXVHlsYzRpMHNYUTV6T0VDT0RBeUx4dmN4VWQ0dm5DdXdFLTAxMlFGYmZDN0RfQWc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 04:26:21 GMT"
     },
     {
-      "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+    },
+    {
+      "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
       "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:23:07 GMT"
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:23:01 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "title": "Sensex Today | Stock Market Highlights: Sensex ends 143 pts lower, Nifty holds just above 25,900; oil & gas, media drag; pharma, auto gain - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSGEwRUVGRUtUVkhnRjd6MnBwaUFLRWMwRHZMNVBmMUFERm8zMTMzS2NONWp0YnY0b0h2akFSNG5UNzl3UUxVTGZKRWpHZkRUVmFQVU9Yel9aMF9DdkNHVzI5WEZmMXB6YjR3T1FBdGZxd2tmTDI2NWU3bUhyc1VEdDA3OWxzdGtWSW5fTVBpZVJZYktJeXAyVmRBSG1IWUY1ODBCT1A5SEowengwd3c2azVnZDkzd2p0TEo0VEVNTlAzc292RkRZZVc2N0pCSGo4N1FlQUJFbjlrb3ljb3ZvaHlaOHBCb200QUhxcTNqellxM2Y2ZUhoY0lpcHVMZkhobWhVcXhUOTl4VlI1Vkx0WHJPMG5FeUFlLW1UQzI0NEcwaHfSAagCQVVfeXFMT0QtLWUtX3NkdUlYZXd0Tldzc3NKWEVlb3BsZ3J6OXNZZnlPaDdWTlM2cGFyNVBUTGhteHRKT1k4eUJncHl4ZEZfeV9BT3dGRjBsWUNJYkZ5ZkQ4cG96YmlrNG1Lb3J1MngzWFEydjVqal9OS0syWnpzZkNmaXVhT1llREpOY25mRGsxRHlLajlrLVBrR0NWUkN3UTlHczdKYllsNkg1NXU2V2xaNjFJaEt6bzEzUlNqMnpKWVN4VHVsdUZvYXlxLWpDeTRkLXRQVmZYSVUtb2NVcmRIakQ3UVBfM0JlcHBhTFdOX1ZDVVBBblBaakJybERaUFhzbUd1enc4ZXlEdHV3NjdmTmJlMFVrU3pkVUdMZGgtYnpKb1FyanJNVjZEMTM?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:19:03 GMT"
+      "title": "Pre-Market 16 December 2026: GIFT Nifty Points to Weak Start; India-EU FTA, Crude Oil and Global Cues Remain in Focus - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUW5aTzZ0cHJJdkZMQkFvdzcyT1JzdERkVnZvWFBHaWVKNW5fT2dUOXhBa2Jwa3BCLXNGVmRVV1AtOU1UN2xjWi0wRWtYUUtHZE5nak53dVYtT0RXbTZKUGZXbExNV21QSUl3dnV4eHMzdWdoQld0WkVKQldFX3c3bGxfZC1Ha1JFR01pUXo4YlV0TmFpOXVjUzRPV3FnNXZFb01NZ2R6eGN2UFl6dTY1YUcyaEZhYmQ0cXR1WWZhQ011MFp6RVZlNUc0dHRuRHRqX1FQamdVZktCTllDTjg4QTNYTUkwX2JJMEpueXF3?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 02:45:42 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
+    },
+    {
+      "title": "Data Patterns surges 7% in weak market; what's driving defence stock? - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmg1UlAzWGFUek96b25SYl82cW9ucXBxUXRzWVRZZEUzcl9SMURvdzJfN3lMWjM4WHlsejdESEF4NXVhb2E1bVJ0OS1nSnl0MzVtSGJybXRvbnRJUmNsV0RVV1cybE5jN214MVhhVmVPM0MtQzRWSndESVMtbk5fbk9WMllFcDdKUndYLVc2TlN0OENJeDJpTkRCcVNPbUtMYVRSVmlCb1otMTZkbk92Ym5ySDVacXVOakt5M2ctRnlsNDZGVWNLTTNqcDBHX05IMG9B0gHYAUFVX3lxTE1TNWlDVGN2Nmo2N2taUDhlNWo0d21pN3RzdldRUnNmVXU4d1dqQUhwTUVyNFhCOE5oNElKY19iUTRPWHpoemxMZEVHOHI0TTFGVnZsS0dYc0htUi1ObmEyakEzVnhRQWhKbmwzUnFjTUdqbUpRVnJxeDd0TkhGSXNTcmFmMmpzVTU0SzBSVlpZY0RtSTVSNFI5N1p2S1dfQUg4NmVfTnVUSXRaMnV1cVBfNWZnc3dZbHpaVFlYd2FZZWQ5YW1XWlRtMS12Z1A0c3FFazF4SUwwYQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:20:15 GMT"
+    },
+    {
+      "title": "Stock Market Today: Sensex Slides 500 Points, Nifty 50 Near 25,750; Infosys, HCLTech, Trent Among Top Drags - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:55:39 GMT"
+    },
+    {
+      "title": "Closing Bell, 15 December 2026: BSE Sensex and Nifty 50 End in Negative; Broader Markets Finish Mixed - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTzhXY3FZUEpqTTl1cFh1ZUU4SWVUek5ucGlGYm01QTFrR1hucVcyRnMzaVVkNkxiUjMxZlMzNUJZeFQ3a1RzNlFHRDUyemtCZ0FndnFwTHZvWWdEY2M2ck9zQmlRR3prNWV3NG03bDFEMFAwTFJTZVdwbWFCLS12RjdDWHF5N1g1Tl9BYUtOcldKUkV5R21Gd2RSN1hibEFGeEpLQ0d1Vzd3c1BaV0VfSEgtN0hVSTgtN0xQRkJ5bGtDbGQxTl9lckVISEptaHV3T0tCSV9sWWQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 11:31:17 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNenpLUkpMUlhocnc3VFp5cnIzNldZRF9tbWtkbGF0U0VpbmpNVXp2UW1IRDRYUWxocXpKRFBmMjVfVVhaYkpCMVltOGNCc1FkUkp1VzNSdGtJSXczcUVZVWZxbFRHWEhuN1RTR1FiTTZ2bTktN0Q2RUlpbnkzN3drbTMxY0RYa2VmREFWVTBCUkRfcnZsUXdxdEtDSkFjVjNRcTMtSUpDTEhoSzk4QXVDazNzSkdJZHNiMXNiMndRTlRYc1lYTGk1cEQ5YUplQ2RUNU1ZWmV2MW9qUW04alRzQzV4R1VjLWpyeUZZdUN6R2VXX3k5ZVlsejE4M241YnZWa1QxQ9IBigJBVV95cUxQcUZhM1FmN2VzdmVfaWMzTUxaWTNrN2V0VldXSjVjUkFaS2s2alZqYUlTX1B2Q2txX1ZJUEpfM0tPa1lkRVpEYy0xVHdYQllxOUlvd3BxVFpFNzgtZ0lJaGhWNmlTdk1WY3NBQ1hSX1VaUTdyc3dFcGNTOWRlM3BqZEdaa1NMQjVQTjBqcGc1Yl8xMkpHMG9iN1gxcExXcVAzaUpKUElhbzNudjhqbEJrY2tEWlNYMGZoTG9pcTVyMm84SkJKbE56ODdDUU5OY0tDZmJORzRhTzlTUXdFSVRiank2QlF6OVNNa3lBdUhxZ3dTNlZnSTI0ai1ESC1JaGlOMmYzamJ3NklMUQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:20:00 GMT"
     }
   ]
 }
