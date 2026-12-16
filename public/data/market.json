@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex plunges over 900 points, Nifty dips below 25,700 as IT and banking stocks drag markets",
+  "headline": "Sensex drops 923 points and Nifty falls below 25,700 as IT and banking stocks drag market",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,28 +7,20 @@
     "nextOpen": ""
   },
   "why": [
-    "Fears over US Fed rate hikes severely impacted sentiment in IT stocks",
-    "Mounting concerns surrounding the banking sector triggered widespread selling",
-    "Heavyweight market drags like Reliance, Infosys, and HCL Tech pulled down benchmarks",
-    "Bears took firm control of D-Street amid multiple global and domestic market headwinds"
+    "Fears over US Federal Reserve rate hikes weighed heavily on IT stocks",
+    "Mounting concerns surrounding the banking sector dragged down key financial heavyweights",
+    "Major drags such as RIL, HCL Tech, Infosys, and Canara Bank pulled benchmarks down",
+    "Bears dominated D-Street causing Sensex to plunge over 900 points during the day"
   ],
   "whatHappening": [
-    "BSE Sensex plunged over 900 points to trade below key support levels",
-    "Nifty 50 dropped more than 200 points to close below the 25,700 mark",
-    "IT and banking indices led the market decline with significant sell-offs",
-    "Analysts recommended selective buys like Lupin and Allied Blenders for Thursday trading"
+    "Sensex plunged 923 points while Nifty 50 dropped 234 points to close below 25,700",
+    "India and the European Union signed a Free Trade Agreement (FTA)",
+    "Ten Indian stocks with major European exposure, including TCS and Aurobindo Pharma, came into focus following the FTA deal",
+    "Bima Sugam was brought to life with the beta launch of new car and two-wheeler insurance coverage"
   ],
   "stocksInNews": [
     {
       "symbol": "RELIANCE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        13
-      ]
-    },
-    {
-      "symbol": "INFY",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
@@ -44,6 +36,14 @@
       ]
     },
     {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
       "symbol": "CANBK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
@@ -52,53 +52,37 @@
       ]
     },
     {
-      "symbol": "LUPIN",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        8
-      ]
-    },
-    {
-      "symbol": "ALLIEDBL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        8
-      ]
-    },
-    {
-      "symbol": "LTFINANCE",
+      "symbol": "TCS",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        0
+        7
       ]
     },
     {
-      "symbol": "LT",
+      "symbol": "AUROPHARMA",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        4
+        7
       ]
     }
   ],
-  "summary": "Indian stock markets experienced a sharp downturn on December 16, with the Sensex tumbling over 900 points and Nifty dipping below 25,700. The crash was driven primarily by severe sell-offs in IT and banking sector heavyweights amid US Fed rate-hike anxieties. Key drags included Reliance Industries, Infosys, HCL Tech, and Canara Bank.",
-  "updatedAt": "2026-12-16T17:31:47.820Z",
+  "summary": "Indian benchmark indices tumbled on 16 December 2026, with Sensex shedding over 900 points and Nifty closing below 25,700. The decline was largely driven by heavy selling in IT and banking stocks amid US Fed rate-hike concerns. Meanwhile, India signed a landmark Free Trade Agreement with the EU, spotlighting stocks with significant European business exposure.",
+  "updatedAt": "2026-12-16T18:02:57.726Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
-    "lt finance eyes returns on ai investments through crossselling cost cuts",
-    "indiaeu fta opens new farm export avenues phytosanitary concerns remain",
-    "how 2 indianorigin men landed in us police net over 200million nvidia chip theft",
-    "bengal coal mine blast all 18 bodies recovered australian expert arrives",
-    "he made 7 spelling mistakes in his job application a m naik went on to build a rs 59 lakh crore lt",
-    "tara sutaria breaks silence on ap dhillon controversy they tried to misinterpret our hug",
-    "rs 34317 on dhaniya rs 359 lakh on cat food wildest things indians ordered on instamart in 2026",
-    "india belgium upgrade ties to strategic partnership during modi visit",
-    "market trading guide lupin allied blenders among 5 stocks to buy on thursday for strong returns",
-    "government job aspirants in jharkhand to go on indefinite strike from december 17",
+    "starlink applies for experimental spectrum to test indiamade user terminals",
+    "a historic turning point in indiaeu relations says modi as fta is signed",
+    "bengaluru taxi drivers attack green sm electric cab driver assaulted video goes viral",
+    "google launches gemini titanium a cyberdefence ai so powerful its kept behind locked doors",
+    "budget 2027 gen z is ditching fds for stocks but do they know the tax rules",
+    "tmc moves to disqualify 21 mps including kirti azad over defying party whip",
+    "beta launch of new car 2wheeler cover brings bima sugam to life",
+    "indiaeu fta tcs to aurobindo pharma 10 stocks with big europe exposure to watch on thursday",
+    "indiaeu fta signed from cars to wine heres what gets cheaper for you and what doesnt",
+    "udta teer ott release when and where to watch ayushmann khurranas spy comedy with sara ali khan",
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
@@ -112,64 +96,64 @@
   ],
   "articles": [
     {
-      "title": "L&T Finance eyes returns on AI investments through cross-selling, cost cuts",
+      "title": "Starlink applies for experimental spectrum to test India-made user terminals",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/l-t-finance-eyes-returns-on-ai-investments-through-cross-selling-cost-cuts-126121601315_1.html",
-      "publishedAt": "Wed, 16 Dec 2026 22:01:49 +0530"
+      "link": "https://www.thehindu.com/business/Industry/starlink-applies-for-experimental-spectrum-to-test-india-made-user-terminals/article71824342.ece",
+      "publishedAt": "Wed, 16 Dec 2026 23:01:40 +0530"
     },
     {
-      "title": "India-EU FTA opens new farm export avenues, phytosanitary concerns remain",
+      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/economy/news/india-eu-fta-opens-new-farm-export-avenues-phytosanitary-concerns-remain-126121601512_1.html",
-      "publishedAt": "Wed, 16 Dec 2026 21:53:00 +0530"
+      "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+      "publishedAt": "Wed, 16 Dec 2026 22:41:06 +0530"
     },
     {
-      "title": "How 2 Indian-Origin Men Landed In US Police Net Over $200-Million Nvidia Chip Theft",
+      "title": "Bengaluru Taxi Drivers Attack Green SM Electric Cab, Driver Assaulted; Video Goes Viral",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/how-2-indian-origin-men-landed-in-us-police-net-over-200-million-nvidia-chip-theft-12474382#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 21:52:20 +0530"
+      "link": "https://www.ndtvprofit.com/india/bengaluru-taxi-drivers-attack-green-sm-electric-cab-driver-assaulted-video-goes-viral-12474636#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:35:35 +0530"
     },
     {
-      "title": "Bengal coal mine blast: All 18 bodies recovered, Australian expert arrives",
+      "title": "Google Launches Gemini Titanium, A Cyber-Defence AI So Powerful It's Kept Behind Locked Doors",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-ten-more-bodies-located-126121600253_1.html",
-      "publishedAt": "Wed, 16 Dec 2026 21:47:12 +0530"
+      "link": "https://www.ndtvprofit.com/technology/google-launches-gemini-titanium-a-cyber-defence-ai-so-powerful-its-kept-behind-locked-doors-12474437#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:28:18 +0530"
     },
     {
-      "title": "He Made 7 Spelling Mistakes In His Job Application. A M Naik Went On To Build A Rs 5.9 Lakh Crore L&T",
+      "title": "Budget 2027: Gen Z Is Ditching FDs For Stocks, But Do They Know The Tax Rules?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/rejected-for-his-english-a-m-naik-went-on-to-build-l-t-into-a-rs-5-9-lakh-crore-giant-12474266#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 21:45:46 +0530"
+      "link": "https://www.ndtvprofit.com/business/budget-2027-gen-z-is-ditching-fds-for-stocks-but-do-they-know-the-tax-rules-12472637#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:25:38 +0530"
     },
     {
-      "title": "Tara Sutaria Breaks Silence On AP Dhillon Controversy: 'They Tried To Misinterpret' Our Hug",
+      "title": "TMC Moves To Disqualify 21 MPs, Including Kirti Azad, Over Defying Party Whip",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/tara-sutaria-breaks-silence-on-ap-dhillon-controversy-they-tried-to-misinterpret-our-hug-12474309#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 21:39:26 +0530"
+      "link": "https://www.ndtvprofit.com/india/tmc-moves-to-disqualify-21-mps-including-kirti-azad-over-defying-party-whip-12474497#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:25:03 +0530"
     },
     {
-      "title": "Rs 34,317 On Dhaniya, Rs 3.59 Lakh On Cat Food: Wildest Things Indians Ordered On Instamart In 2026",
+      "title": "Beta launch of new car, 2-wheeler cover brings Bima Sugam to life",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/lifestyle/rs-34-317-on-dhaniya-rs-3-59-lakh-on-cat-food-the-wildest-things-indians-ordered-on-instamart-in-2026-12473832#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 21:35:26 +0530"
+      "link": "https://www.thehindu.com/business/Industry/beta-launch-of-new-car-2-wheeler-cover-brings-bima-sugam-to-life/article71824080.ece",
+      "publishedAt": "Wed, 16 Dec 2026 22:17:54 +0530"
     },
     {
-      "title": "India, Belgium upgrade ties to Strategic Partnership during Modi visit",
+      "title": "India-EU FTA: TCS To Aurobindo Pharma - 10 Stocks With Big Europe Exposure To Watch On Thursday",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601485_1.html",
-      "publishedAt": "Wed, 16 Dec 2026 21:33:41 +0530"
+      "link": "https://www.ndtvprofit.com/markets/india-eu-trade-deal-fta-tcs-aurobindo-pharma-among-10-stocks-with-big-europe-exposure-to-watch-on-thursday-12474496#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:15:14 +0530"
     },
     {
-      "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
+      "title": "India-EU FTA Signed: From Cars To Wine, Here's What Gets Cheaper For You And What Doesn't",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
-      "publishedAt": "Wed, 16 Dec 2026 21:31:21 +0530"
+      "link": "https://www.ndtvprofit.com/business/india-eu-fta-signed-from-cars-to-wine-heres-what-gets-cheaper-for-you-and-what-doesnt-12474526#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:10:51 +0530"
     },
     {
-      "title": "Government Job Aspirants In Jharkhand To Go On Indefinite Strike From December 17",
+      "title": "Udta Teer OTT Release: When And Where To Watch Ayushmann Khurrana's Spy Comedy With Sara Ali Khan",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/government-job-aspirants-in-jharkhand-to-go-on-indefinite-strike-from-december-17-12474289#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 21:27:02 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/udta-teer-ott-release-when-and-where-to-watch-ayushmann-khurranas-spy-comedy-with-sara-ali-khan-12474490#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 22:07:16 +0530"
     },
     {
       "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
