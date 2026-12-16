@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex plunges 923 points and Nifty drops below 25,700 dragged by IT and bank stocks",
+  "headline": "Sensex Plunges 923 Points Dragged by IT and Banking Sell-Off",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,54 @@
     "nextOpen": ""
   },
   "why": [
-    "Heavy selling pressure in IT and banking sector heavyweights.",
-    "Bulls failing to rally market despite a big trade breakthrough.",
-    "Intraday sell-off pushing Nifty below 25,650 support levels.",
-    "Major drags from major blue-chip stocks like Reliance, HCL Tech, and Infosys."
+    "Heavy sell-off in IT and banking sector stocks dragged benchmark indices down.",
+    "Drought fears and rising oil prices weakened investor sentiment.",
+    "Higher US yields and falling Indian bond prices weighed on the market.",
+    "Lack of buying momentum despite a major trade breakthrough."
   ],
   "whatHappening": [
-    "Sensex plummeted 923 points while Nifty 50 ended at 25,667.",
-    "Bank of Maharashtra plunged 9% while Sun Pharma bucked the trend, rising 2%.",
-    "SEBI directed brokers and stock exchanges to stop publishing IPO Grey Market Premium.",
-    "SEBI announced tighter rules on bullion vaults for Gold ETFs starting January 7."
+    "Sensex tumbled over 900 points while Nifty 50 closed below the 25,700 mark.",
+    "Nifty PSU Bank index slipped to a one-month low during intraday trade.",
+    "InCred Holdings shares rebounded to finish 8.5% higher after a muted market debut.",
+    "Veritas Finance shares plummeted nearly 11% on its stock market listing."
   ],
   "stocksInNews": [
     {
+      "symbol": "MAHLIFE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "NXST",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        7
+      ]
+    },
+    {
+      "symbol": "INCRED",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "VERITAS",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
       "symbol": "RELIANCE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         13
       ]
@@ -30,7 +62,7 @@
     {
       "symbol": "HCLTECH",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         13
       ]
@@ -38,7 +70,7 @@
     {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         13
       ]
@@ -46,128 +78,104 @@
     {
       "symbol": "CANBK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         13
       ]
-    },
-    {
-      "symbol": "MAHABANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "VISHALMEGA",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        7
-      ]
     }
   ],
-  "summary": "Indian benchmark indices suffered a sharp drop on December 16, 2026, with the Sensex plunging 923 points and Nifty 50 settling at 25,667.\nBroad-based drag from banking and IT stocks led the sharp decline, though pharma stocks like Sun Pharma traded higher.\nRegulatory updates saw SEBI move to ban IPO Grey Market Premium publishing and tighten rules on Gold ETF bullion vaults.",
-  "updatedAt": "2026-12-16T13:05:05.278Z",
+  "summary": "Indian benchmark indices suffered a sharp decline as the Sensex plunged over 900 points and Nifty fell below 25,700. Major drags included IT heavyweights and banking stocks like Reliance, Infosys, and Canara Bank. Meanwhile, InCred Holdings bounced back 8.5% post-debut while Veritas Finance plunged 11% on listing.",
+  "updatedAt": "2026-12-16T14:02:19.536Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
-    "why children fall sick during seasonal changes and when parents should worry",
-    "saurav das passport row birthplace fathers identity questioned by passport office in delhi high court",
-    "gold silver prices tank 30 from alltime peak in 2026 but indian gold etfs buck the global trend heres why",
-    "nahid rana becomes first bangladesh player to bag ipl contract after mustafizur controversy",
-    "is the gold behind your etf really there sebi tightens rules on bullion vaults from jan 7",
-    "srh squad for ipl 2027 complete list of sunrisers hyderabad players after auction",
-    "who was kamal kishore sharma mohali congress chief shot dead in chandigarh",
-    "vishal mega mart among 5 stocks hitting 52week low slipped up to 17 in a month",
-    "sebi asks brokers exchanges to stop publishing ipo grey market premium",
-    "ipl auction 2027 live updates nahid rana sold for rs 15 crores become highestpaid bangladeshi player in ipl history",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
+    "drought fears it selloff drag sensex 923 points nifty psu bank index slips to onemonth low",
+    "india swaps fiscal 2028maturity bonds with central bank for longerdated securities",
+    "hsbc takes 85 billion equity hit in change to how it values bocom stake",
+    "veritas finance shares drop nearly 11 pc in market debut trade",
+    "incred holdings shares bounce back after tepid debut end 85 pc higher",
+    "indias ipo fundraising hits record for third straight year on mega issues sips",
+    "mahindra lifespace leases 41acre chennai land parcel to princeton digital group",
+    "nexus select trust acquires city centre mall in patna from ambuja neotia group for rs 975 cr",
+    "dow jones live updates us stocks rebound as ai trade recovers ahead of economic data",
+    "indian bonds fall hit by higher oil prices us yields",
+    "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
     "stock market crash nifty 50 dips 200 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
+    "why markets are falling today sensex slides over 900 points nifty near 25650 three reasons ndtv profit",
     "sensex plunges 923 points nifty drops 234 points as it bank stocks drag markets telegraph india",
-    "stock market highlights sensex ends 923 points lower nifty 50 at 25667 bank of maharashtra cracks 9 sun pharma up 2 ndtv profit",
+    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "sensex tanks 1000 pts intraday nifty below 25650 top factors behind fall business standard",
     "why is market falling today sensex tumbles over 900 points nifty ends below 25700 4 key factors behind the economic times",
-    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "big trade breakthrough no stock market rally 10 reasons why sensex nifty bulls arent jumping with joy the economic times"
   ],
   "articles": [
     {
-      "title": "Why Children Fall Sick During Seasonal Changes And When Parents Should Worry",
+      "title": "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/lifestyle/why-children-fall-sick-during-seasonal-changes-and-when-parents-should-worry-12473161#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 18:11:46 +0530"
+      "link": "https://www.thehindu.com/business/markets/drought-fears-it-sell-off-drag-sensex-923-points-nifty-psu-bank-index-slips-to-one-month-low/article71823000.ece",
+      "publishedAt": "Wed, 16 Dec 2026 19:10:13 +0530"
     },
     {
-      "title": "Saurav Das Passport Row: Birthplace, Father's Identity Questioned By Passport Office In Delhi High Court",
+      "title": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/saurav-das-passport-row-birthplace-fathers-identity-questioned-by-passport-office-in-delhi-high-court-12473131#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 18:11:40 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:58:42 +0530"
     },
     {
-      "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here’s why",
+      "title": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
-      "publishedAt": "Wed, 16 Dec 2026 18:07:05 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:56:58 +0530"
     },
     {
-      "title": "Nahid Rana Becomes First Bangladesh Player To Bag IPL Contract After Mustafizur Controversy",
+      "title": "Veritas Finance shares drop nearly 11 pc in market debut trade",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/nahid-rana-becomes-first-bangladesh-player-to-bag-ipl-contract-after-mustafizur-controversy-12472969#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:58:37 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:54:33 +0530"
     },
     {
-      "title": "Is The Gold Behind Your ETF Really There? SEBI Tightens Rules On Bullion Vaults From Jan 7",
+      "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/is-the-gold-behind-your-etf-really-there-sebi-tightens-rules-on-bullion-vaults-from-jan-7-12473046#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:55:39 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:51:47 +0530"
     },
     {
-      "title": "SRH Squad For IPL 2027: Complete List Of Sunrisers Hyderabad Players After Auction",
+      "title": "India’s IPO fundraising hits record for third straight year on mega issues, SIPs",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/srh-squad-for-ipl-2027-complete-list-of-sunrisers-hyderabad-players-after-auction-12472854#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:51:22 +0530"
+      "link": "https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+      "publishedAt": "Wed, 16 Dec 2026 18:50:41 +0530"
     },
     {
-      "title": "Who Was Kamal Kishore Sharma? Mohali Congress Chief Shot Dead In Chandigarh",
+      "title": "Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/who-was-kamal-kishore-sharma-mohali-congress-chief-shot-dead-in-chandigarh-12472584#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:43:12 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:46:38 +0530"
     },
     {
-      "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
+      "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
-      "publishedAt": "Wed, 16 Dec 2026 17:38:47 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:43:16 +0530"
     },
     {
-      "title": "SEBI Asks Brokers, Exchanges To Stop Publishing IPO Grey Market Premium",
+      "title": "Dow Jones Live Updates: US stocks rebound as AI trade recovers ahead of economic data",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/sebi-asks-brokers-exchanges-to-stop-publishing-ipo-grey-market-premium-12472949#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:37:13 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-oracle-anthropic-meta-microsoft-chip-ai-golman-sachs-inflation-gold-brent-crude-oil-prices-december-16-2026/liveblog/136792000.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:32:52 +0530"
     },
     {
-      "title": "IPL Auction 2027 Live Updates: Nahid Rana Sold For Rs 15 Crores, Become Highest-Paid Bangladeshi Player In IPL History",
+      "title": "Indian bonds fall, hit by higher oil prices, US yields",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/ipl-2027-auction-live-updates-full-list-of-players-sold-unsold-mi-csk-rcb-kkr-gt-and-final-squads-12470607#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 17:36:21 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms",
+      "publishedAt": "Wed, 16 Dec 2026 18:25:19 +0530"
     },
     {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
+      "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbmQyNmx3cTkzajAwTTZNdHdPOGx1ZndSc3EtaEZ1NmpUem5KbjJmdnNHRnBZMVRHZzZJaDNmRG1IS18yVnZORXEwaFZESmdEX1JydkU3YVNqYnpKMGxVR0dvckF0c1E5TEIyYl9QTk1ZUWJpelQxbVM3bWFWX3AzcUw1OUNIbE5pbWczN21wSU9idlN6N1FhZFhwRFlPLWZMdHlrSzZ5VVBBTDVrcjBiZUd1VWFLR3RMYVVTQ3VaSkFyRUx0M3hLemw3U2JncEtWRmdnOXBvai1rSm1hLUItZXMyMm16RmtZajZKTVBzRk1hVE5DZmR5ZGM0Y0pxMWdPQXluLUlZSllQS2h0M2NXRHlZbnFBaktjcklod0p5OEltbHdmSUR0aC0wR1NPQ2RnQXB4bGVtT2VEQdIBvwJBVV95cUxPUzcyMlFlQk5GaG5vZ0lReVZfUXZyNzFFdDhGSndZaWYwelMzNFdKMEp2MXR4dUFySDVFazV6N3J4UG1hZml6SzF4Yzd2MlNLNTJWMjRLNDJBc0Y1VXd6TFNLYmpzSmJ0LXFHSUNFT0tVUEg0WnB0OV9ybnNqX1ZZbE9zYkJRZGVya1JpTTRTVzhPaEVqYjRFZlFMWGUtVVpmRjVuWHpBX2hSMExycUxHQnp6SkJKV3ZKMTNzN0w4bHlvbnhlcVhVNVVFZVBXbjUtdXNQdWhSc1VSUWFINVlwN0kzX050WmplOUZHWVFoWGszeGtSMjBvX3dGejRQOFk5d1VvbUNzdlI2dXMxTnI3MUtjN2hFSk4yd1V5aXh3MXg4bTVqY1ZKZlF0R0M3N0hBdjNsVWNLaXZ0cmQ4QjZ3?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:50:05 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
@@ -188,21 +196,27 @@
       "publishedAt": "Wed, 16 Dec 2026 05:23:01 GMT"
     },
     {
+      "title": "Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbGNYNW41QmVnZHFibnNJZUhYdGNzdWtBTm1LZ0dRd3o0MjM4YUpGR2dDcnV5cHRxZVdTZVQ2Zjhkb1B0LU85Y2E3dDJPclhwYmVEU1c4RExOVmRPMGFOYjE2aWpvNXdlbDRYUmphTGw2bk4xT0FFcERtSzVUWDg1Ync1R2xHeVN5UGZKNkl5TWtPZ05mR3RyZGNrdnFXSDJFblJ6VUNLY0dwSUR2YWhwX281NjhLaHZ5bEd2V2ZGVTIwdzZGZ2k4U3g2S3M4YmZJenhhemEteUhmenJadzhjMXlFNnFoRHViUHlhZGxqam9LdXRPS2NWQjRDNTA1RHNKZXF0YVBmZ1A3RkJZeGlqYk5XMkRMbXdKZjF1Z2pHNNIBpwJBVV95cUxObE9tV2VoUWt2a1RNVVVjY1JaVzdpUmpmY043VlZDcGdJZDVGMEMwM0I1OEtGWGEtMEdkQko1ZXAtbkFkNUl0S3ZmeDQtb2hVZEszR3RvamRQMXZ0U1BnQm95Mkxib2plUFNiamFUT19tYTAzMlRFY0FieWVYWmlxdWVRX0hubWRITm1fWWNURWc4M2UzQ2MzZGZLVzNFWDhaMTM1dGQzTVBGMGFHSVBoVmd1RGt1eVBhMjlZWlJfREZVUjNRMURDYkVfa1N4ZVdPLXdrMTMteWg3ZUZZeDlVNWs0cnRHT0lJZnBFUkhnejkxYkd2RGhvRWNDczZURFVlSXZBeV9SYkZDMEdhUk1oYlMzYmpWSGNJemtKNDU4dFZQaG0ydlFn?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:58:37 GMT"
+    },
+    {
       "title": "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
       "source": "Telegraph India",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0E2amxBTWtNeVBKbDl1OVgwVVdHYVR5d05rcUNBUGl0OW9xNTQ4LUczTVJCeVFwNk1vWVB6QVc5R0cwR2FmMFdjb1IzckpuZkZmT1dnUDQ1blNvdjFJNllaNnN1LWg3UFhLcXdjWEYzUzlMMnpRVVRjd08yNDRsSU5fcnpnd29HNVRzMEFna1VxbHEtRXlfdEctaTRyN2ZsLWpRN05lM23SAa4BQVVfeXFMT080SzdTWDN1QzFFU1R5UHFCeWYtSm4tZXVKVVY3WVR4MW9aRnplOFMzaHJ5b1Z4bTlJM3JRVkYwMFhOYkYwOTFsWm5ZdlpOWDV6LWlISFhNRGdBVGJRN3l4cUQ0LTFST3JVOG5oWmdGYkFwMlNCWnlOS2Z0VlhjS1lzblE0aWFLX1cxeXpPUmtVYnlWc1VxRWVYdUlLV1Vfc1dLTmUwa0dYX1cwM2Z3?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 10:29:29 GMT"
     },
     {
-      "title": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 10:29:06 GMT"
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 07:28:23 GMT"
     },
     {
       "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard",
       "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R0gHbAUFVX3lxTFBmdDQ0bmV0UUxOS2ttMHVEaDVwNHBTYnAwV0hJRWFJVnU5MW1KNFFyTktoQ1Q1MzRlNFRETVBLeE0xT0JRLTNOM1JEanRfMHRGVXgzVXAwdDFoaHZkUS1JX2dxMEZDZkExa2NkdS0xNVpVb0FzQXBLa0gteFc3bWFjNUZEYXo5M3VYLUVValRDUkxnVlRac1J3TlEtRE91cE93ZjIzUlBaUlVHNmRSdEV3bDlfOEtMSzB3eWZPalAxTXhtZ1h6NF9FR2JCQmtWSU1UNFFlWldmTzVfUQ?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 07:47:33 GMT"
     },
     {
@@ -212,13 +226,7 @@
       "publishedAt": "Wed, 16 Dec 2026 04:29:49 GMT"
     },
     {
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 07:28:23 GMT"
-    },
-    {
-      "title": "Big trade breakthrough, no stock market rally: 10 reasons why Sensex, Nifty bulls aren't jumping with joy? - The Economic Times",
+      "title": "Big trade breakthrough, no stock market rally: 10 reasons why Sensex, Nifty bulls aren't jumping with joy - The Economic Times",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWUpYRUxnWmtEVG1lSzgtRHllS2RDajRteUFsTlA3cFpwb0RRZ3VCVUZHLW1YVU1SNHZmeTZoNUNfLWVSZ2x6dkNKWG5IQzNRVnpnMHo2WDdOc29XRnRaOUFGV3g3TVJkNGw5UDZxNnlfb3ZvX2FFRmFXUEdhWWktbUJsQ29XOGZacFZVOTNwbXpKUXJkNmw2N0pxYlpkVW9ZM3dPOXpQN0Y1WGJQT1hpckQ4b3Z3empXcVJJUy1qQy16SUNIcnBFTFFTYmxpMTNYZ3c5UURnSWtYMzJYdEpha2JvckMyb2JGWXE5a3RmZTFTOUVfQ3d0R1RQUFNQUzBsa3V3TWVR0gGLAkFVX3lxTE0tYlp1dkFXaHdxZGtwZ01UZWZkUnFpNlN1azE0VlQ0ZTctRzB6UmJRR21POHlpdU41TUt6c0xvRkwyOThaTXUyYVZxSkhZSFFWbVVTNkpaem9qN1gyTmltR3FVVGg4SVVRTjhSSnFoelpyZmJLcUxtUU1rajZRVkM4bkM3ZmpqdHlmWVMyRjBvdm91S0xka0FiSEJNRkhBd1VuenBlMDVNV3ZpbER4TjVSZ1hoZHJHWjdaT011MzJZcWRoZDV2QWwxQWRoeHg3a2g2V09pRzlNaDNnWjhHVkY2M1hoWVRlMkgyaXVFMXZST204WEZNdnNUX3gtcElhMHIxZTZyM2ZuQWQxVQ?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 05:52:58 GMT"
