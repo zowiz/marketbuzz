@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex plunges over 900 points as IT and banking stocks drag Nifty below 25,700",
+  "headline": "Sensex plunges over 900 points and Nifty slips below 25,700 amid IT and banking selloff",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,31 +7,63 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex plunged over 900 points and Nifty settled below 25,700 due to multiple headwinds.",
-    "Fears over US Fed rate hikes severely impacted the IT sector.",
-    "Mounting concerns regarding the banking sector weighed down benchmark indices.",
-    "Heavyweight stocks including Reliance Industries, HCL Tech, Infosys, and Canara Bank acted as major drags."
+    "Fears over US Fed rate hikes weighed heavily on IT stock sentiments.",
+    "Concerns mounted across the banking sector leading to broad-based selling.",
+    "Heavyweight stocks including RIL, HCL Tech, Infosys, and Canara Bank dragged down benchmark indices.",
+    "Bears maintained firm control on Dalal Street due to compounding global and domestic headwinds."
   ],
   "whatHappening": [
-    "India and the European Union signed a historic Free Trade Agreement (FTA).",
-    "Carlsberg India secured Rs 1,102 crore from anchor investors ahead of its Rs 3,673-crore IPO opening.",
-    "Starlink applied for experimental spectrum to test user terminals manufactured in India.",
-    "West Bengal government announced compensation for victims of the Chinakuri coal mine blast."
+    "BSE Sensex plummeted over 900 points while Nifty 50 settled below the 25,700 mark.",
+    "Carlsberg India secured Rs 1,102 crore from anchor investors prior to its IPO opening on December 17.",
+    "India and the EU decoded terms for their FTA including duty-free exports and safety nets.",
+    "Coal India considers borehole drilling following a mine accident where 18 bodies were recovered."
   ],
   "stocksInNews": [
     {
+      "symbol": "LT",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        0,
+        3
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
       "symbol": "RELIANCE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 2/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        6,
         13
       ]
     },
     {
       "symbol": "HCLTECH",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         13
       ]
@@ -39,7 +71,7 @@
     {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         13
       ]
@@ -47,63 +79,87 @@
     {
       "symbol": "CANBK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         13
       ]
-    },
-    {
-      "symbol": "BHEL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "TRENT",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "GAIL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        6
-      ]
     }
   ],
-  "summary": "Bears took control of D-Street as the Sensex tumbled over 900 points and Nifty settled below 25,700.\nFears of Fed rate hikes hurt IT shares while mounting concerns in banking further dampened sentiment.\nMajor stocks like Reliance Industries, HCL Tech, Infosys, and Canara Bank led the market decline.",
-  "updatedAt": "2026-12-16T19:31:43.160Z",
+  "summary": "Indian benchmark indices suffered a sharp drop as Sensex plunged over 900 points and Nifty broke key support levels below 25,700. Concerns over Fed rate hikes hit IT majors while banking stocks faced significant selling pressure. Market participants now look to key support levels around 25,500 and global triggers for recovery clues.",
+  "updatedAt": "2026-12-16T20:02:33.235Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
+    "lt cmd sn subrahmanyan pays rich tributes to his mentor am naik",
+    "18 bodies recovered cil considers borehole drilling to reach miners",
+    "stocks to watch today hindalco industries maruti suzuki tata capital lloyds metals icici prudential",
+    "a m naik the man who engineered lts transformation into a global giant",
+    "indiaeu fta decoded dutyfree exports jobs in europe and a 22year safety net whats in the deal",
+    "meta launches muse ai agent in india book travel order groceries send emails and more",
+    "carlsberg india secures rs 1102 crore from anchor investors ipo to open on dec 17",
+    "trade setup for dec 17 shortterm support slips to 25500 will nifty bulls bounce back",
     "anthropic in talks for 17bn financing to purchase nvidia ai chips",
     "chinakuri mine blast wb govt announces rs 97 lakh compensation for each victims family backs cbi probe",
-    "bengal coal mine blast death toll rises to 18 australian expert joins search ops for 44 trapped workers",
-    "carlsberg india secures rs 1102 crore from anchor investors rs 3673crore ipo all set to open",
-    "diljit dosanjh turns chef ahead of kolkata concert video of him frying luchis goes viral",
-    "gold silver rates today december 16 updates 24k 22k 18k gold prices fall check rates in kanpur meerut mathura and other cities",
-    "buy sell or hold bhel reliance industries trent eternal gail and vishal mega mart ask profit",
-    "starlink applies for experimental spectrum to test indiamade user terminals",
-    "will your wine get cheaper can you work in europe all your indiaeu fta questions answered",
-    "a historic turning point in indiaeu relations says modi as fta is signed",
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
-    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
     "stock market crash nifty 50 dips 200 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
     "why markets are falling today sensex slides over 900 points nifty near 25650 three reasons ndtv profit",
-    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "sensex tanks 1000 pts intraday nifty below 25650 top factors behind fall business standard",
+    "ahead of market 10 things that will decide stock market action on thursday the economic times",
     "closing bell 16 december 2026 bears take control of dstreet as bse sensex and nifty 50 tumble due to several headwinds kotak neo",
-    "indices fall as fed ratehike fears hit it banking sector concerns mount business standard",
-    "stock market outlook today 15 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
+    "indices fall as fed ratehike fears hit it banking sector concerns mount business standard"
   ],
   "articles": [
+    {
+      "title": "L&T CMD S.N. Subrahmanyan pays rich tributes to his mentor A.M. Naik",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/lt-cmd-sn-subrahmanyan-pays-rich-tributes-to-his-mentor-am-naik/article71824421.ece",
+      "publishedAt": "Thu, 17 Dec 2026 00:07:58 +0530"
+    },
+    {
+      "title": "18 bodies recovered; CIL considers borehole drilling to reach miners",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-ten-more-bodies-located-126121600253_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 00:07:01 +0530"
+    },
+    {
+      "title": "Stocks To Watch Today: Hindalco Industries, Maruti Suzuki, Tata Capital, Lloyds Metals, ICICI Prudential",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-12474839#publisher=newsstand",
+      "publishedAt": "Thu, 17 Dec 2026 00:00:01 +0530"
+    },
+    {
+      "title": "A M Naik: The man who engineered L&T's transformation into a global giant",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html",
+      "publishedAt": "Wed, 16 Dec 2026 23:52:35 +0530"
+    },
+    {
+      "title": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/economy/india-eu-fta-decoded-duty-free-exports-jobs-in-europe-and-a-22-year-safety-net-what-s-in-the-deal-12474838#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 23:38:44 +0530"
+    },
+    {
+      "title": "Meta Launches Muse AI Agent In India: Book Travel, Order Groceries, Send Emails And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/technology/meta-launches-muse-ai-agent-in-india-book-travel-order-groceries-send-emails-and-more-12474858#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 23:31:42 +0530"
+    },
+    {
+      "title": "Carlsberg India Secures Rs 1,102 Crore From Anchor Investors; IPO To Open On Dec 17",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/carlsberg-india-secures-rs-1-102-crore-from-anchor-investors-rs-3-673-crore-ipo-to-open-on-dec-17-12474759#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 23:26:16 +0530"
+    },
+    {
+      "title": "Trade Setup For Dec 17: Short-Term Support Slips To 25,500; Will Nifty Bulls Bounce Back?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-17-short-term-support-slips-to-25-500-will-nifty-bulls-bounce-back-12474815#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 23:19:18 +0530"
+    },
     {
       "title": "Anthropic in talks for $17bn financing to purchase Nvidia AI chips",
       "source": "Zerodha Pulse",
@@ -115,54 +171,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/india/chinakuri-mine-blast-west-bengal-govt-announces-rs-97-lakh-compensation-for-each-victims-family-backs-cbi-probe-12474809#publisher=newsstand",
       "publishedAt": "Wed, 16 Dec 2026 23:13:00 +0530"
-    },
-    {
-      "title": "Bengal Coal Mine Blast: Death Toll Rises To 18; Australian Expert Joins Search Ops For 44 Trapped Workers",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/bengal-coal-mine-blast-death-toll-rises-to-18-australian-expert-joins-search-ops-for-44-workers-still-feared-trapped-12474762#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 23:10:08 +0530"
-    },
-    {
-      "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
-      "publishedAt": "Wed, 16 Dec 2026 23:09:11 +0530"
-    },
-    {
-      "title": "Diljit Dosanjh Turns Chef Ahead Of Kolkata Concert, Video Of Him Frying Luchis Goes Viral",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/diljit-dosanjh-turns-chef-ahead-of-kolkata-concert-video-of-him-frying-luchis-goes-viral-12474761#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 23:08:47 +0530"
-    },
-    {
-      "title": "Gold, Silver Rates Today, December 16 Updates: 24k, 22k, 18k Gold Prices Fall; Check Rates In Kanpur, Meerut, Mathura And Other Cities",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-16-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-ahmedabad-bangaluru-hyderabad-12470211#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 23:08:37 +0530"
-    },
-    {
-      "title": "Buy, Sell Or Hold: BHEL, Reliance Industries, Trent, Eternal, GAIL And Vishal Mega Mart — Ask Profit",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-bhel-reliance-industries-trent-eternal-gail-and-vishal-mega-mart-ask-profit-12474781#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 23:05:37 +0530"
-    },
-    {
-      "title": "Starlink applies for experimental spectrum to test India-made user terminals",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/starlink-applies-for-experimental-spectrum-to-test-india-made-user-terminals/article71824342.ece",
-      "publishedAt": "Wed, 16 Dec 2026 23:01:40 +0530"
-    },
-    {
-      "title": "Will Your Wine Get Cheaper? Can You Work In Europe? All Your India-EU FTA Questions Answered",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/will-your-wine-get-cheaper-can-you-work-in-europe-all-your-india-eu-fta-questions-answered-12474733#publisher=newsstand",
-      "publishedAt": "Wed, 16 Dec 2026 22:51:39 +0530"
-    },
-    {
-      "title": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-      "publishedAt": "Wed, 16 Dec 2026 22:41:06 +0530"
     },
     {
       "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
@@ -177,10 +185,10 @@
       "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
     },
     {
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
+      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 13:02:30 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
     },
     {
       "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
@@ -195,16 +203,22 @@
       "publishedAt": "Wed, 16 Dec 2026 04:58:37 GMT"
     },
     {
-      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
       "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 13:02:30 GMT"
     },
     {
       "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R0gHbAUFVX3lxTFBmdDQ0bmV0UUxOS2ttMHVEaDVwNHBTYnAwV0hJRWFJVnU5MW1KNFFyTktoQ1Q1MzRlNFRETVBLeE0xT0JRLTNOM1JEanRfMHRGVXgzVXAwdDFoaHZkUS1JX2dxMEZDZkExa2NkdS0xNVpVb0FzQXBLa0gteFc3bWFjNUZEYXo5M3VYLUVValRDUkxnVlRac1J3TlEtRE91cE93ZjIzUlBaUlVHNmRSdEV3bDlfOEtMSzB3eWZPalAxTXhtZ1h6NF9FR2JCQmtWSU1UNFFlWldmTzVfUQ?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 07:47:33 GMT"
+    },
+    {
+      "title": "Ahead of Market: 10 things that will decide stock market action on Thursday - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEZzMGc2QWJNRFBFTEFjWVIwYl80NmR1M2dKcy1RcHJESUVsajdEakRFREVFa2tyX0xJRjV0emdMX3JweTBidjdpQWZMVkFKTHQzSnZYci04OUNwYUVDSnRYWkw5MjRENVFwRlk2cVF0NEVmTjFJbVNObUlFUU5xU05XVEhveHRxUjdham92T3VkQ0pEQXEyOXRIcWNsNzdSMUZiaEd6VFpkMUxQRko3WVFwYkJzN1pVNGJDRnNDV0xXdnZmeEtKZ3NYZ0E3UHRRMERkbklKTUJHVkpxcmdPVUVn0gHnAUFVX3lxTE9Zb1RIWVQybW9fUlltaFROWjdiTHkwMXdRWGNLNHhpMURZcWgwcmVBTDVpUGhBaVVLVTN6VmhwZVo2T0pock9PeFozMFV2cXg1cWRVWG96aTlUcFNuaUxMTE9EaUJhanJ3cl9kdFRGUFlBczk3UjhYY1pNTWZLbHJZVHk5NnNzMm9KdG1MMVJ0OEZVYUR0WXkwbkFJLUQyM0JIbnBzcWh5WXl4ZEZ2aUdOUWtaZXpYOTg3NHpGTDVkOE1nSVQzUkYzWkFtblNtMC13cEU2UzdTd0R3SFcxUXRrRDdlTmN6bw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 16:10:34 GMT"
     },
     {
       "title": "Closing Bell, 16 December 2026: Bears Take Control of D-Street as BSE Sensex and Nifty 50 Tumble Due to Several Headwinds - Kotak Neo",
@@ -217,12 +231,6 @@
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLWdxQ20tSnQzbHdiSncyOWw4T2tuOURkQmFlQUltNmluNUE3eXlVSDJDdHhWRWlvYkNZZjNrWS16dWV5NUIyelZCczFMSzJpclliUUpkSlV6eFNfdmYtMC14VGtwM3RTRGNQa3RHWi11T19ZSUlrdUZYaWZUUm9sRi1nVW55NDdQZEs3UUQyM0pfdW91cmpJajFQWG9PQ0NqUHVkdEIybS1EXzJpTUNWZGtvNkNvamJpOVBQUWN3dDJYNmpPeURCelNJUmUxQzV6eXlYUWln0gHbAUFVX3lxTFBFcndiVGhyMjJOR2l6aXhWVmxycEd2dnkxTl9ndXpsSGttTi1tNFlBRkFXTzJDc2pMUkJSZUNGMGVNb0NfYUVmcFdfQ0xINHRtY3hGX1BsdERiTkQ0a2VEbE9ST2NYamRuN243X0xoaEsyU2FRcXdFVlZYMEhDR2JRNnp0LTBLUUJRalc4VFg5Y3dLaVB3OFJNM2VXRkpORkRGaVU4MEN1U3lFbEE2T2kwb0VwOHVlNjZkR3JjWFdoWUxXUmVJaUlpV3d2QXNNa0l4elVseXRhRWQyaw?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 17:11:35 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNenpLUkpMUlhocnc3VFp5cnIzNldZRF9tbWtkbGF0U0VpbmpNVXp2UW1IRDRYUWxocXpKRFBmMjVfVVhaYkpCMVltOGNCc1FkUkp1VzNSdGtJSXczcUVZVWZxbFRHWEhuN1RTR1FiTTZ2bTktN0Q2RUlpbnkzN3drbTMxY0RYa2VmREFWVTBCUkRfcnZsUXdxdEtDSkFjVjNRcTMtSUpDTEhoSzk4QXVDazNzSkdJZHNiMXNiMndRTlRYc1lYTGk1cEQ5YUplQ2RUNU1ZWmV2MW9qUW04alRzQzV4R1VjLWpyeUZZdUN6R2VXX3k5ZVlsejE4M241YnZWa1QxQ9IBigJBVV95cUxQcUZhM1FmN2VzdmVfaWMzTUxaWTNrN2V0VldXSjVjUkFaS2s2alZqYUlTX1B2Q2txX1ZJUEpfM0tPa1lkRVpEYy0xVHdYQllxOUlvd3BxVFpFNzgtZ0lJaGhWNmlTdk1WY3NBQ1hSX1VaUTdyc3dFcGNTOWRlM3BqZEdaa1NMQjVQTjBqcGc1Yl8xMkpHMG9iN1gxcExXcVAzaUpKUElhbzNudjhqbEJrY2tEWlNYMGZoTG9pcTVyMm84SkJKbE56ODdDUU5OY0tDZmJORzRhTzlTUXdFSVRiank2QlF6OVNNa3lBdUhxZ3dTNlZnSTI0ai1ESC1JaGlOMmYzamJ3NklMUQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:20:00 GMT"
     }
   ]
 }
