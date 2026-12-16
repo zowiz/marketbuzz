@@ -1,5 +1,5 @@
 {
-  "headline": "Nifty support slips to 25,700 as market prepares for trading with key stocks in focus",
+  "headline": "Market monitors key stocks like Zee and Maruti while tracking agricultural risks and global tech trends",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,24 +7,48 @@
     "nextOpen": ""
   },
   "why": [
-    "Trade setup for December 16 indicates Nifty support slipping down to 25,700.",
-    "Key stocks including Zee Entertainment, PNB Housing, Grasim, Tata Elxsi, and Maruti Suzuki are in focus today.",
-    "Farm stress deepens in India as Rabi crops face a heightened threat from El Niño.",
-    "India is collaborating with Australia and Canada on AI and semiconductor developments."
+    "Analysts recommend buying stocks in the edtech and healthcare sectors like PhysicsWallah and Brainbees",
+    "Key Indian companies including Zee Entertainment and Maruti Suzuki are on the watch list for today",
+    "Global tech sentiment is pressured by a significant 50% decline in Nvidia shares from their peak",
+    "Agricultural stress is deepening as Rabi crops face significant threats from El Niño patterns"
   ],
   "whatHappening": [
-    "Nifty technical indicators point to key support moving to 25,700 for the December 16 trading session.",
-    "Multiple major Indian equities are listed under stocks to watch for the day.",
-    "An administrative typing error has halted production and sales at India's largest power bank maker.",
-    "Rescuers recovered four more bodies following a coal mine blast in Bengal, taking the death toll to five."
+    "Specific buy recommendations have been issued for Brainbees Solutions and Dr. Agarwal's Health Care",
+    "Investors are monitoring PNB Housing Finance and Grasim Industries for potential market movements",
+    "A clerical error has halted production and sales at India's largest power bank manufacturer",
+    "India is collaborating with Australia and Canada on semiconductor and artificial intelligence development"
   ],
   "stocksInNews": [
+    {
+      "symbol": "FIRSTCRY",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "PHYSICSWALLAH",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "DRAGARWAL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        1
+      ]
+    },
     {
       "symbol": "ZEEL",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        5
       ]
     },
     {
@@ -32,7 +56,7 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        5
       ]
     },
     {
@@ -40,7 +64,7 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        5
       ]
     },
     {
@@ -48,7 +72,7 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        5
       ]
     },
     {
@@ -56,15 +80,17 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        3
+        5
       ]
     }
   ],
-  "summary": "Nifty support shifts down to 25,700 for the December 16 session as traders watch for a potential breakout.\nKey individual stocks to watch today include Zee Entertainment, PNB Housing Finance, Grasim Industries, Tata Elxsi, and Maruti Suzuki.\nBroader market sentiment is weighed by deepening agricultural concerns over El Niño risks to Rabi crops.",
-  "updatedAt": "2026-12-16T00:02:07.699Z",
+  "summary": "The Indian market is focused on specific buy recommendations in edtech and healthcare while monitoring several large-cap stocks. Sentiment is tempered by agricultural concerns and global tech volatility following Nvidia's sharp decline. International AI partnerships and domestic manufacturing issues provide additional market context.",
+  "updatedAt": "2026-12-16T01:02:26.014Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-16",
   "articleKeys": [
+    "gold rate today in ahmedabad december 16 check 24k 22k and 18k gold prices in gujarat cities",
+    "five stocks to buy today dec 16 physicswallah dr agarwals health care brainbees solutions and more",
     "nvidia shares down 50 or almost 29 tn from peak",
     "rabi crops face bigger el nio threat as farm stress deepens",
     "typing error stalls production sales at indias biggest power bank maker",
@@ -72,11 +98,21 @@
     "what are perps coinbase brings cryptos favourite trading tool to us stocks",
     "a new tech trio india australia canada push into ai and semiconductors together",
     "gold silver rates on december 15 highlights check citywise rates in ahmedabad mumbai hyderabad kochi more",
-    "bengal coal mine blast death toll rises to 5 as rescuers recover 4 more bodies",
-    "11 years in us approved i140 one layoff why indian techie chose to return home",
-    "trade setup for dec 16 nifty support slips to 25700 are bulls ready for breakout"
+    "bengal coal mine blast death toll rises to 5 as rescuers recover 4 more bodies"
   ],
   "articles": [
+    {
+      "title": "Gold Rate Today In Ahmedabad, December 16: Check 24K, 22K And 18K Gold Prices In Gujarat Cities",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-ahmedabad-december-16-check-24k-22k-and-18k-gold-prices-in-gujarat-cities-12468693#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:34 +0530"
+    },
+    {
+      "title": "Five Stocks To Buy Today, Dec 16: PhysicsWallah, Dr. Agarwal's Health Care, Brainbees Solutions And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/five-stocks-to-buy-today-dec-16-physicswallah-dr-agarwals-health-care-brainbees-solutions-and-more-12469435#publisher=newsstand",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:01 +0530"
+    },
     {
       "title": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
       "source": "Zerodha Pulse",
@@ -124,18 +160,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/india/bengal-coal-mine-blast-death-toll-rises-to-5-as-rescuers-recover-4-more-bodies-12469403#publisher=newsstand",
       "publishedAt": "Tue, 15 Dec 2026 23:23:42 +0530"
-    },
-    {
-      "title": "11 Years In US, Approved I-140, One Layoff: Why Indian Techie Chose To Return Home",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/11-years-in-us-approved-i-140-one-layoff-why-indian-techie-chose-to-return-home-12469418#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 23:22:00 +0530"
-    },
-    {
-      "title": "Trade Setup For Dec 16: Nifty Support Slips To 25,700; Are Bulls Ready For Breakout?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-16-nifty-support-slips-to-25-700-despite-india-us-trade-deal-can-bulls-cross-26-100-hurdle-12469404#publisher=newsstand",
-      "publishedAt": "Tue, 15 Dec 2026 23:19:05 +0530"
     }
   ]
 }
