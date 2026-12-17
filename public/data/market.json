@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Edges 49 Points Higher in Muted Trade as IT Stocks Drag and SMIDs Shine",
+  "headline": "Sensex and Nifty End Flat as IT Selling Offsets Gains in Pharma, Banking, and Oil Stocks",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,72 +7,83 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex ended 49 points higher while Nifty finished flat around 25,663 in muted trade on December 17.",
-    "IT heavyweights TCS, Infosys, and Wipro faced selling pressure and acted as top losers.",
-    "Gains in Trent and ITC provided support against losses in major technology stocks.",
-    "Small and mid-cap stocks (SMIDs) shined despite broader benchmark consolidation."
+    "Government slashed windfall taxes on diesel and jet fuel exports, benefiting major oil refiners",
+    "Selling pressure in IT heavyweights like TCS and Infosys weighed on the benchmarks",
+    "A rebound in pharma and banking stocks helped indices recover from early morning losses",
+    "Anticipation surrounding the potential India-EU trade deal and its impact on Indian indices"
   ],
   "whatHappening": [
-    "NHAI terminated an EPC agreement with Reliance Infrastructure due to construction delays in Jharkhand.",
-    "Shalimar Paints attracted attention over a Rs 4,054 crore deal involving Infra Market.",
-    "Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services, and Vedanta Aluminium were highlighted as stocks to watch.",
-    "Market participants are monitoring key factors such as the proposed India-EU and India-US trade deals."
+    "The Sensex closed 49 points higher while the Nifty 50 ended flat at 25,663",
+    "NHAI terminated a project agreement with Reliance Infra due to construction delays in Jharkhand",
+    "Shalimar Paints entered a major deal with Infra Market valued at Rs 4,054 crore",
+    "Adani Group is reportedly exploring an airline venture through discussions with IndiGo's co-founder"
   ],
   "stocksInNews": [
     {
-      "symbol": "RELINFRA",
-      "sentiment": "Negative",
+      "symbol": "OIL",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
+        0,
         1
       ]
     },
     {
-      "symbol": "SHALPAINTS",
-      "sentiment": "Neutral",
+      "symbol": "RELIANCE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        0,
+        1
+      ]
+    },
+    {
+      "symbol": "RELINFRA",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         3
       ]
     },
     {
-      "symbol": "RELIANCE",
-      "sentiment": "Neutral",
+      "symbol": "ADANI",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        0
+        2
       ]
     },
     {
-      "symbol": "OIL",
-      "sentiment": "Neutral",
+      "symbol": "INDIGO",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        0
+        2
       ]
     },
     {
-      "symbol": "TATAMOTORS",
-      "sentiment": "Neutral",
+      "symbol": "SHALPAINTS",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        0
+        6
       ]
     },
     {
-      "symbol": "JIOFIN",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/8 sources",
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 2/8 sources",
       "articleIds": [
-        0
+        14,
+        19
       ]
     },
     {
-      "symbol": "VEDL",
-      "sentiment": "Neutral",
+      "symbol": "TCS",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        0
+        19
       ]
     },
     {
@@ -90,41 +101,32 @@
       "articleIds": [
         14
       ]
-    },
-    {
-      "symbol": "INFY",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 2/8 sources",
-      "articleIds": [
-        14,
-        19
-      ]
     }
   ],
-  "summary": "Indian benchmark indices closed virtually flat on December 17, with the Sensex up 49 points while Nifty settled near 25,663.\nSelling pressure in major IT shares like Infosys, Wipro, and TCS weighed on indices, while Trent, ITC, and small-mid cap stocks showed strength.\nStock-specific actions include NHAI terminating a contract with Reliance Infra and watchlists featuring Reliance Industries, Oil India, and Shalimar Paints.",
-  "updatedAt": "2026-12-17T19:33:04.701Z",
+  "summary": "The Indian market recovered from early losses to end flat on December 17, as gains in the banking and pharma sectors countered a sell-off in IT heavyweights. Corporate news dominated the landscape with significant developments for Reliance Infra, Shalimar Paints, and Adani Group. Today, the market is open with investors monitoring the impact of windfall tax cuts on oil stocks.",
+  "updatedAt": "2026-12-17T19:57:22.108Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
     "stocks to watch today oil india reliance industries tata motors pv jio financial services and vedanta aluminium",
+    "india slashes windfall tax on diesel jet fuel exports",
+    "adani in talks with indigo cofounder gangwal over airline venture sources say",
     "nhai terminates epc agreement with reliance infra over construction delay in jharkhand",
+    "bengal mine blast toll hits 36 survival hopes for 21 not very high",
     "whatsapp rolls out simbinding check in india as govt mandate nears report",
     "shalimar paints is becoming infra market what the rs 4054 crore deal means for shareholders",
     "after virat kohli rohit sharma appears to snub gautam gambhirs hand what really happened",
     "vivo v80 launched in india check price sale date and specifications",
     "another melodi moment pm modi and giorgia meloni exchange greetings in brussels watch",
-    "india to build its own 350 kmhr bullet trains railways begins work on b35 trainsets",
-    "a 25hour 1445 km uber ride and 6 people who rode every day how india ubered in 2026",
-    "is free water on rajdhani trains taxable tribunal settles rs 335 crore dispute",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
-    "share market live share market today latest share market news share market live updates on the economic times the economic times",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
     "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint",
     "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "nifty sensex end flat after morning losses pharma banking stocks support rebound ani news",
     "market wrap dec 17 sensex closes 012 higher nifty50 ends flat amid selling pressure tcs infosys among top losers upstox"
   ],
   "articles": [
@@ -135,10 +137,28 @@
       "publishedAt": "Fri, 18 Dec 2026 00:00:01 +0530"
     },
     {
+      "title": "India slashes windfall tax on diesel, jet fuel exports",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/india-slashes-windfall-tax-on-diesel-jet-fuel-exports/article71828562.ece",
+      "publishedAt": "Thu, 17 Dec 2026 23:59:45 +0530"
+    },
+    {
+      "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece",
+      "publishedAt": "Thu, 17 Dec 2026 23:53:22 +0530"
+    },
+    {
       "title": "NHAI terminates EPC agreement with Reliance Infra over construction delay in Jharkhand",
       "source": "Zerodha Pulse",
       "link": "https://www.thehindu.com/business/nhai-terminates-epc-agreement-with-reliance-infra-over-construction-delay-in-jharkhand/article71828544.ece",
       "publishedAt": "Thu, 17 Dec 2026 23:44:54 +0530"
+    },
+    {
+      "title": "Bengal mine blast: Toll hits 36; survival hopes for 21 'not very high'",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 23:39:20 +0530"
     },
     {
       "title": "WhatsApp Rolls Out SIM-Binding Check In India As Govt Mandate Nears: Report",
@@ -171,24 +191,6 @@
       "publishedAt": "Thu, 17 Dec 2026 23:13:08 +0530"
     },
     {
-      "title": "India To Build Its Own 350 Km/Hr Bullet Trains: Railways Begins Work On 'B35' Trainsets",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/india-to-build-its-own-350-km-hr-bullet-trains-railways-begins-work-on-b35-trainsets-12480061#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 23:13:07 +0530"
-    },
-    {
-      "title": "A 25-Hour, 1,445 Km Uber Ride And 6 People Who Rode Every Day: How India Ubered In 2026",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/a-25-hour-1-445-km-uber-ride-and-6-people-who-rode-every-day-how-india-ubered-in-2026-12480030#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 23:08:30 +0530"
-    },
-    {
-      "title": "Is Free Water On Rajdhani Trains Taxable? Tribunal Settles Rs 3.35 Crore Dispute",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/is-free-water-on-rajdhani-trains-taxable-tribunal-settles-rs-3-35-crore-dispute-12479940#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 23:00:41 +0530"
-    },
-    {
       "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine - Business Standard",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5",
@@ -219,12 +221,6 @@
       "publishedAt": "Thu, 17 Dec 2026 13:21:26 GMT"
     },
     {
-      "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:25:02 GMT"
-    },
-    {
       "title": "Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT21Eaml0anFWSnlBUVBwME5pZURrZGZ3LUpINVI0MkFPVEFNU0FHZG0yNHhnVHBOT3FvZEtsYjNCUVNxSjdhbmNoTVRQcHpTbm1rTGJXSjFqZWxkY0tFY1pGSzBLbDFuN3hmNXVMZlhpNHlWS3ZJNHRrcHUwVk9jYnlaR3RJdlBJVEpQZ3BRYTJmVnlYZlE4WVRJeDc2UlZOOVdQY3JRUXFFVnZNcDc1OWNTRzZLSjR0OW5SSW1YeWU0aXl4S1V3aVZNcGRJbm02cTN2Y2ZncnU2U1E?oc=5",
@@ -241,6 +237,12 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+    },
+    {
+      "title": "Nifty, Sensex end flat after morning losses; pharma, banking stocks support rebound - ANI News",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQME9OYUU2WTZ3akREN25DektFQXFKNm5rWGJKSVFrc0diRlVMOHFqU3Fubk5QdnRQdEZjdzJmaEZvVjRleXk5YzB2Y1dKc2cyUGdpSElyS3JXU094cnZvVWNIR3g0Zm1iaHhMOHRXU0haQW5Jb2hySmoxVC1ka3FqZXBUZHZPMUN5Z1ZpTEhVVUdLTk5NRlZ6bDc5U3N1NWxPR2psQmo0RDVTVE1VU0NtdHpPM1JjSy12cEZHc0V4bkpsWjZ6SDl4dFNNUmk?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:25:00 GMT"
     },
     {
       "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
