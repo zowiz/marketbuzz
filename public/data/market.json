@@ -1,5 +1,5 @@
 {
-  "headline": "Brokerages bullish on Shalimar Paints; BSE to raise options trading costs from January",
+  "headline": "Sensex ends flat and Nifty settles around 25,660 as IT drag offsets gains in Trent and ITC",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "Brokerage houses Anand Rathi and Centrum have turned bullish on Shalimar Paints.",
-    "BSE is raising transaction costs for Sensex and Bankex options from January 1.",
-    "Banking system liquidity deficit has hit a near 2-year high due to tax outflows.",
-    "Positive global cues as US tech stocks and semiconductors see a significant rebound."
+    "Tech heavyweights Infosys and Wipro dragged benchmark indices during the trading session.",
+    "Gains in Trent and ITC provided support to offset IT sector losses, helping the Sensex end flat.",
+    "Banking system liquidity deficit reached a near two-year high driven by tax outflows.",
+    "Early trading pressure pulled Nifty below 25,500 before market recovery later in the day."
   ],
   "whatHappening": [
-    "Shalimar Paints is in focus following positive recommendations from multiple brokerage firms.",
-    "BSE announced a cost hike for trading its popular derivatives contracts starting next year.",
-    "The Indian banking sector is experiencing a liquidity crunch following recent tax-related outflows.",
-    "Aavishkaar India Micro Venture Capital Fund settled a case with Sebi by paying a settlement fee."
+    "BSE announced an increase in options transaction fees effective January 1 to match NSE, while lowering cash segment charges.",
+    "Anand Rathi and Centrum issued bullish reports on Shalimar Paints.",
+    "Aavishkaar India Micro Venture Capital Fund settled a Sebi case by paying Rs 10.87 lakh.",
+    "US markets experienced a tech rebound with semiconductor stocks and Nvidia surging."
   ],
   "stocksInNews": [
     {
       "symbol": "SHALPAINTS",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         0
       ]
@@ -30,14 +30,47 @@
     {
       "symbol": "BSE",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 2/8 sources",
       "articleIds": [
-        4
+        4,
+        19
+      ]
+    },
+    {
+      "symbol": "TRENT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        14
       ]
     }
   ],
-  "summary": "Brokerages express a bullish outlook on Shalimar Paints, while BSE prepares to increase options trading costs in January.\nBanking liquidity has tightened significantly, reaching a two-year deficit high amid tax outflows.\nGlobal markets provide a positive backdrop with a strong tech-led rally in the US.",
-  "updatedAt": "2026-12-17T16:01:49.313Z",
+  "summary": "Indian benchmark indices closed flat on December 17, 2026, with the Nifty settling around 25,660 after recovering from early trading dips below 25,500. Support from Trent and ITC balanced out losses in IT majors like Infosys and Wipro. Meanwhile, exchange operator BSE announced changes to its options transaction fees and cash segment charges.",
+  "updatedAt": "2026-12-17T16:33:54.096Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
@@ -50,7 +83,17 @@
     "us chip stocks extend rally as nvidia amd intel jump semiconductor index gains nearly 5",
     "aamir khan gets irritated as woman approaches him for selfie at airport says you are disturbing me",
     "ramayana box office collection day 43 nitesh tiwaris epic continues its strong theatrical run mints this much",
-    "eetha box office collection day 14 shraddha kapoors film keeps the momentum going check earnings"
+    "eetha box office collection day 14 shraddha kapoors film keeps the momentum going check earnings",
+    "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
+    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
+    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
+    "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
+    "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
+    "share market live share market today latest share market news share market live updates on the economic times the economic times",
+    "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
+    "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint",
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "bse raises options transaction fees to match nse cuts cash segment charges business standard"
   ],
   "articles": [
     {
@@ -112,6 +155,66 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-14-shraddha-kapoors-film-keeps-the-momentum-going-check-earnings-12479086#publisher=newsstand",
       "publishedAt": "Thu, 17 Dec 2026 20:20:13 +0530"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbmQyNmx3cTkzajAwTTZNdHdPOGx1ZndSc3EtaEZ1NmpUem5KbjJmdnNHRnBZMVRHZzZJaDNmRG1IS18yVnZORXEwaFZESmdEX1JydkU3YVNqYnpKMGxVR0dvckF0c1E5TEIyYl9QTk1ZUWJpelQxbVM3bWFWX3AzcUw1OUNIbE5pbWczN21wSU9idlN6N1FhZFhwRFlPLWZMdHlrSzZ5VVBBTDVrcjBiZUd1VWFLR3RMYVVTQ3VaSkFyRUx0M3hLemw3U2JncEtWRmdnOXBvai1rSm1hLUItZXMyMm16RmtZajZKTVBzRk1hVE5DZmR5ZGM0Y0pxMWdPQXluLUlZSllQS2h0M2NXRHlZbnFBaktjcklod0p5OEltbHdmSUR0aC0wR1NPQ2RnQXB4bGVtT2VEQQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:50:05 GMT"
+    },
+    {
+      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
+    },
+    {
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 07:52:47 GMT"
+    },
+    {
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
+      "source": "NSE India",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 13:21:26 GMT"
+    },
+    {
+      "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 11:25:02 GMT"
+    },
+    {
+      "title": "Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT21Eaml0anFWSnlBUVBwME5pZURrZGZ3LUpINVI0MkFPVEFNU0FHZG0yNHhnVHBOT3FvZEtsYjNCUVNxSjdhbmNoTVRQcHpTbm1rTGJXSjFqZWxkY0tFY1pGSzBLbDFuN3hmNXVMZlhpNHlWS3ZJNHRrcHUwVk9jYnlaR3RJdlBJVEpQZ3BRYTJmVnlYZlE4WVRJeDc2UlZOOVdQY3JRUXFFVnZNcDc1OWNTRzZLSjR0OW5SSW1YeWU0aXl4S1V3aVZNcGRJbm02cTN2Y2ZncnU2U1E?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 05:25:56 GMT"
+    },
+    {
+      "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2doX3NTX3FHWVVWbnhYeVU0NkUyRmxxek5ocUtFYkthaXRuUDBHdDVoZXBzamoxTzNUaTNyMTlndnh0VHpwd0pwWENZajBBZVo3OXgxVmpSNDZHRDFxeUlNVnZMZHdNbW4zN1M2cmNadkxJeHpwbklkZmJYcDdsMkRPdEhWVk9EaElxc2cwY0J6UEVJLUhkUFJBbENoZFNVVXR0eWVyR3VQN0dLbUFrTGx1UGNqLUV4b3hhX1kwY2VvREpBZXh3RWYyZTVkZkQ3TUtVYmE4d1MzTktBY0hBbW0zRjN4MVh1UE5Pc2ZJRmpLaVl4c3RNcjFvajNUUXVaZHpxYWMtNTJPWG1UY1FUU9IBlgJBVV95cUxQd1h0U3pIT0M0Z3cyUFAxbUgxSkNrYXlUdW5LSmdzcS02S3BfbGJZX3VJMzNiNFcxeDdRNjNtUE42clZCekJtSXJZWlNrajltUmlNandWUUtNeUh1VkRZQy04Q0RMU3BzNW5aZWltelNuaVJHYmt5SnVxaUprN0dDLWxiRDk1eUdBbHdLTWVwWkZJUzJoRjFYbno0TVhtX3ZUVUJYMFRjXzd0TFdGOW9ad2RmbGVSektnR1pIQTRuREdVUW12S3hGX3JiTHhaVTZjMmhLbWJ3WFFuYlBXYzVxUmpTTk5DZDRTUW5qSDNaWjJ0elNyX0RSRzBOVEM0UEFxc0lwUWh2NTJna2FlR2JLVERMckxnUQ?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 03:11:48 GMT"
+    },
+    {
+      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+    },
+    {
+      "title": "BSE raises options transaction fees to match NSE, cuts cash segment charges - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVGxZOEdXZlFCNDF1d3Rsbk9YQTZjdVJqYkFLZ0Z4UnBKcFNZcWpJLWRhN1VYZ2J3Y2txOGRvbEFzMTFiSnA2X0xadl9xbkROVE00V2hSUXpXRGFtU0FkVnZXdE84M2czdTVEdENTY0sxZ0VfZzJvZUJLWlJjNHh0dVRtQ2d4Y19JMXFISkhJeDRFMXJ6UTUwSUd6UmthM3N2d1dxWmlzX2VsMjFxQXVVNzFfeUZseC0zODJqWmlLX2lkdWo4VDJwZlhQWjdqS1BvRTIzUXNINzjSAd4BQVVfeXFMTXRNZ3dKODZaZVFQRFhnMFVrQW9WdXAwQWU5dFIwVjEzejA1RGN1ZDdDbExmdnIzdk4ySVRyT0FCeFJuY0VDN2RGa245cmktbWkzM3Y4Qi12MGlIMHUxVUZUdFgzUkxfSWdENXpCek9tdkg1SF9iMjN3Vm00Z1laMjF0ZC0zTWFWTEJUb0pXZFpXRGwyRHdURmFPdkN0cW5qelRNVmhEb2tTS250MzVIOE5tYWI0ZDBhYnJYbEp0amVFRnU3aXNfN3QzWFBrNHJfV21uMkxpQTdRblF5ckVR?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 14:15:01 GMT"
     }
   ]
 }
