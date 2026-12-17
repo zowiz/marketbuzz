@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex ends flat and Nifty settles around 25,660 as IT drag offsets gains in Trent and ITC",
+  "headline": "Sensex and Nifty end flat as IT sector drag offsets gains in Trent and ITC; ONGC-Reliance eye Venezuela oil.",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,20 +7,20 @@
     "nextOpen": ""
   },
   "why": [
-    "Tech heavyweights Infosys and Wipro dragged benchmark indices during the trading session.",
-    "Gains in Trent and ITC provided support to offset IT sector losses, helping the Sensex end flat.",
-    "Banking system liquidity deficit reached a near two-year high driven by tax outflows.",
-    "Early trading pressure pulled Nifty below 25,500 before market recovery later in the day."
+    "Selling pressure in major IT stocks like TCS, Infosys, and Wipro weighed on the indices.",
+    "Banking system liquidity deficit hit a near 2-year high due to tax outflows.",
+    "The European Central Bank raised interest rates by a quarter point to contain inflation.",
+    "An early morning slump saw the Sensex drop over 500 points before recovering to flat levels."
   ],
   "whatHappening": [
-    "BSE announced an increase in options transaction fees effective January 1 to match NSE, while lowering cash segment charges.",
-    "Anand Rathi and Centrum issued bullish reports on Shalimar Paints.",
-    "Aavishkaar India Micro Venture Capital Fund settled a Sebi case by paying Rs 10.87 lakh.",
-    "US markets experienced a tech rebound with semiconductor stocks and Nvidia surging."
+    "ONGC Videsh, Reliance Industries, and Repsol partnered to increase oil production in Venezuela.",
+    "Adani Group is in discussions with IndiGo co-founder Rakesh Gangwal regarding a potential airline venture.",
+    "Health Canada accepted a biosimilar review for a product developed by Zydus and Formycon.",
+    "Brokerage houses expressed bullish sentiment on Shalimar Paints, citing growth potential."
   ],
   "stocksInNews": [
     {
-      "symbol": "SHALPAINTS",
+      "symbol": "ZYDUSLIFE",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
@@ -28,12 +28,43 @@
       ]
     },
     {
-      "symbol": "BSE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 2/8 sources",
+      "symbol": "ONGC",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        4,
-        19
+        2
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        7
       ]
     },
     {
@@ -55,47 +86,90 @@
     {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 2/8 sources",
       "articleIds": [
-        14
+        14,
+        15
       ]
     },
     {
-      "symbol": "WIPRO",
+      "symbol": "TCS",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        14
+        15
       ]
     }
   ],
-  "summary": "Indian benchmark indices closed flat on December 17, 2026, with the Nifty settling around 25,660 after recovering from early trading dips below 25,500. Support from Trent and ITC balanced out losses in IT majors like Infosys and Wipro. Meanwhile, exchange operator BSE announced changes to its options transaction fees and cash segment charges.",
-  "updatedAt": "2026-12-17T16:33:54.096Z",
+  "summary": "The Indian stock market ended flat on December 17, 2026, with the Nifty 50 closing at 25,660 after recovering from an early slump. Gains in Trent and ITC were offset by selling pressure in IT majors like TCS and Infosys. Key developments included an ONGC-Reliance oil partnership in Venezuela and Adani's potential airline venture.",
+  "updatedAt": "2026-12-17T17:02:04.280Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
+    "health canada accepts for review zydusformycon biosimilar",
+    "artha group closes second venture fund at 619 crore surpasses target",
+    "ongc videsh ril and repsol join hands to ramp up venezuela oil output",
+    "apple launches new repair programs in india",
+    "adani in talks with indigo cofounder rakesh gangwal over airline venture",
+    "european central bank raises rates by a quarter point to contain inflation intensified by iran war",
+    "textile exporters seek policy stability to capitalise on trade pacts",
     "brokerage houses anand rathi centrum others bullish on shalimar paints",
     "aavishkaar india micro venture capital fund settles sebi case pays rs 1087 lakh",
     "banking system liquidity deficit hits near 2year high on tax outflows",
-    "us stock market today nasdaq jumps 2 nvidia soars 9 as tech rebound gathers steam",
-    "trading sensex bankex options bse is raising costs from january 1",
-    "grandfather captain father havildar granddaughter lieutenant one familys army legacy",
-    "us chip stocks extend rally as nvidia amd intel jump semiconductor index gains nearly 5",
-    "aamir khan gets irritated as woman approaches him for selfie at airport says you are disturbing me",
-    "ramayana box office collection day 43 nitesh tiwaris epic continues its strong theatrical run mints this much",
-    "eetha box office collection day 14 shraddha kapoors film keeps the momentum going check earnings",
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
-    "share market live share market today latest share market news share market live updates on the economic times the economic times",
+    "market wrap dec 17 sensex closes 012 higher nifty50 ends flat amid selling pressure tcs infosys among top losers upstox",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
+    "share market live share market today latest share market news share market live updates on the economic times the economic times",
     "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint",
-    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
-    "bse raises options transaction fees to match nse cuts cash segment charges business standard"
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo"
   ],
   "articles": [
+    {
+      "title": "Health Canada accepts for review Zydus-Formycon biosimilar",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/health-canada-accepts-for-review-zydus-formycon-biosimilar/article71828113.ece",
+      "publishedAt": "Thu, 17 Dec 2026 21:41:40 +0530"
+    },
+    {
+      "title": "Artha Group closes second venture fund at ₹619 crore, surpasses target",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/artha-group-closes-second-venture-fund-at-619-crore-surpasses-target-126121701384_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 21:40:49 +0530"
+    },
+    {
+      "title": "ONGC Videsh, RIL and Repsol join hands to ramp up Venezuela oil output",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/ongc-videsh-reliance-and-repsol-ink-agreement-to-develop-produce-and-market-heavy-oil-in-venezuela-block/article71826042.ece",
+      "publishedAt": "Thu, 17 Dec 2026 21:32:38 +0530"
+    },
+    {
+      "title": "Apple launches new repair programs in India",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
+      "publishedAt": "Thu, 17 Dec 2026 21:23:37 +0530"
+    },
+    {
+      "title": "Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/aviation/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-airline-venture-126121701360_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 21:23:10 +0530"
+    },
+    {
+      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
+      "publishedAt": "Thu, 17 Dec 2026 21:18:47 +0530"
+    },
+    {
+      "title": "Textile exporters seek policy stability to capitalise on trade pacts",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/textile-exporters-seek-policy-certainty-to-cash-in-on-trade-pacts/article71826739.ece",
+      "publishedAt": "Thu, 17 Dec 2026 21:17:37 +0530"
+    },
     {
       "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
       "source": "Zerodha Pulse",
@@ -113,48 +187,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/finance/news/banking-system-liquidity-deficit-hits-near-2-year-high-on-tax-outflows-126121701214_1.html",
       "publishedAt": "Thu, 17 Dec 2026 20:38:16 +0530"
-    },
-    {
-      "title": "US Stock Market Today: Nasdaq Jumps 2%, Nvidia Soars 9% As Tech Rebound Gathers Steam",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/us-stock-market-today-nasdaq-jumps-2-nvidia-soars-8-as-tech-rebound-gathers-steam-12479223#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:35:13 +0530"
-    },
-    {
-      "title": "Trading Sensex, Bankex Options? BSE Is Raising Costs From January 1",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/trading-sensex-options-bse-is-raising-your-costs-from-january-1-12479300#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:33:11 +0530"
-    },
-    {
-      "title": "Grandfather Captain, Father Havildar, Granddaughter Lieutenant: One Family's Army Legacy",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/grandfather-captain-father-havildar-granddaughter-lieutenant-one-familys-army-legacy-12479331#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:30:37 +0530"
-    },
-    {
-      "title": "US Chip Stocks Extend Rally As Nvidia, AMD, Intel Jump; Semiconductor Index Gains Nearly 5%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/us-chip-stocks-extend-rally-as-nvidia-amd-intel-jump-semiconductor-index-gains-nearly-5-12479286#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:28:15 +0530"
-    },
-    {
-      "title": "Aamir Khan Gets Irritated As Woman Approaches Him For Selfie At Airport, Says 'You Are Disturbing Me'",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/aamir-khan-gets-irritated-as-woman-approaches-him-for-selfie-at-airport-says-you-are-disturbing-me-12479029#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:26:04 +0530"
-    },
-    {
-      "title": "Ramayana Box Office Collection Day 43: Nitesh Tiwari's Epic Continues Its Strong Theatrical Run, Mints This Much",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-43-nitesh-tiwaris-epic-continues-its-strong-theatrical-run-mints-this-much-12479221#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:23:42 +0530"
-    },
-    {
-      "title": "Eetha Box Office Collection Day 14: Shraddha Kapoor's Film Keeps The Momentum Going, Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-14-shraddha-kapoors-film-keeps-the-momentum-going-check-earnings-12479086#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 20:20:13 +0530"
     },
     {
       "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
@@ -187,16 +219,22 @@
       "publishedAt": "Thu, 17 Dec 2026 13:21:26 GMT"
     },
     {
-      "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:25:02 GMT"
+      "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM2JfbEhlMDlyaGI5UWU2NGxKRG1SZ2tmd0J2QVE5YkxoTUUwcm4wQ0huMl9HamNPQzhiclFyeDdiSDN0SWhyc0p3bGF1MGkwNElINXBQQWhyT0pWemtkTHlXUGg0ZEFyR2VkVkd1X3BqU0dRT2piZGFfQ09EYTBuQjg3S2RkZkhmTjFrR1dPd2l4RmNRZm9aWVNfMUY0eXBZanl5MEJyZXN6UEZkRUtVdGRibHFQOHNGZGFlT21pWWQ2TlRPenlHVnFObW9lMlk2RzcxQjliVzF2YjVLSHBsRTU3ZVZTYmJGTTZiWlZKRGIzSVMzUWo4LWxUUkF1YVFmZzVj?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:13:59 GMT"
     },
     {
       "title": "Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT21Eaml0anFWSnlBUVBwME5pZURrZGZ3LUpINVI0MkFPVEFNU0FHZG0yNHhnVHBOT3FvZEtsYjNCUVNxSjdhbmNoTVRQcHpTbm1rTGJXSjFqZWxkY0tFY1pGSzBLbDFuN3hmNXVMZlhpNHlWS3ZJNHRrcHUwVk9jYnlaR3RJdlBJVEpQZ3BRYTJmVnlYZlE4WVRJeDc2UlZOOVdQY3JRUXFFVnZNcDc1OWNTRzZLSjR0OW5SSW1YeWU0aXl4S1V3aVZNcGRJbm02cTN2Y2ZncnU2U1E?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 05:25:56 GMT"
+    },
+    {
+      "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 22:17:02 GMT"
     },
     {
       "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
@@ -209,12 +247,6 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
-    },
-    {
-      "title": "BSE raises options transaction fees to match NSE, cuts cash segment charges - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVGxZOEdXZlFCNDF1d3Rsbk9YQTZjdVJqYkFLZ0Z4UnBKcFNZcWpJLWRhN1VYZ2J3Y2txOGRvbEFzMTFiSnA2X0xadl9xbkROVE00V2hSUXpXRGFtU0FkVnZXdE84M2czdTVEdENTY0sxZ0VfZzJvZUJLWlJjNHh0dVRtQ2d4Y19JMXFISkhJeDRFMXJ6UTUwSUd6UmthM3N2d1dxWmlzX2VsMjFxQXVVNzFfeUZseC0zODJqWmlLX2lkdWo4VDJwZlhQWjdqS1BvRTIzUXNINzjSAd4BQVVfeXFMTXRNZ3dKODZaZVFQRFhnMFVrQW9WdXAwQWU5dFIwVjEzejA1RGN1ZDdDbExmdnIzdk4ySVRyT0FCeFJuY0VDN2RGa245cmktbWkzM3Y4Qi12MGlIMHUxVUZUdFgzUkxfSWdENXpCek9tdkg1SF9iMjN3Vm00Z1laMjF0ZC0zTWFWTEJUb0pXZFpXRGwyRHdURmFPdkN0cW5qelRNVmhEb2tTS250MzVIOE5tYWI0ZDBhYnJYbEp0amVFRnU3aXNfN3QzWFBrNHJfV21uMkxpQTdRblF5ckVR?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 14:15:01 GMT"
     }
   ]
 }
