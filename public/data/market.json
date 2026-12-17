@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Ends Flat while Nifty Holds 25,660; Trent and ITC Gain as IT Stocks Drag",
+  "headline": "Sensex recovers 655 points from day low to end flat; Nifty holds 25,600 as SMIDs shine",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "IT heavyweights Infosys and Wipro dragged benchmark indices lower.",
-    "Sensex saw early pressure, slumping over 500 points during initial trade before recovering.",
-    "BSE announced key transaction fee revisions for options and cash segments.",
-    "Market participants analyzed potential trade deal developments between India and the EU."
+    "Sensex recovered over 655 points from its intraday low after slumping over 500 points in early trading.",
+    "Trent and ITC gained to support market benchmarks, offsetting drags from IT majors like Infosys and Wipro.",
+    "Smallcap and Midcap (SMID) stocks outperformed the broader benchmark indices during the trading session.",
+    "Investors digested global cues, domestic inflation factors, and ongoing India-EU trade negotiations."
   ],
   "whatHappening": [
-    "Trent and ITC emerged as top gainers in the trading session on December 17.",
-    "ReNew committed ₹13,000 crore to construct 2 GW renewable energy projects in Gujarat.",
-    "MNRE announced plans to roll out a ₹1,200 crore scheme targeting green hydrogen production.",
-    "BSE raised options transaction fees to match NSE while cutting cash segment charges."
+    "BSE raised options transaction fees to match NSE while reducing charges in the cash segment.",
+    "MNRE announced plans to roll out a ₹1,200 crore scheme to boost green hydrogen production.",
+    "ReNew announced an investment of ₹13,000 crore for 2 GW renewable energy projects in Gujarat.",
+    "India and the EU entered final stages of negotiations for an Investment Protection Agreement alongside FTA discussions."
   ],
   "stocksInNews": [
     {
       "symbol": "TRENT",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -30,7 +30,7 @@
     {
       "symbol": "ITC",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -38,7 +38,7 @@
     {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -46,65 +46,66 @@
     {
       "symbol": "WIPRO",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
     },
     {
+      "symbol": "BSE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
       "symbol": "COCHINSHIP",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        5
+        6
       ]
     },
     {
       "symbol": "MARUTI",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        5
+        6
       ]
     },
     {
       "symbol": "JIOFIN",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        5
+        6
       ]
     },
     {
       "symbol": "IRCTC",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        5
+        6
       ]
     },
     {
       "symbol": "LUPIN",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        5
-      ]
-    },
-    {
-      "symbol": "BSE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        19
+        6
       ]
     }
   ],
-  "summary": "Indian benchmark indices ended flat on December 17, with Nifty settling around 25,660.\nTrent and ITC supported the market as top gainers, offsetting declines in IT stocks Infosys and Wipro.\nCorporate developments included BSE modifying fee structures and ReNew announcing major renewable investments.",
-  "updatedAt": "2026-12-17T14:33:04.622Z",
+  "summary": "Indian equity markets staged a sharp recovery from early losses on December 17, 2026, with Sensex closing 49 points higher after rebounding 655 points from day lows. Nifty 50 finished above 25,600, led by gains in Trent and ITC despite weakness in heavyweights Infosys and Wipro. Midcap and smallcap stocks showed strong buying interest throughout the session.",
+  "updatedAt": "2026-12-17T15:19:24.249Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
+    "indiaeu investment protection agreement negotiations in final stages goyal",
     "mnre to roll out 1200 crore scheme to boost green hydrogen production",
     "renew to invest 13000 crore in 2 gw renewable energy projects in gujarat",
     "cognizant to roll out salary hikes for eligible employees from april 2027",
@@ -114,19 +115,24 @@
     "pwc expects ltcg relief in budget 2027 sees limited chance of scrapping tax",
     "can a vaccine stop cancer coming back modernas new data sends shares shares soaring 40",
     "akshay kumar unveils a terrifying alien threat in first look of scifi thriller samuk",
-    "how the government of indias top 10 stock holdings performed in 2026 so far",
-    "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
-    "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
+    "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
+    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
     "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint",
-    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
-    "nse extends rally to 8th straight day hits new high up 45 from ipo price business standard",
     "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
-    "bse raises options transaction fees to match nse cuts cash segment charges business standard"
+    "bse raises options transaction fees to match nse cuts cash segment charges business standard",
+    "nse extends rally to 8th straight day hits new high up 45 from ipo price business standard",
+    "sensex recovers 655 points from days low nifty closes above 25600 what lies ahead the economic times"
   ],
   "articles": [
+    {
+      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
+      "publishedAt": "Thu, 17 Dec 2026 20:03:43 +0530"
+    },
     {
       "title": "MNRE to roll out ₹1,200 crore scheme to boost green hydrogen production",
       "source": "Zerodha Pulse",
@@ -182,22 +188,16 @@
       "publishedAt": "Thu, 17 Dec 2026 18:18:46 +0530"
     },
     {
-      "title": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
-      "publishedAt": "Thu, 17 Dec 2026 18:17:06 +0530"
+      "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:29:51 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbmQyNmx3cTkzajAwTTZNdHdPOGx1ZndSc3EtaEZ1NmpUem5KbjJmdnNHRnBZMVRHZzZJaDNmRG1IS18yVnZORXEwaFZESmdEX1JydkU3YVNqYnpKMGxVR0dvckF0c1E5TEIyYl9QTk1ZUWJpelQxbVM3bWFWX3AzcUw1OUNIbE5pbWczN21wSU9idlN6N1FhZFhwRFlPLWZMdHlrSzZ5VVBBTDVrcjBiZUd1VWFLR3RMYVVTQ3VaSkFyRUx0M3hLemw3U2JncEtWRmdnOXBvai1rSm1hLUItZXMyMm16RmtZajZKTVBzRk1hVE5DZmR5ZGM0Y0pxMWdPQXluLUlZSllQS2h0M2NXRHlZbnFBaktjcklod0p5OEltbHdmSUR0aC0wR1NPQ2RnQXB4bGVtT2VEQdIBvwJBVV95cUxPUzcyMlFlQk5GaG5vZ0lReVZfUXZyNzFFdDhGSndZaWYwelMzNFdKMEp2MXR4dUFySDVFazV6N3J4UG1hZml6SzF4Yzd2MlNLNTJWMjRLNDJBc0Y1VXd6TFNLYmpzSmJ0LXFHSUNFT0tVUEg0WnB0OV9ybnNqX1ZZbE9zYkJRZGVya1JpTTRTVzhPaEVqYjRFZlFMWGUtVVpmRjVuWHpBX2hSMExycUxHQnp6SkJKV3ZKMTNzN0w4bHlvbnhlcVhVNVVFZVBXbjUtdXNQdWhSc1VSUWFINVlwN0kzX050WmplOUZHWVFoWGszeGtSMjBvX3dGejRQOFk5d1VvbUNzdlI2dXMxTnI3MUtjN2hFSk4yd1V5aXh3MXg4bTVqY1ZKZlF0R0M3N0hBdjNsVWNLaXZ0cmQ4QjZ3?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 10:50:05 GMT"
-    },
-    {
-      "title": "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLTVBTl9WOWtmd1BnWXdqNk5uMHdheFlUOENvYnBpLVFQZFJITmF3NHlEQ18xbWszRU1LMjl0UTFpOVVwZFA2dC1IemNlYm55cG9DcExCMGZ1NENSTFVXbnl6d0RGUUQ4ZnNTUHRKMHBSQzgyTlRoUklrT0VXNWt4cG5xWGFYZWt3QXhlaGRvbnVpbjlpc0Z3VkZCY0pJN3c3ZmZkNHpqUzY3WWkxR1p3a1NJS0ItRHZ0UXc2RDZadk9JX2lxQjhad2NSQmJyVkdfRk5ZVEFzaDJ6X3VfNWtuSkhFZkhoSnpfcmJ0dEw2LWN3Zk5oR0Y1a3A4WDhDOU5KWmfSAYcCQVVfeXFMT0pYZWktejE5a1hBbjJIT1dFbW9Xb2VKajd5a2RWWkdJZEk5b0xBbDUzSG10SzZPZmtEaE53YzAtZmRaUExFWGUxeUNVcXRhcUozeXpTazBnbWF2cXl5R1ozWlhqXzVScHNUMlZ6VHZjZnJYZnBvcHp4VEZKTWNwdEVCUHpRd3I0Q2w0a3FkeHJxRW1hRHlKTjByRFlUZFFmM29rdDdXQ3UwUEhaRkwtWW1GcjFPNXZlODNwUi1HMVRPRHZac0hwcG4tRld4S0VNcTNUMzVkX2dXVHlsYzRpMHNYUTV6T0VDT0RBeUx4dmN4VWQ0dm5DdXdFLTAxMlFGYmZDN0RfQWc?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 04:26:21 GMT"
+      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
     },
     {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
@@ -224,18 +224,6 @@
       "publishedAt": "Thu, 17 Dec 2026 03:11:48 GMT"
     },
     {
-      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
-    },
-    {
-      "title": "NSE extends rally to 8th straight day; hits new high, up 45% from IPO price - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUZEWU1BX2RBUmY3SXNwdThoV0hlcUhFNHU2aHVoZUhudFFPVjdGek1RY2VTV0J5NVNOUV9MWEswZnZDZ1JPd01aaWpsbHB3bTdEN1pPMmJUdmsyaWxpZFhwMDl4VFBtalV2SEdZOE5HWVBkWDlHN1lFUld1WlFJR1VydnJ3dDFROU51MHJ5bzI5eHNVYUw2dXp0clp2aXZnNTJlanhGYkItb1BVZzVFYmMxZHVKeDNlbm5XWFF3alRFWU8wbUEwMzZDWjlxeXhxYWdsV2Jn0gHbAUFVX3lxTE12dkw2a19zZEota1hXazhub0hMUHNvM0l3bnVBTVJUTEd1Z1czemhjTS14OXRXOHdLXzBBWUhMRGI1UFljdF9NLW9HR3c1aWNCTnBITnpPSHhfekhtU2JEUWtBUWRpOHBYOU56SU9xMGxyalM0MFF6ZVUzRzVSVC1USkxKeV9ST3RNa2JlaE84eTJsMDlOUDJEVW9idXlPTU1tNEs4MElIU2txSEdmT0FNOXVUbjdBZ04zV1VLQ1VPSnBNRWxNc19wT3ZNOFFTVDNoRlNQLXdLMkc2NA?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:40:36 GMT"
-    },
-    {
       "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
@@ -246,6 +234,18 @@
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVGxZOEdXZlFCNDF1d3Rsbk9YQTZjdVJqYkFLZ0Z4UnBKcFNZcWpJLWRhN1VYZ2J3Y2txOGRvbEFzMTFiSnA2X0xadl9xbkROVE00V2hSUXpXRGFtU0FkVnZXdE84M2czdTVEdENTY0sxZ0VfZzJvZUJLWlJjNHh0dVRtQ2d4Y19JMXFISkhJeDRFMXJ6UTUwSUd6UmthM3N2d1dxWmlzX2VsMjFxQXVVNzFfeUZseC0zODJqWmlLX2lkdWo4VDJwZlhQWjdqS1BvRTIzUXNINzjSAd4BQVVfeXFMTXRNZ3dKODZaZVFQRFhnMFVrQW9WdXAwQWU5dFIwVjEzejA1RGN1ZDdDbExmdnIzdk4ySVRyT0FCeFJuY0VDN2RGa245cmktbWkzM3Y4Qi12MGlIMHUxVUZUdFgzUkxfSWdENXpCek9tdkg1SF9iMjN3Vm00Z1laMjF0ZC0zTWFWTEJUb0pXZFpXRGwyRHdURmFPdkN0cW5qelRNVmhEb2tTS250MzVIOE5tYWI0ZDBhYnJYbEp0amVFRnU3aXNfN3QzWFBrNHJfV21uMkxpQTdRblF5ckVR?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 14:15:01 GMT"
+    },
+    {
+      "title": "NSE extends rally to 8th straight day; hits new high, up 45% from IPO price - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUZEWU1BX2RBUmY3SXNwdThoV0hlcUhFNHU2aHVoZUhudFFPVjdGek1RY2VTV0J5NVNOUV9MWEswZnZDZ1JPd01aaWpsbHB3bTdEN1pPMmJUdmsyaWxpZFhwMDl4VFBtalV2SEdZOE5HWVBkWDlHN1lFUld1WlFJR1VydnJ3dDFROU51MHJ5bzI5eHNVYUw2dXp0clp2aXZnNTJlanhGYkItb1BVZzVFYmMxZHVKeDNlbm5XWFF3alRFWU8wbUEwMzZDWjlxeXhxYWdsV2Jn0gHbAUFVX3lxTE12dkw2a19zZEota1hXazhub0hMUHNvM0l3bnVBTVJUTEd1Z1czemhjTS14OXRXOHdLXzBBWUhMRGI1UFljdF9NLW9HR3c1aWNCTnBITnpPSHhfekhtU2JEUWtBUWRpOHBYOU56SU9xMGxyalM0MFF6ZVUzRzVSVC1USkxKeV9ST3RNa2JlaE84eTJsMDlOUDJEVW9idXlPTU1tNEs4MElIU2txSEdmT0FNOXVUbjdBZ04zV1VLQ1VPSnBNRWxNc19wT3ZNOFFTVDNoRlNQLXdLMkc2NA?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 05:40:36 GMT"
+    },
+    {
+      "title": "Sensex recovers 655 points from day’s low, Nifty closes above 25,600. What lies ahead? - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWGt6U1RELUh5eUlhSi01MVQxY1ZfNFphUFh0d3RLRGhMbUYwTXNSelFMLVAtdy1TVmxRcm1oYXdtVU5HOFgwcHpKWTBjY19obGptOWZwaFVGeHR4MjBwN3dLdl9hcWRBRXFnRTNuWDgxUkZqUVJuQWRuTHZLcnFSc2xWdW92OFU2d0kzSGp3a1hzeERFVmpkaENoWXR1MXFOS0E4NnBfcTk0N2I0TVdGampyN2dqMDY1RGdJWkNXTVRvTlpjN3liZU5mVXBUdmVKdE0zcnpLVmxOLTd4b2ZWMnAxUEh3UjF5b2JN0gHwAUFVX3lxTE9FTTJEc0hQWG0xeElGdDZsV1Z1WHY0OG1pc0lKemtEQmpZZTBqUE5YTDlTbWFUUml2RFlDMnhneU5aVXQ1eHZBZVRPTlNUeWo2S2lOY01CcWJqZ19ZRlVvUlJMdWlWOUhvRmp0LWVRLTRUZ1RIRVB2Q1hoRm1HZmdVWlllZDc5V3ROX05PeDF0d2ljMk5memtib052Qm81Tk5USktzNGFTSU94VXlNU1pjUHhZeFk0cXVPX0RPTnM2UXpZd1dHUEpCTThvUi15NzBGU1pWeDJmd3dpMHNTUXpjdFMwMDdFOFg2QXVDQlQ4Sg?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:37:03 GMT"
     }
   ]
 }
