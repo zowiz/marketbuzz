@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex trades volatile while Nifty hovers near 25,600 following recent sharp market declines",
+  "headline": "Sensex and Nifty end flat after volatile session; Ircon jumps 10% while IT stocks face selling pressure",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,86 +7,146 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex slumped over 500 points early on December 17 and dropped around 1500 points over two days.",
-    "Indian banks face their worst cash crunch in 21 months due to surging corporate tax outflows.",
-    "SEBI and stock exchanges have tightened actions against listed firms with fundamental issues.",
-    "FMCG, IT, and PSU Bank stocks weighed down benchmark performance in recent sessions."
+    "Banks faced the worst cash crunch in 21 months due to rising corporate tax outflows",
+    "Heavy selling in major IT stocks like TCS and Infosys weighed on the benchmark indices",
+    "Initial market slump of over 500 points was driven by broader volatility and selling pressure",
+    "A recovery of 600 points from the day's low was supported by banking and pharma stocks"
   ],
   "whatHappening": [
-    "Sensex recovered 600 points from intraday lows with Nifty 50 moving near the 25,650 mark.",
-    "Ircon International shares surged 10% during trading on December 17.",
-    "IOC announced a board meeting scheduled for December 23 to consider an interim dividend payout.",
-    "Trent rose 3% and State Bank of India (SBI) gained 2% during today's session."
+    "Ircon International shares witnessed a sharp rally, jumping 10% during the trading session",
+    "Delhivery expanded its logistics network by opening 4,580 walk-in booking centres across India",
+    "Arkade entered the commercial real estate market with a significant ₹1,000 crore office project",
+    "Sebi issued a warning to PNB's former CFO regarding violations of trading norms"
   ],
   "stocksInNews": [
     {
-      "symbol": "IRCON",
+      "symbol": "ARKADE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        0
+        1
       ]
     },
     {
-      "symbol": "IOC",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "symbol": "PNB",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        8
+        3
+      ]
+    },
+    {
+      "symbol": "DELHIVERY",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        5
+      ]
+    },
+    {
+      "symbol": "IRCON",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        17
       ]
     },
     {
       "symbol": "TRENT",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        16
+        18
       ]
     },
     {
       "symbol": "SBIN",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        16
-      ]
-    },
-    {
-      "symbol": "BALAJITELE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        9
+        18
       ]
     }
   ],
-  "summary": "Indian benchmark indices experienced volatile trading on December 17 with Nifty hovering around 25,600 after recovering from early sharp losses.\nBanking liquidity reached its tightest level in 21 months amid heavy corporate tax outflows.\nKey stock movers included Ircon International jumping 10%, alongside gains in Trent, SBI, and IOC announcing interim dividend consideration.",
-  "updatedAt": "2026-12-17T09:33:40.204Z",
+  "summary": "The Indian benchmarks ended a volatile session flat, with the Sensex recovering 600 points from its intraday low. While IT giants TCS and Infosys faced selling pressure, the market found support from banking and pharma sectors. Significant corporate moves included Ircon International's 10% surge and Delhivery's massive expansion of its service centers.",
+  "updatedAt": "2026-12-17T10:34:34.727Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-17",
   "articleKeys": [
+    "stock market live sensex nifty gyrate between gains losses broader markets shine vix dips 3",
+    "arkade makes commercial real estate debut with 1000 crore office project",
+    "study abroad in 2027 visa curbs job worry test roi for indian students",
+    "sebi issues warning to pnbs former cfo over trading norms violations",
+    "sebi targets dubious listed firms with trading ban promoter asset freeze",
+    "delhivery opens 4580 centres across india to offer walkin bookings",
     "stock market live sensex trades volatile nifty around 25600 ircon international jumps 10",
     "sebi exchanges tighten action agains listed firms with fundamental issues",
     "bengal coal mine blast 15 more bodies located death toll rises to 33",
     "banks face worst cash crunch in 21 months as corporate tax outflows rise",
-    "artificial intelligence data centres are getting digital twins before they are built",
-    "gained independence in managing ems suppliers says tata electronics",
-    "budget 2027 why gen z is picking gig work over office jobs and what it means for their taxes",
-    "marvel secures imax screens for avengers secret wars after losing out to dune part three",
-    "ioc dividend board to consider interim payout on december 23",
-    "who opened fire outside ekta kapoors balaji telefilms in mumbai shooter arrested in jaipur",
-    "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
     "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "stock market today gift nifty indiacanada trade deal to oil prices five key factors that may drive sensex nifty 50 on dec 14 ndtv profit",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
     "stock market crash nifty near 25500 sensex tanks 1500 points in two days why is market down today 5 reasons livemint",
+    "nifty sensex end flat after morning losses pharma banking stocks support rebound ani news",
+    "market wrap dec 17 sensex closes 012 higher nifty50 ends flat amid selling pressure tcs infosys among top losers upstox",
     "stock market today sensex recovers 600 points from days low nifty 50 near 25650 trent rises 3 sbi gains 2 ndtv profit",
-    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
-    "nse extends rally to 8th straight day hits new high up 45 from ipo price business standard",
-    "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint"
+    "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo"
   ],
   "articles": [
+    {
+      "title": "Stock Market LIVE: Sensex, Nifty gyrate between gains & losses; broader markets shine; VIX dips 3%",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 15:00:24 +0530"
+    },
+    {
+      "title": "Arkade makes commercial real estate debut with ₹1,000 crore office project",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/arkade-makes-commercial-real-estate-debut-with-1-000-crore-office-project-126121700593_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 14:32:20 +0530"
+    },
+    {
+      "title": "Study abroad in 2027: Visa curbs, job worry test ROI for Indian students",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/immigration/study-abroad-in-2027-visa-curbs-job-worry-test-roi-for-indian-students-126121700557_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 14:24:50 +0530"
+    },
+    {
+      "title": "Sebi issues warning to PNB's former CFO over trading norms violations",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 14:21:36 +0530"
+    },
+    {
+      "title": "Sebi targets dubious listed firms with trading ban, promoter asset freeze",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 14:17:30 +0530"
+    },
+    {
+      "title": "Delhivery opens 4,580 centres across India to offer walk-in bookings",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/delhivery-opens-4-580-centres-across-india-to-offer-walk-in-bookings-126121700509_1.html",
+      "publishedAt": "Thu, 17 Dec 2026 14:11:55 +0530"
+    },
     {
       "title": "Stock Market LIVE: Sensex trades volatile; Nifty around 25,600; Ircon International jumps 10%",
       "source": "Zerodha Pulse",
@@ -112,46 +172,10 @@
       "publishedAt": "Thu, 17 Dec 2026 13:42:59 +0530"
     },
     {
-      "title": "Artificial Intelligence data centres are getting digital twins before they are built",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
-      "publishedAt": "Thu, 17 Dec 2026 13:38:11 +0530"
-    },
-    {
-      "title": "Gained independence in managing EMS suppliers, says Tata Electronics",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/gained-independence-in-managing-ems-suppliers-says-tata-electronics/article71825896.ece",
-      "publishedAt": "Thu, 17 Dec 2026 13:33:55 +0530"
-    },
-    {
-      "title": "Budget 2027: Why Gen Z Is Picking Gig Work Over Office Jobs, And What It Means For Their Taxes",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-why-gen-z-is-picking-gig-work-over-office-jobs-and-what-it-means-for-their-taxes-12476966#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 13:33:03 +0530"
-    },
-    {
-      "title": "Marvel Secures IMAX Screens For Avengers: Secret Wars After Losing Out To Dune: Part Three",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/avengers-secret-wars-locks-imax-screens-ahead-of-possible-2027-box-office-clash-with-the-hunt-for-gollum-12476921#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 13:27:58 +0530"
-    },
-    {
-      "title": "IOC Dividend: Board To Consider Interim Payout On December 23",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/ioc-dividend-board-to-consider-interim-payout-on-december-23-12476915#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 13:24:33 +0530"
-    },
-    {
-      "title": "Who Opened Fire Outside Ekta Kapoor's Balaji Telefilms In Mumbai? Shooter Arrested In Jaipur",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/who-opened-fire-outside-ekta-kapoors-balaji-telefilms-in-mumbai-shooter-arrested-in-jaipur-12476964#publisher=newsstand",
-      "publishedAt": "Thu, 17 Dec 2026 13:22:25 +0530"
-    },
-    {
-      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 01:20:49 GMT"
+      "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 01:48:05 GMT"
     },
     {
       "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
@@ -184,6 +208,18 @@
       "publishedAt": "Thu, 17 Dec 2026 04:16:09 GMT"
     },
     {
+      "title": "Nifty, Sensex end flat after morning losses; pharma, banking stocks support rebound - ANI News",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQME9OYUU2WTZ3akREN25DektFQXFKNm5rWGJKSVFrc0diRlVMOHFqU3Fubk5QdnRQdEZjdzJmaEZvVjRleXk5YzB2Y1dKc2cyUGdpSElyS3JXU094cnZvVWNIR3g0Zm1iaHhMOHRXU0haQW5Jb2hySmoxVC1ka3FqZXBUZHZPMUN5Z1ZpTEhVVUdLTk5NRlZ6bDc5U3N1NWxPR2psQmo0RDVTVE1VU0NtdHpPM1JjSy12cEZHc0V4bkpsWjZ6SDl4dFNNUmk?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:25:00 GMT"
+    },
+    {
+      "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM2JfbEhlMDlyaGI5UWU2NGxKRG1SZ2tmd0J2QVE5YkxoTUUwcm4wQ0huMl9HamNPQzhiclFyeDdiSDN0SWhyc0p3bGF1MGkwNElINXBQQWhyT0pWemtkTHlXUGg0ZEFyR2VkVkd1X3BqU0dRT2piZGFfQ09EYTBuQjg3S2RkZkhmTjFrR1dPd2l4RmNRZm9aWVNfMUY0eXBZanl5MEJyZXN6UEZkRUtVdGRibHFQOHNGZGFlT21pWWQ2TlRPenlHVnFObW9lMlk2RzcxQjliVzF2YjVLSHBsRTU3ZVZTYmJGTTZiWlZKRGIzSVMzUWo4LWxUUkF1YVFmZzVj?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:13:59 GMT"
+    },
+    {
       "title": "Stock Market Today: Sensex Recovers 600 Points From Day's Low, Nifty 50 Near 25,650; Trent Rises 3%, SBI Gains 2% - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
@@ -194,18 +230,6 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 19:18:18 GMT"
-    },
-    {
-      "title": "NSE extends rally to 8th straight day; hits new high, up 45% from IPO price - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcUZEWU1BX2RBUmY3SXNwdThoV0hlcUhFNHU2aHVoZUhudFFPVjdGek1RY2VTV0J5NVNOUV9MWEswZnZDZ1JPd01aaWpsbHB3bTdEN1pPMmJUdmsyaWxpZFhwMDl4VFBtalV2SEdZOE5HWVBkWDlHN1lFUld1WlFJR1VydnJ3dDFROU51MHJ5bzI5eHNVYUw2dXp0clp2aXZnNTJlanhGYkItb1BVZzVFYmMxZHVKeDNlbm5XWFF3alRFWU8wbUEwMzZDWjlxeXhxYWdsV2Jn0gHbAUFVX3lxTE12dkw2a19zZEota1hXazhub0hMUHNvM0l3bnVBTVJUTEd1Z1czemhjTS14OXRXOHdLXzBBWUhMRGI1UFljdF9NLW9HR3c1aWNCTnBITnpPSHhfekhtU2JEUWtBUWRpOHBYOU56SU9xMGxyalM0MFF6ZVUzRzVSVC1USkxKeV9ST3RNa2JlaE84eTJsMDlOUDJEVW9idXlPTU1tNEs4MElIU2txSEdmT0FNOXVUbjdBZ04zV1VLQ1VPSnBNRWxNc19wT3ZNOFFTVDNoRlNQLXdLMkc2NA?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 05:40:36 GMT"
-    },
-    {
-      "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2doX3NTX3FHWVVWbnhYeVU0NkUyRmxxek5ocUtFYkthaXRuUDBHdDVoZXBzamoxTzNUaTNyMTlndnh0VHpwd0pwWENZajBBZVo3OXgxVmpSNDZHRDFxeUlNVnZMZHdNbW4zN1M2cmNadkxJeHpwbklkZmJYcDdsMkRPdEhWVk9EaElxc2cwY0J6UEVJLUhkUFJBbENoZFNVVXR0eWVyR3VQN0dLbUFrTGx1UGNqLUV4b3hhX1kwY2VvREpBZXh3RWYyZTVkZkQ3TUtVYmE4d1MzTktBY0hBbW0zRjN4MVh1UE5Pc2ZJRmpLaVl4c3RNcjFvajNUUXVaZHpxYWMtNTJPWG1UY1FUU9IBlgJBVV95cUxQd1h0U3pIT0M0Z3cyUFAxbUgxSkNrYXlUdW5LSmdzcS02S3BfbGJZX3VJMzNiNFcxeDdRNjNtUE42clZCekJtSXJZWlNrajltUmlNandWUUtNeUh1VkRZQy04Q0RMU3BzNW5aZWltelNuaVJHYmt5SnVxaUprN0dDLWxiRDk1eUdBbHdLTWVwWkZJUzJoRjFYbno0TVhtX3ZUVUJYMFRjXzd0TFdGOW9ad2RmbGVSektnR1pIQTRuREdVUW12S3hGX3JiTHhaVTZjMmhLbWJ3WFFuYlBXYzVxUmpTTk5DZDRTUW5qSDNaWjJ0elNyX0RSRzBOVEM0UEFxc0lwUWh2NTJna2FlR2JLVERMckxnUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 03:11:48 GMT"
     }
   ]
 }
