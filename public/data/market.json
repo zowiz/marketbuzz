@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex edges higher in muted trade as pharma and banking support rebound while IT stocks drag",
+  "headline": "Sensex and Nifty end flat as IT drags offset gains in pharma, banking, and oil sectors",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,18 +7,36 @@
     "nextOpen": ""
   },
   "why": [
-    "Pharma and banking stocks provided support for market rebound following early trading losses.",
-    "Muted benchmark performance as tech stocks Infosys and Wipro drag indices.",
-    "Small and Mid-cap (SMID) shares outshined benchmark indices during recent trading.",
-    "India reduced windfall taxes on exports of diesel and jet fuel."
+    "India reduced windfall taxes on diesel and jet fuel exports",
+    "NHAI terminated a Jharkhand construction agreement with Reliance Infrastructure",
+    "IT heavyweights like Infosys and TCS faced significant selling pressure",
+    "Pharma and banking stocks supported a rebound from morning lows"
   ],
   "whatHappening": [
-    "NHAI terminated an EPC agreement with Reliance Infra over construction delays in Jharkhand.",
-    "Adani is reportedly in talks with IndiGo co-founder Gangwal regarding a potential airline venture.",
-    "Shalimar Paints is in focus after details emerged on a Rs 4,054 crore deal.",
-    "Stocks like Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services, and Vedanta are featured on watchlists."
+    "Adani Group is in discussions with IndiGo co-founder regarding a potential airline venture",
+    "Shalimar Paints is entering a deal worth Rs 4,054 crore with Infra Market",
+    "WhatsApp is implementing SIM-binding checks in India ahead of new government mandates",
+    "Markets are evaluating the potential impact of the India-EU trade agreement"
   ],
   "stocksInNews": [
+    {
+      "symbol": "OIL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        0,
+        1
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        0,
+        1
+      ]
+    },
     {
       "symbol": "RELINFRA",
       "sentiment": "Negative",
@@ -54,41 +72,26 @@
     {
       "symbol": "INFY",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 2/8 sources",
       "articleIds": [
-        14
+        14,
+        18
       ]
     },
     {
-      "symbol": "WIPRO",
+      "symbol": "TCS",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        14
+        18
       ]
     },
     {
-      "symbol": "INDIGO",
-      "sentiment": "Neutral",
+      "symbol": "ADANIENT",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         2
-      ]
-    },
-    {
-      "symbol": "RELIANCE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        0
-      ]
-    },
-    {
-      "symbol": "OILINDIA",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        0
       ]
     },
     {
@@ -100,8 +103,8 @@
       ]
     }
   ],
-  "summary": "Indian benchmark indices ended muted as gains in banking and pharma stocks helped recover from early morning dips.\nSmall and mid-cap stocks showed strength while heavyweights like Infosys and Wipro pulled down the broader indices.\nKey stock updates include NHAI terminating a contract with Reliance Infra and corporate interest surrounding Shalimar Paints and IndiGo.",
-  "updatedAt": "2026-12-17T21:02:12.042Z",
+  "summary": "The Indian market ended flat on December 17th as gains in pharma and banking offset losses in IT majors like Infosys and TCS. Investors are watching oil stocks following a windfall tax cut and Adani's potential entry into the airline sector. Reliance Infra faces pressure after NHAI terminated a Jharkhand project agreement.",
+  "updatedAt": "2026-12-17T21:31:33.675Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
@@ -115,16 +118,16 @@
     "after virat kohli rohit sharma appears to snub gautam gambhirs hand what really happened",
     "vivo v80 launched in india check price sale date and specifications",
     "another melodi moment pm modi and giorgia meloni exchange greetings in brussels watch",
-    "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
+    "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
-    "ahead of market 10 things that will decide stock market action on friday the economic times",
     "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint",
-    "nifty sensex end flat after morning losses pharma banking stocks support rebound ani news",
-    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo"
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
+    "market wrap dec 17 sensex closes 012 higher nifty50 ends flat amid selling pressure tcs infosys among top losers upstox",
+    "nifty sensex end flat after morning losses pharma banking stocks support rebound ani news"
   ],
   "articles": [
     {
@@ -188,10 +191,10 @@
       "publishedAt": "Thu, 17 Dec 2026 23:13:08 +0530"
     },
     {
-      "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 10:29:51 GMT"
+      "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbmQyNmx3cTkzajAwTTZNdHdPOGx1ZndSc3EtaEZ1NmpUem5KbjJmdnNHRnBZMVRHZzZJaDNmRG1IS18yVnZORXEwaFZESmdEX1JydkU3YVNqYnpKMGxVR0dvckF0c1E5TEIyYl9QTk1ZUWJpelQxbVM3bWFWX3AzcUw1OUNIbE5pbWczN21wSU9idlN6N1FhZFhwRFlPLWZMdHlrSzZ5VVBBTDVrcjBiZUd1VWFLR3RMYVVTQ3VaSkFyRUx0M3hLemw3U2JncEtWRmdnOXBvai1rSm1hLUItZXMyMm16RmtZajZKTVBzRk1hVE5DZmR5ZGM0Y0pxMWdPQXluLUlZSllQS2h0M2NXRHlZbnFBaktjcklod0p5OEltbHdmSUR0aC0wR1NPQ2RnQXB4bGVtT2VEQQ?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:50:05 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
@@ -224,28 +227,28 @@
       "publishedAt": "Thu, 17 Dec 2026 05:25:56 GMT"
     },
     {
-      "title": "Ahead of Market: 10 things that will decide stock market action on Friday - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdTZoWER0SmwwZjFlS3VFLTBfbS03SzNxLUpIeTZnbU1kay1vZUpabWMxaldLLUpJWnBCUlpaSS1UMWZCakRQbGpDQ0NPeWFtTDNQRnJ0TkswbURna20tXzhPSGduNFdKaFN3Y2JSSjRPdWV3UV9vbDJGel80dE5RMXY5MkZtMVhRLXNNQlFOLTVnT1poRUhXVGJmZU9BTHMybmp6bDVXLUE2cXZnUXFUNkFVRzllTjJQdVVBUzRtRFNWbC0xTGVpQzFMSHFUR29XR25vVGloRXFtZjU5VVhj0gHkAUFVX3lxTE82S1FhY2pNNXJ3Vy1qTF91cnczUkFZS2pxRjR4dk5TT2VhaWU0dDlZdVBaOFJhSHN5WUtmNDhjcVI4LXZYc0hhZFhodmdwZ29KUGVOQVBQTmU5VnQ0QlFkSmU1SklRSk8tMG52X3hDdlpldEc4QWtCSnJKUEFsb3ZqeFBsQi0xWDNENkV1R25xR2VDb3d5OUxVVlZ3elpJQ3pQcXY4UUV5cnhzOW1kX3JreEFucW9MVkZYQUZmYm1VMXgyempWbTBkYVQ5OWN5dVZfWXNPMmpObE8zMHhmNDBKZEhWdA?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 15:45:11 GMT"
-    },
-    {
       "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2doX3NTX3FHWVVWbnhYeVU0NkUyRmxxek5ocUtFYkthaXRuUDBHdDVoZXBzamoxTzNUaTNyMTlndnh0VHpwd0pwWENZajBBZVo3OXgxVmpSNDZHRDFxeUlNVnZMZHdNbW4zN1M2cmNadkxJeHpwbklkZmJYcDdsMkRPdEhWVk9EaElxc2cwY0J6UEVJLUhkUFJBbENoZFNVVXR0eWVyR3VQN0dLbUFrTGx1UGNqLUV4b3hhX1kwY2VvREpBZXh3RWYyZTVkZkQ3TUtVYmE4d1MzTktBY0hBbW0zRjN4MVh1UE5Pc2ZJRmpLaVl4c3RNcjFvajNUUXVaZHpxYWMtNTJPWG1UY1FUU9IBlgJBVV95cUxQd1h0U3pIT0M0Z3cyUFAxbUgxSkNrYXlUdW5LSmdzcS02S3BfbGJZX3VJMzNiNFcxeDdRNjNtUE42clZCekJtSXJZWlNrajltUmlNandWUUtNeUh1VkRZQy04Q0RMU3BzNW5aZWltelNuaVJHYmt5SnVxaUprN0dDLWxiRDk1eUdBbHdLTWVwWkZJUzJoRjFYbno0TVhtX3ZUVUJYMFRjXzd0TFdGOW9ad2RmbGVSektnR1pIQTRuREdVUW12S3hGX3JiTHhaVTZjMmhLbWJ3WFFuYlBXYzVxUmpTTk5DZDRTUW5qSDNaWjJ0elNyX0RSRzBOVEM0UEFxc0lwUWh2NTJna2FlR2JLVERMckxnUQ?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 03:11:48 GMT"
     },
     {
-      "title": "Nifty, Sensex end flat after morning losses; pharma, banking stocks support rebound - ANI News",
-      "source": "ANI News",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQME9OYUU2WTZ3akREN25DektFQXFKNm5rWGJKSVFrc0diRlVMOHFqU3Fubk5QdnRQdEZjdzJmaEZvVjRleXk5YzB2Y1dKc2cyUGdpSElyS3JXU094cnZvVWNIR3g0Zm1iaHhMOHRXU0haQW5Jb2hySmoxVC1ka3FqZXBUZHZPMUN5Z1ZpTEhVVUdLTk5NRlZ6bDc5U3N1NWxPR2psQmo0RDVTVE1VU0NtdHpPM1JjSy12cEZHc0V4bkpsWjZ6SDl4dFNNUmk?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 10:25:00 GMT"
-    },
-    {
       "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
+    },
+    {
+      "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM2JfbEhlMDlyaGI5UWU2NGxKRG1SZ2tmd0J2QVE5YkxoTUUwcm4wQ0huMl9HamNPQzhiclFyeDdiSDN0SWhyc0p3bGF1MGkwNElINXBQQWhyT0pWemtkTHlXUGg0ZEFyR2VkVkd1X3BqU0dRT2piZGFfQ09EYTBuQjg3S2RkZkhmTjFrR1dPd2l4RmNRZm9aWVNfMUY0eXBZanl5MEJyZXN6UEZkRUtVdGRibHFQOHNGZGFlT21pWWQ2TlRPenlHVnFObW9lMlk2RzcxQjliVzF2YjVLSHBsRTU3ZVZTYmJGTTZiWlZKRGIzSVMzUWo4LWxUUkF1YVFmZzVj?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:13:59 GMT"
+    },
+    {
+      "title": "Nifty, Sensex end flat after morning losses; pharma, banking stocks support rebound - ANI News",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQME9OYUU2WTZ3akREN25DektFQXFKNm5rWGJKSVFrc0diRlVMOHFqU3Fubk5QdnRQdEZjdzJmaEZvVjRleXk5YzB2Y1dKc2cyUGdpSElyS3JXU094cnZvVWNIR3g0Zm1iaHhMOHRXU0haQW5Jb2hySmoxVC1ka3FqZXBUZHZPMUN5Z1ZpTEhVVUdLTk5NRlZ6bDc5U3N1NWxPR2psQmo0RDVTVE1VU0NtdHpPM1JjSy12cEZHc0V4bkpsWjZ6SDl4dFNNUmk?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 10:25:00 GMT"
     }
   ]
 }
