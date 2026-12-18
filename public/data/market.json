@@ -1,5 +1,5 @@
 {
-  "headline": "Indian stock market opens amid volatile benchmark moves, trade deal developments, and stock-specific actions",
+  "headline": "Indian Markets Eye Global Cues and Windfall Tax Cuts as Adani Explores Airline Venture",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,18 +7,68 @@
     "nextOpen": ""
   },
   "why": [
-    "Recent trading sessions saw sharp sell-offs with Sensex plunging over 900 points and Nifty falling below key psychological levels.",
-    "Investors are weighing the impacts of the historic India-US trade deal and the proposed India-EU trade agreement.",
-    "The Indian government has slashed the windfall tax on exports of diesel and jet fuel.",
-    "Major corporate updates such as contract terminations and deal negotiations are influencing individual stock movements."
+    "The Indian government has slashed windfall taxes on diesel and jet fuel exports",
+    "Adani Group is reportedly in talks with IndiGo's co-founder for a new airline venture",
+    "NHAI has terminated a major EPC agreement with Reliance Infrastructure due to delays",
+    "Global market cues from GIFT Nifty and US indices are influencing investor sentiment"
   ],
   "whatHappening": [
-    "NHAI terminated an EPC agreement with Reliance Infrastructure over construction delays in Jharkhand.",
-    "Adani is reportedly in talks with IndiGo co-founder Rakesh Gangwal regarding an airline venture.",
-    "Shalimar Paints is undergoing structural changes related to a Rs 4,054 crore deal involving Infra Market.",
-    "IT stocks like Infosys and Wipro faced pressure while Trent and ITC showed gains in recent sessions."
+    "Shalimar Paints has entered a significant deal with Infra Market worth Rs 4,054 crore",
+    "Oil and gas stocks are in focus following the reduction in export-related taxes",
+    "Benchmarks Sensex and Nifty have recently faced volatility, slipping below key support levels",
+    "WhatsApp is rolling out SIM-binding security checks in India to meet government mandates"
   ],
   "stocksInNews": [
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "symbol": "OIL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "RELINFRA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        7
+      ]
+    },
     {
       "symbol": "CESC",
       "sentiment": "Positive",
@@ -36,72 +86,24 @@
       ]
     },
     {
-      "symbol": "RELIANCE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "OIL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "TATAMOTORS",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "JIOFIN",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "INDIGO",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "RELIANCEINFRA",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        7
-      ]
-    },
-    {
       "symbol": "TRENT",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        14
+        15
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        15
       ]
     }
   ],
-  "summary": "The Indian stock market is open today following a volatile week where benchmark indices experienced sharp corrections despite major trade deal announcements. News around windfall tax cuts on diesel and jet fuel exports, along with stock-specific updates in Reliance Infra, Shalimar Paints, and IndiGo, remain in focus. Traders are closely watching key economic factors, CPI inflation data, and sectoral rotation between IT and FMCG.",
-  "updatedAt": "2026-12-18T01:10:44.335Z",
+  "summary": "The Indian market opens today with a focus on energy stocks following a reduction in windfall taxes on fuel exports. Corporate news dominates with Adani's potential airline venture and Shalimar Paints' multi-crore deal, while Reliance Infrastructure faces a contract termination. Investors are also weighing global market cues and recent domestic volatility that impacted major benchmarks.",
+  "updatedAt": "2026-12-18T01:31:30.605Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
@@ -119,12 +121,12 @@
     "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "nse national stock exchange of india ltd live sharestock market news updates quotes nseindiacom nse india",
+    "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
     "stock market update 17 december 2026 sensex slumps over 500 pts nifty 50 below 25500 in early trading kotak neo",
     "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit",
     "ahead of market 10 things that will decide stock market action on friday the economic times",
-    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo",
-    "indiaeu trade deal how mother of all deals may impact sensex nifty other indices of indian stock market explained livemint"
+    "stock market update 16 december 2026 sensex fell over 250 points nifty 50 below 25850 in early trading kotak neo"
   ],
   "articles": [
     {
@@ -212,6 +214,12 @@
       "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
+    },
+    {
       "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
       "source": "NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
@@ -240,12 +248,6 @@
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 04:38:22 GMT"
-    },
-    {
-      "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2doX3NTX3FHWVVWbnhYeVU0NkUyRmxxek5ocUtFYkthaXRuUDBHdDVoZXBzamoxTzNUaTNyMTlndnh0VHpwd0pwWENZajBBZVo3OXgxVmpSNDZHRDFxeUlNVnZMZHdNbW4zN1M2cmNadkxJeHpwbklkZmJYcDdsMkRPdEhWVk9EaElxc2cwY0J6UEVJLUhkUFJBbENoZFNVVXR0eWVyR3VQN0dLbUFrTGx1UGNqLUV4b3hhX1kwY2VvREpBZXh3RWYyZTVkZkQ3TUtVYmE4d1MzTktBY0hBbW0zRjN4MVh1UE5Pc2ZJRmpLaVl4c3RNcjFvajNUUXVaZHpxYWMtNTJPWG1UY1FUU9IBlgJBVV95cUxQd1h0U3pIT0M0Z3cyUFAxbUgxSkNrYXlUdW5LSmdzcS02S3BfbGJZX3VJMzNiNFcxeDdRNjNtUE42clZCekJtSXJZWlNrajltUmlNandWUUtNeUh1VkRZQy04Q0RMU3BzNW5aZWltelNuaVJHYmt5SnVxaUprN0dDLWxiRDk1eUdBbHdLTWVwWkZJUzJoRjFYbno0TVhtX3ZUVUJYMFRjXzd0TFdGOW9ad2RmbGVSektnR1pIQTRuREdVUW12S3hGX3JiTHhaVTZjMmhLbWJ3WFFuYlBXYzVxUmpTTk5DZDRTUW5qSDNaWjJ0elNyX0RSRzBOVEM0UEFxc0lwUWh2NTJna2FlR2JLVERMckxnUQ?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 03:11:48 GMT"
     }
   ]
 }
