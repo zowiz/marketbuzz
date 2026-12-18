@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty decline as energy stocks slump, while BSE shares surge on transaction charge updates",
+  "headline": "Sensex and Nifty decline in early trade as solar stocks face pressure; BSE shares surge on positive outlook",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,27 +7,26 @@
     "nextOpen": ""
   },
   "why": [
-    "Brent crude oil prices nearing $90 per barrel impacting market sentiment",
-    "Sharp decline in renewable energy stocks like Waaree Energies and Premier Energies",
-    "Reassessment of earnings outlook for exchanges following transaction charge changes",
-    "Global cues from US and Asian markets influencing early trade"
+    "Solar energy stocks like Waaree and Premier Energies fell sharply as solar module prices sank",
+    "Sensex declined by 384 points in early trade due to broad-based selling pressure",
+    "IndiGo shares dropped 4% contributing to the downward movement in benchmark indices",
+    "Market sentiment was weighed down by sector-specific drags despite a stronger Rupee"
   ],
   "whatHappening": [
-    "Sensex dropped 350 points while Nifty 50 struggled near the 25,550 level",
-    "BSE shares rallied 6% after brokerages upgraded outlooks due to fee revisions",
-    "The Indian Rupee strengthened by 12 paise to 92.15 against the US dollar",
-    "Gold prices fell by Rs 1,300 and silver slumped by Rs 2,500"
+    "BSE shares jumped 6% after MOFSL raised its target price and transaction charges were revised",
+    "ICICI Direct issued a bullish long-term forecast for Sensex to reach 100,000 by 2027",
+    "The Indian Rupee rose 12 paise to 92.15 against the U.S. Dollar in early trade",
+    "Several stocks including Adani Enterprises and Tata Motors are in focus for today's session"
   ],
   "stocksInNews": [
     {
       "symbol": "BSE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 4/6 sources",
+      "sources": "Mentioned by 3/6 sources",
       "articleIds": [
-        9,
         14,
         15,
-        17,
+        16,
         18
       ]
     },
@@ -36,7 +35,9 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        4,
+        3,
+        6,
+        8,
         13
       ]
     },
@@ -45,41 +46,17 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        4,
+        3,
+        8,
         13
       ]
     },
     {
-      "symbol": "HAL",
-      "sentiment": "Positive",
+      "symbol": "INDIGO",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "PARAS",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "MTARTECH",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "ITC",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 2/6 sources",
-      "articleIds": [
-        7,
-        16
+        6
       ]
     },
     {
@@ -88,7 +65,7 @@
       "sources": "Mentioned by 2/6 sources",
       "articleIds": [
         15,
-        17
+        18
       ]
     },
     {
@@ -97,7 +74,7 @@
       "sources": "Mentioned by 2/6 sources",
       "articleIds": [
         15,
-        17
+        18
       ]
     },
     {
@@ -107,94 +84,110 @@
       "articleIds": [
         15
       ]
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        15
+      ]
+    },
+    {
+      "symbol": "BRIGADE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        15
+      ]
     }
   ],
-  "summary": "Indian benchmarks traded lower on Friday as rising crude prices and a sell-off in renewable energy stocks weighed on sentiment. BSE shares surged 6% following transaction charge revisions, while defence stocks like HAL and Paras continued their strong 2026 performance. The rupee strengthened against the dollar despite a sharp correction in gold and silver prices.",
-  "updatedAt": "2026-12-18T05:34:25.858Z",
+  "summary": "Indian markets opened lower on December 18, with the Sensex dropping over 300 points in early trade as solar energy stocks faced significant selling pressure. BSE shares bucked the trend with a 6% gain following positive brokerage commentary, while the Rupee strengthened against the Dollar. Despite the early volatility, long-term projections for the Nifty and Sensex remain optimistic.",
+  "updatedAt": "2026-12-18T05:48:32.220Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
+    "stock markets fall in early trade sensex declines 384 points",
+    "pm modi reviews bengal mine rescue toll hits 42 as 6 more bodies located",
+    "sensex at 100000 nifty at 30000 in 2027 possible says icici direct",
+    "stock market live sensex up 100 pts premier energies waaree energies tops midcap losers",
+    "firing outside singer guru randhawas house in punjab heres what we know so far",
+    "kareena kapoor and karan johars viral school function video gets people talking",
+    "stock market today sensex falls nifty 50 near 25650 waaree energies tanks 8 indigo 4",
+    "gold rates today coin vs gold bar vs jewellery prices in bengaluru chennai mumbai pune delhi hyderabad and kochi",
+    "solar stocks under pressure waaree premier energies shares fall as module prices sink",
     "rupee rises 12 paise to 9215 against us dollar in early trade",
-    "stock market live sensex falls 100 pts nifty around 25600 brent crude nears 90",
-    "the business of christmas indias new season of spending",
-    "hal paras defence mtar defence stocks gain 26 in 2026 but psu giants lag as exports hit record rs 38424 crore",
-    "stock market today sensex down 350 points nifty 50 near 25550 waaree energies premier energies tanks over 4 each",
-    "2026s biggest layoffs companies that cut jobs and industries that were hit hardest",
-    "amritsar suspected blast destroys building on tarn taran road punjab police launch probe",
-    "itc among 4 stocks closed above vwap do you own any",
-    "gold loses shine after rebounding yellow metal prices fall by rs 1300 silver slumps by 2500",
-    "bse nse shares rally up to 6 after transaction charge changes brokerages reassess earnings outlook",
     "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "stock market today sensex down 200 points nifty 50 near 25600 waaree energies premier energies tanks over 4 each ndtv profit",
     "zee business stock of the day buy bse futures sl 3925 tgt 4025 4075 4150 changes in transaction charges is big positive bse has shown competitive strength against nse in fo segment stockoftheday bse bseshare transactioncharges anilsinghvi facebook",
     "top stocks to watch today adani ent bse paytm tata motors pv shalimar paints brigade ent and 8 others in focus livemint",
-    "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
-    "stocks to watch oyo tata motors pv it sector bse adani enterprises business standard",
     "options repricing boost bse shares zoom 6 mofsl ups tp nse at new high business standard",
-    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit"
+    "sensex at 100000 nifty at 30000 in 2027 possible says icici direct business standard",
+    "stocks to watch oyo tata motors pv it sector bse adani enterprises business standard",
+    "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit"
   ],
   "articles": [
     {
-      "title": "Rupee rises 12 paise to 92.15 against US dollar in early trade",
+      "title": "Stock markets fall in early trade; Sensex declines 384 points",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms",
-      "publishedAt": "Fri, 18 Dec 2026 10:01:46 +0530"
+      "link": "https://www.thehindu.com/business/markets/stock-markets-fall-in-early-trade-sensex-declines-384-points/article71829958.ece",
+      "publishedAt": "Fri, 18 Dec 2026 11:10:07 +0530"
     },
     {
-      "title": "Stock Market LIVE: Sensex falls 100 pts, Nifty around 25,600; Brent crude nears $90",
+      "title": "PM Modi reviews Bengal mine rescue; toll hits 42 as 6 more bodies located",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/india-news/pm-reviews-bengal-chinakuri-mine-rescue-five-bodies-brought-to-surface-126121800199_1.html",
+      "publishedAt": "Fri, 18 Dec 2026 11:05:50 +0530"
+    },
+    {
+      "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
+      "publishedAt": "Fri, 18 Dec 2026 11:04:23 +0530"
+    },
+    {
+      "title": "Stock Market LIVE: Sensex up 100 pts; Premier Energies, Waaree Energies tops MidCap losers",
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
-      "publishedAt": "Fri, 18 Dec 2026 09:57:47 +0530"
+      "publishedAt": "Fri, 18 Dec 2026 11:02:52 +0530"
     },
     {
-      "title": "The business of Christmas: India’s new season of spending",
+      "title": "Firing Outside Singer Guru Randhawa's House In Punjab: Here's What We Know So Far",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/life-and-style/the-business-of-christmas-indias-new-season-of-spending/article71819814.ece",
-      "publishedAt": "Fri, 18 Dec 2026 09:49:01 +0530"
+      "link": "https://www.ndtvprofit.com/india/firing-outside-singer-guru-randhawas-house-in-punjab-heres-what-we-know-so-far-12481357#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 10:49:08 +0530"
     },
     {
-      "title": "HAL, Paras Defence, MTAR: Defence Stocks Gain 26% In 2026, But PSU Giants Lag As Exports Hit Record Rs 38,424 Crore",
+      "title": "Kareena Kapoor And Karan Johar's Viral School Function Video Gets People Talking",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/hal-paras-defence-mtar-technologies-bel-unimech-aerospace-defence-stock-gains-26-percent-in-2026-but-psu-giants-lag-as-exports-hit-record-rs-38-424-cr-12481066#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:48:27 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/kareena-kapoor-and-karan-johars-viral-school-function-video-gets-people-talking-12481311#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 10:47:08 +0530"
     },
     {
-      "title": "Stock Market Today: Sensex Down 350 Points, Nifty 50 Near 25,550; Waaree Energies, Premier Energies Tanks Over 4% Each",
+      "title": "Stock Market Today: Sensex Falls, Nifty 50 Near 25,650; Waaree Energies Tanks 8%, IndiGo 4%",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-updates-december-18-sensex-today-nifty-50-boj-rate-hike-global-cues-asian-markets-nse-bse-it-stocks-fii-oil-prices-today-brent-12480974#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:47:33 +0530"
+      "publishedAt": "Fri, 18 Dec 2026 10:46:43 +0530"
     },
     {
-      "title": "2026's Biggest Layoffs: Companies That Cut Jobs And Industries That Were Hit Hardest",
+      "title": "Gold Rates Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/2026s-biggest-layoffs-companies-that-cut-jobs-and-industries-that-were-hit-hardest-12481092#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:46:56 +0530"
+      "link": "https://www.ndtvprofit.com/markets/gold-rates-today-coin-vs-gold-bar-vs-jewellery-prices-in-bengaluru-chennai-mumbai-pune-delhi-hyderabad-and-kochi-12481314#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 10:38:51 +0530"
     },
     {
-      "title": "Amritsar: Suspected Blast Destroys Building On Tarn Taran Road, Punjab Police Launch Probe",
+      "title": "Solar Stocks Under Pressure: Waaree, Premier Energies Shares Fall As Module Prices Sink",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/amritsar-suspected-blast-destroys-building-on-tarn-taran-road-punjab-police-launch-probe-12481113#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:43:51 +0530"
+      "link": "https://www.ndtvprofit.com/markets/waaree-premier-energies-shares-fall-as-solar-module-prices-sink-12481249#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 10:32:29 +0530"
     },
     {
-      "title": "ITC among 4 stocks closed above VWAP. Do you own any?",
+      "title": "Rupee rises 12 paise to 92.15 against U.S. dollar in early trade",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms",
-      "publishedAt": "Fri, 18 Dec 2026 09:41:01 +0530"
-    },
-    {
-      "title": "Gold Loses Shine After Rebounding: Yellow Metal Prices Fall By Rs 1,300; Silver Slumps By 2,500",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-loses-shine-after-rebounding-yellow-metal-prices-fall-by-rs-1-300-silver-slumps-by-2-500-12481060#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:40:39 +0530"
-    },
-    {
-      "title": "BSE, NSE Shares Rally Up To 6% After Transaction Charge Changes, Brokerages Reassess Earnings Outlook",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/bse-nse-shares-rally-up-to-6-after-transaction-charge-changes-brokerages-reassess-earnings-outlook-markets-today-sensex-nifty-50-12481096#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 09:40:08 +0530"
+      "link": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade/article71829862.ece",
+      "publishedAt": "Fri, 18 Dec 2026 10:29:18 +0530"
     },
     {
       "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -233,10 +226,16 @@
       "publishedAt": "Fri, 18 Dec 2026 02:27:19 GMT"
     },
     {
-      "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 13:21:26 GMT"
+      "title": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:35:55 GMT"
+    },
+    {
+      "title": "Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTJybmdsYlcxZV85WG1vNDZjaGUySWF4Zkw1dDdlN0xEVERFbHZYZUplaXowR1ZWVVhsdk1oYThpZFZIZFhteGdXR3gyZHpseTl5STZrbnNWLV9tbzhyMGRvMmhaTjhsOWxRTHJRd1FyMFdIa1F5YmtabHgxTDJsWExyeWVsYWdaQUJMbk5HV3BKSjBQMWJzb0JLbTdQZUhsVTdTVVFUc084bkFIVTZkZXVIbDdId0hxbHMtNjIwVkFISUtPUXFKUk50UWdfN1FX0gHWAUFVX3lxTE85NTVLcDBsSXNwX29GTnA2dXNpMWtDSFNKY3JRVnp5MGpzMEhOTXI0azJOVXpidm84Sjg2TG1nZlhpbFc4czd6TEhOa2xZOW1ZcFVVdDFWSlY3OUp6S3ExQ3BLWmVQWUo1dDBlUVA4RGFFSEhmd2FtVkljZ1B3aUFJRHdleWpRZWJBbUdDT0U1d0NOeVZrbW92TlFuMXNQa1ByZ0IzeFhJMjJnVmRJRkRhVWdKRnFLclVxQi1UbjFGUldEN0d2Z0FLOTBZdnRjZkRNb3luY1E?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 05:32:19 GMT"
     },
     {
       "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises - Business Standard",
@@ -245,16 +244,10 @@
       "publishedAt": "Fri, 18 Dec 2026 02:28:05 GMT"
     },
     {
-      "title": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 04:35:10 GMT"
-    },
-    {
-      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+      "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
       "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 13:21:26 GMT"
     }
   ]
 }
