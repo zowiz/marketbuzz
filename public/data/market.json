@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty decline as crude oil prices rise; BSE shares surge on transaction charge revisions",
+  "headline": "Sensex and Nifty decline as energy stocks slump, while BSE shares surge on transaction charge updates",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,34 +7,52 @@
     "nextOpen": ""
   },
   "why": [
-    "Brent crude prices approaching $90 per barrel are weighing on market sentiment",
-    "Revisions in transaction charges led to a rally in BSE and NSE related shares",
-    "Selling pressure in energy stocks like Waaree Energies and Premier Energies dragged indices lower",
-    "IT stocks like Infosys and Wipro acted as laggards in recent trading sessions"
+    "Brent crude oil prices nearing $90 per barrel impacting market sentiment",
+    "Sharp decline in renewable energy stocks like Waaree Energies and Premier Energies",
+    "Reassessment of earnings outlook for exchanges following transaction charge changes",
+    "Global cues from US and Asian markets influencing early trade"
   ],
   "whatHappening": [
-    "The Sensex fell by 350 points while the Nifty 50 hovered near the 25,550 mark",
-    "The Indian Rupee appreciated by 12 paise to reach 92.15 against the US dollar",
-    "Defence sector exports hit a record Rs 38,424 crore, boosting stocks like HAL and Paras Defence",
-    "Precious metals lost value, with gold prices dropping by Rs 1,300 and silver by Rs 2,500"
+    "Sensex dropped 350 points while Nifty 50 struggled near the 25,550 level",
+    "BSE shares rallied 6% after brokerages upgraded outlooks due to fee revisions",
+    "The Indian Rupee strengthened by 12 paise to 92.15 against the US dollar",
+    "Gold prices fell by Rs 1,300 and silver slumped by Rs 2,500"
   ],
   "stocksInNews": [
     {
       "symbol": "BSE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 4/7 sources",
+      "sources": "Mentioned by 4/6 sources",
       "articleIds": [
         9,
+        14,
         15,
-        16,
-        18,
-        19
+        17,
+        18
+      ]
+    },
+    {
+      "symbol": "WAAREEENER",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        4,
+        13
+      ]
+    },
+    {
+      "symbol": "PREMIERENE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        4,
+        13
       ]
     },
     {
       "symbol": "HAL",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         3
       ]
@@ -42,7 +60,7 @@
     {
       "symbol": "PARAS",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         3
       ]
@@ -50,65 +68,49 @@
     {
       "symbol": "MTARTECH",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         3
       ]
     },
     {
-      "symbol": "WAAREEENER",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "PREMIERENE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
       "symbol": "ITC",
       "sentiment": "Positive",
-      "sources": "Mentioned by 2/7 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
         7,
-        17
+        16
       ]
     },
     {
       "symbol": "ADANIENT",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 2/7 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        16,
-        18
+        15,
+        17
       ]
     },
     {
       "symbol": "TATAMOTORS",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 2/7 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        16,
-        18
+        15,
+        17
       ]
     },
     {
-      "symbol": "INFY",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "symbol": "PAYTM",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        17
+        15
       ]
     }
   ],
-  "summary": "Indian benchmarks traded lower on Friday as rising crude oil prices and weakness in the IT sector pressured the Sensex and Nifty. However, BSE shares surged 6% following positive changes in transaction charges and brokerage upgrades. Meanwhile, the Rupee strengthened and defence stocks continued their 2026 growth momentum despite broader market volatility.",
-  "updatedAt": "2026-12-18T05:01:51.420Z",
+  "summary": "Indian benchmarks traded lower on Friday as rising crude prices and a sell-off in renewable energy stocks weighed on sentiment. BSE shares surged 6% following transaction charge revisions, while defence stocks like HAL and Paras continued their strong 2026 performance. The rupee strengthened against the dollar despite a sharp correction in gold and silver prices.",
+  "updatedAt": "2026-12-18T05:34:25.858Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
@@ -124,14 +126,14 @@
     "bse nse shares rally up to 6 after transaction charge changes brokerages reassess earnings outlook",
     "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today sensex nifty fall as crude rises top laggards etv bharat",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
-    "stock market today gift nifty chip stocks rally to oil prices five key factors that may drive sensex nifty 50 on december 18 ndtv profit",
+    "stock market today sensex down 200 points nifty 50 near 25600 waaree energies premier energies tanks over 4 each ndtv profit",
     "zee business stock of the day buy bse futures sl 3925 tgt 4025 4075 4150 changes in transaction charges is big positive bse has shown competitive strength against nse in fo segment stockoftheday bse bseshare transactioncharges anilsinghvi facebook",
     "top stocks to watch today adani ent bse paytm tata motors pv shalimar paints brigade ent and 8 others in focus livemint",
     "stock market highlights sensex ends flat nifty at 25660 trent itc gain infosys wipro drag ndtv profit",
     "stocks to watch oyo tata motors pv it sector bse adani enterprises business standard",
-    "options repricing boost bse shares zoom 6 mofsl ups tp nse at new high business standard"
+    "options repricing boost bse shares zoom 6 mofsl ups tp nse at new high business standard",
+    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit"
   ],
   "articles": [
     {
@@ -207,22 +209,16 @@
       "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
     },
     {
-      "title": "Stock Market Today: Sensex, Nifty Fall As Crude Rises; Top Laggards - ETV Bharat",
-      "source": "ETV Bharat",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFFxYXY5M2tnak5IOGs2eTc1M3czNW9ORFZiN3JITFlobnZkZDg3cVBDYWY5VHM1aW9QN2ZxQVZtM2tCbk9GQ0hYWVpRN2t2clpiLTNSZmFFOVpUUHhzeUJmekVYYWhGdjBERWNvZG9Bb0dTc1k1MkJqN2xkQm9uTkNsMncxM0phQ2xZSlV6UndncEFxaUR2QjV3Qk81RTJoRHoycGd4aGRjRkpIVDg4eE5URS1od9IBuwFBVV95cUxQT0JlMVhYdDFtcXROSDRZWmFSanBRek1Neml4VjFpVTRrSWphaW81SWlPamdSNVRCSHJ3bnFFOERWd0dJOUEwRVdlLVFoWWpPM3VkOHFhLW56eXd0cnYxcHg4b1M2WURrbl9RWm5uVFpRdzYwbWlrcE85M0FPVDR5b2pKRnpuOW9kX29OWFRSeWFTMGhUVlhMSzhyNGFjODFoRjRYMTU2V0M0LXJWMmlPSjVXZi1BNFJpbVRj?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 04:38:21 GMT"
-    },
-    {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
       "source": "Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 07:52:47 GMT"
     },
     {
-      "title": "Stock Market Today: Gift Nifty, Chip Stocks Rally To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 18 - NDTV Profit",
+      "title": "Stock Market Today: Sensex Down 200 Points, Nifty 50 Near 25,600; Waaree Energies, Premier Energies Tanks Over 4% Each - NDTV Profit",
       "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdVQ3ekJrUGdneHhyMnFiaFVpb1NxRkg0LVRQeVRXYXI4ZW5EM2ZKT0dyRVVBcHVBaUQ5QTFOcmhqOEVZMnd1MVFsV1I1TkFoVEJHN3htQ0FOWXNYM3ItZ2NScDI2dWNFS2RZZF85WHVMTktNNjV1aGJ3SHZHb3hOdDJUb0xZTWNuLVVkMTIwWnJEb0dNaloxakRFM3pEelZxaEpZN0hKMF9xQ1ZmaVo0UGkyQ2tJYktnSmJYSF8zMUo4LVJYel9BcXNBNEoyb2JyeWJ6V1RVVFZnd21kY2NrYjJBVUoxY29PSE8tLU9Jb0lZSnpZODlSZnNLMHbSAYQCQVVfeXFMT3VWSWd0UnFtRS1nU0pkZk1zWWVhV1RRSkl0UFc3Y0liaVRMTGZFV1lsZGlhektYUmpwbWJrMFBJQloxYVlsQTJYRTRaVWo1dllzbVF3M0dSWXhYdjV5ZjlhNktLWXoxQ1F4TmtGaGtvaWVtU1VWRkNnWkRCNG5GVEpLSEJHdGtRXzlCUFpaQ25sWF9CUGNyQkxkcGhfamRfdXdwRnlTZXpDaWMxaE8xUVlzMWpROUxpUkhXdFFzVnduX0FudGNjTmVvdmxtWlFtdmRsYlR4STlucFVwRWlYVmt3ZzRaeThXWU1ac0J4bVd0RW9lYnBiQnloMWdOUVBMejdLN08?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 01:36:04 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 03:33:10 GMT"
     },
     {
       "title": "Zee Business. . STOCK OF THE DAY \n\nBuy BSE Futures:\n\nSL 3925 Tgt 4025, 4075, 4150\nChanges in transaction charges is big positive\nBSE has shown competitive strength against NSE in F&O segment\n\n#StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook",
@@ -253,6 +249,12 @@
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
       "publishedAt": "Fri, 18 Dec 2026 04:35:10 GMT"
+    },
+    {
+      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
     }
   ]
 }
