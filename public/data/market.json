@@ -1,5 +1,5 @@
 {
-  "headline": "Markets end higher on buying in PSU banks, healthcare stocks, and FII inflows",
+  "headline": "Sensex and Nifty face volatility as RBI rules out rate cuts; Sun Pharma hits 52-week high",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,94 +7,208 @@
     "nextOpen": ""
   },
   "why": [
-    "Markets were boosted by buying in PSU bank stocks.",
-    "Healthcare sector stocks saw buying interest.",
-    "Foreign institutional investor (FII) inflows supported market momentum.",
-    "The rupee slipped to a one-week low due to a rally in the US dollar and debt outflows."
+    "The RBI has stated that a rate cut is off the table for now, maintaining that monetary policy has no preset path.",
+    "Recent market sessions have seen the Sensex and Nifty ending in the red despite a historic India-US trade deal.",
+    "Sectoral performance has been mixed, with Nifty Pharma gaining while IT, FMCG, and Banks have faced selling pressure.",
+    "Hawkish stances from global central banks like the Fed have previously weighed on investor sentiment."
   ],
   "whatHappening": [
-    "Indian equity benchmark indices ended higher led by PSU banks and healthcare stocks.",
-    "Rupee depreciated to a one-week low against the US dollar amid debt outflows.",
-    "Madras High Court deferred an injunction plea concerning shares claimed to be bought with HUF funds.",
-    "City-wise gold and silver rates were updated across major hubs including Mumbai and Hyderabad."
+    "Sun Pharma has rallied 16% in a month, reaching a new 52-week high.",
+    "The Indian government is considering a Rs 33,500-crore incentive package to manufacture 400 domestic jets.",
+    "Major stocks including Infosys and PowerGrid have been identified as top drags in recent trading sessions.",
+    "The Nifty 50 has been hovering around the 25,900 level amidst volatile trading conditions."
   ],
-  "stocksInNews": [],
-  "summary": "Indian stock markets ended higher today supported by buying in PSU banks, healthcare stocks, and positive FII inflows. However, the Indian rupee fell to a one-week low against the US dollar amid debt outflows and a stronger greenback. Other updates covered gold and silver rates alongside key financial topics.",
-  "updatedAt": "2026-12-18T12:32:15.717Z",
+  "stocksInNews": [
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 3/6 sources",
+      "articleIds": [
+        1,
+        13,
+        18
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        14,
+        18
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
+      ]
+    }
+  ],
+  "summary": "The Indian market is navigating volatility as the RBI maintains a cautious stance on interest rates, ruling out immediate cuts. While the Pharma sector, led by Sun Pharma, shows strength, IT and FMCG stocks have weighed on the indices. Investors are also tracking government incentives for domestic jet manufacturing and global central bank policies.",
+  "updatedAt": "2026-12-18T13:02:03.931Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
-    "csa issues strong statement after reports of marco jansens psl move check whats that",
-    "ill be on her side neetu kapoor says she backs alia bhatt whenever she fights with ranbir kapoor",
-    "lakshmi must prove shares were bought with huf funds madras high court defers injunction plea",
-    "your friend transfers rs 5 lakh to your account can you get an income tax notice",
-    "budget 2027 what is fiscal deficit and how does it affect your wallet",
-    "96 liquor bottles including 16 taped to body seized from vande bharat passenger video goes viral",
-    "gold silver rates today december 18 live updates check 24k 22k 18k citywise rates in mumbai hyderabad patna ahmedabad kochi",
-    "markets end higher on buying in psu banks healthcare stocks fii inflows",
-    "uk grooming gangs woman says she was raped by over 100 pakistani men since age 14",
-    "rupee slips to oneweek low on dollar rally debt outflows"
+    "rate cut off the table for now monetary policy has no preset path rbi",
+    "sun pharma among 5 stocks that hit 52week highs and rallied up to 16 in a month",
+    "taking on airbus and boeing india eyes rs 33500crore incentive for 400 madeinindia jets",
+    "multibagger stock turns rs 1 lakh into rs 256 crore in five years bonus dividend in focus",
+    "a senior doctors death leaves hard questions over mumbais mgm hospital",
+    "venus undertaking on 118 lakh shares offers little protection to lakshmi says her counsel",
+    "indias brazil uruguay friendlies hit by payment row rs 16 crore still due to fas report",
+    "dont take anything for granted shah rukh khans advice to suhana khan while shooting king",
+    "indiaeu fta will studying in europe become more attractive for students",
+    "ios 27 bug let apps access iphone camera without permission even when green dot was off",
+    "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
+    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
+    "stock market highlights sensex drops 142 points nifty 50 ends at 25900 infosys powergrid bse top drags ndtv profit",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
+    "stock market today highlights december 11 sensex up 765 pts nifty up 202 pts on easing oil businessline",
+    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
     {
-      "title": "CSA Issues Strong Statement After Reports Of Marco Jansen's PSL Move: Check What's That",
+      "title": "Rate cut off the table for now, monetary policy has no 'preset path': RBI",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/csa-issues-strong-statement-after-reports-of-marco-jansens-psl-move-check-whats-that-12483051#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 17:05:12 +0530"
+      "link": "https://www.business-standard.com/finance/news/rate-cut-off-the-table-for-now-monetary-policy-has-no-preset-path-rbi-126121800972_1.html",
+      "publishedAt": "Fri, 18 Dec 2026 18:10:28 +0530"
     },
     {
-      "title": "'I’ll Be On Her Side’: Neetu Kapoor Says She Backs Alia Bhatt Whenever She Fights With Ranbir Kapoor",
+      "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/neetu-kapoor-reveals-she-takes-alia-bhatt-s-side-over-son-ranbir-kapoor-during-arguments-12482882#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:59:24 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms",
+      "publishedAt": "Fri, 18 Dec 2026 17:57:50 +0530"
     },
     {
-      "title": "Lakshmi Must Prove Shares Were Bought With HUF Funds; Madras High Court Defers Injunction Plea",
+      "title": "Taking On Airbus And Boeing? India Eyes Rs 33,500-Crore Incentive For 400 Made-In-India Jets",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/lakshmi-must-prove-shares-were-bought-with-huf-funds-madras-high-court-defers-injunction-plea-12483026#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:58:15 +0530"
+      "link": "https://www.ndtvprofit.com/business/taking-on-airbus-and-boeing-india-eyes-rs-33-500-crore-incentive-for-400-made-in-india-jets-12483202#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:54:20 +0530"
     },
     {
-      "title": "Your Friend Transfers Rs 5 Lakh To Your Account: Can You Get An Income Tax Notice?",
+      "title": "Multibagger Stock Turns Rs 1 Lakh Into Rs 2.56 Crore In Five Years: Bonus, Dividend In Focus",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/your-friend-transfers-rs-5-lakh-to-your-account-can-you-get-an-income-tax-notice-12483011#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:58:06 +0530"
+      "link": "https://www.ndtvprofit.com/markets/multibagger-stock-shukra-medtech-turns-rs-1-lakh-into-rs-2-56-crore-in-five-years-bonus-dividend-in-focus-12482721#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:52:39 +0530"
     },
     {
-      "title": "Budget 2027: What Is Fiscal Deficit And How Does It Affect Your Wallet?",
+      "title": "A Senior Doctor's Death Leaves Hard Questions Over Mumbai's MGM Hospital",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-what-fiscal-deficit-means-for-your-wallet-explained-with-a-household-budget-12482698#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:54 +0530"
+      "link": "https://www.ndtvprofit.com/india/who-was-balaji-phalke-mumbai-hospital-dean-dies-by-suicide-what-we-know-12482082#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:52:25 +0530"
     },
     {
-      "title": "96 Liquor Bottles, Including 16 Taped To Body, Seized From Vande Bharat Passenger; Video Goes Viral",
+      "title": "Venu's Undertaking On 1.18 Lakh Shares Offers Little Protection To Lakshmi, Says Her Counsel",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/96-liquor-bottles-including-16-taped-to-body-seized-from-vande-bharat-passenger-video-goes-viral-12482856#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:36 +0530"
+      "link": "https://www.ndtvprofit.com/business/tvs-family-dispute-venus-undertaking-on-1-18-lakh-shares-offers-little-protection-to-lakshmi-says-her-counsel-12483281#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:48:01 +0530"
     },
     {
-      "title": "Gold, Silver Rates Today, December 18, LIVE Updates: Check 24k, 22k, 18k City-Wise Rates In Mumbai, Hyderabad, Patna, Ahmedabad, Kochi",
+      "title": "India's Brazil, Uruguay Friendlies Hit By Payment Row, Rs 16 Crore Still Due To FAs: Report",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-18-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12480661#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:52:42 +0530"
+      "link": "https://www.ndtvprofit.com/sports/indias-brazil-uruguay-friendlies-hit-by-payment-row-rs-16-crore-still-due-to-fas-report-12483239#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:33:19 +0530"
     },
     {
-      "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows",
+      "title": "'Don’t Take Anything For Granted’: Shah Rukh Khan’s Advice To Suhana Khan While Shooting King",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/markets/markets-end-higher-on-buying-in-psu-banks-healthcare-stocks-fii-inflows/article71830847.ece",
-      "publishedAt": "Fri, 18 Dec 2026 16:45:03 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khan-s-advice-to-suhana-khan-while-shooting-king-don-t-take-anything-for-granted-12483061#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:31:58 +0530"
     },
     {
-      "title": "UK Grooming Gangs: Woman Says She Was Raped By Over 100 Pakistani Men Since Age 14",
+      "title": "India-EU FTA: Will studying in Europe become more attractive for students?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/uk-grooming-gangs-woman-says-she-was-raped-by-over-100-pakistani-men-since-age-14-12482837#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 16:44:29 +0530"
+      "link": "https://www.business-standard.com/immigration/india-eu-fta-will-studying-in-europe-become-more-attractive-for-students-126121700830_1.html",
+      "publishedAt": "Fri, 18 Dec 2026 17:31:48 +0530"
     },
     {
-      "title": "Rupee slips to one-week low on dollar rally, debt outflows",
+      "title": "iOS 27 Bug Let Apps Access iPhone Camera Without Permission, Even When Green Dot Was Off",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
-      "publishedAt": "Fri, 18 Dec 2026 16:39:55 +0530"
+      "link": "https://www.ndtvprofit.com/technology/ios-27-bug-let-apps-access-iphone-camera-without-permission-even-when-green-dot-was-off-12483095#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 17:29:28 +0530"
+    },
+    {
+      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 01:20:49 GMT"
+    },
+    {
+      "title": "Sensex, Nifty close in red even as India-US sign historic trade deal. Why market bulls are not celebrating - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLTVBTl9WOWtmd1BnWXdqNk5uMHdheFlUOENvYnBpLVFQZFJITmF3NHlEQ18xbWszRU1LMjl0UTFpOVVwZFA2dC1IemNlYm55cG9DcExCMGZ1NENSTFVXbnl6d0RGUUQ4ZnNTUHRKMHBSQzgyTlRoUklrT0VXNWt4cG5xWGFYZWt3QXhlaGRvbnVpbjlpc0Z3VkZCY0pJN3c3ZmZkNHpqUzY3WWkxR1p3a1NJS0ItRHZ0UXc2RDZadk9JX2lxQjhad2NSQmJyVkdfRk5ZVEFzaDJ6X3VfNWtuSkhFZkhoSnpfcmJ0dEw2LWN3Zk5oR0Y1a3A4WDhDOU5KWmfSAYcCQVVfeXFMT0pYZWktejE5a1hBbjJIT1dFbW9Xb2VKajd5a2RWWkdJZEk5b0xBbDUzSG10SzZPZmtEaE53YzAtZmRaUExFWGUxeUNVcXRhcUozeXpTazBnbWF2cXl5R1ozWlhqXzVScHNUMlZ6VHZjZnJYZnBvcHp4VEZKTWNwdEVCUHpRd3I0Q2w0a3FkeHJxRW1hRHlKTjByRFlUZFFmM29rdDdXQ3UwUEhaRkwtWW1GcjFPNXZlODNwUi1HMVRPRHZac0hwcG4tRld4S0VNcTNUMzVkX2dXVHlsYzRpMHNYUTV6T0VDT0RBeUx4dmN4VWQ0dm5DdXdFLTAxMlFGYmZDN0RfQWc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 04:26:21 GMT"
+    },
+    {
+      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex Drops 142 Points, Nifty 50 Ends At 25,900; Infosys, PowerGrid, BSE Top Drags - NDTV Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMXhJZmRwa29MNV9DWl9yb2JxMDFHMHhYUVdhRm9lSFdnOElVd2g1SWctS2ZORkRPd2dsMW8wSzFfWXpFczRmdHpFMURDRGlEOHJKa01UXzdoNWMyVXhaSEt5SFBmSkROb2haWlhCbGsxNGUzblFoTHd1YkJPQVBGcEE1TXNIVVlUdGZPZkpQaS1sUnhKbHRLYkVKaFFrWUhxNDE0ODgtejlYeVVPbk5JSGJFT2J1c19GVkR2bEl5Y3V1Xzl0T0MtQk5EWUZISTZ6bUJhbmZ4QVN1N0pqem53YVdyZW1XWFRQNXdMVG1jQTQ1cl9LRXE2Ym9Qc9IBgwJBVV95cUxOcTdJMHJLTHNZTzQ3M1JfX1hjdjNJWXlIWWZpazROOUNOaWhUcFZCZWoyMExfcm91YjgxWG9UZ2Vjd3hGeTlYVVQ5TTh2LS1BeElmS0dDTkNnTE5kRHhDa19UM3N1MnF1WkVreXNuelhTM1lMRzJEbzlRWEY2QXhqWWxsUHE4V2tMLUtTNG1uNHo5T3NyaW9TQzFhSU11Y3RqUUlyb2VsQm4tRlZQbEV6bHMwRHAwRC16Y0wwNUFnUEY4anppZ2FWVUpWdkVaRUhpZXg2NzZ0NWdmOTJVZHk2Q1Y5OFJOR1Z0MGJnLUlRanFYWWpSTEFNTDJnNkhwWGdJQ01v?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:25:14 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 11:03:10 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 11: Sensex up 765 pts, Nifty up 202 pts on easing oil - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmdUc3BJLUlscVFoRnk1bkZ3dDFfRjM5b1N6ZTFxYVc4R2xlb29ERjdZb0RxVy02ZXh3OVJNOEotMGpGMDRtcGI2bGRRRFJPTmlOUmFqdnBWYS1XaUFHQlR1SmtaWkRQaTJJWXF2cmtYLVBfeU1JRURXZXA3YWhKbkFxUWp4VHljX0ZiQmpDT29aOUZzVTUtSkxET19ZWGhCcmI4NW0zV3NrS2hTaFgweExiWHNxY0JzbHdvNXZhNmFldTZ1RnNn0gHOAUFVX3lxTE9tNjFSMVhrV2ozUTl2RHc0VFV0ZHd0TW1NNW9xcmFvZG1qWWRaMVQxRzNzOVc5aGJFVUpqQjV6OTZmWWNwNnUyY19VM3M4SkZMUzlPYmhTc2dleFZ3QlVhSjE3RWFfbFZTUGV2WGxNNjhTOTYydk9FalBsYm90d0xsTWRsTEt5Zm5ILWk1bVR6LTRwQjdKM254VEV0YmtnNEYwSmprVjdkbjZRUk84TEdvOVE4TDR2NWVBWVY5RE9QZlUyYVBycDk4TzZ1czBn?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 11:45:26 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ]
 }
