@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex volatile as Nifty hovers near 25,700; Sun Pharma rises 4% while Premier Energies drops 11%",
+  "headline": "Sensex and Nifty trade volatile as Sun Pharma hits record high and Atomberg Technologies makes stellar debut.",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex saw choppy and volatile trading sessions, oscillating between profit and loss near 25,700 levels.",
-    "Sun Pharma gained 4% providing support to the benchmark indices.",
-    "Premier Energies experienced a sharp sell-off, tanking 11% in today's trade.",
-    "Nifty PSU Bank index surged 2% while India VIX dropped 6%."
+    "Sun Pharma reached a record high driven by anticipated $13 million inflows from a Sensex rejig.",
+    "BSE shares surged 6% after Motilal Oswal Financial Services (MOFSL) raised its target price following options repricing.",
+    "Premier Energies shares experienced a sharp 11% decline during the day's volatile trading session.",
+    "The Nifty Realty index dropped 1%, contributing to the market's inability to sustain early morning gains."
   ],
   "whatHappening": [
-    "BSE sought a response from Adani Enterprises regarding media reports about a potential airline venture.",
-    "Geojit initiated a 'Buy' coverage on AU Small Finance Bank citing a strong growth outlook.",
-    "PM Surya Ghar portal halted fresh applications.",
-    "Mumbai court declared Mehul Choksi a fugitive economic offender."
+    "Benchmark indices Sensex and Nifty are showing high volatility, with Nifty 50 struggling to stay above 25,700.",
+    "Atomberg Technologies shares jumped 49% from their issue price in a strong post-listing rally.",
+    "A legal dispute has surfaced between Tata Trusts and Tata Sons over legal cost audits and suits.",
+    "Mercedes-Benz has reduced prices for imported cars in India by up to ₹65 lakh due to the India-EU FTA."
   ],
   "stocksInNews": [
     {
@@ -24,43 +24,41 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 2/7 sources",
       "articleIds": [
-        8,
+        9,
         15
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/7 sources",
+      "articleIds": [
+        16,
+        19
       ]
     },
     {
       "symbol": "PREMIERENE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 2/7 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        8,
         15
       ]
     },
     {
-      "symbol": "AUBANK",
+      "symbol": "ATOMBERG",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        6
+        4
       ]
     },
     {
       "symbol": "ADANIENT",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 2/7 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        9,
-        17
-      ]
-    },
-    {
-      "symbol": "BSE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 2/7 sources",
-      "articleIds": [
-        9,
-        17
+        16
       ]
     },
     {
@@ -68,15 +66,15 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        17
+        16
       ]
     },
     {
-      "symbol": "SHALPAINTS",
+      "symbol": "TATAMOTORS",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        17
+        16
       ]
     },
     {
@@ -84,96 +82,112 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        17
+        16
+      ]
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        16
+      ]
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        19
       ]
     }
   ],
-  "summary": "Indian stock benchmarks traded in a choppy range with Sensex hovering near 25,700 levels while India VIX dropped 6%.\nSun Pharma surged 4% and AU Small Finance Bank received a Buy rating initiation, whereas Premier Energies plummeted 11%.\nAdani Enterprises and BSE remained in focus following clarification requests over reported airline venture plans.",
-  "updatedAt": "2026-12-18T08:31:50.040Z",
+  "summary": "The Indian stock market is currently volatile, with the Sensex and Nifty fluctuating near key levels. Sun Pharma and BSE are leading the gainers on positive corporate triggers, while Premier Energies and the realty sector face selling pressure. Investors are also reacting to new listings and corporate developments within the Tata Group.",
+  "updatedAt": "2026-12-18T09:05:34.692Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-18",
   "articleKeys": [
-    "stock market live sensex up 100 pts nifty tops 25700 vix drops 6",
-    "infrastructure push for dredgers but who gains the most",
-    "mumbai court declares mehul choksi fugitive economic offender",
-    "eu fines tiktok 19 bn euros over harmful design",
-    "rs 1 crore to over rs 13 crore indias 10 biggest wealth creators",
-    "pm surya ghar halts fresh applications on its portal",
-    "au small finance bank gets geojits buy initiation on strong growth outlook check target price",
-    "stock market live sensex swings between profit loss in choppy trade nifty psu bank gains 2",
-    "stock market today sensex volatile nifty 50 near 25700 sun pharma rises 4 premier energies tanks 11",
-    "bse seeks adani enterprises response over reports of airline venture",
+    "stock market live sensex up 200 pts nifty tops 25700 nifty realty down 1",
+    "eus record fine on tiktok over its addictive design explained",
+    "mercedesbenz cuts imported car prices by up to 65 lakh following indiaeu fta",
+    "cred narrows operating loss to 159 cr in fy26 revenue up 4 to 2846 cr",
+    "atomberg technologies share price jumps 49 from issue price extends rally after stellar debut",
+    "ott releases this weekend ramayana call me bae season 2 udta teer unaccustomed earth movies web series to watch",
+    "internet erupts after d gukesh shares pictures with hungarian chess star kata karacsonyi",
+    "tata truststata sons dispute vijay singh challenges tata trusts suit against tata sons seeks audit of legal costs",
+    "golmaal 5 trailer out ajay devgns gang returns with double the madness akshay kumar joins the chaos",
+    "12 return in seven days sun pharma hits record high set for 13 million inflows from sensex rejig",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "sensex nifty close in red even as indiaus sign historic trade deal why market bulls are not celebrating the economic times",
     "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "why stock market is down today key reasons behind the fall of benchmarks in todays trade kotak neo",
     "stock market today sensex volatile nifty 50 near 25700 sun pharma rises 4 premier energies tanks 11 ndtv profit",
-    "sensex nifty recovery falls short of pushing market into green in 2026 can a santa rally rescue investor the economic times",
     "top stocks to watch today adani ent bse paytm tata motors pv shalimar paints brigade ent and 8 others in focus livemint",
+    "sensex nifty recovery falls short of pushing market into green in 2026 can a santa rally rescue investor the economic times",
     "sensex slips over 350 pts in early trade nifty below 25600 bfsieconomictimesindiatimescom",
-    "stock market today gift nifty indiaus trade deal to cpi inflation five key factors that may drive sensex nifty 50 on dec 15 ndtv profit"
+    "options repricing boost bse shares zoom 6 mofsl ups tp nse at new high business standard"
   ],
   "articles": [
     {
-      "title": "Stock Market LIVE: Sensex up 100 pts, Nifty tops 25,700; VIX drops 6%",
+      "title": "Stock Market LIVE: Sensex up 200 pts, Nifty tops 25,700; Nifty Realty down 1%",
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
-      "publishedAt": "Fri, 18 Dec 2026 12:51:52 +0530"
+      "publishedAt": "Fri, 18 Dec 2026 14:02:30 +0530"
     },
     {
-      "title": "Infrastructure push for dredgers, but who gains the most?",
+      "title": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/infrastructure-push-for-dredgers-but-who-gains-the-most/article71830206.ece",
-      "publishedAt": "Fri, 18 Dec 2026 12:38:14 +0530"
+      "link": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
+      "publishedAt": "Fri, 18 Dec 2026 13:55:12 +0530"
     },
     {
-      "title": "Mumbai court declares Mehul Choksi fugitive economic offender",
+      "title": "Mercedes-Benz cuts imported car prices by up to ₹65 lakh following India–EU FTA",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-court-declares-mehul-choksi-fugitive-economic-offender/article71830144.ece",
-      "publishedAt": "Fri, 18 Dec 2026 12:32:54 +0530"
+      "link": "https://www.thehindu.com/business/Industry/mercedes-benz-cuts-imported-car-prices-by-upto-65-lakh-following-indiaeu-fta/article71830338.ece",
+      "publishedAt": "Fri, 18 Dec 2026 13:48:55 +0530"
     },
     {
-      "title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
+      "title": "CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
-      "publishedAt": "Fri, 18 Dec 2026 12:29:28 +0530"
+      "link": "https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html",
+      "publishedAt": "Fri, 18 Dec 2026 13:30:25 +0530"
     },
     {
-      "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
+      "title": "Atomberg Technologies Share Price Jumps 49% From Issue Price, Extends Rally After Stellar Debut",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
-      "publishedAt": "Fri, 18 Dec 2026 12:27:02 +0530"
+      "link": "https://www.ndtvprofit.com/markets/atomberg-technologies-shares-make-stellar-debut-list-with-30-premium-at-rs-166-apiece-on-nse-12481169#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:26:33 +0530"
     },
     {
-      "title": "PM Surya Ghar halts fresh applications on its portal",
+      "title": "OTT Releases This Weekend: Ramayana, Call Me Bae Season 2, Udta Teer, Unaccustomed Earth; Movies, Web Series To Watch",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/pm-surya-ghar-halts-fresh-applications-on-its-portal/article71830127.ece",
-      "publishedAt": "Fri, 18 Dec 2026 12:12:01 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/ott-releases-this-weekend-ramayana-call-me-bae-season-2-udta-teer-beast-games-season-3-movies-web-series-to-watch-12481920#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:23:52 +0530"
     },
     {
-      "title": "AU Small Finance Bank Gets Geojit's 'Buy' Initiation On Strong Growth Outlook; Check Target Price",
+      "title": "Internet Erupts After D Gukesh Shares Pictures With Hungarian Chess Star Kata Karacsonyi",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/au-small-finance-bank-gets-geojits-buy-initiation-on-strong-growth-outlook-check-target-price-12481638#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 12:03:32 +0530"
+      "link": "https://www.ndtvprofit.com/trending/internet-erupts-after-d-gukesh-shares-pictures-with-hungarian-chess-star-kata-karacsonyi-12481887#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:23:22 +0530"
     },
     {
-      "title": "Stock Market LIVE: Sensex swings between profit & loss in choppy trade; Nifty PSU Bank gains 2%",
+      "title": "Tata Trusts-Tata Sons Dispute: Vijay Singh Challenges Tata Trusts' Suit Against Tata Sons, Seeks Audit Of Legal Costs",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
-      "publishedAt": "Fri, 18 Dec 2026 11:59:26 +0530"
+      "link": "https://www.ndtvprofit.com/business/tata-trusts-tata-sons-dispute-vijay-singh-challenges-tata-trusts-suit-against-tata-sons-seeks-audit-of-legal-costs-12481947#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:12:09 +0530"
     },
     {
-      "title": "Stock Market Today: Sensex Volatile, Nifty 50 Near 25,700; Sun Pharma Rises 4%, Premier Energies Tanks 11%",
+      "title": "Golmaal 5 Trailer Out: Ajay Devgn's Gang Returns With Double The Madness, Akshay Kumar Joins The Chaos",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-updates-december-18-sensex-today-nifty-50-boj-rate-hike-global-cues-asian-markets-nse-bse-it-stocks-fii-oil-prices-today-brent-12480974#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 11:57:32 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/golmaal-5-trailer-out-akshay-kumar-joins-the-madness-as-ajay-devgn-reunites-with-the-gang-12477424#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:10:22 +0530"
     },
     {
-      "title": "BSE seeks Adani Enterprises' response over reports of airline venture",
+      "title": "12% Return In Seven Days: Sun Pharma Hits Record High, Set For $13 Million Inflows From Sensex Rejig",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/bse-seeks-adani-enterprises-response-over-reports-of-airline-venture-126121800317_1.html",
-      "publishedAt": "Fri, 18 Dec 2026 11:50:00 +0530"
+      "link": "https://www.ndtvprofit.com/markets/12-return-in-seven-days-sun-pharma-hits-record-high-set-for-13-million-inflows-from-sensex-rejig-12481890#publisher=newsstand",
+      "publishedAt": "Fri, 18 Dec 2026 13:02:19 +0530"
     },
     {
       "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine - Business Standard",
@@ -212,16 +226,16 @@
       "publishedAt": "Fri, 18 Dec 2026 07:41:15 GMT"
     },
     {
-      "title": "Sensex, Nifty recovery falls short of pushing market into green in 2026. Can a Santa rally rescue investor - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOT0d2MzFicW9XaTlhdmt4ODlfZkdhcl8xaFNQYnlMZkYzRkJpazFuQTRZNlBfNkVWNG4ybVNueDdBVk54RzVlT1pEUjVIQlhjeUI1c1d4X2d6aG02ZnIxT2NySml0U3ZTdW1HMU9wVVhzc1YzeGNISjdCeVREM2xMTjJHeVFteW1GTGgyR2l0WnM4Q3FESjh1V0YxTTFVWTNiWTdDalFhWktvZGRRR1pzSWVxWFdQQkJhVlE3VEdPOFVTTnNUUHVIX25XNi1BcHZNMTFwUVl3cEdiZ3ZsNVpkckJvaGdPd3FXNXZLRWpPMjRfcGxRNmh6UWFLM1QtbGJ4Qm9wZVVsM1BSN3I0UkJvTHBzbGgwaGdy0gGeAkFVX3lxTFB2Y3NaUDkxUTRZR1drOGNyZXdHaGlmb2ZDaGZZZ1NYVDlaNWFETjhacVNmUUQwVnpPVWY0MkN5Zkt5ci0tNnk4VHktaFNtUHhjWjJRU05jVHFMQ3RrcDl3cnExYUlOSVlxbjJHRlA4ZzlsZ2dBdE9yRjZPVEF0Z3ZNTUdhVHQ3eXdaeXZBM3FkRFBnSVlGd2VVRnZPX0xwaDEyR3FjLWdUdjBSalNsVHYzelhWUG9CX1B0OTF4aFlzZWEwa09aYzI1clZfUmo0NjhQZWZnT2lvOFpFQUtFUm9SUDRPUWgycmJId0h1NS13czA3aFBKVlloN0pGdkFCdVQ5TmJ0Q2xmTXNYUG5VUUtldTdwRjFiaEpya0hfSUE?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 06:09:05 GMT"
-    },
-    {
       "title": "Top stocks to watch today: Adani Ent, BSE, Paytm, Tata Motors PV, Shalimar Paints, Brigade Ent, and 8 others in focus - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVl9FUUhtbzFSNXYtQkUxX2hiajBqcWc1cGd3eU4ydlhkY1FvS1FZQVI3NXBoNVozUmttX3J1dkhGVVh1Ym9GRWg4aXRhcmVGLTZId1c0b01TalRSVHMtZXhnYkFXdUJGbzJrZDRPZHlzUDl4cWx3WVgwRFBBQllSMDVVZGdfay16ZUw1NWRlclR0N2tqSDFrZFg3b3BCd25tdkcweU9pY09Nc0o0aXhDZjlEamRpZHloT0xkRVVHNWNtd1I2eHpoUkRBb0o3ZWQwZHFKZkJnazdHaUg4YkZmWUl6c2p2M1RMTHltWjJvVWxINk5URXRuMGxTZEUtemtveW5DWXdGTXZjU1J10gGSAkFVX3lxTE9haVplUlRkZU9TOXJsODJDV1l5Z1lIOUJiUTZxWFpHTlpNcTltYVV3d0tBemRLUDhFTm9KY3VkNjZPYmxBQVd4cXFRRWNvaUVEZzdVT2FlblV1RHUwVFBLWDNLYXVWWl84VUN3bGNOY0J2QUZOTDMtcjNaeV9GQTJMRjl3ZThCdmd3cW5HRnh6dDZ3MkRmOXhXb0I0UU5PTXJ6WTRQOElUTG9TNkZoWTM3SGg5cUFXTmJnWnR6Qnl6X0dPNE8wU3NkRUtLUFM0OVNWZWN0WkJjZF9UWEZrMEh5dGZRUVB5QWhjM0JBMnJJTnpaNFFvbFRpbXRnQzAzaFowbXlEdHpRX2RfRy1tb3RtQXc?oc=5",
       "publishedAt": "Fri, 18 Dec 2026 02:27:19 GMT"
+    },
+    {
+      "title": "Sensex, Nifty recovery falls short of pushing market into green in 2026. Can a Santa rally rescue investor - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOT0d2MzFicW9XaTlhdmt4ODlfZkdhcl8xaFNQYnlMZkYzRkJpazFuQTRZNlBfNkVWNG4ybVNueDdBVk54RzVlT1pEUjVIQlhjeUI1c1d4X2d6aG02ZnIxT2NySml0U3ZTdW1HMU9wVVhzc1YzeGNISjdCeVREM2xMTjJHeVFteW1GTGgyR2l0WnM4Q3FESjh1V0YxTTFVWTNiWTdDalFhWktvZGRRR1pzSWVxWFdQQkJhVlE3VEdPOFVTTnNUUHVIX25XNi1BcHZNMTFwUVl3cEdiZ3ZsNVpkckJvaGdPd3FXNXZLRWpPMjRfcGxRNmh6UWFLM1QtbGJ4Qm9wZVVsM1BSN3I0UkJvTHBzbGgwaGdy0gGeAkFVX3lxTFB2Y3NaUDkxUTRZR1drOGNyZXdHaGlmb2ZDaGZZZ1NYVDlaNWFETjhacVNmUUQwVnpPVWY0MkN5Zkt5ci0tNnk4VHktaFNtUHhjWjJRU05jVHFMQ3RrcDl3cnExYUlOSVlxbjJHRlA4ZzlsZ2dBdE9yRjZPVEF0Z3ZNTUdhVHQ3eXdaeXZBM3FkRFBnSVlGd2VVRnZPX0xwaDEyR3FjLWdUdjBSalNsVHYzelhWUG9CX1B0OTF4aFlzZWEwa09aYzI1clZfUmo0NjhQZWZnT2lvOFpFQUtFUm9SUDRPUWgycmJId0h1NS13czA3aFBKVlloN0pGdkFCdVQ5TmJ0Q2xmTXNYUG5VUUtldTdwRjFiaEpya0hfSUE?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 06:09:05 GMT"
     },
     {
       "title": "Sensex slips over 350 pts in early trade; Nifty below 25,600 - bfsi.economictimes.indiatimes.com",
@@ -230,10 +244,10 @@
       "publishedAt": "Fri, 18 Dec 2026 05:32:19 GMT"
     },
     {
-      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 01:25:53 GMT"
+      "title": "Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFY2c0VRN2xJMWR1ZUtKTVViUVhIR2pSM2VQUEdHdU82YjZvclJsOG1FSS1EeFJtQndwQ0ZHcWotWXFjeVpLdFRKRzJSZkFfMmFWQURMbk1rSjdxblVzUzJEb0JHaEpHRjhyV1ctRDl1SThQc3dHMW9femk2aGVJT3BiVkNxbWtpa3NPWjJqYTQ4cXRON0lhVG1EcnNmRmdFSkxGeWF3RF8xVHVYdE9TWkhPLTVLYUY0ZGVGOFQxdFlPcnJRdFp2WWdISEkwdTBKUFZZYTg2ekRZV1dQUmNKOHBPRdIB6AFBVV95cUxPMVBYSkNHdUQzQmVYdng4aWtid0tPLUNHc1Y0M2JiN3BJZFE3dlBUakxLT3BlUTg3TXEyVVVELTh1Mmh5R3M5X2d4bFpNUzREQ2NHeEcxSkVvMXFVWHJBWHZVMGJ6eWFwTkdHcWN5ZkhtNGpiVmpUZ1NvWGJ1U2ZBQmJqZVZPNUllREp4c0J6RXlIeENwR0dxZzhaSXh3c0pCaUVtV3BOWlk0ZmxmdU9LcHJZbjdYNzAtZE5rTHhBOHkzOFA3THZxX0h4WHZjM3lzT0h6V21WaTlURnAxcnE3RkZXTnR2elNi?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 04:35:41 GMT"
     }
   ]
 }
