@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex and Nifty ended flat amidst muted trade while FMCG, Pharma, and SMIDs showed strength.",
+  "headline": "On last trading session, Sensex and Nifty closed flat as banking, FMCG, and pharma sectors supported gains.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,18 +7,34 @@
     "nextOpen": "Monday, 21 December 2026"
   },
   "why": [
-    "Support from FMCG, Pharma, and banking sectors helped indices trim intraday losses.",
-    "Small and mid-cap stocks showed outperformance amidst broader market consolidation.",
-    "Global market cues and GIFT Nifty trends guided market direction in recent sessions.",
-    "Hawkish Federal Reserve stance and domestic sector rotation weighed on momentum."
+    "Banking support helped Sensex and Nifty trim earlier losses in muted trade.",
+    "FMCG and Pharma sectors closed in the green, offering key downside support.",
+    "Small and Mid-cap (SMID) stocks outperformed during recent market sessions.",
+    "Global market cues and commodity price movements continue to drive market direction."
   ],
   "whatHappening": [
-    "Indian equity markets are closed today for the weekend and will resume trading on Monday, 21 December.",
-    "In recent sessions, Sensex and Nifty registered flat to muted closes around key benchmark levels.",
-    "Sun Pharma and SBI Life emerged among the top gainers during recent trading sessions.",
-    "NCLT approved Pratap Technocrats' plans for four companies linked to Gensol."
+    "Bank of Maharashtra faced cyber fraud involving Rs 92 crore stolen from BCCI and state government accounts.",
+    "NCLT approved Pratap Technocrats' resolution plan for four Gensol-linked companies involving BluSmart.",
+    "Sun Pharma and SBI Life were highlighted among the top stock gainers in recent trading sessions.",
+    "The Indian stock market is closed for the weekend and will resume trading on Monday."
   ],
   "stocksInNews": [
+    {
+      "symbol": "MAHABANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        0
+      ]
+    },
+    {
+      "symbol": "GENSOL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        5
+      ]
+    },
     {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
@@ -34,21 +50,14 @@
       "articleIds": [
         16
       ]
-    },
-    {
-      "symbol": "GENSOL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        4
-      ]
     }
   ],
-  "summary": "Indian stock markets are closed today, 20 December 2026, due to the weekend. In the last trading sessions, benchmark indices traded in a narrow, muted range with FMCG and Pharma sectors offering support. Markets will reopen for regular trading on Monday, 21 December.",
-  "updatedAt": "2026-12-19T18:46:32.132Z",
+  "summary": "The Indian equity market is closed today for the weekend. On the last trading session, benchmark indices Sensex and Nifty ended flat as strength in banking, FMCG, and pharma stocks offset drag from other sectors. Stock-specific action saw Bank of Maharashtra hit by cyber fraud news while NCLT cleared plans for Gensol-linked companies.",
+  "updatedAt": "2026-12-19T20:03:52.895Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-20",
   "articleKeys": [
+    "rs 92 crore stolen in 4 days cyber fraudsters hit bcci state govt accounts at bank of maharashtra",
     "virat kohli 88th century india star equals don bradman record against sri lanka",
     "lifetime buyback row augmont clarifies silver coins are eligible after customers reddit post",
     "gold silver rates highlights where is gold costliest today check citywise price in mumbai delhi ncr kochi hyderabad more",
@@ -58,7 +67,6 @@
     "rs 25 lakh a year zero savings why this 27yearold techie says hes in survival mode",
     "rescuers battle to recover bodies as chinakuri mine turns into watery grave",
     "gurgaon flats at rs 12000 per sq ft by 2028 redditors bold property crash prediction sparks debate",
-    "why cyberattacks are suddenly everywhere and the ai tool experts are blaming",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
@@ -71,6 +79,12 @@
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
+    {
+      "title": "Rs 92 Crore Stolen In 4 Days: Cyber Fraudsters Hit BCCI, State Govt Accounts At Bank Of Maharashtra",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/technology/rs-92-crore-stolen-in-4-days-cyber-fraudsters-hit-bcci-state-govt-accounts-at-bank-of-maharashtra-12488559#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 23:44:26 +0530"
+    },
     {
       "title": "Virat Kohli 88th Century: India Star Equals Don Bradman Record Against Sri Lanka",
       "source": "Zerodha Pulse",
@@ -124,12 +138,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/business/gurgaon-flats-at-rs-12-000-per-sq-ft-by-2028-redditors-bold-property-crash-prediction-sparks-debate-12488414#publisher=newsstand",
       "publishedAt": "Sat, 19 Dec 2026 22:28:56 +0530"
-    },
-    {
-      "title": "Why Cyber-Attacks Are Suddenly Everywhere, And The AI Tool Experts Are Blaming",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/why-cyber-attacks-are-suddenly-everywhere-and-the-ai-tool-experts-are-blaming-12488260#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:19:43 +0530"
     },
     {
       "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
