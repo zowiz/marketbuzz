@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Indian benchmarks ended muted amid banking support while markets remain closed for the weekend.",
+  "headline": "Last session: Sensex and Nifty ended flat as banking support offset losses; ONGC expands operations in the U.S.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,18 +7,26 @@
     "nextOpen": "Tuesday, 22 December 2026"
   },
   "why": [
-    "Banking sector support helped trim market losses during the recent trading session.",
-    "FMCG, IT, and PSU Bank stocks experienced selling pressure in recent sessions.",
-    "Concerns over a hawkish US Fed stance previously weighed on market sentiment.",
-    "Easing global oil prices provided occasional relief to domestic equity benchmarks."
+    "Market is closed today because it is a weekend.",
+    "Banking sector support helped the indices recover from intraday losses in the last session.",
+    "FMCG and Pharma sectors ended in the green, providing a buffer against market volatility.",
+    "Small and mid-cap stocks (SMIDs) outperformed the benchmark indices in a muted trading environment."
   ],
   "whatHappening": [
-    "RBI Governor highlighted the necessity of expanding financial inclusion beyond the formal banking system.",
-    "Air India filed a official complaint regarding the theft of engineering components involving vendors and individuals.",
-    "Garuda Aerospace set sights on capturing a larger market share in the defense drone segment.",
-    "Experts backed NCPCR recommendations for regulatory curbs on AI chatbots aimed at protecting children."
+    "ONGC Videsh has established a new energy business unit in the United States to expand its overseas operations.",
+    "The Nifty 50 index ended at 25,663 while the Sensex gained 49 points in the last reported session.",
+    "Garuda Aerospace is targeting a larger share of the defense drone market with new initiatives.",
+    "Global cues from the GIFT Nifty and international markets influenced the opening of the previous session."
   ],
   "stocksInNews": [
+    {
+      "symbol": "ONGC",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        0
+      ]
+    },
     {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
@@ -34,31 +42,23 @@
       "articleIds": [
         17
       ]
-    },
-    {
-      "symbol": "AIRINDIA",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        6
-      ]
     }
   ],
-  "summary": "Indian stock markets are closed today for the weekend and will resume trading on Tuesday, 22 December 2026. In the last session, indices traded in a narrow range supported by gains in banking and pharma stocks. Key corporate news includes RBI's focus on financial inclusion and Air India's legal action over component theft.",
-  "updatedAt": "2026-12-19T16:34:34.629Z",
+  "summary": "The Indian stock market is closed today for the weekend and will reopen on Tuesday. In the last session, the Sensex and Nifty ended flat as banking support offset earlier losses. ONGC is in focus after its overseas arm launched a new energy unit in the U.S.",
+  "updatedAt": "2026-12-19T17:02:09.707Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-19",
   "articleKeys": [
+    "ongcs overseas arm sets up energy business unit in us",
+    "gold silver rates live where is gold costliest today check citywise price in mumbai delhi ncr kochi hyderabad more",
+    "trump clears 6 billion arms sale to israel days before hosting pm eisenkot democrats cry foul",
+    "two records in one odi virat kohli goes past viv richards rohit sharma joins 21000run club",
+    "laliga matchday 18 live streaming check schedule points table ahead of barcelona real madrid matches",
+    "it scared me a bit trader points claude at 10 tb of indian market data reddit isnt convinced",
+    "vaibhav sooryavanshi in contention as india weigh captaincy options for zimbabwe odis",
+    "ramayana box office day 45 ranbir kapoorstarrer is now just rs 87 lakh short of rs 1100 crore net",
+    "new us immigration proposal offers hope to international students skilled workers seeking visa",
     "garuda aerospace eyes larger pie from defence drones",
-    "job scam nightmare bihar man imprisoned in russia as family pleads for rescue",
-    "farmers daughter ranked 3000 in gate tried again and landed a rs 52 lakh job at nvidia",
-    "experts welcome ncpcrs proposed ai companion curbs flag risks to children believing chatbots feel for them",
-    "bengal mine blast 6 arrested including private firm md hunt on for 4 more across four states",
-    "rs 92 lakh flight rs 580 pork buns jensen huangs bizarre food run to taipei weeks before scandal",
-    "air india files complaint against individuals vendors for engineering component theft",
-    "now your turn psl lalit modi dares wasim akram points him to page 22 of bccis accounts",
-    "rbi governor flags need to reach people outside formal financial system",
-    "dune part three box office collection day 2 denis villeneuves film maintains steady pace in india",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
@@ -72,64 +72,64 @@
   ],
   "articles": [
     {
+      "title": "ONGC’s overseas arm sets up energy business unit in U.S.",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/ongcs-overseas-arm-sets-up-energy-business-unit-in-us/article71836098.ece",
+      "publishedAt": "Sat, 19 Dec 2026 22:07:59 +0530"
+    },
+    {
+      "title": "Gold, Silver Rates Live: Where Is Gold Costliest Today? Check City-Wise Price In Mumbai, Delhi NCR, Kochi, Hyderabad & More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-19-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12485692#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:43:25 +0530"
+    },
+    {
+      "title": "Trump Clears $6 Billion Arms Sale To Israel Days Before Hosting PM Eisenkot, Democrats Cry Foul",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/world/trump-clears-6-billion-arms-sale-to-israel-days-before-hosting-pm-eisenkot-democrats-cry-foul-12488063#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:42:29 +0530"
+    },
+    {
+      "title": "Two Records In One ODI! Virat Kohli Goes Past Viv Richards, Rohit Sharma Joins 21,000-Run Club",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/two-records-in-one-odi-virat-kohli-goes-past-viv-richards-rohit-sharma-joins-21-000-run-club-12488208#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:36:30 +0530"
+    },
+    {
+      "title": "LaLiga Matchday 18 Live Streaming: Check Schedule, Points Table Ahead Of Barcelona, Real Madrid Matches",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/laliga-matchday-17-live-streaming-check-schedule-points-table-ahead-of-barcelona-real-madrid-matches-12485162#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:30:01 +0530"
+    },
+    {
+      "title": "'It Scared Me A Bit’: Trader Points Claude At 10 TB Of Indian Market Data, Reddit Isn’t Convinced",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/it-scared-me-a-bit-trader-points-claude-at-10-tb-of-indian-market-data-reddit-isn-t-convinced-12488143#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:22:03 +0530"
+    },
+    {
+      "title": "Vaibhav Sooryavanshi In Contention As India Weigh Captaincy Options For Zimbabwe ODIs",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/vaibhav-sooryavanshi-in-contention-as-india-weigh-captaincy-options-for-zimbabwe-odis-12488124#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:08:54 +0530"
+    },
+    {
+      "title": "Ramayana Box Office Day 45: Ranbir Kapoor-Starrer Is Now Just Rs 87 Lakh Short Of Rs 1,100 Crore Net",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-day-45-ranbir-kapoor-starrer-is-now-just-rs-87-lakh-short-of-rs-1-100-crore-net-12488101#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 21:01:16 +0530"
+    },
+    {
+      "title": "New US Immigration Proposal Offers Hope To International Students, Skilled Workers Seeking Visa",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/new-us-immigration-proposal-offers-hope-to-international-students-skilled-workers-seeking-visa-12488090#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 20:58:48 +0530"
+    },
+    {
       "title": "Garuda Aerospace eyes larger pie from defence drones",
       "source": "Zerodha Pulse",
       "link": "https://www.thehindu.com/business/garuda-aerospace-eyes-larger-pie-from-defence-drones/article71835043.ece",
       "publishedAt": "Sat, 19 Dec 2026 20:56:36 +0530"
-    },
-    {
-      "title": "'Job Scam’ Nightmare: Bihar Man Imprisoned In Russia As Family Pleads For Rescue",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/job-scam-nightmare-bihar-man-imprisoned-in-russia-as-family-pleads-for-rescue-12488003#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 20:40:45 +0530"
-    },
-    {
-      "title": "Farmer's Daughter Ranked 3,000 In GATE, Tried Again, And Landed A Rs 52 Lakh Job At Nvidia",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/farmers-daughter-ranked-3-000-in-gate-tried-again-and-landed-a-rs-52-lakh-job-at-nvidia-12487895#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 20:38:10 +0530"
-    },
-    {
-      "title": "Experts welcome NCPCR's proposed AI companion curbs, flag risks to children believing chatbots 'feel' for them",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/experts-welcome-ncpcrs-proposed-ai-companion-curbs-flag-risks-to-children-believing-chatbots-feel-for-them-12487962#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 20:25:07 +0530"
-    },
-    {
-      "title": "Bengal Mine Blast: 6 Arrested Including Private Firm MD, Hunt On For 4 More Across Four States",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/bengal-mine-blast-6-arrested-including-private-firm-md-hunt-on-for-4-more-across-four-states-12487913#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 20:15:43 +0530"
-    },
-    {
-      "title": "Rs 92 Lakh Flight, Rs 580 Pork Buns: Jensen Huang's Bizarre Food Run To Taipei Weeks Before Scandal",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/rs-92-lakh-flight-rs-580-pork-buns-jensen-huangs-bizarre-food-run-to-taipei-weeks-before-scandal-12487854#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 20:14:36 +0530"
-    },
-    {
-      "title": "Air India files complaint against individuals, vendors for engineering component theft",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/air-india-files-complaint-against-individuals-vendors-for-engineering-component-theft/article71835575.ece",
-      "publishedAt": "Sat, 19 Dec 2026 20:01:27 +0530"
-    },
-    {
-      "title": "'Now Your Turn, PSL': Lalit Modi Dares Wasim Akram, Points Him To Page 22 Of BCCI's Accounts",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/now-your-turn-psl-lalit-modi-dares-wasim-akram-points-him-to-page-22-of-bccis-accounts-12487852#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 19:56:25 +0530"
-    },
-    {
-      "title": "RBI governor flags need to reach people outside formal financial system",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/finance/news/rbi-governor-flags-need-to-reach-people-outside-formal-financial-system-126121900775_1.html",
-      "publishedAt": "Sat, 19 Dec 2026 19:54:51 +0530"
-    },
-    {
-      "title": "Dune: Part Three Box Office Collection Day 2: Denis Villeneuve's Film Maintains Steady Pace In India",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/dune-part-three-box-office-collection-day-2-denis-villeneuves-film-maintains-steady-pace-in-india-12487799#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 19:44:30 +0530"
     },
     {
       "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
