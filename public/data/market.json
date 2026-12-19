@@ -1,29 +1,39 @@
 {
-  "headline": "On last trading day, Sensex and Nifty ended flat as banking and pharma support countered global volatility.",
+  "headline": "Last session: Nifty reclaims 25,700 as PSU banks rally and BSE shares surge 9% in Friday's trade",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 21 December.",
-    "nextOpen": "Monday, 21 December 2026"
+    "nextOpen": "Monday, 21 December"
   },
   "why": [
-    "Banking sector support helped the Sensex and Nifty recover from intraday lows.",
-    "FMCG and Pharma stocks ended in the green, providing a buffer against broader selling.",
-    "Small and Midcap stocks (SMIDs) showed strength, outperforming the benchmark indices.",
-    "A hawkish stance from the US Federal Reserve has pressured global investor sentiment."
+    "PSU banks staged a significant rally during Friday's trading session",
+    "The Nifty 50 index successfully reclaimed the 25,700 mark on the last trading day",
+    "BSE shares experienced a sharp 9% increase in value during the session",
+    "Strong banking sector support helped the indices recover from earlier weekly losses"
   ],
   "whatHappening": [
-    "The Nifty 50 recently settled at 25,663, while the Sensex edged 49 points higher in muted trade.",
-    "Gold prices recorded a second weekly drop due to hawkish Federal Reserve expectations.",
-    "The government is considering a 5% airport slot quota to assist new airline entrants.",
-    "Google unveiled its Gemini Helium AI model, which aims to reduce coding costs by up to 30%."
+    "Indian stock markets are closed today, December 19, for the weekend",
+    "Gold prices recorded a second weekly drop amid hawkish US Federal Reserve expectations",
+    "The government is considering a 5% airport slot quota to support new airline entrants",
+    "US markets rose for a third day, though chip stocks faced resistance from Micron"
   ],
-  "stocksInNews": [],
-  "summary": "The Indian stock market is closed today for the weekend and will reopen on Monday, December 21. In the last session, indices managed to stabilize as gains in banking and pharma sectors offset a broader sell-off. Investors remain cautious following a volatile week influenced by hawkish global cues and significant two-day losses.",
-  "updatedAt": "2026-12-18T22:02:19.579Z",
+  "stocksInNews": [
+    {
+      "symbol": "BSE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        10
+      ]
+    }
+  ],
+  "summary": "On the last trading day, Indian markets recovered as Nifty reclaimed 25,700, driven by a rally in PSU banks and a 9% surge in BSE shares. Global cues remained mixed with US stocks rising for a third day while gold prices softened on hawkish Fed signals. The market is currently closed for the weekend and will reopen on Monday, December 21.",
+  "updatedAt": "2026-12-19T01:02:01.317Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-19",
   "articleKeys": [
+    "bank holiday today are banks open or closed on saturday december 19",
     "us stocks rise for third day but micron stalls chip rally",
     "aifueled hacks lift wall street crowdstrike zscaler jump 7 as cybersecurity stocks push sp nasdaq",
     "gold loses shine as hawkish fed bets spark second weekly drop should buyers step back",
@@ -33,19 +43,24 @@
     "govt may clear runway for new airlines with 5 airport slot quota",
     "cat 2026 final answer key out just 3 of 91 objections accepted check download link",
     "gold silver rates today december 18 highlights check 24k 22k 18k rates in delhi varanasi hyderabad chennai thrissur",
-    "google unveils gemini helium ai model that makes coding cheaper by upto 30 how to use",
-    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
+    "sensex today stock market highlights nifty reclaims 25700 bse surges 9 psu banks rally cnbc tv18",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
     "stock market today highlights sensex plunges 923 points nifty settles below 25700 the times of india",
     "stock market crash nifty near 25500 sensex tanks 1500 points in two days why is market down today 5 reasons livemint",
     "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
-    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline"
+    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard"
   ],
   "articles": [
+    {
+      "title": "Bank Holiday Today: Are Banks Open Or Closed On Saturday, December 19?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/bank-holiday-today-are-banks-open-or-closed-on-saturday-december-19-12478163#publisher=newsstand",
+      "publishedAt": "Sat, 19 Dec 2026 06:00:01 +0530"
+    },
     {
       "title": "US stocks rise for third day but Micron stalls chip rally",
       "source": "Zerodha Pulse",
@@ -101,22 +116,22 @@
       "publishedAt": "Fri, 18 Dec 2026 23:25:14 +0530"
     },
     {
-      "title": "Google Unveils Gemini Helium AI Model That Makes Coding Cheaper By Upto 30%: How To Use?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/google-unveils-gemini-helium-ai-model-that-makes-coding-cheaper-by-upto-30-how-to-use-12484880#publisher=newsstand",
-      "publishedAt": "Fri, 18 Dec 2026 23:17:38 +0530"
-    },
-    {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
+      "title": "Sensex Today | Stock Market Highlights: Nifty reclaims 25,700; BSE surges 9%, PSU banks rally - CNBC TV18",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObkVPUlB4UVd1MFlIeTN2MDdGeDZMOHFFS0Y0T0s0MW5aWm8zN0pvcVBDY05BYmRKNGp1NER0U1hyblhmUmIxMjZfaDZYU2RjZ3ZBdHpaUE1CN3FqNHBCSV9uMzZuMWhtSXVTUUUtVkVoVlQ5ejAtQUZtbElXT0txV2ZBTjhYdW5HUC1PVDJRZmhfMDhtX3l2VjlZOWxJZ1ZFU2E4dEg4Tm1raENrdGVfUUtYWnBCX0pqMURlUnB4Tl9xb3JrcEJzLVpCSW5ocE5QOU81RE1NdjBEY3hUa0RnNjRLbmRCVnhGNzRld0dKaXNvMkhqSGVKUmRTZXbSAYICQVVfeXFMUGt0aGdzZFZUTXZKV3dYekJMVWZtZGF5WEJaaDZVTmEwR3NPUzZMeUF2Ym53YjF4M0tJVktvNWZvMzRZSkdkMk8tNHFmWm83eFNpLXR2X0xFZjNTVGJrWVBBT2gwZUZyWGYzWVdTb3ZaMlNLVlRFQVlIYVRwNUxkLXBTbENkWVJ6Z3FLVnBmUTJ4MTl6Q0hMR1JfX2hVUUEwZkhISm9hNkdSdk5YZzdpMkdTT19lTGpMd01DbTJldDdjVXFGSzFmZmZsMkdXa21yLXd2TXNjdEM1YUk2ZUZ3cUxHbl94akVzbEZSTWdXYklZaElhb2hVdUJwbUN0LV92Ukxn?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 10:26:17 GMT"
     },
     {
       "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
       "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
     },
     {
       "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
@@ -159,12 +174,6 @@
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
     }
   ]
 }
