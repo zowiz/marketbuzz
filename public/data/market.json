@@ -1,108 +1,83 @@
 {
-  "headline": "Last session: Sensex and Nifty ended flat as banking, FMCG, and pharma support offset broader market drag",
+  "headline": "Last session: Market sentiment remained steady as investors prepared for a busy week featuring nine IPO-related events.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 21 December.",
-    "nextOpen": "Monday, 21 December"
+    "nextOpen": "Monday, 21 December 2026"
   },
   "why": [
-    "Banking support helped markets trim early losses during recent sessions.",
-    "FMCG and Pharma sectors showed resilience, ending in the green.",
-    "Hawkish signals from the US Fed previously weighed on investor sentiment.",
-    "FMCG, IT, and PSU Bank stocks experienced selling pressure across recent trading days."
+    "Market is closed for the weekend",
+    "Three new IPO issues are set to open for subscription this week",
+    "Six companies are scheduled to list on the stock exchanges",
+    "Investors are comparing 2026 returns across gold, debt mutual funds, and fixed deposits"
   ],
   "whatHappening": [
-    "Corporate actions this week put focus on GAIL, Bosch, and Bambino Agro Industries.",
-    "NCLT cleared Pratap Technocrats' plans for four Gensol-linked companies involving BluSmart.",
-    "Bank of Maharashtra faced a cyber fraud incident involving Rs 92 crore stolen from key accounts.",
-    "Sun Pharma and SBI Life emerged as top gainers during previous market sessions."
+    "Gold prices for 24K, 22K, and 18K are being monitored across major Indian cities",
+    "Market participants are tracking the subscription status of upcoming primary market issues",
+    "Major film releases like Eetha and Ramayana are seeing significant jumps in box office collections",
+    "Trading activity is paused until the market reopens on Monday, 21 December"
   ],
-  "stocksInNews": [
-    {
-      "symbol": "GAIL",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "BAMBINO",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "MAHABANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "GENSOL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        9
-      ]
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "SBILIFE",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        15
-      ]
-    }
-  ],
-  "summary": "The Indian stock market is closed today for the weekend and will reopen on Monday, 21 December.\nIn recent sessions, Sensex and Nifty traded flat as support from banking, pharma, and FMCG balanced drags in IT and PSU banks.\nKey stock updates include upcoming corporate actions and NCLT approval for Gensol-linked entities.",
-  "updatedAt": "2026-12-20T02:04:05.744Z",
+  "stocksInNews": [],
+  "summary": "The Indian market is closed for the weekend, with focus shifting to a busy primary market featuring three new IPOs and six listings. Investors are currently analyzing 2026 investment performance across gold, debt mutual funds, and fixed deposits. Regular trading is scheduled to resume on Monday, 21 December 2026.",
+  "updatedAt": "2026-12-20T03:01:44.861Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-20",
   "articleKeys": [
+    "ipos this week three new issues to open six set to list check subscription status",
+    "gold rate today in south india check 24k 22k 18k prices in chennai hyderabad thrissur and more",
+    "eetha box office collection day 16 shraddha kapoor films earnings jump over 50",
+    "gold silver rates today dec 20 check 24k 22k 18k citywise gold prices in india",
+    "ramayana box office collection day 45 ranbir kapoors film sees 74 jump in seventh week",
+    "gold rate today in maharashtra cities check 18k 22k 24k prices in mumbai pune nagpur and more",
+    "maatrubhumi box office collection day 16 salman khan film slows down check earnings",
     "fd vs debt mutual funds vs savings accounts vs gold where did your money earn more in 2026",
     "blood test that can detect 100 cancers origin of the word meme more",
-    "corporate actions this week gail bosch bambino agro industries in focus full list",
-    "slw vs ausw 3rd odi live streaming when and where to watch sri lanka vs australia women live",
-    "rs 92 crore stolen in 4 days cyber fraudsters hit bcci state govt accounts at bank of maharashtra",
-    "virat kohli 88th century india star equals don bradman record against sri lanka",
-    "lifetime buyback row augmont clarifies silver coins are eligible after customers reddit post",
-    "gold silver rates highlights where is gold costliest today check citywise price in mumbai delhi ncr kochi hyderabad more",
-    "quit kpmg in 30 days and no regrets bengaluru professional with 9 years experience explains why",
-    "blusmart gets a new owner nclt clears pratap technocrats plans for four gensollinked companies",
-    "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
-    "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
-    "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
-    "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
-    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
-    "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
+    "slw vs ausw 3rd odi live streaming when and where to watch sri lanka vs australia women live"
   ],
   "articles": [
+    {
+      "title": "IPOs This Week: Three New Issues To Open, Six Set To List — Check Subscription Status",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/initial-public-offering-ipos-this-week-three-new-issues-to-open-six-set-to-list-check-subscription-status-12486494#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 08:00:01 +0530"
+    },
+    {
+      "title": "Gold Rate Today In South India: Check 24K, 22K, 18K Prices In Chennai, Hyderabad, Thrissur And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-20-in-south-india-check-24k-22k-18k-prices-in-chennai-hyderabad-madurai-thrissur-and-more-12489007#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:59:59 +0530"
+    },
+    {
+      "title": "Eetha Box Office Collection Day 16: Shraddha Kapoor Film's Earnings Jump Over 50%",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-16-shraddha-kapoor-film-third-week-saturday-earnings-jump-over-50-per-cent-12488980#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:52:11 +0530"
+    },
+    {
+      "title": "Gold, Silver Rates Today, Dec 20: Check 24K, 22K, 18K City-Wise Gold Prices In India",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-dec-20-check-24k-22k-18k-city-wise-gold-rates-in-india-for-delhi-mumbai-bengaluru-chennai-12488992#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:30:55 +0530"
+    },
+    {
+      "title": "Ramayana Box Office Collection Day 45: Ranbir Kapoor's Film Sees 74% Jump In Seventh Week",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-45-ranbir-kapoors-film-sees-74-jump-in-seventh-week-12488985#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:29:00 +0530"
+    },
+    {
+      "title": "Gold Rate Today In Maharashtra Cities: Check 18K, 22K, 24K Prices In Mumbai, Pune, Nagpur And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-december-20-in-maharashtra-cities-check-18k-22k-24k-prices-in-mumbai-pune-nagpur-kolhapur-and-more-12488976#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:24:49 +0530"
+    },
+    {
+      "title": "Maatrubhumi Box Office Collection Day 16: Salman Khan Film Slows Down — Check Earnings",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/maatrubhumi-box-office-collection-day-16-salman-khan-film-slows-down-check-earnings-12488968#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:15:19 +0530"
+    },
     {
       "title": "FD vs Debt Mutual Funds vs Savings Accounts vs Gold: Where Did Your Money Earn More In 2026?",
       "source": "Zerodha Pulse",
@@ -116,112 +91,10 @@
       "publishedAt": "Sun, 20 Dec 2026 07:00:51 +0530"
     },
     {
-      "title": "Corporate Actions This Week: GAIL, Bosch, Bambino Agro Industries In Focus | Full List",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/corporate-actions-this-week-gail-bosch-bambino-agro-industries-in-focus-full-list-12488026#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 07:00:01 +0530"
-    },
-    {
       "title": "SL-W vs AUS-W 3rd ODI Live Streaming: When And Where To Watch Sri Lanka vs Australia Women Live",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/sports/sl-w-vs-aus-w-3rd-odi-live-streaming-when-and-where-to-watch-sri-lanka-vs-australia-women-live-12488614#publisher=newsstand",
       "publishedAt": "Sun, 20 Dec 2026 07:00:01 +0530"
-    },
-    {
-      "title": "Rs 92 Crore Stolen In 4 Days: Cyber Fraudsters Hit BCCI, State Govt Accounts At Bank Of Maharashtra",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/rs-92-crore-stolen-in-4-days-cyber-fraudsters-hit-bcci-state-govt-accounts-at-bank-of-maharashtra-12488559#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 23:44:26 +0530"
-    },
-    {
-      "title": "Virat Kohli 88th Century: India Star Equals Don Bradman Record Against Sri Lanka",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/virat-kohli-88th-century-india-star-equals-don-bradman-record-against-sri-lanka-12488519#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 23:13:02 +0530"
-    },
-    {
-      "title": "'Lifetime Buyback' Row: Augmont Clarifies Silver Coins Are Eligible After Customer's Reddit Post",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/bought-physical-silver-online-augmont-s-buyback-update-has-reddit-investors-talking-12455153#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 23:11:40 +0530"
-    },
-    {
-      "title": "Gold, Silver Rates Highlights: Where Is Gold Costliest Today? Check City-Wise Price In Mumbai, Delhi NCR, Kochi, Hyderabad & More",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-19-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12485692#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 23:05:59 +0530"
-    },
-    {
-      "title": "Quit KPMG In 30 Days And 'No Regrets’: Bengaluru Professional With 9 Years’ Experience Explains Why",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/quit-kpmg-in-30-days-and-no-regrets-bengaluru-professional-with-9-years-experience-explains-why-12488395#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:57:33 +0530"
-    },
-    {
-      "title": "BluSmart Gets A New Owner: NCLT Clears Pratap Technocrats’ Plans For Four Gensol-Linked Companies",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/blusmart-gets-a-new-owner-nclt-clears-pratap-technocrats-plans-for-four-gensol-linked-companies-12488448#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:56:47 +0530"
-    },
-    {
-      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
-    },
-    {
-      "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
-      "source": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 01:48:05 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,663; SMIDs shine - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 10:29:51 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 01:20:49 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT"
     }
   ]
 }
