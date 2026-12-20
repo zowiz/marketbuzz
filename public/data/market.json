@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex edged 49 points higher in muted trade; market is closed today for the weekend.",
+  "headline": "Last session: Sensex edges higher in muted trade while Nifty settles around 25,663 amid mixed sector trends",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,18 +7,26 @@
     "nextOpen": "Monday, 21 December 2026"
   },
   "why": [
-    "Markets are closed today, 20 December 2026, due to the weekend.",
-    "In the last trading session, Sensex edged higher in muted trade supported by banking and pharma stocks.",
-    "FMCG and IT sectors faced mixed sentiment across recent trading sessions.",
-    "Global economic cues and domestic sector developments continue to drive market outlook."
+    "Indian stock markets are closed today, Sunday 20 December 2026, due to the weekend.",
+    "In recent trading sessions, banking support helped indices trim losses and stabilize.",
+    "Drag from FMCG, IT, and PSU bank stocks capped upside gains on benchmark indices.",
+    "Global cues and hawkish Federal Reserve commentary previously weighed on market sentiment."
   ],
   "whatHappening": [
-    "Essar Ports won a bid for an $867-million India logistics hub.",
-    "MSEDCL targets March 2027 launch for its ₹10,000 crore IPO to reduce debt.",
-    "FMCG sector eyes consumption recovery in 2027 as rural demand shows improvement.",
-    "Sun Pharma and SBI Life featured among top gainers during recent trading sessions."
+    "Bank of Maharashtra faces investigation after a cyberfraud tampered with its OTP facility across 1,100 transactions.",
+    "Essar Ports won an $867-million bid for a major logistics hub in India.",
+    "Sun Pharma and SBI Life featured among top benchmark gainers in recent sessions.",
+    "Trading on Indian exchanges will resume on Monday, 21 December 2026."
   ],
   "stocksInNews": [
+    {
+      "symbol": "MAHABANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        1
+      ]
+    },
     {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
@@ -36,21 +44,21 @@
       ]
     }
   ],
-  "summary": "Indian stock markets are closed today for the weekend and will reopen on Monday, 21 December.\nIn the last trading session, benchmark indices traded muted with Sensex gaining 49 points and Nifty closing near 25,663.\nKey corporate updates include Essar Ports winning an $867-million hub bid and MSEDCL planning a ₹10,000 crore IPO.",
-  "updatedAt": "2026-12-20T08:01:50.940Z",
+  "summary": "Markets remain closed on Sunday, 20 December 2026, for the weekend and will reopen on Monday.\nIn recent trading sessions, benchmark indices traded in a narrow range as gains in banking and pharma offset weakness in IT and FMCG.\nKey corporate headlines include cyberfraud reports at Bank of Maharashtra and Essar Ports' major logistics infrastructure bid win.",
+  "updatedAt": "2026-12-20T09:02:02.494Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-20",
   "articleKeys": [
+    "experts say hospitals responsibility to ensure specialist doctors have verified credentials before hiring",
+    "bank of maharashtra cyberfraud otp facility tampered over 1100 transactions made say police",
+    "harleydavidson x350 t launch date announced check features expected price and other details",
+    "indias pet economy has a new favourite and its not the dog",
+    "mayan box office collection day 17 jayasuryas film sees 31 jump worldwide gross nears rs 675 crore",
+    "tax the rich to pay for ai job losses why microsoft ai chief is calling for wealth redistribution",
     "tax the rich to pay for ai job losses why microsofts ai chief is calling for redistribution of wealth",
     "shah rukh khans king trailer lights up burj khalifa in dubai suhana khan joins superstar",
     "essar ports wins bid for 867million india logistics hub",
     "bigg boss 20 grand finale heres qazi touqeers journey from fame gurukul winner to finalist",
-    "gold silver rates today december 20 live where are these precious metals cheapest today check city wise rates",
-    "ai can code but who takes the blame when it breaks anthropic engineer warns against unchecked ai coding",
-    "budget 2027 six taxsaving mistakes salaried people make every january",
-    "bengal mine disaster 35 bodies retrieved search on for company director",
-    "msedcl targets march 2027 launch of 10000 crore ipo to cut debt",
-    "fmcg sector eyes consumption recovery in 2027 as rural demand improves",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
@@ -63,6 +71,42 @@
     "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
   ],
   "articles": [
+    {
+      "title": "Experts Say Hospitals' Responsibility to Ensure Specialist Doctors Have Verified Credentials Before Hiring",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/experts-say-hospitals-responsibility-to-ensure-specialist-doctors-have-verified-credentials-before-hiring-12489844#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 13:35:59 +0530"
+    },
+    {
+      "title": "Bank of Maharashtra Cyberfraud: OTP Facility Tampered; Over 1,100 Transactions Made, Say Police",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyberfraud-otp-facility-tampered-over-1-100-transactions-made-say-police-12489786#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 13:30:58 +0530"
+    },
+    {
+      "title": "Harley-Davidson X350 T Launch Date Announced: Check Features, Expected Price And Other Details",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/harley-davidson-x350-t-launch-date-announced-check-features-expected-price-and-other-details-12489641#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 13:28:08 +0530"
+    },
+    {
+      "title": "India's Pet Economy Has A New Favourite And It's Not The Dog",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/economy/indias-pet-economy-has-a-new-favourite-its-not-the-dog-12487034#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 13:02:45 +0530"
+    },
+    {
+      "title": "Mayan Box Office Collection Day 17: Jayasurya's Film Sees 31% Jump, Worldwide Gross Nears Rs 67.5 Crore",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/mayan-box-office-collection-day-17-jayasuryas-film-sees-31-jump-worldwide-gross-nears-rs-67-5-crore-12489535#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 12:58:42 +0530"
+    },
+    {
+      "title": "Tax The Rich To Pay For AI Job Losses? Why Microsoft AI Chief Is Calling For Wealth Redistribution",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/tax-the-rich-to-pay-for-ai-job-losses-why-microsofts-ai-chief-is-calling-for-redistribution-of-wealth-12489739#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 12:58:26 +0530"
+    },
     {
       "title": "Tax The Rich To Pay For AI Job Losses? Why Microsoft's AI Chief Is Calling For Redistribution Of Wealth",
       "source": "Zerodha Pulse",
@@ -86,42 +130,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-here-is-qazi-touqeers-journey-from-fame-gurukul-winner-to-finalist-12489648#publisher=newsstand",
       "publishedAt": "Sun, 20 Dec 2026 12:22:46 +0530"
-    },
-    {
-      "title": "Gold, Silver Rates Today December 20 Live: Where Are These Precious Metals Cheapest Today? Check City Wise Rates",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-silver-rates-today-december-20-live-updates-check-24k-22k-18k-city-wise-gold-rates-in-mumbai-delhi-ncr-ahmedabad-bengaluru-chennai-kolkata-12489073#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 12:22:09 +0530"
-    },
-    {
-      "title": "AI Can Code, But Who Takes the Blame When It Breaks? Anthropic Engineer Warns Against Unchecked AI Coding",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/ai-can-code-but-who-takes-the-blame-when-it-breaks-anthropic-engineer-warns-against-unchecked-ai-coding-12489640#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 12:15:05 +0530"
-    },
-    {
-      "title": "Budget 2027: Six Tax-Saving Mistakes Salaried People Make Every January",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-six-tax-saving-mistakes-salaried-people-make-every-january-12481411#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 12:06:17 +0530"
-    },
-    {
-      "title": "Bengal mine disaster: 35 bodies retrieved, search on for company director",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html",
-      "publishedAt": "Sun, 20 Dec 2026 12:04:58 +0530"
-    },
-    {
-      "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-      "publishedAt": "Sun, 20 Dec 2026 12:00:40 +0530"
-    },
-    {
-      "title": "FMCG sector eyes consumption recovery in 2027 as rural demand improves",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/industry/news/fmcg-sector-eyes-consumption-recovery-in-2027-as-rural-demand-improves-126122000189_1.html",
-      "publishedAt": "Sun, 20 Dec 2026 11:59:17 +0530"
     },
     {
       "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
