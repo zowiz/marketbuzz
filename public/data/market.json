@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex edges higher in muted trade while Nifty settles around 25,663 amid mixed sector trends",
+  "headline": "Last session: Indian markets stayed muted while FPIs favored financial stocks and reduced exposure in power",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": "Monday, 21 December 2026"
   },
   "why": [
-    "Indian stock markets are closed today, Sunday 20 December 2026, due to the weekend.",
-    "In recent trading sessions, banking support helped indices trim losses and stabilize.",
-    "Drag from FMCG, IT, and PSU bank stocks capped upside gains on benchmark indices.",
-    "Global cues and hawkish Federal Reserve commentary previously weighed on market sentiment."
+    "Foreign Portfolio Investors (FPIs) favored financial stocks while pulling ₹18,414 crore from the power sector in December.",
+    "Banking support helped indices trim earlier losses during recent trading sessions.",
+    "FMCG, IT, and PSU Bank stocks faced selling pressure across recent trading sessions.",
+    "Investigation into OTP facility tampering at Bank of Maharashtra brought operational security into focus."
   ],
   "whatHappening": [
-    "Bank of Maharashtra faces investigation after a cyberfraud tampered with its OTP facility across 1,100 transactions.",
-    "Essar Ports won an $867-million bid for a major logistics hub in India.",
-    "Sun Pharma and SBI Life featured among top benchmark gainers in recent sessions.",
-    "Trading on Indian exchanges will resume on Monday, 21 December 2026."
+    "FPIs withdrew ₹18,414 crore from Indian power stocks in December while increasing allocations to financials.",
+    "Police reported over 1,100 fraudulent transactions tied to tampered OTP facilities at Bank of Maharashtra.",
+    "BCCI clarified that it suffered no financial loss following the Bank of Maharashtra cyber fraud incident.",
+    "The stock market is closed today for the weekend and will reopen for normal trading on Monday, 21 December."
   ],
   "stocksInNews": [
     {
@@ -24,7 +24,8 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        1
+        0,
+        3
       ]
     },
     {
@@ -44,11 +45,13 @@
       ]
     }
   ],
-  "summary": "Markets remain closed on Sunday, 20 December 2026, for the weekend and will reopen on Monday.\nIn recent trading sessions, benchmark indices traded in a narrow range as gains in banking and pharma offset weakness in IT and FMCG.\nKey corporate headlines include cyberfraud reports at Bank of Maharashtra and Essar Ports' major logistics infrastructure bid win.",
-  "updatedAt": "2026-12-20T09:02:02.494Z",
+  "summary": "Indian stock markets are closed today for the weekend and will reopen on Monday, 21 December 2026. Recent updates show FPIs favoring financial equities while pulling ₹18,414 crore from power stocks in December. Meanwhile, Bank of Maharashtra came under scrutiny due to an OTP tampering cyber fraud incident.",
+  "updatedAt": "2026-12-20T10:01:44.725Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-20",
   "articleKeys": [
+    "bcci says no financial loss after bank of maharashtra cyber fraud",
+    "fpis favour financial stocks pull 18414 crore from power in dec",
     "experts say hospitals responsibility to ensure specialist doctors have verified credentials before hiring",
     "bank of maharashtra cyberfraud otp facility tampered over 1100 transactions made say police",
     "harleydavidson x350 t launch date announced check features expected price and other details",
@@ -57,8 +60,6 @@
     "tax the rich to pay for ai job losses why microsoft ai chief is calling for wealth redistribution",
     "tax the rich to pay for ai job losses why microsofts ai chief is calling for redistribution of wealth",
     "shah rukh khans king trailer lights up burj khalifa in dubai suhana khan joins superstar",
-    "essar ports wins bid for 867million india logistics hub",
-    "bigg boss 20 grand finale heres qazi touqeers journey from fame gurukul winner to finalist",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
@@ -71,6 +72,18 @@
     "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
   ],
   "articles": [
+    {
+      "title": "BCCI says no financial loss after Bank of Maharashtra cyber fraud",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/cricket/news/bcci-says-no-financial-loss-after-bank-of-maharashtra-cyber-fraud-126122000317_1.html",
+      "publishedAt": "Sun, 20 Dec 2026 14:23:26 +0530"
+    },
+    {
+      "title": "FPIs favour financial stocks, pull ₹18,414 crore from power in Dec",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/markets-news-fpi-inflows-december-financial-services-power-stocks-nsdl-data-126122000288_1.html",
+      "publishedAt": "Sun, 20 Dec 2026 13:52:34 +0530"
+    },
     {
       "title": "Experts Say Hospitals' Responsibility to Ensure Specialist Doctors Have Verified Credentials Before Hiring",
       "source": "Zerodha Pulse",
@@ -118,18 +131,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-in-dubai-suhana-khan-joins-superstar-12489652#publisher=newsstand",
       "publishedAt": "Sun, 20 Dec 2026 12:51:31 +0530"
-    },
-    {
-      "title": "Essar Ports Wins Bid For $867-Million India Logistics Hub",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/essar-ports-wins-bid-for-867-million-india-logistics-hub-12489713#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 12:44:28 +0530"
-    },
-    {
-      "title": "Bigg Boss 20 Grand Finale: Here's Qazi Touqeer's Journey From Fame Gurukul Winner To Finalist",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-here-is-qazi-touqeers-journey-from-fame-gurukul-winner-to-finalist-12489648#publisher=newsstand",
-      "publishedAt": "Sun, 20 Dec 2026 12:22:46 +0530"
     },
     {
       "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
