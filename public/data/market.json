@@ -1,38 +1,62 @@
 {
-  "headline": "Last session: Sensex and Nifty ended flat after trimming early losses with support from banking stocks",
+  "headline": "Last session: Sensex and Nifty ended flat as banking, FMCG, and pharma support offset broader market drag",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 21 December.",
-    "nextOpen": "Monday, 21 December 2026"
+    "nextOpen": "Monday, 21 December"
   },
   "why": [
-    "Indian stock market is closed today on account of the weekend.",
-    "In the previous trading sessions, Sensex and Nifty traded flat to muted after recovering from earlier losses.",
-    "Support from banking, FMCG, and pharma sectors helped stabilize the broader market.",
-    "Hawkish global cues and US Federal Reserve policy stance recently weighed on investor sentiment."
+    "Banking support helped markets trim early losses during recent sessions.",
+    "FMCG and Pharma sectors showed resilience, ending in the green.",
+    "Hawkish signals from the US Fed previously weighed on investor sentiment.",
+    "FMCG, IT, and PSU Bank stocks experienced selling pressure across recent trading days."
   ],
   "whatHappening": [
-    "Sensex edged slightly higher while Nifty held around the 25,663 level in recent trading.",
-    "Bank of Maharashtra reported cyber fraud involving Rs 92 crore stolen from BCCI and state government accounts.",
-    "NCLT approved Pratap Technocrats' acquisition plan for four Gensol-linked companies including BluSmart.",
-    "Sun Pharma and SBI Life featured among the top gainers during recent market sessions."
+    "Corporate actions this week put focus on GAIL, Bosch, and Bambino Agro Industries.",
+    "NCLT cleared Pratap Technocrats' plans for four Gensol-linked companies involving BluSmart.",
+    "Bank of Maharashtra faced a cyber fraud incident involving Rs 92 crore stolen from key accounts.",
+    "Sun Pharma and SBI Life emerged as top gainers during previous market sessions."
   ],
   "stocksInNews": [
+    {
+      "symbol": "GAIL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "BAMBINO",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        2
+      ]
+    },
     {
       "symbol": "MAHABANK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        0
+        4
       ]
     },
     {
       "symbol": "GENSOL",
-      "sentiment": "Neutral",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        5
+        9
       ]
     },
     {
@@ -40,7 +64,7 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        16
+        15
       ]
     },
     {
@@ -48,37 +72,61 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        16
+        15
       ]
     }
   ],
-  "summary": "The Indian stock market is closed today due to the weekend and will reopen on Monday, 21 December. In recent sessions, benchmark indices Sensex and Nifty recorded muted trades, ending flat supported by banking and healthcare stocks. Key corporate developments include cyber fraud reports at Bank of Maharashtra and NCLT approval for Gensol-linked BluSmart resolution plans.",
-  "updatedAt": "2026-12-20T01:33:34.130Z",
+  "summary": "The Indian stock market is closed today for the weekend and will reopen on Monday, 21 December.\nIn recent sessions, Sensex and Nifty traded flat as support from banking, pharma, and FMCG balanced drags in IT and PSU banks.\nKey stock updates include upcoming corporate actions and NCLT approval for Gensol-linked entities.",
+  "updatedAt": "2026-12-20T02:04:05.744Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-20",
   "articleKeys": [
+    "fd vs debt mutual funds vs savings accounts vs gold where did your money earn more in 2026",
+    "blood test that can detect 100 cancers origin of the word meme more",
+    "corporate actions this week gail bosch bambino agro industries in focus full list",
+    "slw vs ausw 3rd odi live streaming when and where to watch sri lanka vs australia women live",
     "rs 92 crore stolen in 4 days cyber fraudsters hit bcci state govt accounts at bank of maharashtra",
     "virat kohli 88th century india star equals don bradman record against sri lanka",
     "lifetime buyback row augmont clarifies silver coins are eligible after customers reddit post",
     "gold silver rates highlights where is gold costliest today check citywise price in mumbai delhi ncr kochi hyderabad more",
     "quit kpmg in 30 days and no regrets bengaluru professional with 9 years experience explains why",
     "blusmart gets a new owner nclt clears pratap technocrats plans for four gensollinked companies",
-    "best camera phones of 2026 the rs 60000 phone that beat rs 1 lakh flagships",
-    "rs 25 lakh a year zero savings why this 27yearold techie says hes in survival mode",
-    "rescuers battle to recover bodies as chinakuri mine turns into watery grave",
-    "gurgaon flats at rs 12000 per sq ft by 2028 redditors bold property crash prediction sparks debate",
     "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
     "stock market today gift nifty indiaeu trade deal to gold rates five key factors that may drive sensex nifty 50 on december 17 ndtv profit",
     "stock market close sensex edges 49 pts higher in muted trade nifty ends at 25663 smids shine business standard",
-    "stock market crash nifty near 25500 sensex tanks 1500 points in two days why is market down today 5 reasons livemint",
     "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
     "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline",
     "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
+    "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
   ],
   "articles": [
+    {
+      "title": "FD vs Debt Mutual Funds vs Savings Accounts vs Gold: Where Did Your Money Earn More In 2026?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/personal-finance/fd-vs-debt-mutual-funds-vs-savings-accounts-vs-gold-where-did-your-money-earn-more-in-2026-12487542#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:02:21 +0530"
+    },
+    {
+      "title": "Blood test that can detect 100 cancers, origin of the word 'meme' & more...",
+      "source": "Zerodha Pulse",
+      "link": "https://finshots.in/archive/blood-test-that-can-detect-100-cancers-origin-of-the-word-meme-more/",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:51 +0530"
+    },
+    {
+      "title": "Corporate Actions This Week: GAIL, Bosch, Bambino Agro Industries In Focus | Full List",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/corporate-actions-this-week-gail-bosch-bambino-agro-industries-in-focus-full-list-12488026#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:01 +0530"
+    },
+    {
+      "title": "SL-W vs AUS-W 3rd ODI Live Streaming: When And Where To Watch Sri Lanka vs Australia Women Live",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/sl-w-vs-aus-w-3rd-odi-live-streaming-when-and-where-to-watch-sri-lanka-vs-australia-women-live-12488614#publisher=newsstand",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:01 +0530"
+    },
     {
       "title": "Rs 92 Crore Stolen In 4 Days: Cyber Fraudsters Hit BCCI, State Govt Accounts At Bank Of Maharashtra",
       "source": "Zerodha Pulse",
@@ -116,30 +164,6 @@
       "publishedAt": "Sat, 19 Dec 2026 22:56:47 +0530"
     },
     {
-      "title": "Best Camera Phones Of 2026: The Rs 60,000 Phone That Beat Rs 1 Lakh Flagships",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/best-camera-phones-of-2026-the-rs-60-000-phone-that-beat-rs-1-lakh-flagships-12488394#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:46:36 +0530"
-    },
-    {
-      "title": "Rs 25 Lakh A Year, Zero Savings: Why This 27-Year-Old Techie Says He's In 'Survival Mode':",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/rs-25-lakh-a-year-zero-savings-why-this-27-year-old-techie-says-hes-in-survival-mode-12488454#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:46:08 +0530"
-    },
-    {
-      "title": "Rescuers battle to recover bodies as Chinakuri mine turns into watery grave",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html",
-      "publishedAt": "Sat, 19 Dec 2026 22:45:21 +0530"
-    },
-    {
-      "title": "Gurgaon Flats At Rs 12,000 Per Sq Ft By 2028? Redditor's Bold Property Crash Prediction Sparks Debate",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/gurgaon-flats-at-rs-12-000-per-sq-ft-by-2028-redditors-bold-property-crash-prediction-sparks-debate-12488414#publisher=newsstand",
-      "publishedAt": "Sat, 19 Dec 2026 22:28:56 +0530"
-    },
-    {
       "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
@@ -162,12 +186,6 @@
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbVlKbDdQRU9MS1J5cmtBLTRRNXRtTndUNnVnbUdWMUx5dXVpSWFFZVpaZmJaLTREQ3ExUFppX0JmT1dTTVQtZHdaYlJIQ1pZcVhuVkpnaHFEelNXMDJhTjRGUk1zTlMxMXRLUUJJZ2pwVGloUGsxUlU5SW45MjJpQVdaTnc3dDJtODRJTkVKV3VLQ2NNZHA1SjhiR2ljeDQ5VTM2M2JOMWtFeHRZaTZBYjVyMVRNTjNyOFljeXhBM3RWeVBPQldVTmtBZUdGcDM2Z2lLVDJUWEY3aWtEV0lCS2N5RzFPblNtWHoxM1d3WFRUeWFUczRjR09PRlRUeXhq0gGGAkFVX3lxTE9fbXk3c212blRXV0VSN3RPVk40eFR2aTVYdVRybUN6SlRJN3ltck1DOVVPTlhTOW9EREt1ZnozSGVWZ05OYlRIalEyNlFPb1ZHMnlxd3lINFVEQUlqbUtXWlNyWm8tNUxubGQ1LVRrbzdlVzFqYU5pS0RKWmVSeWpXd1NaYTBhaWRMRk1aeUxyTTZWWTR2MUZMc3JUV0dLczFWT1dhSjNpNl85WUdyeDV1cWVqV0U2b09BN2t6Mmc0UzZDamFxUWFjRllYSVM0S25wY3BsenpRcnBLTy0zZVhoWWJSOWhxWEV4cXZMbmY0S3ZiWnRfWjVveXNsd3JEcnVwRy16Rmc?oc=5",
       "publishedAt": "Thu, 17 Dec 2026 10:29:51 GMT"
-    },
-    {
-      "title": "Stock market crash: Nifty near 25,500, Sensex tanks 1500 points in two days; why is market down today? 5 reasons - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSUt6eUlmUy1aWXVXWDFoQTZlOTV5TE5WZmthNlNQZjkzOW54MkpwLWwzWkVjQjA0dnl1TzBTdmNjS2t4NkwyandTTm5vZUJMcjh6bkpfc3lraWhEeVo5UHExNnQwWllvVXRfQW04NHFSbnVraU4zSjFNZjR1c3dSaVp2bXduMlgyb3J1S1JrdjBETXJkYnllMDZKeFdvUS0zaWFlbThxZmQ3UGtSbTQ0VEhIOUE3OFRHNEs2UGZDejJ6V0FxclJUYl9QZjVIaDZVZGpKdzM5Mlc1bXk0SDFiVlNuWWNqc2FBbGwzV0RuYmU3eUpxc21XTVQzVGZVWEZkcmtMQ2V5dm8tQdIBjwJBVV95cUxOLVVackZEcjFmXzh0LVZPcEdFMU1GS2J3Z2VEM000Sk5xM2ZkSlM1VTVOWlRwX0tMUmtsRWI5RjBJN0xzSXRpMnZmR2JxdE9DbDJ2dXRBUXNMeEZaRUN4eWVZSWk3cmpzcjZVdlpfdkEzVlVVWFZ1eW5WWnZ4eHJrNGlpdFlJTUtlZjNMUmx0Rk53eGRwYWpWZlVrMVA1Wk1mcjhvdXlLLWJYRm9JYnNQZmxXVmxuTDlaRUZuMU9zQ1dxUTF1blNyLTBONEhQZ3o5M1FXel9Mclh3RjhyelVHWFlIM0d4eUx5bDFhZjVBZDZPUjlBNHc3TFkzemZqRVBvR3pYWEpZWDhBQW5sZERn?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 04:16:09 GMT"
     },
     {
       "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -198,6 +216,12 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
       "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT"
     }
   ]
 }
