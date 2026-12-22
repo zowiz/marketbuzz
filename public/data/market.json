@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex crashes 1,100 points and Nifty slips below 25,300 amid heavy selling and weak global cues.",
+  "headline": "Sensex falls 446 points, Nifty slips below 25,450 as broader market weakens; SEBI announces SME reforms",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,129 +7,138 @@
     "nextOpen": ""
   },
   "why": [
-    "Global market cues and the absence of year-end Christmas cheer",
-    "Massive wipeout of approximately Rs 8 lakh crore in investor wealth",
-    "Technical selling as Nifty 50 dropped below the key 25,300 level",
-    "Macroeconomic concerns regarding extended El Nino conditions into 2027"
+    "Sensex fell 446 points and Nifty closed below 25,450 amid broader market weakness.",
+    "Key stocks including Asian Paints and SBI Life dragged the market, dropping 2% each.",
+    "Concerns over US chip export-control bill revived AI trade worries, pushing US futures lower.",
+    "Market sentiment was influenced by major regulatory changes announced by SEBI regarding SME trading and IPOs."
   ],
   "whatHappening": [
-    "Sensex plunged over 1,100 points while Nifty 50 neared the 25,300 mark",
-    "SEBI revised the SME IPO framework, halving the minimum retail application to Rs 1 lakh",
-    "Bharat Electronics Limited secured a Rs 440-crore order for naval electronic warfare systems",
-    "Larsen & Toubro acquired full control of its Mitsubishi joint ventures for Rs 661 crore"
+    "Sensex dropped 446 points while Nifty closed below the 25,450 mark.",
+    "SEBI scrapped lot-based trading for SME stocks, allowing investors to buy single shares.",
+    "SEBI overhauled SME IPO rules with a Rs 1 Lakh minimum bid and removed mandatory underwriting.",
+    "SEBI capped the tenure of exchange executives at NSE and BSE to 5 years per term and 12 years total."
   ],
   "stocksInNews": [
     {
-      "symbol": "BEL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
+      "symbol": "DRREDDY",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        2
+        8
       ]
     },
     {
-      "symbol": "LT",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/9 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "YESBANK",
+      "symbol": "SBILIFE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/9 sources",
+      "sources": "Mentioned by 2/7 sources",
       "articleIds": [
-        7
+        12,
+        18
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        12
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        18
       ]
     }
   ],
-  "summary": "The Indian stock market crashed on December 22, with the Sensex plunging 1,100 points and Nifty falling below 25,300. This massive sell-off wiped out Rs 8 lakh crore in investor wealth, driven by global cues and macro concerns. Amidst the volatility, BEL secured a new defense order and L&T consolidated its joint ventures.",
-  "updatedAt": "2026-12-22T13:35:55.979Z",
+  "summary": "Indian stock markets ended lower on December 22 as Sensex fell 446 points and Nifty slipped below 25,450.\nAsian Paints and SBI Life led the losses, with both shares dropping around 2% during the session.\nMarket regulator SEBI introduced significant policy reforms, including single-share SME trading and updated exchange leadership tenure caps.",
+  "updatedAt": "2026-12-22T14:06:16.210Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-22",
   "articleKeys": [
-    "sebi approves revised sme ipo framework minimum retail application halved to rs 1 lakh",
-    "lt takes full control of its boiler turbine jvs with mitsubishi in rs 661crore deal",
-    "bel bags rs 440crore defence ministry order for navys shakti electronic warfare systems",
-    "2027 can be even hotter than 2026 as exceptional el nino continues wmo warns",
-    "26 lakh homes got a zero electricity bill under pm surya ghar govt tells rajya sabha",
-    "sheikh hasinas awami league leaders on death row plan bangladesh return 100 book tickets report",
-    "avengers doomsday fans can now watch postcredits scene in regular theatres too",
-    "yes bank at1 coupon due tomorrow but bank points trustee to its supreme court review plea",
-    "budget 2027 selling an old flat why homeowners want property indexation back",
-    "disrespectful inconsiderate anil kapoor faces backlash for refusing to speak in english for tamil actors",
+    "sme stocks can now be bought one share at a time sebi scraps lotbased trading",
+    "maharashtra fda suspends licences of santosham pure veg cafe gulshan and 5 other mumbai eateries",
+    "sebi caps tenure of nse bse bosses 5 years per term 12 years in total",
+    "rakul preet singh reveals how different yash is off screen calls him a calm sweet person",
+    "sebi overhauls sme ipo rules rs 1 lakh minimum bid no mandatory underwriting",
+    "sebi scraps extra disclosure rules for foreign investors what changes for fpis",
+    "you did the dirty picture fans troll naseeruddin shah after his dhurandhar remarks go viral",
+    "lalit modi has radical plan for ipl wants mandatory associate nation player slot in every squad from 2028",
+    "dr reddys q3 results date dividend news earnings call share price history and more",
+    "us stock market live us stock futures fall as chip exportcontrol bill revives ai trade concerns",
     "why did the stock market crash today 5 triggers behind sensex niftys slump cnbc tv18",
+    "stock market today dec 22 sensex falls 446 points nifty closes below 25500 broader market weakens businessline",
+    "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
+    "stock market today highlights markets end in red sensex falls 377 points nifty below 25565 the times of india",
+    "sensex today stock market live sensex shed 37658 pts or 045 to 8327782 and nifty 50 declined 166 pts or 065 to end at 2556255 businessline",
+    "stock market highlights nifty slips below 25600 sensex falls 483 points psu bank stocks lead losses cnbc tv18",
     "stock market outlook today dec 21 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market outlook today dec 22 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market close sensex surges 1502 pts nifty ends at 25819 nifty fmcg rises 38 business standard",
-    "why stock market is down today factors behind the fall of equity benchmarks in todays trade kotak neo",
-    "rs 8l cr wipeout sensex crashes 1100 pts nifty below 25300 as christmas cheer eludes dst 4 key trigg the economic times",
-    "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
-    "5 reasons why the market is falling today sensex plunges 1000 points the financial express",
-    "sensex tumbles 1000 points why is stock market down today india today",
-    "sensex sheds 1484 points nifty drops below 25400 amid heavy selling in banking metal stocks dd news"
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
+    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline"
   ],
   "articles": [
     {
-      "title": "SEBI Approves Revised SME IPO Framework; Minimum Retail Application Halved To Rs 1 Lakh",
+      "title": "SME Stocks Can Now Be Bought One Share At A Time: SEBI Scraps Lot-Based Trading",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/sme-stocks-can-now-be-bought-one-share-at-a-time-sebi-scraps-lot-based-trading-12499823#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:59:49 +0530"
+    },
+    {
+      "title": "Maharashtra FDA Suspends Licences Of Santosham Pure Veg, Cafe Gulshan And 5 Other Mumbai Eateries",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/tukaram-mundhe-led-maharashtra-fda-suspends-licences-of-santosham-pure-veg-cafe-gulshan-and-5-other-mumbai-eateries-12499856#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:56:45 +0530"
+    },
+    {
+      "title": "SEBI Caps Tenure Of NSE, BSE Bosses: 5 Years Per Term, 12 Years In Total",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/sebi-caps-tenure-of-nse-bse-bosses-5-years-per-term-12-years-in-total-12499727#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:55:59 +0530"
+    },
+    {
+      "title": "Rakul Preet Singh Reveals How Different Yash Is Off Screen, Calls Him A 'Calm, Sweet’ Person",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/rakul-preet-singh-on-yash-s-transformation-into-ravana-he-is-a-completely-different-person-off-camera-12499705#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:55:52 +0530"
+    },
+    {
+      "title": "SEBI Overhauls SME IPO Rules: Rs 1 Lakh Minimum Bid, No Mandatory Underwriting",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/sebi-approves-revised-sme-ipo-framework-minimum-retail-application-halved-to-rs-1-lakh-12499578#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:58:59 +0530"
+      "publishedAt": "Tue, 22 Dec 2026 18:50:48 +0530"
     },
     {
-      "title": "L&T Takes Full Control Of Its Boiler, Turbine JVs With Mitsubishi In Rs 661-Crore Deal",
+      "title": "SEBI Scraps Extra Disclosure Rules For Foreign Investors: What Changes For FPIs",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/l-t-takes-full-control-of-its-boiler-turbine-jvs-with-mitsubishi-in-rs-661-crore-deal-12499472#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:57:03 +0530"
+      "link": "https://www.ndtvprofit.com/markets/sebi-scraps-extra-disclosure-rules-for-foreign-investors-what-changes-for-fpis-12499670#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:48:19 +0530"
     },
     {
-      "title": "BEL Bags Rs 440-Crore Defence Ministry Order For Navy's Shakti Electronic Warfare Systems",
+      "title": "'You Did The Dirty Picture’: Fans Troll Naseeruddin Shah After His Dhurandhar Remarks Go Viral",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/bel-bags-rs-440-crore-defence-ministry-order-for-navys-shakti-electronic-warfare-systems-12499551#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:54:31 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/you-did-the-dirty-picture-fans-troll-naseeruddin-shah-after-his-dhurandhar-remarks-go-viral-12499716#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:47:52 +0530"
     },
     {
-      "title": "2027 Can Be Even Hotter Than 2026 As 'Exceptional' El Nino Continues, WMO Warns",
+      "title": "Lalit Modi Has Radical Plan For IPL, Wants Mandatory Associate Nation Player Slot In Every Squad From 2028",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/weather-2027-can-be-even-hotter-than-2026-as-exceptional-el-nino-continues-world-meteorological-organization-wmo-warns-12499332#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:53:19 +0530"
+      "link": "https://www.ndtvprofit.com/sports/lalit-modi-has-radical-plan-for-ipl-wants-mandatory-associate-nation-player-slot-in-every-squad-from-2028-12499832#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:46:16 +0530"
     },
     {
-      "title": "26 Lakh Homes Got A Zero Electricity Bill Under PM Surya Ghar, Govt Tells Rajya Sabha",
+      "title": "Dr Reddy's Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/26-lakh-homes-got-a-zero-electricity-bill-under-pm-surya-ghar-govt-tells-rajya-sabha-12499424#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:47:34 +0530"
+      "link": "https://www.ndtvprofit.com/markets/dr-reddys-laboratories-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12499571#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 18:41:37 +0530"
     },
     {
-      "title": "Sheikh Hasina's Awami League Leaders On Death Row Plan Bangladesh Return, 100 Book Tickets: Report",
+      "title": "US Stock Market live: US stock futures fall as chip export-control bill revives AI trade concerns",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/sheikh-hasinas-awami-league-leaders-on-death-row-plan-bangladesh-return-100-book-tickets-report-12499366#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:45:55 +0530"
-    },
-    {
-      "title": "Avengers: Doomsday Fans Can Now Watch Post-Credits Scene In Regular Theatres Too",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-fans-can-now-watch-the-post-credits-scene-in-regular-theatres-too-12499363#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:40:12 +0530"
-    },
-    {
-      "title": "Yes Bank AT1 Coupon Due Tomorrow, But Bank Points Trustee To Its Supreme Court Review Plea",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/yes-bank-at1-coupon-due-tomorrow-but-bank-points-trustee-to-its-supreme-court-review-plea-12499406#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:29:45 +0530"
-    },
-    {
-      "title": "Budget 2027: Selling An Old Flat? Why Homeowners Want Property Indexation Back",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-selling-an-old-flat-why-homeowners-want-property-indexation-back-12499045#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:26:22 +0530"
-    },
-    {
-      "title": "'Disrespectful, Inconsiderate': Anil Kapoor Faces Backlash For Refusing To Speak In English For Tamil Actors",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/disrespectful-inconsiderate-anil-kapoor-faces-backlash-for-refusing-to-speak-in-english-for-tamil-actors-12499156#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 17:19:55 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yield",
+      "publishedAt": "Tue, 22 Dec 2026 18:36:47 +0530"
     },
     {
       "title": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump - CNBC TV18",
@@ -138,16 +147,40 @@
       "publishedAt": "Mon, 21 Dec 2026 10:22:57 GMT"
     },
     {
+      "title": "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObk1LQnhYOFYtd2ZBS1JuSlg2Zm8xdjMtSlR0WDIxcVhCNUR0ZVFlRHhsQkhhMmFIY2dEcC1oTG1ZMk9zNTNaR1hmYkxJdzFoSmRyZ1otUm1vRXpmOG5xOFJoZXJZRVJWUnJ2dGRsTXRkTi1VZmlldmJtSG1yRDFOTUxxVkRuTzk1VUNDTDlWSlB6cVdTVVJfbFd2alNuT3Y1RXhfMGh3VERRdDBqZU0waFpTUExnUE9hQ2JncnpWMlpjNkxlejRYckN3?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 09:13:25 GMT"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 10:18:30 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Markets end in red; Sensex falls 377 points, Nifty below 25,565 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNb0wwNXdqYUNpQ1hET2JHRS1sZlVOODdNMmp5UHJwNzQ1U292WXc3Zlk2M2VaZmRlVWhISENfaTIyVXh0U1ljQWJoMWxPMzYzVVFFTGZtRkMtZlhqUzdnN2hjSVZ4OHVnZTFyZXVuazhmU3dzdlhYZVlZUWp5a2MzaGxPbXlLQi1nWHNKRDVjVDBmVW5jTzR6NlYzcl9reXA1OWdJUEQ5RDVqeEVpeXo0ZEJoUTdPdkxpS2p3djhUYmQzQ0FXOER2NHI5bk02emtOUkNBZUtDVnZoTzRneGVRSFR6YmptcVRQTnFod3Z0SU1mcUdHb29UQ0tVQk1MMFpYQ3dHekViTDBYVkdEQWtfdWNDZk5EVTloRXRZZTJ0aS1ncXo1aWY4elNNZm1mLXZrZjE5eWhn0gG7AkFVX3lxTE9zYkpLZEpXQThTQWhtaVRpbWxQMHlnb1ZoT1gyR196Vm85RFFnMTJNVGlsbnZhWkl5eHpHZmp3alpDd3J2WmF5Qk9CSGhuaVQ1VjBMUHZrV21oZmEzejQ2blNhdER4Y09MNC1Ga3MyVTd0YmRrV0tXZjFVLVJNb0dLUW5rV2U1SWVxREtCRFN2aEZBZ0ZnTnN5eE52d21iOE1aLS03MmlrdGxxaloxUFZmOS1QRlRhaEpMTW9CdzctTHEwbEFhekJJbElodE4xa2dqMXBDcEV2dVBSQjU1LW1NbGVqcWpLZVNxT3JmNG5qMUlkVTR6NEpZdnB1SnJvUVliOFVwM2c1c0h5WTZtWGQydmtoeXAzV3ZMazVOYlFBa1Rud0pIU2ZJc2xrMG1iQXg0RTlDdl8zTEVTNA?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 10:42:34 GMT"
+    },
+    {
+      "title": "Sensex today | Stock Market Live: Sensex shed 376.58 pts or 0.45% to 83,277.82, and Nifty 50 declined 166 pts or 0.65% to end at 25,562.55. - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWDVtNEtjZmJQVFJSRk4yZ0R1anVTUk84RHRaaHFrazRyT1FPcUlzd0M2TWNsWFFISElpeGJoLW90dlNscjlwZ0JTbWpGbVRBVlZ3SjQ2UXlDZ2cyZEFUZGhHVnRDLWF1elJvZkNMX2p5VW03OU5ZdEhYZzc1dUxLMFlSSkxScGxNMDVqcmtUZm1CMnZnNHdudEVETmZtUjE5SGFnY3hMVVZ0WHdMOUVpeU93M2IxREYxek9uZnZHR3lmV2JPU3ZZSFVn?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 10:27:02 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Nifty Slips Below 25,600, Sensex Falls 483 Points; PSU Bank Stocks Lead Losses - CNBC TV18",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSTQwRUlZeGtYenQyZ0F0OVlXV3V0bmt2bmpDLTRIV0ZHckNkbnRtWFdNZm9PZGs2cHExaTB1TVV6ZTlSd2JnUnZKaW9reGEzNENVNGxlQk5GYzk1SVlxSVhUMy1qY1MzUmNrYU5wQzcwbjZRMFhQRmdJNWtUT0FsT0dhZk5WQ3ZkWHU3RG9qdXpoSV91OVI5OGlwS0FOU181RC11UVZOZGJfRFUwMUIxakp5a2owVkJCNXkydEtYaVJKQ09WOTQ0YlcwOG9QU3RkRE15SVVmckxKV0M1US14V0JReDhCWDU4a2ZUY2V3bmNSR2k0Um00TGJ4Y3Vxc2lYS0FzbllR0gGLAkFVX3lxTFAyVlY4NFplRU00aXpBcjU5Rl8zZldYZ1ZuakpmbFVhT0JnTDF4bHhHY2NRS1Z3TlVvZWRnaXNtdjFDMFhQYWs0aVB0SEZLQTc4eV9RamhXVVd2czVocm5neDZCNTR3VmMyWFFtMTNvUGpsN1RFTS1PSEdFWWI5V3ZTX2tyd0dZNElFSG90MmFJd1RsQVRvd0Z5a09ZakhQWm5FTzhFVVhnVGhleUtKOXZPSnY1RUp3Qjd1bDRLWnFxOHk0b3YtZTFaeEd1N1g0VGxJVWxJWTJmT2JJN3dNUnhRSVVLUGR2TnZtRnBfX2VGWU1xLWZsdlphWWJTeGd3aVJYbldjTmx4TDJaMA?oc=5",
+      "publishedAt": "Mon, 21 Dec 2026 10:34:24 GMT"
+    },
+    {
       "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa2NYTUctVkxuNmxwOU9HeXNEQnFDVGJQZzlZQml1QTBKSmRlajhJSEpkQ1hmTVdWb1VIQXRuUk9RR1NIME5ZeGE4VGNELWsxUXlkSnJCUjBSUTlTeklSZXlDSWktdlF2LVBMZk5TVU5xWDAxQmdOYUYxbXZEMER1bVdNOFhWbnRZU1E1VnVkTzBDbWhzSkRNbVRJbzd3czV3QTdlZ3VmOW1uUXVJdjNyd0dwbTB6MGd3ZHdLZ05rWG00bS01WUM2bTR5V1hQMW9PWk9PWENxN1Z6R29NVndlQXcyOHk1VmsxSlg4cDRHYTV0b0JyMTZraDN3QWg0NW92eEhQdNIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5",
       "publishedAt": "Mon, 21 Dec 2026 01:26:24 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSXE0OUtpdmg0MkhpbFZ6cDhjLXkzdDJVWUhqUXpLOFpmUGY3SGdCTFd3aGNmYUhSNWNwb095bE1vc19MV0hhRmhxeXQzTlFLNlRRc0dqN2h6Y1lPajBxWlhNTzlnbWR6WEJzek5xck1nb0ZITzNwZVdDSVlPaFBoQ2ZEaGxxTTRRUDcwUG5jUFdoVGoxN1V4d3JMRDRNVjc1MDZWUWs4X1dxM0lnZE83dG96TXFfVG9uZDBKV0xqMjNpY3p1RjhTRDdDQnFDREVJUmRYbGw3alhURkl1X21OcXkwMGtPMDJ2SmZiSlBwVlYydXdhb0NpWmE5QXlaRUVFUUVycNIBigJBVV95cUxPQzNKU3BrM2Q2RmwwX2FGNGlZdm92a0RaSEpOWjZncFpFMWdoOVhYMHF2UDJ0TGl2SmtRRllHcmh2V0Z2NnVBdmxkamZ4Y2ZnQ1JNaTJ4QzltZ2lMWW40V2FnMnFJNUt1eUpSY3U3dERnUnJqMl9uTEFfNjlXM0c2SnQwRG5aaUsyYkhmWGxTOEZWRXduNERpcGM0ODRXd2JHTUxzX2xLbHlFUUdCc0xSN002TlJPWEtlZW05QlcwNjF0R01KQ2RsY3B4dk5fTmc2R3pkclc3NGstck9TVlAxZE0wczJhbC1HVmNkdWJoajA2blZiZzdhM09xWnJBSUxybGJJNm84OFE0QQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 01:27:42 GMT"
     },
     {
       "title": "Stock Market Close: Sensex surges 1,502 pts, Nifty ends at 25,819; Nifty FMCG rises 3.8% - Business Standard",
@@ -156,40 +189,16 @@
       "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 09:15:14 GMT"
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
     },
     {
-      "title": "Rs 8L cr wipeout! Sensex crashes 1,100 pts, Nifty below 25,300 as Christmas cheer eludes D-St; 4 key trigg - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNR0RCaEJYQjdnZmdHX09WSXNNVy1uaXNlTWNXbWFHZ3o5dWtwdVltN01BeHpiaGZtNmZ5VGlVb0hGWGpObWhMU3ZpaGhXMFpkQ1NIMDRjZVpCSFY2dnJOdjdhVUFmcVBQS0UwUmJZRWNkb0RGeWVZcjVUWEMyRXk1ZnhOVDJRdDVXaUVLWDRuYUxWNFZBQ1pua3liRzVYMElKZmQ3b1M4QzgtZ0xuS1hJdnA5ckgwbUNDRWo5TUlQNjdRSlpIdGNhY1JKRkRKUm1fZjFRQVU0S0I4MmJTUGtEbnVpaXJxMXNKamtjaENLR3J0WDdyT25GcGRVaV8zdE8wTjZ3cGZmaEdfNGlNQW5EazgzQTVXVXFKLWhRedIBogJBVV95cUxONU1vUVBMR2xHTmg0eUd2Z043RnllUW5fcngwdXQ5LUx5OUFMQ2Y3enktYXlSWUZWUHo4X3I0emZkcXp0Wl9xSTRqenhYMVRGdzBoajNkcEJmOHNHNElNV040VmtjYWhZdFN6UTBzV1BlS3lTczlJMHBaMTl5d3BKaGhhbUl2NUpGLUEyZWRLMk44ZXI1WVYzS01XaFI2NmxFdWRwOF9ycGRqczU1aVF0MlhmTDNMNEtIM3B5cGRUXzBaY0J4bGZIb0ZkREY4X1dhcXRnRzdYaWowTEtkTG9MWUZ1Z0Izb2UtdDh1MHhmZGJCb3BuUHlScHFMRC1kY2cyUURvQUNqenF1eGtEQ3JCZWJyVGpVc1hwcXRaTHFBOUVKQQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 06:27:14 GMT"
-    },
-    {
-      "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 07:57:04 GMT"
-    },
-    {
-      "title": "5 reasons why the market is falling today: Sensex plunges 1,000 points - The Financial Express",
-      "source": "The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemg4Z2hYQzVCU0NtcmlFckFkQlZDRG5ud1RVbFdHYjl0VDNuS1dfcEJMMFVhTnluTnc0ZkNnZWl0RUVCUmIxLUttRk41bFd5LU9kUG5XSUQwWDFDcWhnMTJiV2VaamlkaFA4cW5IdFNobW5fNm9RUjN0OG9DN3ZvWUFuazc4cXdrdDJfRUE1XzZ3anZpczJfRXlzaG80a05MWEozYTl6U3dwbjJiVThyMDhQWXlvYVXSAb4BQVVfeXFMTU8zZURXSTVlcEw0X19vWWRlQUhVeDdGODVWc3JiWkJvR3VWbnM1Y0xxSlp3Sk5jNE1iMDg3TVhCNFo4bDNIeUVnanlXSVNzMnhBeG5JYVpGcTk1eGpJZ1ZTWEVVYllaOVNVV1dGRGFibGl3dTRDUzUtM2dybVlGbktoaEI2bzJqX2piRExaei15WnFIcjZ3Sm1zZ0pid2JESlQ3MXBpcjgyUW1MWW1qYTh0T1lhR3BTZUtiMVY2UQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 06:56:05 GMT"
-    },
-    {
-      "title": "Sensex tumbles 1,000 points: Why is stock market down today? - India Today",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 06:16:59 GMT"
-    },
-    {
-      "title": "Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWks5WDVwWE9ULWNmYVItRHFralBSMTNFeEFBWXlTaFNBWnUxVkxPQnVQUTgzTlVEOE5hSzF5OUhTR1ozblZIUndqZXRCcWxJN05nd1NocTZmMVFKZGZ3emRkSXoteTlrMVB3b2FWNUpkRkc0VTRPcUZnc05ZV1o0VnR0QUdXWGJPcl8zYlBJQ1cyT2VaX19GNmZkNVpiMmxSb09hdC1hcUcwLWNMLUhQZl9rblZBX01H?oc=5",
-      "publishedAt": "Mon, 21 Dec 2026 19:39:20 GMT"
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
     }
   ]
 }
