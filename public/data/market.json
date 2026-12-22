@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty slump as market crashes; Infosys faces GST scrutiny while Coforge sees potential upside",
+  "headline": "Sensex falls 446 points, Nifty below 25,450 as Airtel and banks drag; Infosys named in GST irregularities",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex slumps 700 points with Brent crude prices rising above $90",
-    "Smallcap stocks underperform as Nifty drops near the 25,300 level",
-    "GST cases hit a five-year high with major entities like Infosys named in irregularities",
-    "Selling pressure in SBI Life and Asian Paints contributes to the market decline"
+    "Sensex fell 446 points as Airtel and major banking stocks acted as the top drags on the market.",
+    "The Nifty 50 declined for a second consecutive day, slipping below the 25,450 level.",
+    "Investor sentiment was dampened by reports of GST irregularities involving major entities like Infosys.",
+    "A promoter stake sale in Angel One and cyber fraud reports at Bank of Maharashtra added to the selling pressure."
   ],
   "whatHappening": [
-    "Sensex and Nifty 50 are trading significantly lower amid a broader market sell-off",
-    "Brent crude oil prices have climbed above $90 per barrel, impacting market sentiment",
-    "CERT-In has issued a high-severity warning for vulnerabilities in Apple devices",
-    "Acko is preparing for its initial public offering (IPO) on the domestic exchanges"
+    "HCLTech and AMD have collaborated to launch a new AI infrastructure testing hub in Chennai.",
+    "JSW Group is considering Singur for a potential electric vehicle manufacturing plant, 18 years after Tata Motors exited.",
+    "BPCL has announced plans to challenge a proposed tax penalty of ₹3,306 crore from the Tamil Nadu government.",
+    "Axis Bank has scheduled its Q3 results announcement, which will include news regarding dividends."
   ],
   "stocksInNews": [
     {
@@ -24,15 +24,63 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
+        0
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "MAHABANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "BPCL",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
         5
       ]
     },
     {
-      "symbol": "COFORGE",
-      "sentiment": "Positive",
+      "symbol": "AXISBANK",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        7
+        8
+      ]
+    },
+    {
+      "symbol": "ANGELONE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        9
       ]
     },
     {
@@ -52,21 +100,21 @@
       ]
     }
   ],
-  "summary": "The Indian stock market experienced a sharp decline with the Sensex dropping 700 points and Nifty falling towards 25,300. Key triggers include rising Brent crude prices and a surge in GST irregularity cases involving major firms like Infosys. While most sectors faced pressure, Coforge gained attention following a positive outlook from analysts regarding the AI boom.",
-  "updatedAt": "2026-12-22T10:33:42.902Z",
+  "summary": "The Indian stock market closed lower for the second straight day, with the Sensex dropping 446 points to end at 83,277. Banking and telecom sectors led the decline, while specific negative news regarding GST irregularities and cyber fraud weighed on individual stocks. Despite the downturn, HCLTech and JSW Group reported positive strategic developments.",
+  "updatedAt": "2026-12-22T11:03:44.364Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-22",
   "articleKeys": [
-    "stock market crash live sensex drops 500 pts nifty near 25400 smallcaps underperform",
-    "acko is bringing its ipo to dstreet 5 key things to know",
-    "certin warns of flaws in apple devices urges users to update software",
-    "using iphone ipad mac certin flags multiple vulnerabilities in apple products heres all you need to know",
-    "its never too late to learn seema pahwa apologises after backlash over her remarks on feminism",
-    "gst cases hit fiveyear high infosys dream11 parent among 10 entities named in irregularities list",
-    "chiranjeevi says he wants to retire at 71 but fans and filmmakers wont let him",
-    "25 upside in coforge shares motilal oswal bets on ai boom says 5 billion revenue target is ahead of plan",
-    "stock market crash live sensex slumps 700 pts nifty around 25300 brent crude above 90",
-    "shankar mahadevans son siddharth gets engaged to longtime girlfriend aahana khanna",
+    "infosys nhai among 10 entities named by govt for gst irregularities",
+    "jsw eyes singur for ev plant 18 years after tata motors nano pullout",
+    "stock market live sensex falls for 2nd day down 446 pts nifty at 25465 airtel banks top drags",
+    "inside the bank of maharashtra cyber fraud are bank digital defences strong enough explained",
+    "hcltech amd launch ai infrastructure testing hub in chennai",
+    "bpcl to challenge tamil nadus proposed tax penalty of 3306 crore",
+    "whatsapp hit with cci scrutiny over its blocking of rival ai agents",
+    "stock market today live nifty 50 off days low sensex down by 500 points",
+    "axis bank q3 results date dividend news earnings call share price history and more",
+    "angel one promoter eyes rs 10001400 crore stake sale to fund personal commitments sources",
     "sensex today stock market live sensex shed 37658 pts or 045 to 8327782 and nifty 50 declined 166 pts or 065 to end at 2556255 businessline",
     "why did the stock market crash today 5 triggers behind sensex niftys slump cnbc tv18",
     "stock market today highlights markets end in red sensex falls 377 points nifty below 25565 the times of india",
@@ -76,68 +124,68 @@
     "stock market outlook today dec 22 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market outlook today dec 21 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market close sensex surges 1502 pts nifty ends at 25819 nifty fmcg rises 38 business standard",
-    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline"
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline"
   ],
   "articles": [
     {
-      "title": "Stock Market Crash LIVE: Sensex drops 500 pts, Nifty near 25,400; SmallCaps underperform",
+      "title": "Infosys, NHAI among 10 entities named by govt for GST irregularities",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/infosys-nhai-among-10-entities-named-by-govt-in-gst-irregularities-126122200720_1.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:49:34 +0530"
+    },
+    {
+      "title": "JSW eyes Singur for EV plant 18 years after Tata Motors' Nano pullout",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:48:24 +0530"
+    },
+    {
+      "title": "Stock Market LIVE: Sensex falls for 2nd day, down 446 pts; Nifty at 25,465; Airtel, banks top drags",
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html",
-      "publishedAt": "Tue, 22 Dec 2026 14:51:51 +0530"
+      "publishedAt": "Tue, 22 Dec 2026 15:46:37 +0530"
     },
     {
-      "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
+      "title": "Inside the Bank of Maharashtra cyber fraud: Are bank digital defences strong enough? | Explained",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-      "publishedAt": "Tue, 22 Dec 2026 14:21:56 +0530"
+      "link": "https://www.thehindu.com/business/inside-the-bank-of-maharashtra-cyber-fraud-are-banks-digital-security-strong-enough-explained/article71844152.ece",
+      "publishedAt": "Tue, 22 Dec 2026 15:45:08 +0530"
     },
     {
-      "title": "CERT-In warns of flaws in Apple devices, urges users to update software",
+      "title": "HCLTech, AMD launch AI infrastructure testing hub in Chennai",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/technology/tech-news/cert-in-warns-security-flaws-apple-devices-urges-users-to-update-software-126122200555_1.html",
-      "publishedAt": "Tue, 22 Dec 2026 14:15:29 +0530"
+      "link": "https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece",
+      "publishedAt": "Tue, 22 Dec 2026 15:39:20 +0530"
     },
     {
-      "title": "Using iPhone, iPad, Mac? CERT-In Flags Multiple Vulnerabilities In Apple Products. Here’s All You Need To Know",
+      "title": "BPCL to challenge Tamil Nadu's proposed tax penalty of ₹3,306 crore",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/using-iphone-ipad-mac-cert-in-flags-multiple-vulnerabilities-in-apple-products-here-s-all-you-need-to-know-12498300#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 14:15:13 +0530"
+      "link": "https://www.business-standard.com/industry/news/bpcl-contest-rs-3306-crore-proposed-penalty-tamil-nadu-commercial-taxes-126122200705_1.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:34:24 +0530"
     },
     {
-      "title": "'It's Never Too Late To Learn': Seema Pahwa Apologises After Backlash Over Her Remarks On Feminism",
+      "title": "WhatsApp hit with CCI scrutiny over its blocking of rival AI agents",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/seema-pahwa-apologises-after-backlash-over-her-remarks-on-feminism-12498366#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 14:13:00 +0530"
+      "link": "https://www.business-standard.com/industry/news/whatsapp-hit-with-cci-scrutiny-over-its-blocking-of-rival-ai-agents-126122200554_1.html",
+      "publishedAt": "Tue, 22 Dec 2026 15:30:55 +0530"
     },
     {
-      "title": "GST Cases Hit Five-Year High; Infosys, Dream11 Parent Among 10 Entities Named In Irregularities List",
+      "title": "Stock Market Today Live: Nifty 50 Off Day's Low; Sensex Down By 500 Points",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/gst-cases-hit-five-year-high-infosys-dream11-parent-among-10-entities-named-in-irregularities-list-12498359#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 14:11:49 +0530"
+      "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-futures-options-fno-it-defence-check-key-levels-major-moves-market-breadth-and-more-12497181#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 15:22:44 +0530"
     },
     {
-      "title": "Chiranjeevi Says He Wants To Retire At 71, But Fans And Filmmakers Won't Let Him",
+      "title": "Axis Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/is-chiranjeevi-planning-to-retire-at-71-actor-admits-he-wants-to-but-fans-and-filmmakers-won-t-let-him-12498030#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 14:05:37 +0530"
+      "link": "https://www.ndtvprofit.com/markets/axis-bank-q3-results-date-dividend-news-earnings-call-share-price-history-and-more-12498698#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 15:19:11 +0530"
     },
     {
-      "title": "25% Upside In Coforge Shares? Motilal Oswal Bets On AI Boom, Says $5 Billion Revenue Target Is Ahead Of Plan",
+      "title": "Angel One Promoter Eyes Rs 1,000-1,400 Crore Stake Sale To Fund Personal Commitments: Sources",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/25-percent-upside-in-coforge-shares-motilal-oswal-bets-on-ai-boom-says-5-billion-revenue-target-is-ahead-of-plan-it-stocks-today-bse-nse-sensex-today-12498276#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 13:55:09 +0530"
-    },
-    {
-      "title": "Stock Market Crash LIVE: Sensex slumps 700 pts, Nifty around 25,300; Brent crude above $90",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-22-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-olectra-greentech-share-price-ipo-today-126122200077_1.html",
-      "publishedAt": "Tue, 22 Dec 2026 13:51:41 +0530"
-    },
-    {
-      "title": "Shankar Mahadevan's Son Siddharth Gets Engaged To Longtime Girlfriend Aahana Khanna",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shankar-mahadevan-s-son-siddharth-gets-engaged-to-longtime-girlfriend-aahana-khanna-in-dreamy-ceremony-12497956#publisher=newsstand",
-      "publishedAt": "Tue, 22 Dec 2026 13:43:41 +0530"
+      "link": "https://www.ndtvprofit.com/markets/angel-one-promoter-eyes-rs-1-000-1-400-crore-stake-sale-to-fund-personal-commitments-sources-12498692#publisher=newsstand",
+      "publishedAt": "Tue, 22 Dec 2026 15:18:25 +0530"
     },
     {
       "title": "Sensex today | Stock Market Live: Sensex shed 376.58 pts or 0.45% to 83,277.82, and Nifty 50 declined 166 pts or 0.65% to end at 25,562.55. - BusinessLine",
@@ -149,7 +197,7 @@
       "title": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump - CNBC TV18",
       "source": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmFXZGxiQllhajdDX0hDbGxhd1pDLWQwUDUwbUpVRV9HSFdvbXNqR1FvWDRTeUphb082blZtWEx0ZmxhRnY0SFlHUWI0U0J0dmtiMUVhYXV3emd3VWVjaEJmSWQzQXB2eG1IeldVMWt0Yk50OVBVZVp0SU91QUVfRmt2eWFCVnNuSEkyZGVOWUg1dElmUGpBTHNpTEhkeEU3TktnNGc4SXdsSkZtb25MN3lWZEhmMnBBaERJVktHUVlHbzIzc3E5ZUtqSWZkeVZPTkNfeEtfVUHSAd4BQVVfeXFMT2hZelVaSk5iUTBYUzB2SW45TVhpQk9rcU5UYy1Eclp5M0lkRV9rdmhiUW5IYVI2aGlQeHNwVXpzNXFabTRRZS1Va0lOUlBPM29WSGxJNEQzVFBxNHU4WW44bmVDR3hfZmxXcUFkTkhZYm5aZ2xLNmQ0RnFFNkJrR0ZqUXE5NTl6a25xaUJid2E3SHVzUXIzb2kyMlpnV0FPeXcwNGY2bkxyVzhRN1VyQVNNUDkxV2FvM1hldi1Nb2NhVUx6bUU4WXBYR203UTJ0M3Uyanl4TDl2REZnRmln?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 07:39:05 GMT"
+      "publishedAt": "Mon, 21 Dec 2026 10:22:57 GMT"
     },
     {
       "title": "Stock Market Today Highlights: Markets end in red; Sensex falls 377 points, Nifty below 25,565 - The Times of India",
@@ -194,10 +242,10 @@
       "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
     }
   ]
 }
