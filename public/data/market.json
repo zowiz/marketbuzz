@@ -1,5 +1,5 @@
 {
-  "headline": "GIFT Nifty Signals Muted Open; L&T and EMS Sector Stocks in Focus Following Positive Brokerage Reports",
+  "headline": "Sensex drops 200 points as Nifty IT drags; SpiceJet faces Sebi probe while Tech Mahindra slides 3%",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,205 +7,119 @@
     "nextOpen": ""
   },
   "why": [
-    "GIFT Nifty indicates a muted opening for the Indian stock market",
-    "Mixed global cues from Asian markets as the US considers curbs on AI exports",
-    "Positive brokerage upgrades for Archean Chemical and the EMS sector",
-    "L&T's strategic acquisition of Mitsubishi Power JVs receives analyst approval"
+    "Sensex and Nifty opened lower with the Nifty 50 falling below the 25,400 mark",
+    "The Nifty IT index declined by nearly 1% in early morning trade",
+    "Tech Mahindra shares experienced a sharp 3% slide shortly after the market opened",
+    "Global sentiment was dampened by a sell-off in AI stocks and a credit rating cut for Nvidia"
   ],
   "whatHappening": [
-    "Archean Chemical received a 'Buy' upgrade from JM Financial with a 28% target price hike",
-    "L&T is acquiring Mitsubishi Power JVs in a Rs 662 crore deal to accelerate capacity expansion",
-    "Motilal Oswal projects up to 35% upside in EMS stocks including Kaynes, Dixon, and Amber",
-    "Technical indicators show seven stocks have recently broken below their 200-day moving averages"
+    "Sebi is initiating a probe into the resignation of auditors at SpiceJet",
+    "Oyo's parent company Prism is planning to repay ₹2,500 crore in debt using proceeds from its IPO",
+    "Flight operations for IndiGo and Air India are being impacted by low visibility in Delhi",
+    "Bitcoin has rallied following research from Anthropic regarding quantum computing threats"
   ],
   "stocksInNews": [
     {
-      "symbol": "ARCHEAN",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/4 sources",
-      "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "LT",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/4 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "KAYNES",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/4 sources",
+      "symbol": "TECHM",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
         6
       ]
     },
     {
-      "symbol": "DIXON",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/4 sources",
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        6
+        2
       ]
     },
     {
-      "symbol": "AMBER",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/4 sources",
+      "symbol": "INDIGO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        6
+        7
       ]
     }
   ],
-  "summary": "The Indian market is poised for a muted start amid mixed global signals and potential US curbs on AI exports. Archean Chemical and L&T are seeing positive momentum due to brokerage upgrades and strategic acquisitions. Analysts remain bullish on the EMS sector, forecasting significant upside for stocks like Kaynes and Dixon.",
-  "updatedAt": "2026-12-23T04:31:35.934Z",
+  "summary": "The Indian stock market opened in the red with the Sensex dropping 200 points, primarily dragged down by a 1% fall in the IT sector. Tech Mahindra and SpiceJet are under significant pressure due to a 3% share slide and a Sebi probe, respectively. Meanwhile, aviation stocks like IndiGo are facing operational hurdles due to weather-related travel advisories in Delhi.",
+  "updatedAt": "2026-12-23T05:02:01.769Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-23",
   "articleKeys": [
-    "nayara energy cuts petrol price by 5 diesel by 3",
-    "archean chemical bags buy upgrade from jm financial as core business recovery gains ground tp hiked by 28",
-    "gold rate today in keralam cities december 23 check 24k 22k and 18k gold prices in thrissur thiruvananthapuram kochi and more",
-    "dada advance booking nandamuri balakrishna starrer sees strong prerelease demand mints rs 490 crore",
-    "lt buyout of mitsubishi power jvs gets macquaries thumbsup rs 662 crore deal may unlock faster capacity expansion",
-    "caught on camera united airlines planes wing nearly scrapes runway during landing in las vegas",
-    "kaynes dixon amber motilal oswal sees up to 35 upside in six ems stocks check target prices",
-    "stock market live gift nifty signals muted open asia mkts mixed as us to put curbs on ai exports",
-    "negative breakout these 7 stocks closed below their 200dmas",
-    "fuel gets cheaper nayara cuts petrol prices by 5 reduces diesel by rs 3",
-    "stock market outlook today dec 22 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
-    "stock market crash nifty 50 dips 200 points sensex below 84000 ril hcl tech infosys canara bank among major drags livemint",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
-    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
-    "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
+    "stock market live sensex drops 200 pts nifty below 25400 nifty it down nearly 1",
+    "oyo parent prism moves to repay 2500 crore debt using ipo proceeds",
+    "sebi to probe spicejet auditors resignation chairman tuhin kanta pandey",
+    "vivo v80 fe first sale today price camera battery features and more",
+    "anthropic suffers worst twoday drop since ipo as ai sells off",
+    "gold rate today in lucknow agra on december 23 check 24k 22k and 18k gold prices in uttar pradesh cities",
+    "stock market today live nifty 50 opens below 25400 sensex sheds over 200 points techm slides 3",
+    "flights schedule impacted due to low visibility in delhi indigo air india and delhi airport issue travel advisory",
+    "nvidias credit rating cut by sp on management failure",
+    "bitcoin rallies after anthropic research on quantum threat"
   ],
   "articles": [
     {
-      "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece",
-      "publishedAt": "Wed, 23 Dec 2026 09:05:22 +0530"
-    },
-    {
-      "title": "Archean Chemical Bags 'Buy' Upgrade From JM Financial As Core Business Recovery Gains Ground; TP Hiked By 28%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/archean-chemical-bags-buy-upgrade-from-jm-financial-as-core-business-recovery-gains-ground-target-price-hiked-by-28-12501942#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:45:14 +0530"
-    },
-    {
-      "title": "Gold Rate Today In Keralam Cities, December 23: Check 24K, 22K And 18K Gold Prices In Thrissur, Thiruvananthapuram, Kochi And More",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-keralam-cities-december-23-check-24k-22k-and-18k-gold-prices-in-thrissur-thiruvananthapuram-kochi-and-more-12501938#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:44:55 +0530"
-    },
-    {
-      "title": "Dada Advance Booking: Nandamuri Balakrishna Starrer Sees Strong Pre-Release Demand, Mints Rs 4.90 Crore",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/dada-advance-booking-nandamuri-balakrishna-starrer-registers-rs-4-90-crore-pre-sales-ahead-of-release-12501927#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:41:38 +0530"
-    },
-    {
-      "title": "L&T Buyout Of Mitsubishi Power JVs Gets Macquarie's Thumbs-Up, Rs 662 Crore Deal May Unlock Faster Capacity Expansion",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/l-t-buyout-of-mitsubishi-power-jvs-gets-macquaries-thumbs-up-rs-662-crore-deal-may-unlock-faster-capacity-expansion-12501918#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:37:41 +0530"
-    },
-    {
-      "title": "Caught On Camera: United Airlines Plane's Wing Nearly Scrapes Runway During Landing In Las Vegas",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/caught-on-camera-united-airlines-planes-wing-nearly-scrapes-runway-during-landing-in-las-vegas-12501791#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:35:57 +0530"
-    },
-    {
-      "title": "Kaynes, Dixon, Amber: Motilal Oswal Sees Up To 35% Upside In Six EMS Stocks; Check Target Prices",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/six-ems-stocks-to-buy-kaynes-dixon-and-more-in-motilal-oswal-list-check-target-price-upside-potential-12501735#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:34:48 +0530"
-    },
-    {
-      "title": "Stock Market LIVE: GIFT Nifty signals muted open; Asia mkts mixed as US to put curbs on AI exports",
+      "title": "Stock Market LIVE: Sensex drops 200 pts, Nifty below 25,400; Nifty IT down nearly 1%",
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
-      "publishedAt": "Wed, 23 Dec 2026 08:31:20 +0530"
+      "publishedAt": "Wed, 23 Dec 2026 10:11:24 +0530"
     },
     {
-      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+      "title": "Oyo parent Prism moves to repay ₹2,500 crore debt using IPO proceeds",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136967853.cms",
-      "publishedAt": "Wed, 23 Dec 2026 08:26:58 +0530"
+      "link": "https://www.business-standard.com/companies/news/oyo-parent-prism-moves-to-repay-2-500-crore-debt-using-ipo-proceeds-126122300150_1.html",
+      "publishedAt": "Wed, 23 Dec 2026 09:55:23 +0530"
     },
     {
-      "title": "Fuel Gets Cheaper: Nayara Cuts Petrol Prices By 5, Reduces Diesel By Rs 3",
+      "title": "Sebi to probe SpiceJet auditors resignation: Chairman Tuhin Kanta Pandey",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/fuel-gets-cheaper-nayara-cuts-petrol-prices-by-5-reduces-diesel-by-rs-3-12501878#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 08:25:50 +0530"
+      "link": "https://www.business-standard.com/companies/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-126122300142_1.html",
+      "publishedAt": "Wed, 23 Dec 2026 09:49:13 +0530"
     },
     {
-      "title": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSXE0OUtpdmg0MkhpbFZ6cDhjLXkzdDJVWUhqUXpLOFpmUGY3SGdCTFd3aGNmYUhSNWNwb095bE1vc19MV0hhRmhxeXQzTlFLNlRRc0dqN2h6Y1lPajBxWlhNTzlnbWR6WEJzek5xck1nb0ZITzNwZVdDSVlPaFBoQ2ZEaGxxTTRRUDcwUG5jUFdoVGoxN1V4d3JMRDRNVjc1MDZWUWs4X1dxM0lnZE83dG96TXFfVG9uZDBKV0xqMjNpY3p1RjhTRDdDQnFDREVJUmRYbGw3alhURkl1X21OcXkwMGtPMDJ2SmZiSlBwVlYydXdhb0NpWmE5QXlaRUVFUUVycNIBigJBVV95cUxPQzNKU3BrM2Q2RmwwX2FGNGlZdm92a0RaSEpOWjZncFpFMWdoOVhYMHF2UDJ0TGl2SmtRRllHcmh2V0Z2NnVBdmxkamZ4Y2ZnQ1JNaTJ4QzltZ2lMWW40V2FnMnFJNUt1eUpSY3U3dERnUnJqMl9uTEFfNjlXM0c2SnQwRG5aaUsyYkhmWGxTOEZWRXduNERpcGM0ODRXd2JHTUxzX2xLbHlFUUdCc0xSN002TlJPWEtlZW05QlcwNjF0R01KQ2RsY3B4dk5fTmc2R3pkclc3NGstck9TVlAxZE0wczJhbC1HVmNkdWJoajA2blZiZzdhM09xWnJBSUxybGJJNm84OFE0QQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 01:27:42 GMT"
+      "title": "Vivo V80 FE First Sale Today: Price, Camera, Battery, Features And More",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/technology/vivo-v80-fe-first-sale-today-price-bank-offers-cameras-battery-features-and-more-12502094#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:43:30 +0530"
     },
     {
-      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
+      "title": "Anthropic Suffers Worst Two-Day Drop Since IPO As AI Sells Off",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/anthropic-suffers-worst-two-day-drop-since-ipo-as-ai-sells-off-12502155#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:40:09 +0530"
     },
     {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:22:53 GMT"
+      "title": "Gold Rate Today In Lucknow & Agra On December 23: Check 24K, 22K And 18K Gold Prices In Uttar Pradesh Cities",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-lucknow-agra-on-december-23-check-24k-22k-and-18k-gold-prices-in-uttar-pradesh-cities-12502163#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:39:58 +0530"
     },
     {
-      "title": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNbXRlUkVKcW10akxfdmpjbTl0NjhDRWY0TUlHTVBEQUdRZjlvaUx2WlB3RXFjWEJZX2Y1endLT21TT2l0THc4dE5IaEYzUFNhYkQ3SGIyN3l2ekxGdndZNXdBb1dQR2tLVFN5SDRNbS1fLXk3T0szelhydDdnU3ZtSXFabjlwTVBmVzhjMER1a3ppVVJGVnFMVTRxZkdDbDdXSHhsSXBOd1cyY1V6T29aY3VJdGFNWWg1RW43a3RSYXVoVEVycTZQbzFpaXFCelZSU0tZT0owak9Xa0RBWW9LUmpGWURZRndoZWlNVkpXNlh3SlAzR1pmS21FanZGVkt4aThJLWY2Zk10OUdPNjdEdlNR0gGXAkFVX3lxTE8zYXJ6NnFzcGNVOXJfalRsbmpRTVJMSTkwVmRra2g2N3hLQjJUQzFKZnBXek9Pc3J0MDQzV1V4TlpDakpCakJ0QmFzeU5rbU5PYmVYd2UxdFZ2U29ZU0dDRXpEaDk5X2F6Rl9xaTdPVUJOaGltZmlVNnJVWExBS3QxZ2R5aHVlX1RDUUpWR1duU0hBVHhtenR1M0ZUTk9vRmpzRG1iSGk5Y01pT1NmNHNVS0d3VzBCYk1lM0dnRnNXb3dVX3Y2LU8zQmh6bC1lMURYRHRvQ2RsTGRnMHJsdHdteXNxaEQ5TTB6SF9IdzdVM2lrMGFISXhuWTRuSTBsT3hQeERSOURJMW1zbThqZ0ljaHY3bDhmUQ?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:23:01 GMT"
+      "title": "Stock Market Today Live: Nifty 50 Opens Below 25,400; Sensex Sheds Over 200 Points; TechM Slides 3%",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/stock-market-today-live-nifty-50-opens-below-25-400-sensex-sheds-over-200-points-12502077#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:32:17 +0530"
     },
     {
-      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:54:39 GMT"
+      "title": "Flights Schedule Impacted Due To Low Visibility In Delhi; IndiGo, Air India And Delhi Airport Issue Travel Advisory",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/flights-schedule-impacted-due-to-low-visibility-in-delhi-indigo-air-india-and-delhi-airport-issue-travel-advisory-12502121#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:31:45 +0530"
     },
     {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
+      "title": "Nvidia's Credit Rating Cut By S&P On Management Failure'",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/nvidias-credit-rating-cut-by-s-p-on-management-failure-12502107#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:31:26 +0530"
     },
     {
-      "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:23:07 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "title": "Bitcoin Rallies After Anthropic Research On Quantum Threat",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/bitcoin-rallies-after-anthropic-research-on-quantum-threat-12502064#publisher=newsstand",
+      "publishedAt": "Wed, 23 Dec 2026 09:25:27 +0530"
     }
   ]
 }
