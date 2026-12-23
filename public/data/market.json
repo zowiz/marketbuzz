@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty end higher after recovering 600 points from lows; small-caps jump 1%",
+  "headline": "Sensex and Nifty snap two-day losing streak, closing higher as crude oil prices fall and small-caps rally.",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,49 +7,51 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex recovered 600 points from its intraday low to end in the green",
-    "Small-cap index jumped 1% as broader market sentiment improved during the session",
-    "Tata Group's manufacturing expansion plans boosted investor confidence in the industrial sector",
-    "Year-end currency flows and oil price concerns impacted the Rupee's performance"
+    "Sharp fall in crude oil prices supported market sentiment",
+    "Sensex recovered 600 points from the day's low at the close",
+    "Small-cap index jumped 1% outperforming the broader market",
+    "Snapping of a two-day sliding streak encouraged buyers"
   ],
   "whatHappening": [
-    "Nifty 50 settled above the 25,500 mark on December 23",
-    "Shriram Food Industry announced a ₹150 crore IPO with a ₹52-57 price band",
-    "Cupid Limited's promoter increased his stake following a 296% year-to-date rally",
-    "Bengaluru's suburban rail project reported spending of ₹4,233 crore out of the total budget"
+    "Sensex and Nifty 50 ended marginally higher on December 23",
+    "Shriram Food Industry announced a ₹150 crore IPO with a price band of ₹52-57",
+    "Citi committed $400 million to NaBFID's syndicated loan facility",
+    "The Indian rupee ended slightly lower at 92.83 against the U.S. dollar"
   ],
   "stocksInNews": [
     {
-      "symbol": "CUPID",
+      "symbol": "SUNPHARMA",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        7
+        15
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        15
       ]
     },
     {
       "symbol": "SHRIRAMFOOD",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "TATASTEEL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        8,
-        9
+        4
       ]
     }
   ],
-  "summary": "Indian benchmarks ended slightly higher on December 23, with the Nifty 50 closing above 25,500. The Sensex staged a significant recovery of 600 points from its daily low, supported by a 1% jump in small-cap stocks. Key news included Tata Group's job creation plans and Shriram Food Industry's IPO announcement.",
-  "updatedAt": "2026-12-23T11:05:37.362Z",
+  "summary": "The Indian stock market snapped a two-day losing streak on December 23, with the Sensex gaining 134 points. Gains were driven by a sharp fall in crude oil prices and a strong recovery from intraday lows. The Nifty 50 settled above 25,500, while the small-cap index outperformed with a 1% jump.",
+  "updatedAt": "2026-12-23T12:03:52.734Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-23",
   "articleKeys": [
+    "markets snap secondday slide amid sharp fall in crude oil prices sensex up 134 points",
+    "citi commits 400 million to nabfids 1 billion syndicated loan facility",
+    "rupee ends 1 paisa lower at 9283 against us dollar",
     "rupee dips as yearend flows oil worries pinch",
     "shriram food industry to launch 150 crore ipo sets price band at 5257",
     "budget 2027 from jobs to affordable housing what gen z wants from nirmala sitharaman",
@@ -57,21 +59,36 @@
     "stock market highlights nifty 50 settles above 25500 sensex recovers 600 points from days low at close",
     "rakesh bedi reacts to naseeruddin shahs dhurandhar remark says koi farak nahi pad raha",
     "stock market close sensex ends volatile trade 134 pts up nifty at 25526 smallcap index jumps 1",
-    "cupids young promoter buys more shares after a 296 rally this year heres how much he owns now",
-    "tata wants to create 5 lakh manufacturing jobs chandrasekaran explains the plan in new year message",
-    "volatility is the new normal what chandrasekaran told tata employees in new year letter",
-    "stock market outlook today dec 22 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "why did the stock market crash today 5 triggers behind sensex niftys slump cnbc tv18",
     "stock market today highlights markets end in red sensex falls 377 points nifty below 25565 the times of india",
     "sensex today stock market live sensex shed 37658 pts or 045 to 8327782 and nifty 50 declined 166 pts or 065 to end at 2556255 businessline",
-    "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market close sensex ends volatile trade 143 pts down nifty at 25901 nifty pharma up 12 business standard",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
     "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
-    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
+    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
+    "stock market today highlights november 23 markets take heavy drubbing dragged by banks sensex plunges 1484 pts nifty dives to 2534965 businessline"
   ],
   "articles": [
+    {
+      "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
+      "publishedAt": "Wed, 23 Dec 2026 16:48:13 +0530"
+    },
+    {
+      "title": "Citi commits $400 million to NaBFID's $1 billion syndicated loan facility",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/citi-commits-400-million-to-nabfid-s-1-billion-syndicated-loan-facility-126122300818_1.html",
+      "publishedAt": "Wed, 23 Dec 2026 16:43:49 +0530"
+    },
+    {
+      "title": "Rupee ends 1 paisa lower at 92.83 against U.S. dollar",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848501.ece",
+      "publishedAt": "Wed, 23 Dec 2026 16:15:19 +0530"
+    },
     {
       "title": "Rupee dips as year-end flows, oil worries pinch",
       "source": "Zerodha Pulse",
@@ -115,28 +132,10 @@
       "publishedAt": "Wed, 23 Dec 2026 15:47:57 +0530"
     },
     {
-      "title": "Cupid's Young Promoter Buys More Shares After A 296% Rally This Year. Here's How Much He Owns Now",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/cupids-young-promoter-buys-more-shares-after-a-296-rally-this-year-heres-how-much-he-owns-now-12503746#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 15:38:16 +0530"
-    },
-    {
-      "title": "Tata Wants To Create 5 Lakh Manufacturing Jobs. Chandrasekaran Explains The Plan In New Year Message",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/tata-wants-to-create-5-lakh-manufacturing-jobs-chandrasekaran-explains-the-plan-in-new-year-message-12503743#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 15:37:13 +0530"
-    },
-    {
-      "title": "'Volatility Is The New Normal': What Chandrasekaran Told Tata Employees In New Year Letter",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/volatility-is-the-new-normal-what-chandrasekaran-told-tata-employees-in-new-year-letter-12503703#publisher=newsstand",
-      "publishedAt": "Wed, 23 Dec 2026 15:36:01 +0530"
-    },
-    {
-      "title": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSXE0OUtpdmg0MkhpbFZ6cDhjLXkzdDJVWUhqUXpLOFpmUGY3SGdCTFd3aGNmYUhSNWNwb095bE1vc19MV0hhRmhxeXQzTlFLNlRRc0dqN2h6Y1lPajBxWlhNTzlnbWR6WEJzek5xck1nb0ZITzNwZVdDSVlPaFBoQ2ZEaGxxTTRRUDcwUG5jUFdoVGoxN1V4d3JMRDRNVjc1MDZWUWs4X1dxM0lnZE83dG96TXFfVG9uZDBKV0xqMjNpY3p1RjhTRDdDQnFDREVJUmRYbGw3alhURkl1X21OcXkwMGtPMDJ2SmZiSlBwVlYydXdhb0NpWmE5QXlaRUVFUUVycNIBigJBVV95cUxPQzNKU3BrM2Q2RmwwX2FGNGlZdm92a0RaSEpOWjZncFpFMWdoOVhYMHF2UDJ0TGl2SmtRRllHcmh2V0Z2NnVBdmxkamZ4Y2ZnQ1JNaTJ4QzltZ2lMWW40V2FnMnFJNUt1eUpSY3U3dERnUnJqMl9uTEFfNjlXM0c2SnQwRG5aaUsyYkhmWGxTOEZWRXduNERpcGM0ODRXd2JHTUxzX2xLbHlFUUdCc0xSN002TlJPWEtlZW05QlcwNjF0R01KQ2RsY3B4dk5fTmc2R3pkclc3NGstck9TVlAxZE0wczJhbC1HVmNkdWJoajA2blZiZzdhM09xWnJBSUxybGJJNm84OFE0QQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 01:27:42 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
     },
     {
       "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
@@ -163,18 +162,6 @@
       "publishedAt": "Mon, 21 Dec 2026 10:27:02 GMT"
     },
     {
-      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
-    },
-    {
-      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
@@ -191,6 +178,18 @@
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 01:23:07 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights November 23: Markets take heavy drubbing dragged by banks; Sensex plunges 1,484 pts, Nifty dives to 25,349.65 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXVvX3Q4QlppbDhBeHJUUFk3VFg5eVZZWHlqOTE2Nl83MEJEb18wZFFrdHpfbGRick45U29mbUFpWjBwcW04ZkJwcGpYRWIwWjJLdzYwWVBKUGZHeHYxWnVjTVlVSGxaTkM5S0gwTDQzQ1M0X2l0YkpGOFRoWDZJRHphUXVuUElBUFNFQVJidkJGZnBkMHdLRkhfNlpyek9CcHNReTBNWTAxaTlqTlFEUVJtT3B1WWpFMjdVV1o2RnFlRG9k0gHLAUFVX3lxTE5EMkMzZFZKYV9tWG5zTmQ1eDQ0dW9iRzFmdC13QWpkRzN0Q2cxTWRfSW1CM3J2QWZ1Y2VheU9JX2NyMWNWc05hQWhza2RRR21LdkZUTjdhWThDTnBqQVNxTzFkdjFkd0Q5Q1ZGMlFscHk2bkRVY2pORjUxbWlJdS0yR1h1T1g0ZjRKaVRsT0RhOHhPbERzc3Q5MkVWX0Rnd19YTkE1clN4Q2tZcVB1bzNRMHRZaTJtUFJNV2pmWjI4Ulg4dTBZeWdlYzVB?oc=5",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT"
     }
   ]
 }
