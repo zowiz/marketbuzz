@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Slumps Over 700 Points as IT and FMCG Drag; Aether Industries Hits 52-Week High",
+  "headline": "Sensex Slumps Over 700 Points as FMCG and IT Shares Lead Market Losses",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,39 +7,48 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex plunged over 700 to 800 points in intra-day trading, dragging Nifty down near 25,300.",
-    "IT and FMCG sectors faced selling pressure, sliding over 2% each.",
-    "Realty stocks dragged benchmark indices lower alongside broader market weakness.",
-    "Losses in major FMCG heavyweights like HUL and United Spirits weighed heavily on the sector index."
+    "Losses in Nifty FMCG majors such as HUL and United Spirits dragged down benchmark indices.",
+    "Tech Mahindra and Unilever were among the key mid-day losers on December 24.",
+    "Broad selling pressure pushed Nifty down near the 25,300 level.",
+    "Pre-budget concerns and global cues continue to impact broader market momentum."
   ],
   "whatHappening": [
+    "Sensex slumped 600 to 800 points during market hours on December 24, 2026.",
+    "Nifty 50 slipped near the 25,300 mark due to heavy selling in FMCG and IT stocks.",
     "Sudarshan Chemical approved a Rs 210 crore buyback at a maximum price of Rs 1,250 per share.",
-    "Aether Industries shares rallied to hit a 52-week high despite market slump.",
-    "SpiceJet faces the potential loss of all six of its Boeing jets within weeks.",
-    "The Finance Minister tabled a Bill to raise FDI in PSU banks, which was referred to a Standing Committee."
+    "SpiceJet faces the risk of losing all six of its Boeing aircraft within weeks."
   ],
   "stocksInNews": [
     {
       "symbol": "HINDUNILVR",
       "sentiment": "Negative",
-      "sources": "Mentioned by 2/8 sources",
+      "sources": "Mentioned by 3/6 sources",
       "articleIds": [
         0,
-        14
+        11,
+        13
       ]
     },
     {
-      "symbol": "UNITDSPR",
+      "symbol": "MCDOWELL-N",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
     },
     {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
       "symbol": "SUDARSCHEM",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         7
       ]
@@ -47,22 +56,22 @@
     {
       "symbol": "AETHER",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         8
       ]
     },
     {
-      "symbol": "SPICEJET",
+      "symbol": "TECHM",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        6
+        11
       ]
     }
   ],
-  "summary": "Indian markets saw sharp losses on December 24, with the Sensex slumping over 700 points and Nifty falling near 25,300 due to severe pressure in IT and FMCG stocks. HUL and United Spirits led the sector decline, while SpiceJet faced news of losing its remaining Boeing jets. Bucking the trend, Sudarshan Chemical approved a buyback and Aether Industries touched a 52-week high.",
-  "updatedAt": "2026-12-24T09:02:08.319Z",
+  "summary": "Indian benchmark indices Sensex and Nifty slumped significantly on December 24, with Sensex down over 700 points. FMCG and IT stocks led the downturn, with HUL, United Spirits, and Tech Mahindra among the top losers. Select stocks like Sudarshan Chemical and Aether Industries saw positive updates amid the broader selloff.",
+  "updatedAt": "2026-12-24T09:33:45.277Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-24",
   "articleKeys": [
@@ -77,15 +86,15 @@
     "stock market live sensex slumps 700 pts nifty near 25300 aether ind shares hit 52week high",
     "budget 2027 families squeezed in 2026 say salaries didnt keep up with emis",
     "why did the stock market crash today 5 triggers behind sensex niftys slump cnbc tv18",
+    "stock market today live december 24 sensex drops 600 pts nifty slips near 25300 at midday tech mahindra unilever lead losers businessline",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "sensex today stock market live sensex plunges over 750 pts nifty falls below 25300 it fmcg slide over 2 each realty drags moneycontrolcom",
-    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
     "stock market today highlights markets end in red sensex falls 377 points nifty below 25565 the times of india",
+    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
     "sensex today stock market live sensex shed 37658 pts or 045 to 8327782 and nifty 50 declined 166 pts or 065 to end at 2556255 businessline",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market close sensex surges 1502 pts nifty ends at 25819 nifty fmcg rises 38 business standard"
+    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline"
   ],
   "articles": [
     {
@@ -155,22 +164,16 @@
       "publishedAt": "Mon, 21 Dec 2026 10:22:57 GMT"
     },
     {
+      "title": "Stock Market Today Live, December 24: Sensex drops 600 pts, Nifty slips near 25,300 at mid-day; Tech Mahindra, Unilever lead losers - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 09:24:09 GMT"
+    },
+    {
       "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 01:12:05 GMT"
-    },
-    {
-      "title": "Sensex Today | Stock Market Live: Sensex plunges over 750 pts, Nifty falls below 25,300; IT, FMCG slide over 2% each, realty drags - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPb2tjclFMRlVoMmR0NjB1djRjS05sQmp0ai15UktRcGFMWHpfUmQ2bnI2QkRITmZOWEVNRGhsVmRKMzI2NEpUNzZzVWhWWFBBYkhTZkpzRWJwdkMzSHBkNE5NNldRTWJoZnBUNkliMS0ycjhyWmJIOEVUSDNfT0pQelBZc0p3d1BkcjVJSDdJdUxKVUJTUlEyVHpvUFhaQzJJM3BtT2hEMFp5M0VXZmh2SGhrcnZaZ2tIZ0dfU1l0c2s1YjBCOGllU0JCdktUc2EtUFF6SWNIMEsyQXZ0TFNPbTVhV2g0aU1Dcy1pRmRISHNZeU51NzV4UmxObkQ1MWhub1ZiVDAwWWFveEhQSmhpajN4MjhwTzdfUUhEM29ycjJfWVHSAagCQVVfeXFMTkJjZkNXVkY1RDFYR1VCQzVoWXQ4X0pVUnRFZ2NyQm1tX1A1eGxuQ05rVEdpdl9MSWNGcGlLWDZSMzhIcGZaWE5XT0dDblhRYnRTTExlNE0yWERWT21lMW1FUmowWWNuazBnZEdnc2lGd1JyWnNJMWYtZGhKQmNJRjJLZlZQcmZwM21sZGNqdUdmWC1fTWczX1BsNmFmNjBnU3F2UmstdkxUdVlUUGxYLVJyTTVlOVUtaEFjMGtHdWVZOGZ5YWJULTA0dTdWSTFlZVBsejJlQkw3YUVOV1V5NUgtLVVJUEhxQXFBbk5nZ2NHaGg4ZlZpbTNCT0RzT2k1WVY5Y3JmSEszMHdmRlJ4cFBzVFpPYjVXMmJ2d242MU5BN1llXzc2V0E?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 08:50:17 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
     },
     {
       "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3% - The Economic Times",
@@ -183,6 +186,12 @@
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNb0wwNXdqYUNpQ1hET2JHRS1sZlVOODdNMmp5UHJwNzQ1U292WXc3Zlk2M2VaZmRlVWhISENfaTIyVXh0U1ljQWJoMWxPMzYzVVFFTGZtRkMtZlhqUzdnN2hjSVZ4OHVnZTFyZXVuazhmU3dzdlhYZVlZUWp5a2MzaGxPbXlLQi1nWHNKRDVjVDBmVW5jTzR6NlYzcl9reXA1OWdJUEQ5RDVqeEVpeXo0ZEJoUTdPdkxpS2p3djhUYmQzQ0FXOER2NHI5bk02emtOUkNBZUtDVnZoTzRneGVRSFR6YmptcVRQTnFod3Z0SU1mcUdHb29UQ0tVQk1MMFpYQ3dHekViTDBYVkdEQWtfdWNDZk5EVTloRXRZZTJ0aS1ncXo1aWY4elNNZm1mLXZrZjE5eWhn0gG7AkFVX3lxTE9zYkpLZEpXQThTQWhtaVRpbWxQMHlnb1ZoT1gyR196Vm85RFFnMTJNVGlsbnZhWkl5eHpHZmp3alpDd3J2WmF5Qk9CSGhuaVQ1VjBMUHZrV21oZmEzejQ2blNhdER4Y09MNC1Ga3MyVTd0YmRrV0tXZjFVLVJNb0dLUW5rV2U1SWVxREtCRFN2aEZBZ0ZnTnN5eE52d21iOE1aLS03MmlrdGxxaloxUFZmOS1QRlRhaEpMTW9CdzctTHEwbEFhekJJbElodE4xa2dqMXBDcEV2dVBSQjU1LW1NbGVqcWpLZVNxT3JmNG5qMUlkVTR6NEpZdnB1SnJvUVliOFVwM2c1c0h5WTZtWGQydmtoeXAzV3ZMazVOYlFBa1Rud0pIU2ZJc2xrMG1iQXg0RTlDdl8zTEVTNA?oc=5",
       "publishedAt": "Mon, 21 Dec 2026 10:42:34 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
     },
     {
       "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
@@ -203,10 +212,10 @@
       "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
     },
     {
-      "title": "Stock Market Close: Sensex surges 1,502 pts, Nifty ends at 25,819; Nifty FMCG rises 3.8% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQN1pPY2RyVVVVS3A5R0JVMkxuQVZnd0d1MUNFYUpnN0ZEZTJiY24ySmF0eU1hemNlSXgwT3dGX2pRTjdZSmZNcW90WEI5bFgyUFRrSFNkazdGZ3JidlR5WVQzMG14cDUxcDNqM2xibklMX25vYkpiRURjaGVZOXE4ODR2QkRkSXlIRVRTRVJFMHRCSno2eGRiWmluanJTQXpreDFvTGVETUlFbjJDN3k3aVBSbkxmWmN0Tkt3Y1M1MFlRODRtNExlY2ZoVGlwYzBhd3R5ZHpWTzRfY3l6RUREMU5GYlYxajB0enBwc3UzbmnSAfYBQVVfeXFMTld6aTdrVllLbEMzcFNaQXY5cFh3OXJwYU9rWFgzenhkUnJienpFcmdfWHhQaW9XMjdOX3I2S0xRdTBDNHF4bk5ycS1rSjZNcXlrdHd6YTBOSGl5VnM0dmQ0T1JhMlJ5UW9lTDEwMDJZc3kzNWsyTkZMWVM3a1lmN1poaGplRGlTZm9rUGJoRVZyQjZNN0x1NkJGVEI1MkxYcHY5OFhxQVBkNGQxV09fYUtNeVVlVndQaXNCUkhEdkxrQzJ4cUU5LVh6SGxxenlZYjVIb1FvaGoxQnItX3NPMHlJWkRTZGFidHhrX2ljaE5vMzBuMU5B?oc=5",
-      "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT"
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
+      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
     }
   ]
 }
