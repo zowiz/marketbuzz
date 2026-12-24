@@ -1,81 +1,96 @@
 {
-  "headline": "Last session: Sensex tumbled 786 points and Nifty fell below 25,300 as FMCG and IT stocks dragged the market.",
+  "headline": "Last session: Markets closed for Christmas; Dr. Reddy's CEO resigns and SpiceJet faces eviction from airport offices.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed for trading today due to an NSE holiday. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December 2026"
+    "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "Sensex dropped 786 points and Nifty shed 246 points during the last trading session on December 24.",
-    "FMCG, IT, and realty sectors were the primary laggards dragging the indices down.",
-    "The broader market sentiment was weak with significantly more losers than gainers.",
-    "Nifty 50 fell below the significant 25,300 psychological level."
+    "NSE trading holiday for Christmas",
+    "Dr. Reddy's CEO Erez Israeli announced his resignation effective March 2027",
+    "SpiceJet has been ordered to vacate offices at government-run airports",
+    "Carlyle-backed Quest Global filed for a $1.2 billion IPO"
   ],
   "whatHappening": [
-    "SpiceJet has been directed to vacate its offices at government-run airports as its financial crisis intensifies.",
-    "Dr Reddy’s Laboratories has initiated a search for a new CEO as Erez Israeli prepares to depart.",
-    "The Reserve Bank of India sold a net $23.84 billion in the spot forex market in October.",
-    "Silver and gold prices recorded gains on December 24, with silver rising by 2%."
+    "Dr. Reddy's Laboratories has initiated a search for a new CEO to succeed Erez Israeli",
+    "A former bureaucrat is seeking details on a large settlement between Reliance Industries and the Centre",
+    "SEBI has identified preliminary governance violations at SCL",
+    "The Ministry of Electronics and IT is proposing a new accountability framework for AI"
   ],
   "stocksInNews": [
     {
-      "symbol": "SPICEJET",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
       "symbol": "DRREDDY",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        4
+        0,
+        8
       ]
     },
     {
-      "symbol": "HUL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "symbol": "RELIANCE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        13
+        1
+      ]
+    },
+    {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        6
       ]
     }
   ],
-  "summary": "The Indian stock market is closed today for an NSE holiday. In the last session on December 24, indices fell sharply with the Sensex dropping 786 points due to weakness in IT and FMCG. Major corporate news includes SpiceJet's airport office crisis and Dr Reddy's search for a new chief executive.",
-  "updatedAt": "2026-12-24T19:06:17.720Z",
+  "summary": "Indian markets are closed today for the Christmas holiday, with trading set to resume on Monday. Key corporate developments include the resignation of Dr. Reddy's CEO and SpiceJet's ongoing operational crisis at government airports. Additionally, Quest Global has filed draft papers for a $1.2 billion IPO.",
+  "updatedAt": "2026-12-24T20:01:45.806Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
+    "dr reddys ceo erez israeli resigns effective march 31 2027",
+    "former bureaucrat seeks details of rils 16371 cr settlement with centre",
+    "carlylebacked quest global files for 12 billion ipo",
     "citizens must get a voice vaishnaw on why platforms must answer for online harms",
+    "sebi finds prima facie violations in scl governance",
     "us stocks end higher on christmas eve on trade optimism megacap gains",
     "spicejet told to vacate offices at govtrun airports as crisis deepens report",
     "mitchell marsh admits money was a factor in ipl exit reveals why psl deal made sense for him",
     "dr reddys begins hunt for new ceo as erez israeli decides to move on",
-    "rbi turns net dollar seller in october offloads 2384 billion in spot forex market",
-    "being unmarried shouldnt be a problem reddit post on mumbai bachelors struggle to find flats sparks debate",
-    "gold and silver rates dec 24 silver prices pop 2 gold over 1 check citywise 18k 22k and 24k gold prices in maharashtra up and more",
-    "online safety govt seeks public inputs on new rules to tackle deepfakes cyber fraud",
-    "ghaziabad crash rider flung into rear windshield of passing suv after speeding car hits bike 1 dead",
-    "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
-    "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
-    "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
-    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
-    "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
-    "why did the stock market crash today 5 triggers behind sensex niftys slump cnbc tv18",
-    "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights sensex nifty end flat after trimming losses on banking support fmcg pharma end in green businessline",
-    "stock market outlook today 17 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
+    "meity proposes ai framework to extend accountability across lifecycle"
   ],
   "articles": [
+    {
+      "title": "Dr. Reddy’s CEO Erez Israeli resigns, effective March 31, 2027",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/dr-reddys-ceo-erez-israeli-resigns-effective-march-31-2027/article71854372.ece",
+      "publishedAt": "Fri, 25 Dec 2026 00:43:55 +0530"
+    },
+    {
+      "title": "Former bureaucrat seeks details of RIL's ₹16,371 cr settlement with Centre",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 00:22:51 +0530"
+    },
+    {
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "publishedAt": "Fri, 25 Dec 2026 00:14:27 +0530"
+    },
     {
       "title": "'Citizens Must Get A Voice': Vaishnaw On Why Platforms Must Answer For Online Harms",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/business/citizens-must-get-a-voice-vaishnaw-explains-govts-plan-to-make-platforms-answer-for-online-harms-12510320#publisher=newsstand",
       "publishedAt": "Thu, 24 Dec 2026 23:48:46 +0530"
+    },
+    {
+      "title": "SEBI finds ‘prima facie’ violations in SCL governance",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/sebi-notice-puts-tvs-governance-under-spotlight-sundaram-clayton-director-quits-on-promoter-feud/article71853672.ece",
+      "publishedAt": "Thu, 24 Dec 2026 23:44:13 +0530"
     },
     {
       "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
@@ -102,94 +117,10 @@
       "publishedAt": "Thu, 24 Dec 2026 23:25:33 +0530"
     },
     {
-      "title": "RBI Turns Net Dollar Seller In October, Offloads $23.84 Billion In Spot Forex Market",
+      "title": "MeitY proposes AI framework to extend accountability across lifecycle",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/rbi-turns-net-dollar-seller-in-october-offloads-23-84-billion-in-spot-forex-market-12510242#publisher=newsstand",
-      "publishedAt": "Thu, 24 Dec 2026 23:12:35 +0530"
-    },
-    {
-      "title": "'Being Unmarried Shouldn't Be A Problem': Reddit Post On Mumbai Bachelors' Struggle To Find Flats Sparks Debate",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/being-unmarried-shouldnt-be-a-problem-reddit-post-on-mumbai-bachelors-struggle-to-find-flats-sparks-debate-12510119#publisher=newsstand",
-      "publishedAt": "Thu, 24 Dec 2026 23:06:47 +0530"
-    },
-    {
-      "title": "Gold And Silver Rates, Dec 24: Silver Prices Pop 2%, Gold Over 1%; Check City-Wise 18K, 22K And 24K Gold Prices In Maharashtra, UP And More",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-silver-live-updates-on-december-24-check-18k-24k-22k-gold-prices-in-maharashtra-mumbai-delhi-chennai-bengaluru-and-other-cities-commod-12506434#publisher=newsstand",
-      "publishedAt": "Thu, 24 Dec 2026 23:04:40 +0530"
-    },
-    {
-      "title": "Online Safety: Govt Seeks Public Inputs On New Rules To Tackle Deepfakes, Cyber Fraud",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/online-safety-govt-seeks-public-inputs-on-new-rules-to-tackle-deepfakes-cyber-fraud-12510208#publisher=newsstand",
-      "publishedAt": "Thu, 24 Dec 2026 23:03:44 +0530"
-    },
-    {
-      "title": "Ghaziabad Crash: Rider Flung Into Rear Windshield Of Passing SUV After Speeding Car Hits Bike; 1 Dead",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/ghaziabad-crash-rider-flung-into-rear-windshield-of-passing-suv-after-speeding-car-hits-bike-1-dead-12510151#publisher=newsstand",
-      "publishedAt": "Thu, 24 Dec 2026 23:02:14 +0530"
-    },
-    {
-      "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVkpXZThDMlRLaHdBcmpabHkyYUNDcG5ybTdIWk5Ja0hxUnRfOXdsOFEyV2RKem1rNWxlei1lbXk1WVNfOWVxSmF0WU82bkxGcktZNkd3YnVybVJhY1VDVnpMZGNFMVZ1cDBoT3ZsUERWcFVUTlNhd1RwaXVzaGFva0hzNEZ3bEN3bm0wRXdvUnZXS19YdmJxb2x1SlREbXFKdzBHTTh1SWxjeWRGVVB4c00xZ0VKb1k1S3NUVlN0aGRkd2FMR3NFQmRSVlF6ZHllbUI5Q2pVX0FoaXpOUTQ4X21nX3NZb3BhX3RSbno1WkdjX3JXaXlkREhn?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 10:33:47 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 01:12:05 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3% - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcmZVY28xT0ZZWFV3bFdma0lqUTc4cTRHYWxTU2k0dHJOamU1b1lUc2xkaEJXOHVoaXdTc3g3algxcFEyYjVMWmlkenRCZFZSWHNSY1RiMXFmbUFqNF85SWlnYzFfYWxCd2EzLVdNNUpmcVF4OFFLNER3THlkOWZWMjZyb1NlckUtc204Q3hmSlFSekQ2bXZsZy1VUnkzOVNtS1h4Q3BYNnhHZUxNQ3I1UHcySGhFWFZLcm5ycGZrUnBxUHJyUHJZLWMzMXlDQ0R0R1ZUTXZqTHYxRDdocjRha0YzT3h2aUhYLUNDMnh6RWZSV0docFNrR2dkRzloRXh5aVBmZNIBigJBVV95cUxQSEM1NGJHUFB3SVZXNTdzRzc5aUJ5ZkM0aFR0M1JET0VzRWNOc3RxZkkwU29JQVRXeDNfU1YyLTdLZ1dzN0g5azNkSUtCcGd6TFk1UG85aDNSa0cxTmU5RVVxN1d6U1NqdFVTUVliRHlaXzJrTF9fT2pPZHZ2c2xDS21sdk81REI2d3A5T1JOX0g4TzNnWllSSlBnTmpWRDV5Ym02S0FBMjI1MVlZampURVh3UmFJbmZrMDQxb1BZd05GejY3SDFhYUExVHJXXzF6Y1lVYTZ4Z2hFdDJDZnZUQVhHMmtSRXE2bGZpLXpndDJWMjZnRHVJQWZTcHZadkFlQlFMbnRUOThiUQ?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:16:49 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
-    },
-    {
-      "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 07:57:04 GMT"
-    },
-    {
-      "title": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty’s slump - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmFXZGxiQllhajdDX0hDbGxhd1pDLWQwUDUwbUpVRV9HSFdvbXNqR1FvWDRTeUphb082blZtWEx0ZmxhRnY0SFlHUWI0U0J0dmtiMUVhYXV3emd3VWVjaEJmSWQzQXB2eG1IeldVMWt0Yk50OVBVZVp0SU91QUVfRmt2eWFCVnNuSEkyZGVOWUg1dElmUGpBTHNpTEhkeEU3TktnNGc4SXdsSkZtb25MN3lWZEhmMnBBaERJVktHUVlHbzIzc3E5ZUtqSWZkeVZPTkNfeEtfVUHSAd4BQVVfeXFMT2hZelVaSk5iUTBYUzB2SW45TVhpQk9rcU5UYy1Eclp5M0lkRV9rdmhiUW5IYVI2aGlQeHNwVXpzNXFabTRRZS1Va0lOUlBPM29WSGxJNEQzVFBxNHU4WW44bmVDR3hfZmxXcUFkTkhZYm5aZ2xLNmQ0RnFFNkJrR0ZqUXE5NTl6a25xaUJid2E3SHVzUXIzb2kyMlpnV0FPeXcwNGY2bkxyVzhRN1VyQVNNUDkxV2FvM1hldi1Nb2NhVUx6bUU4WXBYR203UTJ0M3Uyanl4TDl2REZnRmln?oc=5",
-      "publishedAt": "Mon, 21 Dec 2026 10:22:57 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 11:12:00 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
-      "publishedAt": "Thu, 17 Dec 2026 01:20:49 GMT"
+      "link": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html",
+      "publishedAt": "Thu, 24 Dec 2026 23:13:52 +0530"
     }
   ]
 }
