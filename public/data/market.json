@@ -8,15 +8,15 @@
   },
   "why": [
     "FMCG, IT, and realty stocks dragged the indices lower during the last session",
-    "Broader market sentiment was weak with more losers than gainers",
-    "Negative global cues as tech stocks mirrored losses from Wall Street",
-    "Concerns over US chip curbs and renewed trade tensions impacted investor confidence"
+    "Weak global cues from Wall Street and tech-led losses in the Nikkei impacted sentiment",
+    "Renewed trade tensions and US chip curbs weighed on broader Asian markets",
+    "Cyber security concerns at major financial institutions created cautiousness among investors"
   ],
   "whatHappening": [
-    "Chola Finance raised Rs 5,000 crore through a QIP at a 1.42% discount",
-    "Bank of India halted fund transfers following a cyber security scare",
-    "SBI Life has flagged a security event as part of recent cyber concerns",
-    "Fusion CX extended a $3.91 million loan to its US subsidiary for debt repayment"
+    "Sensex dropped 786 points while Nifty 50 shed 246 points to close below 25,300 on Thursday",
+    "Bank of India halted fund transfers following a cyber scare, while SBI Life flagged a security event",
+    "Chola Finance raised Rs 5,000 crore through a QIP at a 1.42% discount to the floor price",
+    "The Indian Rupee is expected to hover near 92-94/$ as the US dollar remains firm"
   ],
   "stocksInNews": [
     {
@@ -25,6 +25,14 @@
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         1
+      ]
+    },
+    {
+      "symbol": "FUSION",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        6
       ]
     },
     {
@@ -38,26 +46,27 @@
     {
       "symbol": "SBILIFE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 2/6 sources",
+      "sources": "Mentioned by 3/6 sources",
       "articleIds": [
         8,
-        18
-      ]
-    },
-    {
-      "symbol": "FUSION",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        6
+        18,
+        19
       ]
     },
     {
       "symbol": "HINDUNILVR",
-      "sentiment": "Neutral",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         14
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
       ]
     },
     {
@@ -65,12 +74,12 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        18
+        19
       ]
     }
   ],
-  "summary": "On the last trading day, Indian benchmarks closed sharply lower with the Sensex falling 786 points and Nifty dropping below 25,300. The market was weighed down by significant selling in the IT and FMCG sectors amid weak global cues. Today the market is closed for an NSE holiday and will resume trading on Monday.",
-  "updatedAt": "2026-12-25T05:01:44.279Z",
+  "summary": "On the last trading day, Indian benchmarks ended sharply lower with the Sensex falling 786 points due to heavy selling in IT and FMCG sectors. Global market weakness and domestic cyber security concerns at Bank of India and SBI Life further dampened investor sentiment. The market is closed today for a holiday and will resume trading on Monday.",
+  "updatedAt": "2026-12-25T05:31:52.907Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
@@ -92,8 +101,8 @@
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
+    "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline"
   ],
   "articles": [
     {
@@ -205,16 +214,16 @@
       "publishedAt": "Tue, 22 Dec 2026 07:57:04 GMT"
     },
     {
+      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 10:18:30 GMT"
+    },
+    {
       "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
   ]
 }
