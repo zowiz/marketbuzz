@@ -1,63 +1,46 @@
 {
-  "headline": "Last session: Sensex dropped 786 points and Nifty fell below 25,300 led by FMCG and IT drag",
+  "headline": "On last trading day, Sensex tumbled nearly 800 points while Nifty slipped below 25,300 amid broad market drag",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed for trading today due to an NSE holiday. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December 2026"
+    "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "Indian stock markets are closed today, 25 December 2026, on account of an NSE trading holiday.",
-    "On the last trading day (Dec 24), benchmark indices tumbled significantly with Sensex falling over 780 points.",
-    "Weakness in FMCG, IT, and realty stocks dragged Nifty below the key 25,300 support level.",
-    "Broader market breadth remained negative during the previous trading session with losers outnumbering gainers."
+    "Indian stock markets are closed today, December 25, 2026, for an official NSE trading holiday.",
+    "In the last session on December 24, benchmark indices tumbled due to heavy selling in FMCG, IT, and realty stocks.",
+    "Market breadth weakened during the previous trading session with losers significantly outnumbering gainers.",
+    "Investors maintained caution amid shifting global market cues and regulatory/trade order updates."
   ],
   "whatHappening": [
-    "Grasim Industries approved a Rs 1,380 crore Non-Convertible Debenture (NCD) issue to the Asian Development Bank.",
-    "SpiceJet employees wrote to the Aviation Minister alleging financial irregularities at the airline.",
-    "Sundaram-Clayton experienced a deepening boardroom battle alongside SEBI scrutiny and a director exit.",
-    "Eternal and Adani Ports were highlighted among the top-performing Nifty stocks of 2026 despite benchmark weakness."
+    "Sensex dropped 786 points and Nifty shed over 240 points on the last trading day to close below 25,300.",
+    "Bharat Forge-led consortium secured the L1 bid for India's indigenous fifth-generation AMCA fighter jet project.",
+    "Godfrey Phillips faced a setback in the Delhi High Court regarding its Funda Lemon Chaskaa trademark case.",
+    "Kotak Mahindra Bank announced scheduled downtime for certain e-banking services on December 26."
   ],
   "stocksInNews": [
     {
-      "symbol": "GRASIM",
+      "symbol": "BHARATFORG",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        8
+        0
       ]
     },
     {
-      "symbol": "SPICEJET",
+      "symbol": "GODFRYPHLP",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        9
+        4
       ]
     },
     {
-      "symbol": "SUNDRMCLAY",
-      "sentiment": "Negative",
+      "symbol": "KOTAKBANK",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        1
-      ]
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "ETERNAL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 2/6 sources",
-      "articleIds": [
-        3,
-        14
+        5
       ]
     },
     {
@@ -69,7 +52,7 @@
       ]
     },
     {
-      "symbol": "ASIANPAINT",
+      "symbol": "SBILIFE",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -77,38 +60,29 @@
       ]
     },
     {
-      "symbol": "SBILIFE",
+      "symbol": "ASIANPAINT",
       "sentiment": "Negative",
-      "sources": "Mentioned by 2/6 sources",
-      "articleIds": [
-        17,
-        18
-      ]
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        18
+        17
       ]
     }
   ],
-  "summary": "Markets are closed today, 25 December 2026, for an NSE holiday and will reopen on Monday, 28 December. On the last trading session, Sensex fell 786 points and Nifty dipped below 25,300 due to sharp selling in FMCG, IT, and realty sectors. Stock-specific news highlights corporate developments at Grasim, SpiceJet, and Sundaram-Clayton.",
-  "updatedAt": "2026-12-25T10:01:58.640Z",
+  "summary": "Indian stock markets are closed today for an NSE holiday and will resume trading on Monday, December 28. In the last session on December 24, benchmark indices tumbled sharply with Sensex losing over 780 points. Key corporate highlights include Bharat Forge's L1 defense bid win and Godfrey Phillips' High Court trademark setback.",
+  "updatedAt": "2026-12-25T11:02:31.785Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
-    "karnataka cet 2027 check exam dates registration schedule and timings",
-    "sundaramclayton boardroom battle deepens amid sebi scrutiny director exit",
-    "kings runtime to be cut by 1517 minutes revised version set for december 27 report",
-    "top nifty stocks of 2026 eternal adani ports 8 others defy weakness as nifty dips almost 4",
-    "budget 2027 10 expectations for the indian economy and capital markets",
-    "ai will reshape it services not make them disappear anand mahindra",
-    "srinagar airport suspends scheduled flight operations amid adverse weather",
-    "ai vs it services anand mahindra says indias biggest opportunity is yet to come",
-    "grasim industries approves rs 1380 crore ncd issue to asian development bank",
-    "spicejet employees write to aviation minister allege financial irregularities",
+    "bharat forgeled consortium wins l1 bid for indias indigenous fifthgeneration fighter jet amca",
+    "prince harrys 60 million fortune could face uk tax scrutiny after return report",
+    "fy27 fiscal deficit target of 43 achievable may fall to 4 in fy28 ey",
+    "want better ai results google shares 70 prompts worth trying",
+    "godfrey phillips faces delhi high court setback in funda lemon chaskaa trademark case",
+    "kotak customers alert some ebanking facilities to be unavailable for five hours on dec 26 check affected services",
+    "luxury home prices rise 82 in delhi 77 in mumbai both enter global top 5",
+    "mahadev betting case cbi brings key accused anil agrawal back from dubai",
+    "its a girl ahaan pandays sister alanna welcomes second child with ivor mccray shares first glimpse",
+    "us offshoring order lowend gcc work will be hit but indias value proposition stays says kpmgs pillay",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
@@ -122,64 +96,64 @@
   ],
   "articles": [
     {
-      "title": "Karnataka CET 2027: Check Exam Dates, Registration Schedule And Timings",
+      "title": "Bharat Forge-Led Consortium Wins L1 Bid For India's Indigenous Fifth-Generation Fighter Jet AMCA",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/karnataka-cet-2027-check-exam-dates-registration-schedule-and-timings-12511686#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 14:37:27 +0530"
+      "link": "https://www.ndtvprofit.com/business/bharat-forge-led-consortium-wins-l1-bid-for-indias-indigenous-fifth-generation-fighter-jet-amca-12511877#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:42:49 +0530"
     },
     {
-      "title": "Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit",
+      "title": "Prince Harry's $60 Million Fortune Could Face UK Tax Scrutiny After Return: Report",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html",
-      "publishedAt": "Fri, 25 Dec 2026 14:25:24 +0530"
+      "link": "https://www.ndtvprofit.com/world/prince-harrys-60-million-fortune-could-face-uk-tax-scrutiny-after-return-report-12511885#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:42:17 +0530"
     },
     {
-      "title": "King's Runtime To Be Cut By 15-17 Minutes, Revised Version Set For December 27: Report",
+      "title": "FY27 fiscal deficit target of 4.3% achievable; may fall to 4% in FY28: EY",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khans-king-to-get-a-15-17-minute-trim-revised-version-set-for-december-27-report-12511635#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 14:15:21 +0530"
+      "link": "https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 15:38:56 +0530"
     },
     {
-      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "title": "Want Better AI Results? Google Shares 70 Prompts Worth Trying",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-      "publishedAt": "Fri, 25 Dec 2026 14:13:18 +0530"
+      "link": "https://www.ndtvprofit.com/technology/want-better-ai-results-google-shares-70-prompts-worth-trying-12511823#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:22:30 +0530"
     },
     {
-      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "title": "Godfrey Phillips Faces Delhi High Court Setback In Funda Lemon Chaskaa Trademark Case",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
-      "publishedAt": "Fri, 25 Dec 2026 14:08:23 +0530"
+      "link": "https://www.ndtvprofit.com/business/godfrey-phillips-faces-delhi-high-court-setback-in-funda-lemon-chaskaa-trademark-case-12511689#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:18:10 +0530"
     },
     {
-      "title": "AI will reshape IT services, not make them disappear: Anand Mahindra",
+      "title": "Kotak Customers Alert: Some E-Banking Facilities To Be Unavailable For Five Hours On Dec 26; Check Affected Services",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/anand-mahindra-new-year-letter-2027-ai-it-services-electric-vehicles-126122500305_1.html",
-      "publishedAt": "Fri, 25 Dec 2026 13:50:00 +0530"
+      "link": "https://www.ndtvprofit.com/business/kotak-customers-alert-some-e-banking-facilities-to-be-unavailable-for-five-hours-on-dec-26-check-affected-services-12511676#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:17:25 +0530"
     },
     {
-      "title": "Srinagar Airport Suspends Scheduled Flight Operations Amid Adverse Weather",
+      "title": "Luxury Home Prices Rise 8.2% In Delhi, 7.7% In Mumbai; Both Enter Global Top 5",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/srinagar-airport-suspends-scheduled-flight-operations-amid-adverse-weather-12511482#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:48:44 +0530"
+      "link": "https://www.ndtvprofit.com/india/luxury-home-prices-rise-8-2-in-delhi-7-7-in-mumbai-both-enter-global-top-5-12511800#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:16:36 +0530"
     },
     {
-      "title": "AI vs IT Services: Anand Mahindra Says India’s Biggest Opportunity Is Yet To Come",
+      "title": "Mahadev Betting Case: CBI Brings Key Accused Anil Agrawal Back From Dubai",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/ai-vs-it-services-anand-mahindra-says-india-s-biggest-opportunity-is-yet-to-come-12511528#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:47:22 +0530"
+      "link": "https://www.ndtvprofit.com/business/mahadev-betting-case-cbi-brings-key-accused-anil-agrawal-back-from-dubai-12511608#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 15:14:07 +0530"
     },
     {
-      "title": "Grasim Industries Approves Rs 1,380 Crore NCD Issue To Asian Development Bank",
+      "title": "It's A Girl! Ahaan Panday's Sister Alanna Welcomes Second Child With Ivor McCray, Shares First Glimpse",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/grasim-industries-approves-rs-1-380-crore-ncd-issue-to-asian-development-bank-12511393#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:45:12 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/its-a-girl-ahaan-pandays-sister-alanna-welcomes-second-child-with-ivor-mccray-shares-first-glimpse-12511756#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 14:55:02 +0530"
     },
     {
-      "title": "SpiceJet Employees Write To Aviation Minister, Allege Financial Irregularities",
+      "title": "US Offshoring Order: Low-End GCC Work Will Be Hit, But India's Value Proposition Stays, Says KPMG's Pillay",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/spicejet-employees-write-to-aviation-minister-allege-financial-irregularities-12511550#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:44:36 +0530"
+      "link": "https://www.ndtvprofit.com/business/us-offshoring-order-low-end-gcc-work-will-be-hit-but-indias-value-proposition-stays-says-kpmgs-pillay-12511738#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 14:49:56 +0530"
     },
     {
       "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
