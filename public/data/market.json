@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading day, Sensex tumbled over 780 points as FMCG, IT, and realty dragged benchmarks lower",
+  "headline": "Last session: Sensex tumbled 786 points and Nifty fell below 25,300 as FMCG and IT stocks dragged",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,88 +7,143 @@
     "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "Sensex dropped over 780 points and Nifty shed 246 points in the last session.",
-    "Selling pressure was visible across sectors, primarily led by FMCG, IT, and realty stocks.",
-    "Broader market breadth was weak with significantly more losers than gainers.",
-    "Freight slowdown concerns emerged as E-Way bills fell for the first time in three years."
+    "FMCG, IT, and realty stocks dragged the indices lower during the last session",
+    "Broader market sentiment was weak with more losers than gainers",
+    "Negative global cues as tech stocks mirrored losses from Wall Street",
+    "Concerns over US chip curbs and renewed trade tensions impacted investor confidence"
   ],
   "whatHappening": [
-    "Indian stock markets remain closed today for an NSE holiday, with trading resuming on Monday, 28 December.",
-    "SBI Life reported a suspected cyberattack on an internet-facing application but confirmed services continue normally.",
-    "Bank of India halted fund transfers following a security scare.",
-    "SEBI's potential disclosure rollback sparked debate regarding investment ease versus market transparency."
+    "Chola Finance raised Rs 5,000 crore through a QIP at a 1.42% discount",
+    "Bank of India halted fund transfers following a cyber security scare",
+    "SBI Life has flagged a security event as part of recent cyber concerns",
+    "Fusion CX extended a $3.91 million loan to its US subsidiary for debt repayment"
   ],
   "stocksInNews": [
     {
-      "symbol": "SBILIFE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 2/5 sources",
+      "symbol": "CHOLAFIN",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        0,
-        9,
-        17
+        1
       ]
     },
     {
       "symbol": "BANKINDIA",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        0
+        8
       ]
     },
     {
-      "symbol": "VRLLOG",
+      "symbol": "SBILIFE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        4
+        8,
+        18
+      ]
+    },
+    {
+      "symbol": "FUSION",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        6
       ]
     },
     {
       "symbol": "HINDUNILVR",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        13
+        14
       ]
     },
     {
       "symbol": "SUNPHARMA",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        17
+        18
       ]
     }
   ],
-  "summary": "Indian markets are closed today for a trading holiday and will reopen on Monday, 28 December. On the last trading session, benchmarks fell sharply with Sensex dropping over 780 points dragged by FMCG, IT, and realty. Corporate developments include cyber security events flagged by Bank of India and SBI Life.",
-  "updatedAt": "2026-12-25T04:31:52.082Z",
+  "summary": "On the last trading day, Indian benchmarks closed sharply lower with the Sensex falling 786 points and Nifty dropping below 25,300. The market was weighed down by significant selling in the IT and FMCG sectors amid weak global cues. Today the market is closed for an NSE holiday and will resume trading on Monday.",
+  "updatedAt": "2026-12-25T05:01:44.279Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
+    "trump targets whitecollar job offshoring what does it mean for india",
+    "chola finance raises rs 5000 crore via qip issues shares at 142 discount to floor price",
+    "japans nikkei falls as tech stocks mirror wall street losses",
+    "caught on camera pelita air flight returns after smoke appears in cabin lithium battery suspected",
+    "rupee likely to hover near 9294 as dollar stays firm ubi",
+    "chinas yuan weakens as us chip curbs threaten renewed trade tensions",
+    "fusion cx extends 391 million loan for us subsidiarys debt repayment",
+    "adhure hum adhure tum x review pure nostalgia imran khans comeback wins hearts storyline draws flak",
     "boi halts fund transfers after cyber scare sbi life flags security event",
     "sebis disclosure rollback ease of investment at the cost of market transparency",
-    "big shorts michael burry places a bet on uk housing",
-    "malayalam film athimanoharam mints rs 95 crore on opening day eyes big weekend boost",
-    "vrl logistics shipping stocks is indias freight slowdown temporary eway bills fall for first time in three years",
-    "trump tariffs us president announces 100 coal import duty",
-    "shah rukh khans king gets postmidnight shows as christmas demand surges",
-    "eetha vs maatrubhumi box office collection day 21 king effect shraddha kapoor and salman khans films see drop in earning",
-    "dada box office collection day 1 nandamuri balakrishnas film earns big crosses rs 125 crore mark",
-    "sbi life flags suspected cyberattack on internetfacing application says customer services continue normally",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
+    "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
     "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
-    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
+    {
+      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/economy/news/donald-trump-offshoring-review-us-white-collar-jobs-gccs-india-impact-126122500115_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 09:54:35 +0530"
+    },
+    {
+      "title": "Chola Finance Raises Rs 5,000 Crore Via QIP, Issues Shares At 1.42% Discount To Floor Price",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/chola-finance-qip-company-raises-rs-5-000-crore-through-shares-debentures-12510869#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 09:46:25 +0530"
+    },
+    {
+      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+      "publishedAt": "Fri, 25 Dec 2026 09:43:29 +0530"
+    },
+    {
+      "title": "Caught On Camera: Pelita Air Flight Returns After Smoke Appears In Cabin, Lithium Battery Suspected",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/trending/caught-on-camera-pelita-air-flight-returns-after-smoke-appears-in-cabin-lithium-battery-suspected-12510879#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 09:42:11 +0530"
+    },
+    {
+      "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+      "publishedAt": "Fri, 25 Dec 2026 09:41:15 +0530"
+    },
+    {
+      "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
+      "publishedAt": "Fri, 25 Dec 2026 09:38:27 +0530"
+    },
+    {
+      "title": "Fusion CX Extends $3.91 Million Loan For US Subsidiary’s Debt Repayment",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/fusion-cx-extends-3-91-million-loan-for-us-subsidiary-s-debt-repayment-12510783#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 09:28:17 +0530"
+    },
+    {
+      "title": "Adhure Hum Adhure Tum X Review: 'Pure Nostalgia', Imran Khan's Comeback Wins Hearts, Storyline Draws Flak",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/adhure-hum-adhure-tum-x-review-pure-nostalgia-imran-khans-comeback-wins-hearts-but-storyline-draws-flak-12510815#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 09:12:35 +0530"
+    },
     {
       "title": "BOI halts fund transfers after cyber scare; SBI Life flags security event",
       "source": "Zerodha Pulse",
@@ -102,54 +157,6 @@
       "publishedAt": "Fri, 25 Dec 2026 09:00:35 +0530"
     },
     {
-      "title": "Big Short’s Michael Burry places a bet on UK housing",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
-      "publishedAt": "Fri, 25 Dec 2026 08:41:31 +0530"
-    },
-    {
-      "title": "Malayalam Film Athimanoharam Mints Rs 9.5 Crore On Opening Day, Eyes Big Weekend Boost",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/malayalam-film-athimanoharam-mints-rs-9-5-crore-on-opening-day-eyes-big-weekend-boost-12510720#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:40:50 +0530"
-    },
-    {
-      "title": "VRL Logistics, Shipping Stocks: Is India's Freight Slowdown Temporary? E-Way Bills Fall For First Time In Three Years",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/vrl-logistics-is-indias-freight-slowdown-temporary-e-way-bills-fall-for-first-time-in-three-years-shipping-stocks-shipbuilding-logistics-sector-trendi-12510714#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:32:26 +0530"
-    },
-    {
-      "title": "Trump Tariffs: US President Announces 100% Coal Import Duty",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/trump-tariffs-us-president-announces-100-coal-import-duty-12510695#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:26:37 +0530"
-    },
-    {
-      "title": "Shah Rukh Khan's King Gets Post-Midnight Shows As Christmas Demand Surges",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shah-rukhs-king-sees-surge-in-christmas-demand-theatres-add-post-midnight-shows-12510729#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:24:06 +0530"
-    },
-    {
-      "title": "Eetha Vs Maatrubhumi Box Office Collection Day 21: King Effect? Shraddha Kapoor And Salman Khan's Films See Drop In Earning",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/eetha-vs-maatrubhumi-box-office-collection-day-21-king-effect-shraddha-kapoor-and-salman-khans-films-see-drop-in-earning-12510647#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:15:45 +0530"
-    },
-    {
-      "title": "Dada Box Office Collection Day 1: Nandamuri Balakrishna’s Film Earns Big, Crosses Rs 12.5 Crore Mark",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/dada-box-office-collection-day-1-nandamuri-balakrishna-s-film-earns-big-crosses-rs-12-5-crore-mark-12510681#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 08:08:03 +0530"
-    },
-    {
-      "title": "SBI Life Flags Suspected Cyberattack On Internet-Facing Application, Says Customer Services Continue Normally",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/sbi-life-flags-suspected-cyberattack-on-internet-facing-application-says-customer-services-continue-normally-12510666#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 07:52:06 +0530"
-    },
-    {
       "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
@@ -160,6 +167,12 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Markets close in red; Sensex down 786 points, Nifty below 25,300 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRkRaTE5FdVRXdVUwamRGMlA4ZHNNSHN1Qnh3YWptZ0RBVTA2ZXVyMFBENHl0cjVaVkRmTzk4bTluYUhzeUttQkRoMmQ3aVVVM20zaUIwQl9wbGFwUGpUaTBqdUg4UG9OalE1VEhTbXEzV0tXTDJaUlEtVGZoMWExSXlHS2ljNU5JbTZPRjJNaV94QzZsOUROdDhmMkNidmNpcU5VMElOdkltNnFSN25fWS1KbFpkcmcyMWl5ZjI4YldtSUlpcGhIYW12NjUxTGVRME5ENTZLVVFHTkdjem9NUzRLUDBMNTIzSm5XbjFnQ3djV0JOQVg1Qm1ydEhKYTNuSWdacGw0amozbWVrVHk0QUNHaGNkZVA3aVN0SGdVY18yRXBvWE9RcEktQ3d2cHRsRlBRTVFB0gG7AkFVX3lxTE95bUwzMVlzQ3hpNTdYMGdjNjN2LU5lOTZHWThObnF4LVJoMmtfWnFnYlNJY2lIUnVxbE51NW5hU2tUSWd0QlFjZ1FueGVvWnhINjBoclJ3RFljdVR0aGhTeDNhbW5XUjRpNG1vUFhlR0M0QlRxU2M4b0Y4dWwxY0Y5YjhtaHVXd3ExeVdodVBkVG44eHBtd2ZRSUVoSi1DaFFCQjhLOWlHdVpvYU5wd0tqT3VRT2tnV2VPenpFMU00OTNpQWlEaEp5aGNJOHBkX1dSbTgxSEFKZmFWUFdRV1Zhem5aaGZWNlpMeTNOZ3Z6ZkdfMk5UTWtNYjd1OU9KYWR2ZlIxU2ZpUzI4SmVJVHpmWDFrTlljbE5pb2gzUlRPSXVwQTA3dTBnaVBoaW9VMFZkSUhjM3lGYUVuRQ?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 10:26:31 GMT"
     },
     {
       "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
@@ -202,12 +215,6 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 01:23:07 GMT"
     }
   ]
 }
