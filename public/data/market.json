@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex fell 786 points and Nifty closed below 25,300 amid heavy selling in FMCG and IT.",
+  "headline": "On last trading session: Markets snapped second-day slide as Sensex gained 134 points amid falling crude oil prices",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,24 +7,32 @@
     "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "FMCG, IT, and realty stocks dragged the major benchmark indices sharply lower.",
-    "Concerns over oil price volatility raised funding and debt requirements for oil marketing companies.",
-    "Security concerns emerged following hacker claims of a data breach at Bank of Baroda, which the bank denied.",
-    "Government policy updates included approval of a revamped model bilateral investment treaty and GST amendment bill."
+    "Crude oil prices saw a sharp fall, helping markets snap a two-day slide.",
+    "Government extended the full-capacity mandate for Tata Power's Mundra plant till May.",
+    "Cabinet approved a revamped model bilateral investment treaty to boost foreign investment.",
+    "Oil industry bodies requested the removal of windfall tax on fuel exports."
   ],
   "whatHappening": [
-    "Sensex dropped 786 points while Nifty ended below 25,300 in the last major trading drop.",
-    "Bank of Baroda issued a denial against reports claiming a 5TB fresh data breach.",
-    "CareEdge Ratings highlighted that OMCs face a ₹1.4 lakh crore funding need in FY27 due to capex and crude oil volatility.",
-    "The oil industry requested the removal of windfall tax on fuel exports."
+    "Sensex gained 134 points in the last trading session amid lower crude oil prices.",
+    "CareEdge Ratings highlighted that OMCs face a ₹1.4 lakh crore funding requirement in FY27.",
+    "GST Amendment Bill introduced key measures for MSMEs and exporters including faster refunds.",
+    "Bank of Baroda denied fresh data leak allegations following a hacker's claim of a 5TB breach."
   ],
   "stocksInNews": [
+    {
+      "symbol": "TATAPOWER",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        0
+      ]
+    },
     {
       "symbol": "BANKBARODA",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        2
+        3
       ]
     },
     {
@@ -61,11 +69,12 @@
       ]
     }
   ],
-  "summary": "In the last trading session, benchmark indices registered major losses with the Sensex tumbling over 780 points and Nifty slipping below 25,300. FMCG, IT, and realty sectors faced significant selling pressure. Stock market trading is closed today for the weekend and will resume on Monday, 28 December.",
-  "updatedAt": "2026-12-25T18:31:38.692Z",
+  "summary": "Markets snapped a two-day slide in the last trading session with the Sensex rising 134 points due to falling crude oil prices. Tata Power made headlines after the government extended its Mundra plant full-capacity mandate until May. The Indian stock market is closed today for the weekend and will reopen on Monday, 28 December.",
+  "updatedAt": "2026-12-25T19:01:46.206Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-26",
   "articleKeys": [
+    "govt extends fullcapacity mandate for tata powers mundra plant till may",
     "cabinet approves revamped model bilateral investment treaty to boost foreign investment",
     "eetha box office collection day 22 shraddha kapoors film remains steady mints this amount",
     "bank of baroda denies fresh data leak after hacker claims 5tb breach",
@@ -75,7 +84,6 @@
     "ramayana box office collection day 51 slowdown continues amid ott and kings release",
     "omcs stare at 14 lakh crore funding need in fy27 as oil volatility capex boost debt careedge ratings",
     "markets snap secondday slide amid sharp fall in crude oil prices sensex up 134 points",
-    "dada vs athimanoharam box office collection day 2 who leads the race check earnings",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
@@ -88,6 +96,12 @@
     "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
+    {
+      "title": "Govt extends full-capacity mandate for Tata Power's Mundra plant till May",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 23:06:53 +0530"
+    },
     {
       "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
       "source": "Zerodha Pulse",
@@ -141,12 +155,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
       "publishedAt": "Fri, 25 Dec 2026 22:31:34 +0530"
-    },
-    {
-      "title": "Dada Vs Athimanoharam Box Office Collection Day 2: Who Leads The Race? Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/dada-vs-athimanoharam-box-office-collection-day-2-who-leads-the-race-check-earnings-12513165#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 22:15:27 +0530"
     },
     {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
