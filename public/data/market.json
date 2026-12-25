@@ -1,62 +1,63 @@
 {
-  "headline": "On last trading day, Sensex dropped 786 points and Nifty closed below 25,300 following broad-based selling.",
+  "headline": "Last session: Sensex dropped 786 points and Nifty fell below 25,300 led by FMCG and IT drag",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed for trading today due to an NSE holiday. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December"
+    "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "Indian equity markets are closed on 25 December 2026 on account of an NSE trading holiday.",
-    "In the previous session on 24 December, Sensex crashed over 780 points amid heavy market sell-off.",
-    "FMCG, IT, and realty stocks dragged benchmark indices below critical support levels.",
-    "Broader market weakness persisted in the last trading session with decliners outnumbering advancers."
+    "Indian stock markets are closed today, 25 December 2026, on account of an NSE trading holiday.",
+    "On the last trading day (Dec 24), benchmark indices tumbled significantly with Sensex falling over 780 points.",
+    "Weakness in FMCG, IT, and realty stocks dragged Nifty below the key 25,300 support level.",
+    "Broader market breadth remained negative during the previous trading session with losers outnumbering gainers."
   ],
   "whatHappening": [
-    "EQT-backed AI firm Straive filed a DRHP for a ₹3,000 crore initial public offering.",
-    "Auto sales surged 19% in December, though analysts noted ongoing concerns around rural demand.",
-    "CDSL and NSDL expanded consolidated account statements to feature bank deposit details.",
-    "Chief Economic Adviser emphasized that digital governance should reduce business setup costs."
+    "Grasim Industries approved a Rs 1,380 crore Non-Convertible Debenture (NCD) issue to the Asian Development Bank.",
+    "SpiceJet employees wrote to the Aviation Minister alleging financial irregularities at the airline.",
+    "Sundaram-Clayton experienced a deepening boardroom battle alongside SEBI scrutiny and a director exit.",
+    "Eternal and Adani Ports were highlighted among the top-performing Nifty stocks of 2026 despite benchmark weakness."
   ],
   "stocksInNews": [
     {
-      "symbol": "CDSL",
+      "symbol": "GRASIM",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        2
+        8
       ]
     },
     {
-      "symbol": "HEROMOTOCO",
-      "sentiment": "Neutral",
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        9
+      ]
+    },
+    {
+      "symbol": "SUNDRMCLAY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         3
       ]
     },
     {
-      "symbol": "MARUTI",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
+      "symbol": "ETERNAL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "M&M",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
-      ]
-    },
-    {
-      "symbol": "TATAMOTORS",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        3
+        3,
+        14
       ]
     },
     {
@@ -72,105 +73,113 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        18
+        17
       ]
     },
     {
       "symbol": "SBILIFE",
-      "sentiment": "Neutral",
+      "sentiment": "Negative",
       "sources": "Mentioned by 2/6 sources",
       "articleIds": [
-        18,
-        19
+        17,
+        18
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
       ]
     }
   ],
-  "summary": "Markets are closed today, 25 December, for an NSE trading holiday and will reopen on Monday, 28 December. In the previous trading session, benchmark indices suffered steep losses as Sensex fell 786 points to close below key levels. Primary market action continues as Straive filed DRHP for a ₹3,000 crore IPO.",
-  "updatedAt": "2026-12-25T09:45:26.170Z",
+  "summary": "Markets are closed today, 25 December 2026, for an NSE holiday and will reopen on Monday, 28 December. On the last trading session, Sensex fell 786 points and Nifty dipped below 25,300 due to sharp selling in FMCG, IT, and realty sectors. Stock-specific news highlights corporate developments at Grasim, SpiceJet, and Sundaram-Clayton.",
+  "updatedAt": "2026-12-25T10:01:58.640Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
-    "dhanush offers prayers at tirumala with sons amid buzz over political entry",
-    "digital governance must lower cost of starting businesses says chief economic adviser",
-    "cdsl nsdl expand consolidated account statements to show bank deposits",
-    "hero motocorp maruti suzuki mm tata motors auto sales surge 19 in december but rural demand remains a concern say analysts",
-    "think twice vikas khemani warns investors against chasing social mediadriven stock narratives after xeroxs stock rally",
-    "ott releases this weekend harry potter mission cross 2 haiwaan and more movies series to watch",
-    "eqtbacked ai services firm straive files for 3000 crore ipo in india",
-    "eqtbacked straive files drhp for rs 3000 crore ipo existing investors to sell shares",
-    "budget 2027 will a tax cut fuel ac and fridge sales consumer durables stocks to watch",
-    "travelling to mysuru bengaluru traffic police issue advisory amid heavy traffic",
+    "karnataka cet 2027 check exam dates registration schedule and timings",
+    "sundaramclayton boardroom battle deepens amid sebi scrutiny director exit",
+    "kings runtime to be cut by 1517 minutes revised version set for december 27 report",
+    "top nifty stocks of 2026 eternal adani ports 8 others defy weakness as nifty dips almost 4",
+    "budget 2027 10 expectations for the indian economy and capital markets",
+    "ai will reshape it services not make them disappear anand mahindra",
+    "srinagar airport suspends scheduled flight operations amid adverse weather",
+    "ai vs it services anand mahindra says indias biggest opportunity is yet to come",
+    "grasim industries approves rs 1380 crore ncd issue to asian development bank",
+    "spicejet employees write to aviation minister allege financial irregularities",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
+    "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
     "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
     "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline"
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
     {
-      "title": "Dhanush Offers Prayers At Tirumala With Sons Amid Buzz Over Political Entry",
+      "title": "Karnataka CET 2027: Check Exam Dates, Registration Schedule And Timings",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/actor-dhanush-offers-prayers-at-tirumala-with-sons-amid-political-buzz-12511494#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:30:46 +0530"
+      "link": "https://www.ndtvprofit.com/education/karnataka-cet-2027-check-exam-dates-registration-schedule-and-timings-12511686#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 14:37:27 +0530"
     },
     {
-      "title": "Digital Governance Must Lower Cost Of Starting Businesses, Says Chief Economic Adviser",
+      "title": "Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/digital-governance-must-lower-cost-of-starting-businesses-says-chief-economic-adviser-v-anantha-nageswaran-business-ease-of-doing-business-economy-12511504#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:29:17 +0530"
+      "link": "https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 14:25:24 +0530"
     },
     {
-      "title": "CDSL, NSDL expand consolidated account statements to show bank deposits",
+      "title": "King's Runtime To Be Cut By 15-17 Minutes, Revised Version Set For December 27: Report",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
-      "publishedAt": "Fri, 25 Dec 2026 13:06:22 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khans-king-to-get-a-15-17-minute-trim-revised-version-set-for-december-27-report-12511635#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 14:15:21 +0530"
     },
     {
-      "title": "Hero MotoCorp, Maruti Suzuki, M&M, Tata Motors: Auto Sales Surge 19% In December, But Rural Demand Remains A Concern, Say Analysts",
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/december-auto-sales-hero-motocorp-maruti-suzuki-m-m-tata-motors-auto-sales-surge-19-percent-in-december-but-rural-demand-remains-a-concern-say-analyst-12511334#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 13:00:05 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "publishedAt": "Fri, 25 Dec 2026 14:13:18 +0530"
     },
     {
-      "title": "'Think Twice’: Vikas Khemani Warns Investors Against Chasing Social Media-Driven Stock Narratives After Xerox’s Stock Rally",
+      "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/think-twice-vikas-khemani-warns-investors-against-chasing-social-media-driven-stock-narratives-after-xerox-s-stock-rally-12511317#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 12:42:55 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "publishedAt": "Fri, 25 Dec 2026 14:08:23 +0530"
     },
     {
-      "title": "OTT Releases This Weekend: Harry Potter, Mission: Cross 2, Haiwaan And More; Movies, Series To Watch",
+      "title": "AI will reshape IT services, not make them disappear: Anand Mahindra",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/ott-releases-this-week-harry-potter-mission-cross-2-haiwaan-and-more-movies-series-to-watch-12511364#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 12:40:24 +0530"
+      "link": "https://www.business-standard.com/companies/news/anand-mahindra-new-year-letter-2027-ai-it-services-electric-vehicles-126122500305_1.html",
+      "publishedAt": "Fri, 25 Dec 2026 13:50:00 +0530"
     },
     {
-      "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+      "title": "Srinagar Airport Suspends Scheduled Flight Operations Amid Adverse Weather",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/eqt-backed-ai-services-firm-straive-files-for-3-000-crore-ipo-in-india-126122500181_1.html",
-      "publishedAt": "Fri, 25 Dec 2026 12:39:58 +0530"
+      "link": "https://www.ndtvprofit.com/india/srinagar-airport-suspends-scheduled-flight-operations-amid-adverse-weather-12511482#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 13:48:44 +0530"
     },
     {
-      "title": "EQT-Backed Straive Files DRHP For Rs 3,000 Crore IPO, Existing Investors To Sell Shares",
+      "title": "AI vs IT Services: Anand Mahindra Says India’s Biggest Opportunity Is Yet To Come",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/eqt-backed-straive-plans-rs-3-000-crore-india-ipo-existing-investors-to-sell-shares-ipo-today-ipo-market-12511296#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 12:30:26 +0530"
+      "link": "https://www.ndtvprofit.com/economy/ai-vs-it-services-anand-mahindra-says-india-s-biggest-opportunity-is-yet-to-come-12511528#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 13:47:22 +0530"
     },
     {
-      "title": "Budget 2027: Will A Tax Cut Fuel AC And Fridge Sales? Consumer Durables Stocks To Watch",
+      "title": "Grasim Industries Approves Rs 1,380 Crore NCD Issue To Asian Development Bank",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-will-a-tax-cut-fuel-ac-and-fridge-sales-consumer-durables-stocks-to-watch-12508924#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 12:28:14 +0530"
+      "link": "https://www.ndtvprofit.com/business/grasim-industries-approves-rs-1-380-crore-ncd-issue-to-asian-development-bank-12511393#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 13:45:12 +0530"
     },
     {
-      "title": "Travelling To Mysuru? Bengaluru Traffic Police Issue Advisory Amid Heavy Traffic",
+      "title": "SpiceJet Employees Write To Aviation Minister, Allege Financial Irregularities",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/travelling-to-mysuru-bengaluru-traffic-police-issue-advisory-amid-heavy-traffic-12511293#publisher=newsstand",
-      "publishedAt": "Fri, 25 Dec 2026 12:25:51 +0530"
+      "link": "https://www.ndtvprofit.com/markets/spicejet-employees-write-to-aviation-minister-allege-financial-irregularities-12511550#publisher=newsstand",
+      "publishedAt": "Fri, 25 Dec 2026 13:44:36 +0530"
     },
     {
       "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -179,16 +188,16 @@
       "publishedAt": "Thu, 24 Dec 2026 01:12:05 GMT"
     },
     {
-      "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
-    },
-    {
       "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
       "source": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVkpXZThDMlRLaHdBcmpabHkyYUNDcG5ybTdIWk5Ja0hxUnRfOXdsOFEyV2RKem1rNWxlei1lbXk1WVNfOWVxSmF0WU82bkxGcktZNkd3YnVybVJhY1VDVnpMZGNFMVZ1cDBoT3ZsUERWcFVUTlNhd1RwaXVzaGFva0hzNEZ3bEN3bm0wRXdvUnZXS19YdmJxb2x1SlREbXFKdzBHTTh1SWxjeWRGVVB4c00xZ0VKb1k1S3NUVlN0aGRkd2FMR3NFQmRSVlF6ZHllbUI5Q2pVX0FoaXpOUTQ4X21nX3NZb3BhX3RSbno1WkdjX3JXaXlkREhn0gH_AUFVX3lxTFAwWEpoM1Q2RDJxZlZqcmdTWS1vZTN2X0tEUzUwTmtSZi1VU3ZLTkMwcERqUUdvQkJsTWdCZTRObXk5TDdFXy11MmZLYXdEREt3TGVRS2JpTDVZTWE1cTNpaThVQ041eHRldXZTbE9nOUJ2LXltRTFjS3FnLXVGajZ2S2lENFplVG51djhKYWRRVkllZm1vWS1xM29TYndBZkI3eHB0cVFCcUpYYUZrS0dzSmxRSE16UmlZNnZNYzIyYWpucDVsT3VCVEd5N0tkRGlsYmdhWVlCMXBoYVl1d1A5ekxMMzRkWUE3MTN1bXI2Q2VSOHJkVHBSUUJsWGg1MA?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 10:33:47 GMT"
+    },
+    {
+      "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
     },
     {
       "title": "Stock Market Today Highlights: Markets close in red; Sensex down 786 points, Nifty below 25,300 - The Times of India",
@@ -215,12 +224,6 @@
       "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
     },
     {
-      "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 07:57:04 GMT"
-    },
-    {
       "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
@@ -231,6 +234,12 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
   ]
 }
