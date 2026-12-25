@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading session: Markets snapped second-day slide as Sensex gained 134 points amid falling crude oil prices",
+  "headline": "On last trading session, Sensex tumbled 786 points while Nifty dropped below 25,300 dragged by IT and FMCG",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "Crude oil prices saw a sharp fall, helping markets snap a two-day slide.",
-    "Government extended the full-capacity mandate for Tata Power's Mundra plant till May.",
-    "Cabinet approved a revamped model bilateral investment treaty to boost foreign investment.",
-    "Oil industry bodies requested the removal of windfall tax on fuel exports."
+    "FMCG, IT, and realty stocks experienced heavy selling pressure during the last trading session.",
+    "Broader market sentiment turned weak with significantly more losers than gainers across exchanges.",
+    "Oil industry players sought the removal of windfall taxes on fuel exports, highlighting sector challenges.",
+    "Investors maintained caution amid macroeconomic updates and upcoming global policy signals."
   ],
   "whatHappening": [
-    "Sensex gained 134 points in the last trading session amid lower crude oil prices.",
-    "CareEdge Ratings highlighted that OMCs face a ₹1.4 lakh crore funding requirement in FY27.",
-    "GST Amendment Bill introduced key measures for MSMEs and exporters including faster refunds.",
-    "Bank of Baroda denied fresh data leak allegations following a hacker's claim of a 5TB breach."
+    "Government extended the full-capacity operational mandate for Tata Power's Mundra power plant till May.",
+    "Bank of Baroda formally denied claims regarding a fresh 5TB data breach following hacker allegations.",
+    "The Cabinet approved a revamped model bilateral investment treaty aimed at driving foreign investment.",
+    "GST Amendment Bill introduced measures offering faster refunds and enhanced capital flow for MSMEs and exporters."
   ],
   "stocksInNews": [
     {
@@ -24,7 +24,7 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        0
+        2
       ]
     },
     {
@@ -32,7 +32,7 @@
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        3
+        5
       ]
     },
     {
@@ -59,21 +59,15 @@
       "articleIds": [
         17
       ]
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        18
-      ]
     }
   ],
-  "summary": "Markets snapped a two-day slide in the last trading session with the Sensex rising 134 points due to falling crude oil prices. Tata Power made headlines after the government extended its Mundra plant full-capacity mandate until May. The Indian stock market is closed today for the weekend and will reopen on Monday, 28 December.",
-  "updatedAt": "2026-12-25T19:01:46.206Z",
+  "summary": "Indian equity markets are closed today for the weekend and will resume trading on Monday, 28 December 2026. On the last trading session, Sensex lost 786 points and Nifty slipped below 25,300 due to broad-based sector drag. Major corporate highlights include full-capacity mandate extensions for Tata Power and data leak denials by Bank of Baroda.",
+  "updatedAt": "2026-12-25T20:01:48.155Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-26",
   "articleKeys": [
+    "rahman eyes delhi visit to mend ties hasina plans return to bangladesh",
+    "ai will be central to how flipkart works interim ceo thiagarajan to staff",
     "govt extends fullcapacity mandate for tata powers mundra plant till may",
     "cabinet approves revamped model bilateral investment treaty to boost foreign investment",
     "eetha box office collection day 22 shraddha kapoors film remains steady mints this amount",
@@ -82,8 +76,6 @@
     "faster refunds more capital five big wins for msmes exporters with new gst amendment bill",
     "gold and silver rate updates on december 25 check citywise 18k 24k 22k gold prices in jodhpur mysore raipur more",
     "ramayana box office collection day 51 slowdown continues amid ott and kings release",
-    "omcs stare at 14 lakh crore funding need in fy27 as oil volatility capex boost debt careedge ratings",
-    "markets snap secondday slide amid sharp fall in crude oil prices sensex up 134 points",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
@@ -96,6 +88,18 @@
     "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
+    {
+      "title": "Rahman eyes Delhi visit to mend ties; Hasina plans return to Bangladesh",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/external-affairs-defence-security/news/rahman-eyes-delhi-visit-to-mend-ties-hasina-plans-return-to-bangladesh-126122500723_1.html",
+      "publishedAt": "Sat, 26 Dec 2026 00:31:22 +0530"
+    },
+    {
+      "title": "AI will be central to how Flipkart works: Interim CEO Thiagarajan to staff",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html",
+      "publishedAt": "Sat, 26 Dec 2026 00:31:09 +0530"
+    },
     {
       "title": "Govt extends full-capacity mandate for Tata Power's Mundra plant till May",
       "source": "Zerodha Pulse",
@@ -143,18 +147,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-51-slowdown-continues-amid-ott-and-king-s-release-12513228#publisher=newsstand",
       "publishedAt": "Fri, 25 Dec 2026 22:50:28 +0530"
-    },
-    {
-      "title": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece",
-      "publishedAt": "Fri, 25 Dec 2026 22:37:05 +0530"
-    },
-    {
-      "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
-      "publishedAt": "Fri, 25 Dec 2026 22:31:34 +0530"
     },
     {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
