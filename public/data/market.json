@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex tumbled over 780 points while Nifty slipped below 25,300 dragged by IT and FMCG",
+  "headline": "On last trading day, Sensex dropped 786 points and Nifty closed below 25,300 following broad-based selling.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,18 +7,26 @@
     "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "Indian stock market is closed today, 25 December 2026, for an NSE trading holiday.",
-    "In the previous trading session on December 24, Sensex dropped 786 to 840 points due to selling pressure.",
-    "Nifty shed 246 points to close below the key 25,300 level in the last session.",
-    "FMCG, IT, and realty stocks led the drag during the previous trading day."
+    "Indian equity markets are closed on 25 December 2026 on account of an NSE trading holiday.",
+    "In the previous session on 24 December, Sensex crashed over 780 points amid heavy market sell-off.",
+    "FMCG, IT, and realty stocks dragged benchmark indices below critical support levels.",
+    "Broader market weakness persisted in the last trading session with decliners outnumbering advancers."
   ],
   "whatHappening": [
-    "Market trading remains shut today for Christmas and will resume on Monday, December 28.",
-    "EQT-backed AI services firm Straive filed DRHP for a ₹3,000 crore IPO in India.",
-    "CDSL and NSDL expanded consolidated account statements (CAS) to include bank deposit details.",
-    "Auto sales surged 19% in December for major automakers, though analysts highlight rural demand concerns."
+    "EQT-backed AI firm Straive filed a DRHP for a ₹3,000 crore initial public offering.",
+    "Auto sales surged 19% in December, though analysts noted ongoing concerns around rural demand.",
+    "CDSL and NSDL expanded consolidated account statements to feature bank deposit details.",
+    "Chief Economic Adviser emphasized that digital governance should reduce business setup costs."
   ],
   "stocksInNews": [
+    {
+      "symbol": "CDSL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        2
+      ]
+    },
     {
       "symbol": "HEROMOTOCO",
       "sentiment": "Neutral",
@@ -52,15 +60,7 @@
       ]
     },
     {
-      "symbol": "CDSL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "HUL",
+      "symbol": "HINDUNILVR",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -68,25 +68,25 @@
       ]
     },
     {
-      "symbol": "SBILIFE",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 2/6 sources",
-      "articleIds": [
-        17,
-        18
-      ]
-    },
-    {
       "symbol": "ASIANPAINT",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        17
+        18
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        18,
+        19
       ]
     }
   ],
-  "summary": "The Indian stock market is closed today, 25 December 2026, due to an NSE holiday and will reopen on Monday, 28 December. On the last trading session (December 24), benchmarks fell sharply with the Sensex dropping over 780 points and Nifty sliding below 25,300 dragged by IT, FMCG, and realty shares. Key highlights include Straive filing for a ₹3,000 crore IPO and auto major sales surging 19% in December.",
-  "updatedAt": "2026-12-25T09:32:20.890Z",
+  "summary": "Markets are closed today, 25 December, for an NSE trading holiday and will reopen on Monday, 28 December. In the previous trading session, benchmark indices suffered steep losses as Sensex fell 786 points to close below key levels. Primary market action continues as Straive filed DRHP for a ₹3,000 crore IPO.",
+  "updatedAt": "2026-12-25T09:45:26.170Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-25",
   "articleKeys": [
@@ -107,9 +107,9 @@
     "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "why is market down today sensex crashes 1100 points nifty 50 nears 25300 3 reasons for big fall in share bazaar livemint",
     "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
-    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline"
   ],
   "articles": [
     {
@@ -215,6 +215,12 @@
       "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
     },
     {
+      "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 07:57:04 GMT"
+    },
+    {
       "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
@@ -225,12 +231,6 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
   ]
 }
