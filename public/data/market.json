@@ -1,26 +1,34 @@
 {
-  "headline": "Last session: Sensex tumbles over 780 points while Nifty falls below 25,300 dragged by IT and FMCG",
+  "headline": "Last session: Sensex tumbled 840 points as FMCG and IT stocks dragged the Nifty below 25,300",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December 2026"
+    "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "FMCG, IT, and realty stocks dragged benchmark indices lower during the last trading session.",
-    "Broad market sell-off saw more losers than gainers across the market.",
-    "Profit-booking and volatility weighed on investor sentiment ahead of the weekend.",
-    "Cautious trading persisted following sharp swings in earlier sessions."
+    "Sensex tumbled 840 points in the last session as indices faced heavy selling pressure",
+    "FMCG, IT, and realty sectors were the primary laggards dragging the market lower",
+    "The broader market saw more losers than gainers, reflecting weak investor sentiment",
+    "Profit-booking and F&O volatility weighed on the benchmarks during the session"
   ],
   "whatHappening": [
-    "On the last trading day (Dec 24), Sensex dropped between 786 and 840 points.",
-    "Nifty 50 closed below the key 25,300 level in the previous session.",
-    "In prior sessions, HUL gained up to 3% on Dec 23, while SBI Life and Asian Paints fell 2% on Dec 22.",
-    "Global emerging market equities saw support from a US-China trade truce."
+    "A US-China trade truce has provided a positive lift to emerging market stocks globally",
+    "Tata Trusts are expanding their court challenge in the ongoing Tata Sons governance battle",
+    "Discussions for Budget 2027 have begun regarding potential sin tax increases on cigarettes and alcohol",
+    "Major infrastructure projects completed in 2026 have transformed travel and living standards across India"
   ],
   "stocksInNews": [
     {
-      "symbol": "HINDUNILVR",
+      "symbol": "HUL",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        14
+      ]
+    },
+    {
+      "symbol": "ETERNAL",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -42,26 +50,34 @@
       "articleIds": [
         17
       ]
+    },
+    {
+      "symbol": "TATASONS",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        4
+      ]
     }
   ],
-  "summary": "Indian stock markets remain closed today due to the weekend and will reopen on Monday, 28 December 2026.\nIn the last trading session on December 24, benchmark indices tumbled significantly, with Sensex losing over 780 points and Nifty falling below 25,300.\nFMCG, IT, and realty sectors led the losses, resulting in a weak broader market performance.",
-  "updatedAt": "2026-12-26T04:01:58.309Z",
+  "summary": "The Indian stock market is closed today for the weekend and will reopen on Monday, December 28. In the last trading session, the Sensex dropped 840 points due to weakness in IT and FMCG sectors. Global sentiment is currently supported by a trade truce between the US and China.",
+  "updatedAt": "2026-12-26T05:01:54.708Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-26",
   "articleKeys": [
+    "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india",
+    "india in 2026 15 major infrastructure projects that changed how people travel and live",
+    "budget 2027 will cigarettes alcohol cost more whats next for sin taxes",
+    "nta introduces lifetime registration system for exams check all the details",
     "tata trusts seek to expand court challenge in tata sons governance battle",
     "new harry potter series jk rowling says her family gave hbos show a 1010",
     "maldives christmas ban us criticises move warns its citizens",
     "mumbai university acts against 3 moderators over bcom result errors over 170 students get zero marks",
     "uschina trade truce lifts emerging market stocks",
     "pakistan cancels al jazeeras office permits after row over militant attack coverage",
-    "fastag traffic rules challans and driving licences 10 major changes that affected indian motorists in 2026",
-    "a year of market shocks leaves wall street split on 2027 trades",
-    "aakasamlo oka tara ott release plot cast where to watch dulquer salmaans film",
-    "eetha box office collection day 22 with 100 jump shraddha kapoors film crosses rs 175 crore mark",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
-    "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
+    "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
     "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
     "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
@@ -71,6 +87,30 @@
     "stock market highlights december 1 sensex drops 537 pts nifty closes at 25893 as profitbooking and fo volatility weigh on markets businessline"
   ],
   "articles": [
+    {
+      "title": "Avengers: Doomsday Box Office Collection Day 9: Marvel Film Sees 51% Jump, Nears Rs 450 Crore In India",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-box-office-collection-day-9-marvel-film-sees-51-jump-nears-rs-450-crore-in-india-12513778#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 09:28:30 +0530"
+    },
+    {
+      "title": "India In 2026: 15 Major Infrastructure Projects That Changed How People Travel And Live",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/trending/india-in-2026-15-major-infrastructure-projects-that-changed-how-people-travel-and-live-12507860#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 09:18:38 +0530"
+    },
+    {
+      "title": "Budget 2027: Will Cigarettes, Alcohol Cost More? What's Next For Sin Taxes",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/budget-2027-will-cigarettes-alcohol-cost-more-whats-next-for-sin-taxes-12506750#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 09:06:26 +0530"
+    },
+    {
+      "title": "NTA Introduces Lifetime Registration System For Exams; Check All The Details",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/education/nta-introduces-lifetime-registration-system-for-exams-check-all-the-details-12513720#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 08:59:43 +0530"
+    },
     {
       "title": "Tata Trusts Seek To Expand Court Challenge In Tata Sons Governance Battle",
       "source": "Zerodha Pulse",
@@ -108,46 +148,22 @@
       "publishedAt": "Sat, 26 Dec 2026 08:36:05 +0530"
     },
     {
-      "title": "FASTag, Traffic Rules, Challans And Driving Licences: 10 Major Changes That Affected Indian Motorists In 2026",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/fastag-traffic-rules-challans-and-driving-licences-10-major-changes-that-affected-indian-motorists-in-2026-12507941#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:31:59 +0530"
-    },
-    {
-      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
-      "publishedAt": "Sat, 26 Dec 2026 08:29:32 +0530"
-    },
-    {
-      "title": "Aakasamlo Oka Tara OTT Release: Plot, Cast; Where To Watch Dulquer Salmaan's Film?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/aakasamlo-oka-tara-ott-release-date-plot-cast-when-and-where-to-watch-dulquer-salmaan-s-film-12504166#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:10:17 +0530"
-    },
-    {
-      "title": "Eetha Box Office Collection Day 22: With 100% Jump, Shraddha Kapoor's Film Crosses Rs 175 Crore Mark",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-22-with-100-jump-shraddha-kapoors-film-crosses-rs-175-crore-mark-12513632#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:03:18 +0530"
-    },
-    {
       "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
       "source": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVkpXZThDMlRLaHdBcmpabHkyYUNDcG5ybTdIWk5Ja0hxUnRfOXdsOFEyV2RKem1rNWxlei1lbXk1WVNfOWVxSmF0WU82bkxGcktZNkd3YnVybVJhY1VDVnpMZGNFMVZ1cDBoT3ZsUERWcFVUTlNhd1RwaXVzaGFva0hzNEZ3bEN3bm0wRXdvUnZXS19YdmJxb2x1SlREbXFKdzBHTTh1SWxjeWRGVVB4c00xZ0VKb1k1S3NUVlN0aGRkd2FMR3NFQmRSVlF6ZHllbUI5Q2pVX0FoaXpOUTQ4X21nX3NZb3BhX3RSbno1WkdjX3JXaXlkREhn0gH_AUFVX3lxTFAwWEpoM1Q2RDJxZlZqcmdTWS1vZTN2X0tEUzUwTmtSZi1VU3ZLTkMwcERqUUdvQkJsTWdCZTRObXk5TDdFXy11MmZLYXdEREt3TGVRS2JpTDVZTWE1cTNpaThVQ041eHRldXZTbE9nOUJ2LXltRTFjS3FnLXVGajZ2S2lENFplVG51djhKYWRRVkllZm1vWS1xM29TYndBZkI3eHB0cVFCcUpYYUZrS0dzSmxRSE16UmlZNnZNYzIyYWpucDVsT3VCVEd5N0tkRGlsYmdhWVlCMXBoYVl1d1A5ekxMMzRkWUE3MTN1bXI2Q2VSOHJkVHBSUUJsWGg1MA?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 10:33:47 GMT"
     },
     {
-      "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 01:12:05 GMT"
-    },
-    {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
+      "publishedAt": "Thu, 24 Dec 2026 01:12:05 GMT"
     },
     {
       "title": "Stock Market Today Highlights: Markets close in red; Sensex down 786 points, Nifty below 25,300 - The Times of India",
