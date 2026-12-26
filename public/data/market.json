@@ -1,34 +1,82 @@
 {
-  "headline": "Last session: Sensex tumbled 840 points as FMCG and IT stocks dragged the Nifty below 25,300",
+  "headline": "Last session: Sensex tumbles 840 points, Nifty falls below 25,300 dragged by IT and FMCG stocks",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December"
+    "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "Sensex tumbled 840 points in the last session as indices faced heavy selling pressure",
-    "FMCG, IT, and realty sectors were the primary laggards dragging the market lower",
-    "The broader market saw more losers than gainers, reflecting weak investor sentiment",
-    "Profit-booking and F&O volatility weighed on the benchmarks during the session"
+    "Heavy selling pressure dragged benchmark indices down in the last trading session on December 24.",
+    "FMCG, IT, and realty stocks led the sharp decline across the market.",
+    "Broader market sentiment turned weak with losers significantly outnumbering gainers.",
+    "Key blue-chip stocks like Infosys and HDFC Bank acted as major drags on the benchmark."
   ],
   "whatHappening": [
-    "A US-China trade truce has provided a positive lift to emerging market stocks globally",
-    "Tata Trusts are expanding their court challenge in the ongoing Tata Sons governance battle",
-    "Discussions for Budget 2027 have begun regarding potential sin tax increases on cigarettes and alcohol",
-    "Major infrastructure projects completed in 2026 have transformed travel and living standards across India"
+    "Bank of Maharashtra is in focus after a cyberattack prompted police to freeze Rs 20 crore across 12 states.",
+    "SpiceJet denied financial wrongdoing allegations, stating genuine grievances cannot justify false claims.",
+    "ixigo's deal to acquire Yatra is being analyzed for its potential performance deliverable.",
+    "Kirloskar Brothers announced innovation and sustainability commitments upon reaching its centenary."
   ],
   "stocksInNews": [
     {
-      "symbol": "HUL",
+      "symbol": "KIRLOSBROS",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        14
+        0
       ]
     },
     {
-      "symbol": "ETERNAL",
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "MAHABANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        5
+      ]
+    },
+    {
+      "symbol": "IXIGO",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "YATRA",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -50,31 +98,23 @@
       "articleIds": [
         17
       ]
-    },
-    {
-      "symbol": "TATASONS",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        4
-      ]
     }
   ],
-  "summary": "The Indian stock market is closed today for the weekend and will reopen on Monday, December 28. In the last trading session, the Sensex dropped 840 points due to weakness in IT and FMCG sectors. Global sentiment is currently supported by a trade truce between the US and China.",
-  "updatedAt": "2026-12-26T05:01:54.708Z",
+  "summary": "On the last trading day, Indian benchmark indices closed sharply lower as the Sensex dropped over 780 points and Nifty fell below 25,300.\nSelling pressure in IT, FMCG, and realty stocks drove the benchmark lower, with major heavyweights seeing notable declines.\nThe Indian stock market is closed today for the weekend and trading will resume on Monday, 28 December.",
+  "updatedAt": "2026-12-26T06:02:24.421Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-26",
   "articleKeys": [
-    "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india",
-    "india in 2026 15 major infrastructure projects that changed how people travel and live",
-    "budget 2027 will cigarettes alcohol cost more whats next for sin taxes",
-    "nta introduces lifetime registration system for exams check all the details",
-    "tata trusts seek to expand court challenge in tata sons governance battle",
-    "new harry potter series jk rowling says her family gave hbos show a 1010",
-    "maldives christmas ban us criticises move warns its citizens",
-    "mumbai university acts against 3 moderators over bcom result errors over 170 students get zero marks",
-    "uschina trade truce lifts emerging market stocks",
-    "pakistan cancels al jazeeras office permits after row over militant attack coverage",
+    "at 100 kirloskar brothers commits to innovations sustainability",
+    "spicejet rejects allegations of financial wrongdoing says genuine grievances cant justify false claims",
+    "red alert heavy snowfall likely in himachals lahaulspiti kinnaur",
+    "worst nifty losers of 2026 infosys hdfc bank 8 others that dragged the benchmark lower see full list",
+    "reality box office collection day 1 kiran abbavaram film makes strong christmas debut mints this amount",
+    "bank of maharashtra cyberattack police freeze rs 20 crore probe spreads to 12 states",
+    "ixigos yatra acquisition can the deal deliver on its promise",
+    "srinagar airport flight operations suspended due to snowfall what should passengers do",
+    "h1b approvals amazon tops list with 6000 new petitions check other companies",
+    "dune part three box office collection day 8 denis villeneuve film sees 75 jump on christmas check earnings",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
@@ -88,64 +128,64 @@
   ],
   "articles": [
     {
-      "title": "Avengers: Doomsday Box Office Collection Day 9: Marvel Film Sees 51% Jump, Nears Rs 450 Crore In India",
+      "title": "At 100, Kirloskar Brothers commits to innovations, sustainability",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-box-office-collection-day-9-marvel-film-sees-51-jump-nears-rs-450-crore-in-india-12513778#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 09:28:30 +0530"
+      "link": "https://www.thehindu.com/business/at-100-kirloskar-brothers-commits-to-innovations-sustainability/article71856951.ece",
+      "publishedAt": "Sat, 26 Dec 2026 10:44:41 +0530"
     },
     {
-      "title": "India In 2026: 15 Major Infrastructure Projects That Changed How People Travel And Live",
+      "title": "SpiceJet Rejects Allegations Of Financial Wrongdoing, Says Genuine Grievances Can't Justify False Claims",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/india-in-2026-15-major-infrastructure-projects-that-changed-how-people-travel-and-live-12507860#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 09:18:38 +0530"
+      "link": "https://www.ndtvprofit.com/markets/spicejet-employees-write-to-aviation-minister-allege-financial-irregularities-12511550#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:36:34 +0530"
     },
     {
-      "title": "Budget 2027: Will Cigarettes, Alcohol Cost More? What's Next For Sin Taxes",
+      "title": "Red Alert: Heavy Snowfall Likely In Himachal’s Lahaul-Spiti, Kinnaur",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-will-cigarettes-alcohol-cost-more-whats-next-for-sin-taxes-12506750#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 09:06:26 +0530"
+      "link": "https://www.ndtvprofit.com/india/red-alert-heavy-snowfall-likely-in-himachal-s-lahaul-spiti-kinnaur-12513854#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:33:13 +0530"
     },
     {
-      "title": "NTA Introduces Lifetime Registration System For Exams; Check All The Details",
+      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/nta-introduces-lifetime-registration-system-for-exams-check-all-the-details-12513720#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:59:43 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "publishedAt": "Sat, 26 Dec 2026 10:22:06 +0530"
     },
     {
-      "title": "Tata Trusts Seek To Expand Court Challenge In Tata Sons Governance Battle",
+      "title": "Reality Box Office Collection Day 1: Kiran Abbavaram Film Makes Strong Christmas Debut, Mints This Amount",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/tata-trusts-seeks-to-expand-court-challenge-in-tata-sons-governance-battle-12513692#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:55:51 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-1-kiran-abbavaram-film-makes-strong-christmas-debut-check-friday-earnings-12513894#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:20:48 +0530"
     },
     {
-      "title": "New Harry Potter Series: J.K. Rowling Says Her Family Gave HBO's Show A 10/10",
+      "title": "Bank Of Maharashtra Cyberattack: Police Freeze Rs 20 Crore, Probe Spreads To 12 States",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/new-harry-potter-series-j-k-rowling-says-her-family-gave-hbos-show-a-10-10-12513701#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:48:34 +0530"
+      "link": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyberattack-police-freeze-rs-20-crore-probe-spreads-to-12-states-12513882#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:15:04 +0530"
     },
     {
-      "title": "Maldives Christmas Ban: US Criticises Move, Warns Its Citizens",
+      "title": "ixigo's Yatra Acquisition: Can The Deal Deliver On Its Promise?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/maldives-christmas-ban-us-criticises-move-warns-its-citizens-12513646#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:45:42 +0530"
+      "link": "https://www.ndtvprofit.com/business/opinion-ixigo-yatra-acquisition-can-the-deal-deliver-on-its-promise-12513859#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:10:23 +0530"
     },
     {
-      "title": "Mumbai University Acts Against 3 Moderators Over BCom Result Errors; Over 170 Students Get Zero Marks",
+      "title": "Srinagar Airport Flight Operations Suspended Due To Snowfall | What Should Passengers Do?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/mumbai-university-acts-against-3-moderators-over-b-com-result-errors-over-170-students-get-zero-marks-12513579#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:40:37 +0530"
+      "link": "https://www.ndtvprofit.com/india/srinagar-airport-flight-operations-suspended-due-to-snowfall-what-should-passengers-do-12513826#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:07:20 +0530"
     },
     {
-      "title": "US-China trade truce lifts emerging market stocks",
+      "title": "H-1B Approvals: Amazon Tops List With 6,000 New Petitions, Check Other Companies",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-      "publishedAt": "Sat, 26 Dec 2026 08:38:11 +0530"
+      "link": "https://www.ndtvprofit.com/business/h-1b-approvals-amazon-tops-list-with-6-000-new-petitions-check-other-companies-12513861#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 10:04:57 +0530"
     },
     {
-      "title": "Pakistan Cancels Al Jazeera's Office Permits After Row Over Militant Attack Coverage",
+      "title": "Dune: Part Three Box Office Collection Day 8: Denis Villeneuve Film Sees 75% Jump On Christmas, Check Earnings",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/pakistan-cancels-al-jazeeras-office-permits-after-row-over-militant-attack-coverage-12513683#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 08:36:05 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/dune-part-three-box-office-collection-day-8-denis-villeneuve-film-sees-75-jump-on-christmas-check-friday-earnings-12513833#publisher=newsstand",
+      "publishedAt": "Sat, 26 Dec 2026 09:52:15 +0530"
     },
     {
       "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
