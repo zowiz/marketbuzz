@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Sensex dropped 786 points as Nifty slipped below 25,300 amid broad market decline",
+  "headline": "Last session: Sensex dropped 786 points, Nifty fell below 25,300 dragged by FMCG and IT stocks.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "FMCG, IT, and realty stocks dragged market sentiment during the last trading session.",
-    "Broad-based selling pressure resulted in significantly more losers than gainers in the market.",
-    "Investors locked in gains leading to profit-booking across key sectoral benchmarks.",
-    "Cautious trading prevailed ahead of key global market cues and macroeconomic updates."
+    "In the last trading session on December 24, Indian benchmark indices fell sharply with Sensex tumbling over 780 points.",
+    "FMCG, IT, and realty stocks dragged the market benchmarks lower.",
+    "The broader market saw more losers than gainers during the last session.",
+    "Indian equity markets are closed today, December 26, for the weekend."
   ],
   "whatHappening": [
-    "Government extended the full-capacity mandate for Tata Power's Mundra power plant until May.",
-    "Bank of Baroda officially denied reports of a fresh data leak following hacker claims of a 5TB breach.",
-    "The Indian oil industry urged the government to remove the windfall tax imposed on fuel exports.",
-    "Cabinet approved a revamped model bilateral investment treaty aimed at boosting foreign investment."
+    "Government extended full-capacity mandate for Tata Power's Mundra plant till May.",
+    "Bank of Baroda denied fresh data leak claims following reports of a 5TB breach.",
+    "Oil industry requested the removal of windfall taxes on fuel exports.",
+    "Cabinet approved a revamped model bilateral investment treaty to boost foreign investment."
   ],
   "stocksInNews": [
     {
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "symbol": "SBILIFE",
+      "symbol": "ASIANPAINT",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
@@ -44,16 +44,25 @@
       ]
     },
     {
-      "symbol": "ASIANPAINT",
-      "sentiment": "Negative",
+      "symbol": "SBILIFE",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 2/6 sources",
+      "articleIds": [
+        16,
+        18
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        16
+        18
       ]
     }
   ],
-  "summary": "Indian equity markets are closed today for the weekend and will resume trading on Monday, 28 December. In the previous trading session, benchmark indices faced steep declines as Sensex fell over 780 points and Nifty closed below 25,300. Key corporate highlights include Tata Power's Mundra plant mandate extension and Bank of Baroda's denial of data breach claims.",
-  "updatedAt": "2026-12-26T01:01:47.953Z",
+  "summary": "Indian stock markets are closed today for the weekend and will reopen on Monday, 28 December. On the last trading session on December 24, Sensex dropped 786 points while Nifty slid below 25,300. FMCG, IT, and realty stocks led the market decline.",
+  "updatedAt": "2026-12-26T01:33:12.418Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-26",
   "articleKeys": [
@@ -75,8 +84,8 @@
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
     "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
-    "stock market highlights december 1 sensex drops 537 pts nifty closes at 25893 as profitbooking and fo volatility weigh on markets businessline"
+    "stock market today highlights december 15 sensex closes 140 pts down nifty at 25900 as fmcg it banks drag sun pharma sbi life top gainers businessline",
+    "stock market outlook today 18 decsensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
   ],
   "articles": [
     {
@@ -188,16 +197,16 @@
       "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
+      "title": "Stock Market Today Highlights December 15: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFc0M0Z2dmc1MVVTbnlrOE1kV2xRa2Z3amI5bkFVNlBXbUtncTlnUk1Ud1hUNTIwMzZrcUtvME9TaWpaa0h0TENONXVQRkxoeXdGOXhPYVdQclhhMi1LWkpxS3otUl9HUnRmM2p3TVV6THFmcW1QWE9SbGtzMGZEUHd3NHFSQjhEdG1PRW9mWk5uYzVxVUstekhHaWRtMTA3aUVkOG81clhkOXBnMHNjTVRFVzVwR0V0Tm10aHRKZHc4ZUhpVzJ30gHOAUFVX3lxTFAxZXlsZ3E5ZjZIajlDV0doVUlHVWRvWm5WYWo1SEFPUkR2bEFaQlgwaHpPcVZ5N3M5WUI3SUxuQkEybHFCWXoxMUVRbkhBdDkwZjF0VXhhUTBGSklRRHFDZEthSExITXBaRXNscGlfR2JtV1NOeDVVd3k2YVIwSE9OakJCejhxN3NMYm5pQmtoMEs5YW1fZkYxQ3NLZlJ4MWZVTU1MOUhmWUJBTERJT0t2UVVaMUwwcFlqcmd6endKbXlrb1RaZzNjOGRlUUhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXU4SS1kRHpwa0FGdkdsbC1jUDBpVGl3YUdLLS1SM1owcTE0MjJOQzFGbmNTbjd0UGV3cWY4MFd1R1lyWTJmZTZKeUJrY0g0ZEJabTNyREdWTDJSNHVyb29mSldWSTNkLXJ6bHdSNGI3R1ctTDY4YlE1V0VtZWU2aDFDTkczU3FvVjZMYS1TTXEyOFJDQURPaVREeGZqbFlJVW1BeXBHUFZHdVY2V0J0VHc5Sk11R3Fld1hzaWRNXzBBazhROHfSAcwBQVVfeXFMTUphOW9pYUt6WUZ6TDBVai1sR3pKU0lRR05iZi1vVENxS1Z5VEhzMW54U1JJLVhsQ0lVdDlkbXROLWxwOFNqb1hudUk4cWRMWFFncC1Td0RIMFY1SndlNUhQSUtjYmNRSVgyUHdDTTdZaHAxcE05TDFXTldwX2FBajhVN0xRTWJPZ05zdmRXZDkxYXdOa0xVR2d1SThYeTBxNTNuSFhZb1pkdkFFZ3RvWllWZFY5d3V1YVZDMjFLdUFVQUNrRmpHNEE4TG9x?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT"
+      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 01:06:21 GMT"
     }
   ]
 }
