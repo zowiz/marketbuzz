@@ -1,84 +1,76 @@
 {
-  "headline": "On last trading day, Sensex tumbled 786 points and Nifty fell below 25,300 as FMCG stocks dragged",
+  "headline": "On last trading day, markets faced pressure from ₹1 trillion FPI outflows while eyeing 2027 recovery.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December 2026"
+    "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "FMCG, IT, and realty stocks faced significant selling pressure during the last session",
-    "Profit-booking and F&O volatility weighed heavily on market benchmarks",
-    "Investors remained cautious ahead of global economic cues and US Fed decisions",
-    "Concerns over oil prices and foreign investors' trading activity influenced market sentiment"
+    "Foreign Portfolio Investors (FPIs) have pulled out ₹1 trillion from Indian equities recently.",
+    "The pharma industry is preparing for a high-value leap in 2027 to counter global headwinds.",
+    "Oil prices and foreign investor trading activity are expected to be primary market drivers this week.",
+    "CII is seeking tax reforms and time-bound disposal of appeals in the upcoming budget cycles."
   ],
   "whatHappening": [
-    "The Sensex dropped 786 points while Nifty 50 closed below the 25,300 mark on December 24",
-    "CII has proposed tax reforms and changes to TDS rates for the upcoming FY28 budget",
-    "Luxury hotel brands like The Leela and Radisson are expanding their presence in domestic and global markets",
-    "Authorities arrested a couple in Pune in connection with a cyberfraud case involving Bank of Maharashtra"
+    "FPI inflows are projected to potentially return to the Indian market by 2027.",
+    "HLV Ltd (Leela) is expanding its luxury hospitality footprint with a debut in Dubai.",
+    "Bank of Maharashtra is under scrutiny following arrests in a cyberfraud case involving seized cash and cards.",
+    "The mobile retail sector is facing uncertainty regarding job security and investments at Realme."
   ],
   "stocksInNews": [
     {
       "symbol": "MAHABANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        0
+        3
       ]
     },
     {
-      "symbol": "SBILIFE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        14
-      ]
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        14
-      ]
-    },
-    {
-      "symbol": "HINDUNILVR",
+      "symbol": "HLV",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        16
+        7
       ]
     }
   ],
-  "summary": "The Indian stock market ended the last session on a weak note, with the Sensex falling over 780 points amid broad-based selling. While some FMCG stocks like HUL saw gains earlier in the week, the overall market was dragged down by sectoral losses in IT and Realty. Markets are currently closed for the weekend and will resume trading on Monday.",
-  "updatedAt": "2026-12-27T07:01:48.742Z",
+  "summary": "The Indian market is currently closed for the weekend following a period of significant FPI outflows totaling ₹1 trillion. Investors are looking toward 2027 for a recovery in foreign investment and growth in the pharmaceutical and luxury hospitality sectors. Key focus remains on upcoming budget proposals and global oil price movements.",
+  "updatedAt": "2026-12-27T08:01:40.603Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-27",
   "articleKeys": [
+    "realme super agents flag uncertainty over 17k jobs investments aimra",
+    "pharma industry eyes highvalue leap in 2027 amid global headwinds",
+    "fpis pull out 1 trillion from indian equities inflows may return in 2027",
     "bank of maharashtra cyberfraud couple arrested in pune cash bank cards seized in raids",
     "cii seeks timebound disposal of tax appeals 2 tds rates in fy28 budget",
     "radisson bets on weddings mice as india emerges as global travel market",
     "spacex to give two shares to every eligible american child whose investment account was activated after initial distribution",
     "leela charts global push with dubai debut bets on domestic luxury travel",
     "i literally died twice jk rowlings if only reply draws flak",
-    "oil prices foreign investors trading activity may drive markets this week",
-    "daalchini targets 1000 cr revenue plans expansion across smaller cities",
-    "budget 2027 80c is now section 123 and experts want its rs 15 lakh limit doubled after 12 years",
-    "aidriven cyberattacks hit chinas payment firms on christmas eve",
-    "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
-    "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
-    "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
-    "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
-    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
-    "stock market highlights sensex settles 134 pts higher post cas nifty above 25500 eternal hul rise up to 3 the economic times",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
-    "stock market highlights december 1 sensex drops 537 pts nifty closes at 25893 as profitbooking and fo volatility weigh on markets businessline",
-    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
+    "oil prices foreign investors trading activity may drive markets this week"
   ],
   "articles": [
+    {
+      "title": "Realme super agents flag uncertainty over 17K jobs, investments: AIMRA",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/realme-super-agents-flag-uncertainty-over-17k-jobs-investments-aimra-126122700213_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 12:59:50 +0530"
+    },
+    {
+      "title": "Pharma industry eyes high-value leap in 2027 amid global headwinds",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/industry/news/pharma-industry-eyes-high-value-leap-in-2027-amid-global-headwinds-126122700174_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 12:18:59 +0530"
+    },
+    {
+      "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 12:07:40 +0530"
+    },
     {
       "title": "Bank of Maharashtra Cyberfraud: Couple Arrested In Pune; Cash, Bank Cards Seized In Raids",
       "source": "Zerodha Pulse",
@@ -120,84 +112,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
       "publishedAt": "Sun, 27 Dec 2026 11:10:15 +0530"
-    },
-    {
-      "title": "Daalchini targets ₹1,000 cr revenue, plans expansion across smaller cities",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/daalchini-targets-1-000-cr-revenue-plans-expansion-across-smaller-cities-126122700159_1.html",
-      "publishedAt": "Sun, 27 Dec 2026 11:09:45 +0530"
-    },
-    {
-      "title": "Budget 2027: 80C Is Now 'Section 123', And Experts Want Its Rs 1.5 Lakh Limit Doubled After 12 Years",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-80c-is-now-section-123-and-experts-want-its-rs-1-5-lakh-limit-doubled-after-12-years-12507173#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:55:35 +0530"
-    },
-    {
-      "title": "AI-driven cyberattacks hit China's payment firms on Christmas Eve",
-      "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
-      "publishedAt": "Sun, 27 Dec 2026 10:54:23 +0530"
-    },
-    {
-      "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex tumbles 840 points, Nifty falls below 25,300; FMCG, IT and realty stocks drag - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVkpXZThDMlRLaHdBcmpabHkyYUNDcG5ybTdIWk5Ja0hxUnRfOXdsOFEyV2RKem1rNWxlei1lbXk1WVNfOWVxSmF0WU82bkxGcktZNkd3YnVybVJhY1VDVnpMZGNFMVZ1cDBoT3ZsUERWcFVUTlNhd1RwaXVzaGFva0hzNEZ3bEN3bm0wRXdvUnZXS19YdmJxb2x1SlREbXFKdzBHTTh1SWxjeWRGVVB4c00xZ0VKb1k1S3NUVlN0aGRkd2FMR3NFQmRSVlF6ZHllbUI5Q2pVX0FoaXpOUTQ4X21nX3NZb3BhX3RSbno1WkdjX3JXaXlkREhn0gH_AUFVX3lxTFAwWEpoM1Q2RDJxZlZqcmdTWS1vZTN2X0tEUzUwTmtSZi1VU3ZLTkMwcERqUUdvQkJsTWdCZTRObXk5TDdFXy11MmZLYXdEREt3TGVRS2JpTDVZTWE1cTNpaThVQ041eHRldXZTbE9nOUJ2LXltRTFjS3FnLXVGajZ2S2lENFplVG51djhKYWRRVkllZm1vWS1xM29TYndBZkI3eHB0cVFCcUpYYUZrS0dzSmxRSE16UmlZNnZNYzIyYWpucDVsT3VCVEd5N0tkRGlsYmdhWVlCMXBoYVl1d1A5ekxMMzRkWUE3MTN1bXI2Q2VSOHJkVHBSUUJsWGg1MA?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 10:33:47 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: Markets close in red; Sensex down 786 points, Nifty below 25,300 - The Times of India",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQRkRaTE5FdVRXdVUwamRGMlA4ZHNNSHN1Qnh3YWptZ0RBVTA2ZXVyMFBENHl0cjVaVkRmTzk4bTluYUhzeUttQkRoMmQ3aVVVM20zaUIwQl9wbGFwUGpUaTBqdUg4UG9OalE1VEhTbXEzV0tXTDJaUlEtVGZoMWExSXlHS2ljNU5JbTZPRjJNaV94QzZsOUROdDhmMkNidmNpcU5VMElOdkltNnFSN25fWS1KbFpkcmcyMWl5ZjI4YldtSUlpcGhIYW12NjUxTGVRME5ENTZLVVFHTkdjem9NUzRLUDBMNTIzSm5XbjFnQ3djV0JOQVg1Qm1ydEhKYTNuSWdacGw0amozbWVrVHk0QUNHaGNkZVA3aVN0SGdVY18yRXBvWE9RcEktQ3d2cHRsRlBRTVFB0gG7AkFVX3lxTE95bUwzMVlzQ3hpNTdYMGdjNjN2LU5lOTZHWThObnF4LVJoMmtfWnFnYlNJY2lIUnVxbE51NW5hU2tUSWd0QlFjZ1FueGVvWnhINjBoclJ3RFljdVR0aGhTeDNhbW5XUjRpNG1vUFhlR0M0QlRxU2M4b0Y4dWwxY0Y5YjhtaHVXd3ExeVdodVBkVG44eHBtd2ZRSUVoSi1DaFFCQjhLOWlHdVpvYU5wd0tqT3VRT2tnV2VPenpFMU00OTNpQWlEaEp5aGNJOHBkX1dSbTgxSEFKZmFWUFdRV1Zhem5aaGZWNlpMeTNOZ3Z6ZkdfMk5UTWtNYjd1OU9KYWR2ZlIxU2ZpUzI4SmVJVHpmWDFrTlljbE5pb2gzUlRPSXVwQTA3dTBnaVBoaW9VMFZkSUhjM3lGYUVuRQ?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 10:26:31 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 01:22:03 GMT"
-    },
-    {
-      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 10:18:30 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex settles 134 pts higher post CAS; Nifty above 25,500; Eternal, HUL rise up to 3% - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcmZVY28xT0ZZWFV3bFdma0lqUTc4cTRHYWxTU2k0dHJOamU1b1lUc2xkaEJXOHVoaXdTc3g3algxcFEyYjVMWmlkenRCZFZSWHNSY1RiMXFmbUFqNF85SWlnYzFfYWxCd2EzLVdNNUpmcVF4OFFLNER3THlkOWZWMjZyb1NlckUtc204Q3hmSlFSekQ2bXZsZy1VUnkzOVNtS1h4Q3BYNnhHZUxNQ3I1UHcySGhFWFZLcm5ycGZrUnBxUHJyUHJZLWMzMXlDQ0R0R1ZUTXZqTHYxRDdocjRha0YzT3h2aUhYLUNDMnh6RWZSV0docFNrR2dkRzloRXh5aVBmZNIBigJBVV95cUxQSEM1NGJHUFB3SVZXNTdzRzc5aUJ5ZkM0aFR0M1JET0VzRWNOc3RxZkkwU29JQVRXeDNfU1YyLTdLZ1dzN0g5azNkSUtCcGd6TFk1UG85aDNSa0cxTmU5RVVxN1d6U1NqdFVTUVliRHlaXzJrTF9fT2pPZHZ2c2xDS21sdk81REI2d3A5T1JOX0g4TzNnWllSSlBnTmpWRDV5Ym02S0FBMjI1MVlZampURVh3UmFJbmZrMDQxb1BZd05GejY3SDFhYUExVHJXXzF6Y1lVYTZ4Z2hFdDJDZnZUQVhHMmtSRXE2bGZpLXpndDJWMjZnRHVJQWZTcHZadkFlQlFMbnRUOThiUQ?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:16:49 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXU4SS1kRHpwa0FGdkdsbC1jUDBpVGl3YUdLLS1SM1owcTE0MjJOQzFGbmNTbjd0UGV3cWY4MFd1R1lyWTJmZTZKeUJrY0g0ZEJabTNyREdWTDJSNHVyb29mSldWSTNkLXJ6bHdSNGI3R1ctTDY4YlE1V0VtZWU2aDFDTkczU3FvVjZMYS1TTXEyOFJDQURPaVREeGZqbFlJVW1BeXBHUFZHdVY2V0J0VHc5Sk11R3Fld1hzaWRNXzBBazhROHfSAcwBQVVfeXFMTUphOW9pYUt6WUZ6TDBVai1sR3pKU0lRR05iZi1vVENxS1Z5VEhzMW54U1JJLVhsQ0lVdDlkbXROLWxwOFNqb1hudUk4cWRMWFFncC1Td0RIMFY1SndlNUhQSUtjYmNRSVgyUHdDTTdZaHAxcE05TDFXTldwX2FBajhVN0xRTWJPZ05zdmRXZDkxYXdOa0xVR2d1SThYeTBxNTNuSFhZb1pkdkFFZ3RvWllWZFY5d3V1YVZDMjFLdUFVQUNrRmpHNEE4TG9x?oc=5",
-      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ]
 }
