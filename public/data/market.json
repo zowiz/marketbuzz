@@ -1,22 +1,22 @@
 {
-  "headline": "On last trading session, Sensex tumbled over 780 points as Nifty fell below 25,300.",
+  "headline": "Last session: Sensex tumbles 786 points, Nifty slips below 25,300 in broad sell-off",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 28 December.",
-    "nextOpen": "Monday, 28 December 2026"
+    "nextOpen": "Monday, 28 December"
   },
   "why": [
-    "The stock market is closed today, Sunday, 27 December 2026, on account of the weekend.",
-    "In the last session on Dec 24, Sensex dropped 786 points as broader market saw more losers than gainers.",
-    "Nifty closed below the 25,300 level, dragged down by FMCG, IT, and realty sector stocks.",
-    "Profit-booking and F&O volatility continued to weigh on Indian equity benchmarks."
+    "Profit-booking and broad market selling pushed benchmark indices down sharply in the last trading session.",
+    "Major sectoral drags were seen in FMCG, IT, and realty stocks.",
+    "Nifty slipped below key technical level of 25,300 as losers outnumbered gainers.",
+    "Selling pressure was compounded by declines in index heavyweights."
   ],
   "whatHappening": [
-    "Ambuja Cements received GST tax and penalty orders totaling ₹102 crore and plans to file an appeal.",
-    "Infosys and TCS registered a jump in new H-1B approvals for FY26 despite a 90% plunge in overall registrations.",
-    "SBI Life and Asian Paints lost over 2% each during recent trading sessions.",
-    "Market benchmark indices closed in the red across major sectors in the last trading session."
+    "On the last trading session of December 24, Sensex dropped 786 points while Nifty lost 246 points.",
+    "Ambuja Cements received GST orders totaling ₹102 crore in tax and penalty and announced plans to file an appeal.",
+    "SBI Life and Asian Paints fell 2% each in recent trading sessions.",
+    "Markets are closed today for the weekend and will resume trading on Monday, 28 December."
   ],
   "stocksInNews": [
     {
@@ -24,23 +24,7 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        2
-      ]
-    },
-    {
-      "symbol": "INFY",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        9
-      ]
-    },
-    {
-      "symbol": "TCS",
-      "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        9
+        4
       ]
     },
     {
@@ -60,11 +44,13 @@
       ]
     }
   ],
-  "summary": "Indian stock markets are closed today, Sunday, December 27, 2026, for the weekend.\nIn the previous session on December 24, Sensex dropped 786 points while Nifty slipped below 25,300.\nCorporate updates include GST tax orders against Ambuja Cements and H-1B approval trends for Infosys and TCS.",
-  "updatedAt": "2026-12-27T01:31:35.137Z",
+  "summary": "On the last trading session on December 24, Indian markets fell sharply with Sensex shedding 786 points and Nifty closing below 25,300. Key sectoral drags included FMCG, IT, and realty stocks, alongside company-specific tax order developments for Ambuja Cements. Markets remain closed today for the weekend and will reopen on Monday, 28 December.",
+  "updatedAt": "2026-12-27T02:01:42.645Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-27",
   "articleKeys": [
+    "sikkim vs meghalaya live streaming when and where to watch vijay hazare trophy plate final",
+    "if you didnt buy a house in 30 years youre finished man who built powai",
     "1 billion views 37 million mrbeast reveals what youtube paid for his squid game video",
     "biker gropes woman during morning jog in bengaluru caught on cctv",
     "ambuja cements gets gst orders involving 102 crore in tax penalty plans to file appeal",
@@ -73,8 +59,6 @@
     "goa elections 2027 congress names 11 candidates whos contesting from panaji margao and porvorim",
     "gold silver rates updates on dec 26 check citywise 18k 22k 24k prices in delhi mumbai hyderabad bengaluru kochi more",
     "jailed mp amritpal singh gets 3day parole to attend parliament for the first time",
-    "fresh avalanche hits jks gurez hours after 3 killed several feared trapped rescue on",
-    "infosys tcs new h1b approvals jump in fy26 but registrations plunge over 90",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
@@ -87,6 +71,18 @@
     "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
   ],
   "articles": [
+    {
+      "title": "Sikkim vs Meghalaya Live Streaming: When And Where To Watch Vijay Hazare Trophy Plate Final?",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/sikkim-vs-meghalaya-live-streaming-when-and-where-to-watch-vijay-hazare-trophy-plate-final-12516359#publisher=newsstand",
+      "publishedAt": "Sun, 27 Dec 2026 06:00:01 +0530"
+    },
+    {
+      "title": "\"If You Didn't Buy A House In 30 Years, You're Finished\": Man Who Built Powai",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/personal-finance/if-you-didnt-buy-a-house-in-30-years-youre-finished-niranjan-hiranandani-12516530#publisher=newsstand",
+      "publishedAt": "Sun, 27 Dec 2026 05:30:50 +0530"
+    },
     {
       "title": "1 Billion Views, $3.7 Million: MrBeast Reveals What YouTube Paid For His Squid Game Video",
       "source": "Zerodha Pulse",
@@ -134,18 +130,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/india/jailed-mp-amritpal-singh-gets-3-day-parole-to-attend-parliament-for-the-first-time-12516141#publisher=newsstand",
       "publishedAt": "Sat, 26 Dec 2026 22:31:31 +0530"
-    },
-    {
-      "title": "Fresh Avalanche Hits J&K's Gurez Hours After 3 Killed; Several Feared Trapped, Rescue On",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/fresh-avalanche-hits-j-ks-gurez-hours-after-3-killed-several-feared-trapped-rescue-on-12516113#publisher=newsstand",
-      "publishedAt": "Sat, 26 Dec 2026 22:28:57 +0530"
-    },
-    {
-      "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
-      "publishedAt": "Sat, 26 Dec 2026 22:27:25 +0530"
     },
     {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
