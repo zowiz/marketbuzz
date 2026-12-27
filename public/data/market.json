@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading day, Sensex tumbled 786 points and Nifty fell below 25,300 amid broad-based selling.",
+  "headline": "On last trading day, Sensex tumbled 786 points and Nifty fell below 25,300 as FMCG stocks dragged",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,18 +7,26 @@
     "nextOpen": "Monday, 28 December 2026"
   },
   "why": [
-    "Heavy selling in FMCG, IT, and realty sectors during the last trading session.",
-    "Market sentiment weighed down by broader market losers outnumbering gainers.",
-    "Anticipation of oil price volatility and foreign institutional investor activity for the week ahead.",
-    "Speculation regarding tax policy changes and deduction limits in the upcoming Budget 2027."
+    "FMCG, IT, and realty stocks faced significant selling pressure during the last session",
+    "Profit-booking and F&O volatility weighed heavily on market benchmarks",
+    "Investors remained cautious ahead of global economic cues and US Fed decisions",
+    "Concerns over oil prices and foreign investors' trading activity influenced market sentiment"
   ],
   "whatHappening": [
-    "The Sensex and Nifty closed sharply lower on Thursday, marking a significant downturn before the holiday.",
-    "Experts are advocating for a doubling of the Section 123 tax deduction limit to Rs 3 lakh.",
-    "The real estate sector is poised for growth driven by the 8th Pay Commission opportunity.",
-    "Daalchini is planning a major expansion into smaller cities to achieve a ₹1,000 crore revenue target."
+    "The Sensex dropped 786 points while Nifty 50 closed below the 25,300 mark on December 24",
+    "CII has proposed tax reforms and changes to TDS rates for the upcoming FY28 budget",
+    "Luxury hotel brands like The Leela and Radisson are expanding their presence in domestic and global markets",
+    "Authorities arrested a couple in Pune in connection with a cyberfraud case involving Bank of Maharashtra"
   ],
   "stocksInNews": [
+    {
+      "symbol": "MAHABANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        0
+      ]
+    },
     {
       "symbol": "SBILIFE",
       "sentiment": "Negative",
@@ -36,45 +44,29 @@
       ]
     },
     {
-      "symbol": "HUL",
+      "symbol": "HINDUNILVR",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         16
-      ]
-    },
-    {
-      "symbol": "ETERNAL",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        16
-      ]
-    },
-    {
-      "symbol": "DAALCHINI",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        1
       ]
     }
   ],
-  "summary": "The Indian stock market is closed for the weekend after the Sensex plunged 786 points in the last session. Investors are currently analyzing potential tax changes in the upcoming Budget 2027 and monitoring real estate growth prospects. Trading is expected to resume on Monday with a focus on oil prices and foreign investor trends.",
-  "updatedAt": "2026-12-27T06:04:28.863Z",
+  "summary": "The Indian stock market ended the last session on a weak note, with the Sensex falling over 780 points amid broad-based selling. While some FMCG stocks like HUL saw gains earlier in the week, the overall market was dragged down by sectoral losses in IT and Realty. Markets are currently closed for the weekend and will resume trading on Monday.",
+  "updatedAt": "2026-12-27T07:01:48.742Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-27",
   "articleKeys": [
+    "bank of maharashtra cyberfraud couple arrested in pune cash bank cards seized in raids",
+    "cii seeks timebound disposal of tax appeals 2 tds rates in fy28 budget",
+    "radisson bets on weddings mice as india emerges as global travel market",
+    "spacex to give two shares to every eligible american child whose investment account was activated after initial distribution",
+    "leela charts global push with dubai debut bets on domestic luxury travel",
+    "i literally died twice jk rowlings if only reply draws flak",
     "oil prices foreign investors trading activity may drive markets this week",
     "daalchini targets 1000 cr revenue plans expansion across smaller cities",
     "budget 2027 80c is now section 123 and experts want its rs 15 lakh limit doubled after 12 years",
     "aidriven cyberattacks hit chinas payment firms on christmas eve",
-    "dune part three box office collection day 9 denis villeneuve film jumps nearly 50 in india check earnings",
-    "budget 2027 why your fd interest is taxed more than stock gains and whether that will change",
-    "budget 2027 you pay stt even when you lose and ltcg when you win is the govt about to change both",
-    "from dhurandhar 2 ramayana to scene baththa 10 indian films with top imdb ratings in 2026",
-    "indian real estates 7year boom has more room to run jefferies abhinav sinha on 8th pay commission opportunity exclusive",
-    "avengers doomsday box office collection day 10 marvel film crosses rs 450crore net check earnings",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
     "stock market highlights sensex tumbles 840 points nifty falls below 25300 fmcg it and realty stocks drag cnbc tv18",
     "stock market today highlights markets close in red sensex down 786 points nifty below 25300 the times of india",
@@ -87,6 +79,42 @@
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline"
   ],
   "articles": [
+    {
+      "title": "Bank of Maharashtra Cyberfraud: Couple Arrested In Pune; Cash, Bank Cards Seized In Raids",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/bank-of-maharashtra-cyberfraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids-12517074#publisher=newsstand",
+      "publishedAt": "Sun, 27 Dec 2026 11:41:22 +0530"
+    },
+    {
+      "title": "CII seeks time-bound disposal of tax appeals, 2 TDS rates in FY28 budget",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/budget/news/cii-seeks-time-bound-disposal-of-tax-appeals-2-tds-rates-in-fy28-budget-126122700182_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 11:40:10 +0530"
+    },
+    {
+      "title": "Radisson bets on weddings, MICE as India emerges as global travel market",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/radisson-bets-on-weddings-mice-as-india-emerges-as-global-travel-market-126122700183_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 11:26:05 +0530"
+    },
+    {
+      "title": "SpaceX to Give Two Shares to Every Eligible American Child Whose Investment Account Was Activated After Initial Distribution",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/trending/spacex-to-give-two-shares-to-every-eligible-american-child-whose-investment-account-was-activated-after-initial-distribution-12516805#publisher=newsstand",
+      "publishedAt": "Sun, 27 Dec 2026 11:16:52 +0530"
+    },
+    {
+      "title": "Leela charts global push with Dubai debut, bets on domestic luxury travel",
+      "source": "Zerodha Pulse",
+      "link": "https://www.business-standard.com/companies/news/leela-charts-global-push-with-dubai-debut-bets-on-domestic-luxury-travel-126122700167_1.html",
+      "publishedAt": "Sun, 27 Dec 2026 11:14:58 +0530"
+    },
+    {
+      "title": "'I Literally Died Twice': JK Rowling's 'If Only' Reply Draws Flak",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/i-literally-died-twice-jk-rowling-s-if-only-reply-draws-flak-12516686#publisher=newsstand",
+      "publishedAt": "Sun, 27 Dec 2026 11:14:03 +0530"
+    },
     {
       "title": "Oil prices, foreign investors' trading activity may drive markets this week",
       "source": "Zerodha Pulse",
@@ -110,42 +138,6 @@
       "source": "Zerodha Pulse",
       "link": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
       "publishedAt": "Sun, 27 Dec 2026 10:54:23 +0530"
-    },
-    {
-      "title": "Dune: Part Three Box Office Collection Day 9: Denis Villeneuve Film Jumps Nearly 50% In India — Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/dune-part-three-box-office-collection-day-9-denis-villeneuve-film-jumps-nearly-50-per-cent-in-india-check-saturday-earnings-12516932#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:45:56 +0530"
-    },
-    {
-      "title": "Budget 2027: Why Your FD Interest Is Taxed More Than Stock Gains, And Whether That Will Change",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-why-your-fd-interest-is-taxed-more-than-stock-gains-and-whether-that-will-change-12507687#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:40:45 +0530"
-    },
-    {
-      "title": "Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both?",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-you-pay-stt-even-when-you-lose-and-ltcg-when-you-win-is-the-govt-about-to-change-both-12507691#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:39:50 +0530"
-    },
-    {
-      "title": "From Dhurandhar 2, Ramayana To Scene, Baththa: 10 Indian Films With Top IMDb Ratings In 2026",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/cinema-10-indian-films-with-top-imdb-ratings-in-2026-dhurandhar-2-ramayana-scene-baththa-satluj-hanuman-ansh-vaazha-2-movie-12514372#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:25:51 +0530"
-    },
-    {
-      "title": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/8th-pay-commission-indian-real-estates-7-year-boom-has-more-room-to-run-jefferies-abhinav-sinha-opportunity-exclusive-real-estate-stocks-realty-sector-12516643#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:07:11 +0530"
-    },
-    {
-      "title": "Avengers: Doomsday Box Office Collection Day 10: Marvel Film Crosses Rs 450-Crore Net — Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-box-office-collection-day-10-marvel-film-crosses-rs-450-crore-net-in-india-check-saturday-earnings-12516825#publisher=newsstand",
-      "publishedAt": "Sun, 27 Dec 2026 10:01:32 +0530"
     },
     {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
