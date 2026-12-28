@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex falls over 250 points in early trading as Nifty slips below 25,200 level",
+  "headline": "Sensex pares gains to 150 points as realty and banking stocks support Nifty above 25,300",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,21 +7,29 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex fell over 250 points and Nifty 50 slipped below 25,200 in early trading on December 28.",
-    "HDFC Bank experienced third-party service glitches affecting its merchant application access.",
-    "Geopolitics remained in focus following US military strikes on targets in Cuba.",
-    "YES Bank clarified there was no impact from recent acquisition reports."
+    "Realty and banking stocks gained, supporting benchmark indices during the trading session.",
+    "Metals dragged the market, offsetting gains in realty and banking sectors.",
+    "HDFC Bank faced merchant app disruption due to a third-party service glitch while core banking remained unaffected.",
+    "YES Bank clarified there was no impact from recent acquisition reports and announced a fundraising review meeting."
   ],
   "whatHappening": [
-    "Sensex and Nifty 50 started December 28 on a weaker note in early morning trade.",
-    "IRCTC announced approval for a dividend payout of Rs 6 per share.",
-    "YES Bank's board is scheduled to review fundraising options on December 30.",
-    "HDFC Bank confirmed core banking operations remain unaffected by the merchant app outage."
+    "Sensex pared early gains to sit nearly 150 points higher, with Nifty staying above 25,300.",
+    "IRCTC board approved a dividend payout of Rs 6 per share for its shareholders.",
+    "YES Bank announced its board will meet on December 30 to review fundraising plans.",
+    "HDFC Bank merchant app access was hit by a third-party technical glitch."
   ],
   "stocksInNews": [
     {
+      "symbol": "IRCTC",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
       "symbol": "HDFCBANK",
-      "sentiment": "Negative",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
         1
@@ -36,19 +44,11 @@
       ]
     },
     {
-      "symbol": "IRCTC",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        4
-      ]
-    },
-    {
       "symbol": "SBILIFE",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        11
+        13
       ]
     },
     {
@@ -56,12 +56,12 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        11
+        13
       ]
     }
   ],
-  "summary": "Indian benchmark indices opened lower on December 28, with the Sensex dropping over 250 points and Nifty trading below 25,200.\nCompany-specific action saw IRCTC approving a Rs 6 dividend, while HDFC Bank dealt with merchant app glitches.\nYES Bank clarified no impact from acquisition reports ahead of its upcoming fundraising board review.",
-  "updatedAt": "2026-12-28T08:03:17.128Z",
+  "summary": "Indian equities saw mixed trade as Sensex pared gains to trade around 150 points higher while Nifty held above 25,300. Realty and banking stocks helped lead the market, whereas metal stocks dragged. Major company developments included dividend announcements from IRCTC and fundraising review plans by YES Bank.",
+  "updatedAt": "2026-12-28T08:32:22.852Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-28",
   "articleKeys": [
@@ -76,15 +76,15 @@
     "flying with singapore airlines check power bank rules before boarding",
     "india urges citizens in bangladesh to avoid protests amid security concerns",
     "stock market outlook today dec 28 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
+    "sensex today stock market live sensex pares gains to nearly 150 pts nifty holds just above 25300 realty banks gain metals drag moneycontrolcom",
     "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
+    "sensex today nifty 50 stock market highlights sensex ends 446 pts lower post cas nifty below 25450 sbi life asian paints drop 2 each the economic times",
     "stock market outlook today dec 23 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
     "stock market outlook today dec 24 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market highlights december 1 sensex drops 537 pts nifty closes at 25893 as profitbooking and fo volatility weigh on markets businessline",
-    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market update 28 december 2026 sensex fell over 250 pts nifty 50 below 25200 in early trading kotak neo"
+    "stock market outlook today 16 dec sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
   ],
   "articles": [
     {
@@ -154,16 +154,22 @@
       "publishedAt": "Mon, 28 Dec 2026 01:21:11 GMT"
     },
     {
-      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
-      "publishedAt": "Tue, 22 Dec 2026 10:18:30 GMT"
+      "title": "Sensex Today | Stock Market Live: Sensex pares gains to nearly 150 pts, Nifty holds just above 25,300; realty, banks gain; metals drag - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPU2xlVTBYZnhHV3h3Q3NZcngyRG9FQndBMmFDeXp2SmtuZHBGdUtLbVk0eUZEZXBBR3FtZXVnby0tcUhpbGdxVkt6bjdtLWc0bWdsZDhmbUxuZzVyWDZpTzhTdjlMM1psLTJLR202WHgxb0pVR0p5YWZSVVJUV2s5dnZpVHV6QkRxSVNydWF1QTNrclNfTnB0UU9ZQTRFVmtTUUtocjlZMW1TWHgySGswTlBLSzJmLWtQYU80M0N1U0JyODdTbm45UnRnT2s3LU56ZTZ0R29JZUhMLU1TOVhlMmR3WkZObVBHQXppQnhGMHQ1SHdDd2VrMXk3d003ZDZ6eWdzVmx5VmMwUnJrN0tZMUJrNEVTTENCSTFtQWh4TFBBb1FiTkk5MDVFeFFGR2PSAbQCQVVfeXFMTWI1ODBpNi03Wnk5S014WWxwUzRfWlhDYUk0dExROEdDWHUtaHpUVFJfRktiUkVReEhhYnQ1QlVzdEtGQmx6NmQxN2swVlR5cWFoeUZhWlRrT3BqRWt3ZjZYTXBManFDS3VlNWo2dVJIR08wang5Z2dNZTBabzdfWmFnUUQ5QmtmaG9xRlk3WWM0djhQSTZzYkVDWHp5OTJLWWJLSUZvYTVMRW1xby1aZVNxVk54WFlEdXp4ekFkQlIwTWlSNzg3U0pGRVpUbDZ0MHN5eUxSRTA3UXR6NlVGWWNoS3NaRU54NXh0bHRLRkdLYWl3Mm9QS0M4SjZBbUhPSWZ0UDVlQXljMURyU3hFelh6U3cydWRBTExOTTBVQUpfWTgyUzM1ZDk3dGxBenRWOUNWQkI?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 08:04:56 GMT"
     },
     {
       "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
       "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
+    },
+    {
+      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex ends 446 pts lower post CAS, Nifty below 25,450; SBI Life, Asian Paints drop 2% each - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNa2l4TTVvb00tR3B6alB5ajBOUER4ay1UTkJoS3hGX3AzaDFZQl9mcTJtRHp1SkJDeXRpSHU0WWxhdU4xNTFwTkstMjdCWFVfRHdJbm04UVJmYTQ2WGlReVJsb3dCYjhBVW0tR2NvTjZ6SVJrLVVhclNlMlJOcVB6SnRFSkJlYVBYVklwNkdweDdmcHZlV2ZuNl9CTXBsSEp5a2ctU0I0SlJkN1lpUE1mcjlkZU5lNkZLTmN0T01UNWxRdGdHX3JvR285MGc4SXQyMUNZVW9aSkd3Yy1pY1Y4eE9CTk85UThHTFVjWExhYWdpaWsyNjBiZVRzem5uUS1XXzZ2TGdpMjR1d1JaY1YteGd5Y05MX2haVzdmYzVB0gGjAkFVX3lxTE5PajRsbGQ0UlczQWNJRDh2WnBSSnltNVJZeDlCRmdndDVLY05ZUnN5OE5qZ18yN2ZJYXlyZkhxNlR5R2hycF9QZjRqRGV5Y21RUTA1Zl9YRzZDNnVfODgxanBQai1OTXZmeWRSbTZaajR1b2RrLUExZEZ0dHQ1b0pHa19VZ0kzMkgwVl9va3p1YUZEaG5jWjR0RHpjMHBOcWtnNVhZV2lTNGZMSFdRbTQwRzF0Wm9qWHotMVZqWFhBU0xoUEZ5YUJIdl9pRGRxbm1LcWZjbVVvTDl3dEpUeXBEQUpTZV9oQzZfUW1qQlBSTlVoOUYwalZMZ25nZGdFZFFjU29GZmExajY1dl9SY29rVmM0TThnamc5ZWxmUHJ5UDlRSQ?oc=5",
+      "publishedAt": "Tue, 22 Dec 2026 10:18:30 GMT"
     },
     {
       "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -200,12 +206,6 @@
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5",
       "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Update 28 December 2026: Sensex Fell Over 250 Pts, Nifty 50 Below 25,200 in Early Trading - Kotak Neo",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDFMWGFMaFlEd2ZPN2JqUmhDWTJIUTBSVlFIWHhaWVpjX2tLVUxkSmFSM01zQ3dMZm5Bc0VFWmU3dnJzSzRwRjhtTkNzb2FHWjJvaDZweWNXaUNXUTI0SlNGcUNMa3dXekgxZmFlQWFFRFhUMUdZVzlhWGRRSHVtTTNyRFhFZEM4WXVSNWt5VnBLbG45YWExMlNZSFdyMGp0UmZobHEtbkpQN3d2Vlk2V3VLMVQ0aEZUX0p1cjkzTWE3cFpOT0ptaWl6THJkc3JjSzIxQzU2VXk?oc=5",
-      "publishedAt": "Mon, 28 Dec 2026 04:47:31 GMT"
     }
   ]
 }
