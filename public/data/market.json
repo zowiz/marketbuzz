@@ -1,5 +1,5 @@
 {
-  "headline": "Bulls on back foot as Nifty faces heat below 25,400 while Axis Bank reports cyber incident",
+  "headline": "Nifty faces resistance below 25,400 while Axis Bank reports cyber incident; stock-specific action expected in today's trade.",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "Nifty faces pressure trading below the 25,400 level, keeping bulls on the back foot.",
-    "Axis Bank reported a cybersecurity incident, raising investor awareness despite no operational impact.",
-    "Market participants are evaluating year-end Santa rally expectations heading into 2027.",
-    "Traders are tracking key trade setups and stock-specific actions for the day."
+    "Axis Bank reported a cybersecurity incident, though it claims no impact on operations as assessment continues.",
+    "Nifty faces technical resistance below the 25,400 level with bulls appearing to be on the back foot.",
+    "Market sentiment is being shaped by a mix of stock-specific recommendations and recent volatility in benchmarks.",
+    "A series of cyber attacks on Indian lenders has put the banking sector under increased scrutiny."
   ],
   "whatHappening": [
-    "Axis Bank detected a cybersecurity incident and announced operations remain unimpacted.",
-    "Nifty index faces key resistance levels below 25,400 in recent sessions.",
-    "Brokerages highlighted buy recommendations for select counters including Exide Industries and ABB India.",
-    "State Bank of India, Infosys, and Bank of Baroda are listed among key stocks to watch today."
+    "Axis Bank is investigating a cyber incident amid a broader spate of attacks targeting Indian financial institutions.",
+    "Analysts have identified several stocks for potential buy opportunities including Exide Industries and ABB India.",
+    "Major stocks like SBI, Infosys, and Bank of Baroda are being closely watched in today's trading session.",
+    "The broader market is reacting to recent sessions where Nifty struggled to maintain levels above 25,450."
   ],
   "stocksInNews": [
     {
       "symbol": "AXISBANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         2,
         3,
@@ -32,7 +32,7 @@
     {
       "symbol": "EXIDEIND",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
@@ -40,7 +40,7 @@
     {
       "symbol": "ABB",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
@@ -48,7 +48,15 @@
     {
       "symbol": "AETHER",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        0
+      ]
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         0
       ]
@@ -56,7 +64,7 @@
     {
       "symbol": "SBIN",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
@@ -64,7 +72,7 @@
     {
       "symbol": "INFY",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
@@ -72,7 +80,15 @@
     {
       "symbol": "BANKBARODA",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
+      "symbol": "WAAREERTL",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
@@ -80,30 +96,14 @@
     {
       "symbol": "BHARATFORG",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/5 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         4
       ]
-    },
-    {
-      "symbol": "SBILIFE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        11
-      ]
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        11
-      ]
     }
   ],
-  "summary": "Nifty trades under pressure below 25,400 as bulls remain on the back foot heading into December 28 trade.\nAxis Bank reported a cybersecurity incident, confirming that banking operations remain fully functional.\nBrokerages suggest focusing on stock-specific moves with buy calls on Exide Industries and ABB India.",
-  "updatedAt": "2026-12-28T00:01:56.943Z",
+  "summary": "Indian markets open today with Nifty struggling to hold key levels below 25,400. Axis Bank is under watch following a reported cybersecurity incident, while several mid-cap stocks have received fresh buy recommendations. Investors are focusing on stock-specific triggers and technical levels amid recent market volatility.",
+  "updatedAt": "2026-12-28T01:01:39.114Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-28",
   "articleKeys": [
@@ -126,7 +126,7 @@
     "stock market highlights december 1 sensex drops 537 pts nifty closes at 25893 as profitbooking and fo volatility weigh on markets businessline",
     "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
     "ceasefire cheer lifts stock markets sensex nifty close with surge of nearly 4 in broadbased rally dd news",
-    "still waiting for santa will sensex nifty enter 2027 in the green 5 factors to drive market action this the economic times"
+    "stock market update 23 december 2026 sensex fell over 150 points nifty 50 drops close to 25400 in early trading kotak neo"
   ],
   "articles": [
     {
@@ -244,10 +244,10 @@
       "publishedAt": "Thu, 24 Dec 2026 10:49:35 GMT"
     },
     {
-      "title": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 03:59:09 GMT"
+      "title": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcFZLTUYzTXhNMkI5eVRlTzhuTURrSjduWlJNUXYyZjVwYUZxcmIzUGt3NG9oaTY3dlBHNFFiTVJtYXRWZVJuZW5MYVJPbkx5UUFHdzZWODJLcVZTMWpMSDlwS25xOE9mRVlkN0Z2STlnbjlkeTd3UEtaQTJVLXJTdjkwSWNQSXdjRUY4TWNvZ2praTdzazRmYzlDWGVqQ3o5QkZQanM4eGlkeV9veVp6N2Q4ZGZZUFhrRFg4THNkdGZvb0VnY0J4MlFfZGJjQVdzYVFZZmgtbFNLYUVmcmVMMnB1SURuTnkyWFE?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 05:37:40 GMT"
     }
   ]
 }
