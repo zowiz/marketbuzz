@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex gains over 340 points led by IT, realty, and banking stocks as Nifty reaches 25,400",
+  "headline": "Sensex gains over 300 points, Nifty reclaims 25,400 led by IT, realty, and banking stocks",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,24 +7,48 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex ended 340 points higher with Nifty closing near 25,400 at the day's high.",
-    "IT, realty, and banking stocks spearheaded the market recovery.",
-    "Positive broader market momentum helped indices recover losses from previous sessions.",
-    "HDFC Bank reassured customers that core banking operations remained unaffected despite a soundbox glitch."
+    "IT, realty, and banking sectors led the market recovery, driving benchmark indices higher.",
+    "BSE Sensex closed over 290 to 340 points higher, touching day's high levels.",
+    "NSE Nifty50 recovered to close above the 25,350 mark near 25,400.",
+    "Thermal power plants received record coal supply amid rising winter power demand."
   ],
   "whatHappening": [
-    "Indian stock markets closed higher on December 28 with BSE Sensex gaining over 290 to 340 points.",
-    "HDFC Bank experienced a technical glitch impacting its soundbox services while main banking operations continued normally.",
-    "Coal stocks at thermal power plants increased to 27.2 MT, bringing down the count of critical units to 55.",
-    "Svatantra Microfin became the first NBFC-MFI to be assigned an AA+ rating by ICRA."
+    "L&T's digital infrastructure arm unveiled an Nvidia-backed AI platform to set up a gigawatt-scale AI factory in India.",
+    "Premier Explosives secured a Rs 375-crore order from the Ministry of Defence for counter measures.",
+    "India's IIP growth slowed to a 13-month low of 2.8% in November 2026 owing to an unfavourable base effect.",
+    "The government disclosed details on an SBI data breach involving 3.75 lakh records and affecting 4,280 customers."
   ],
   "stocksInNews": [
     {
-      "symbol": "HDFCBANK",
+      "symbol": "LT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        7
+      ]
+    },
+    {
+      "symbol": "PREMIEREXP",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        2
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        9
+      ]
+    },
+    {
+      "symbol": "EPIGRAL",
       "sentiment": "Neutral",
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        6
+        3
       ]
     },
     {
@@ -44,21 +68,21 @@
       ]
     }
   ],
-  "summary": "Indian equity markets closed on a positive note on December 28, with the Sensex gaining over 340 points driven by IT, realty, and bank stocks. HDFC Bank faced minor technical issues with soundbox services while core operations remained functional. Meanwhile, critical units at thermal power plants dropped as coal reserves expanded to 27.2 MT.",
-  "updatedAt": "2026-12-28T17:02:50.780Z",
+  "summary": "Indian benchmark indices Sensex and Nifty ended higher on December 28, 2026, supported by buying in IT, realty, and banking stocks. Stock-specific action was highlighted by L&T's AI factory plans and Premier Explosives winning a Rs 375-crore defence order. Meanwhile, macro economic data showed IIP growth slowing to 2.8% in November 2026.",
+  "updatedAt": "2026-12-28T18:01:49.491Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-28",
   "articleKeys": [
-    "thermal power plants coal stocks rise to 272 mt critical units decline to 55",
-    "us stocks drop on china bill jitters cuba strikes chipmakers fall",
-    "svatantra microfin becomes first nbfcmfi to secure aa rating from icra",
-    "mumbai to get shaurya chowk in honour of captain smit machchhar announces mayor ritu tawde",
-    "singapore charges exnvidia customer megaspeed over 162 million in alleged fraud proceeds",
-    "budget 2027 wont settle it this number will how much rs 50000 basic could rise under 8th pay commission",
-    "hdfc bank faces technical glitch soundbox services hit but no impact on core banking",
-    "lpg underrecovery at 339 per cylinder omcs accumulated losses top 74000 crore",
-    "posing as police three excise staff extort rs 7000 from pune teacher subinspector absconding",
-    "certin issues second highseverity warning for apple products in a week",
+    "iip growth slows to 13month low of 28 in november 2026 due to unfavourable base effect",
+    "ftas exports jobs what pm modi discussed with his economic advisers ahead of budget 2027",
+    "premier explosives wins rs 375crore defence ministry order for counter measures",
+    "indias chemical importsubstitution push needs infrastructure first says epigral chief",
+    "record coal day thermal plants get highestever supply as winter power demand builds",
+    "flat it hiring booming ai roles silent layoffs how ai reshaped indias job market in 2026",
+    "king overseas box office srk starrer grosses over 13 million in opening weekend",
+    "lts digital infra arm unveils nvidiabacked ai platform plans to set up giggawattscale ai factory in india",
+    "sheikh hasinas awami league office in dhaka set ablaze after bulldozer attack",
+    "govt gives details on sbi data breach 375 lakh records reported 4280 customers affected",
     "sensex today stock market highlights sensex ends 340 pts higher nifty near 25400 at days high it realty banks lead recovery moneycontrolcom",
     "stock market outlook today dec 28 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights bse sensex ends over 290 points higher nse nifty50 closes above 25350 the times of india",
@@ -72,64 +96,64 @@
   ],
   "articles": [
     {
-      "title": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
+      "title": "IIP growth slows to 13-month low of 2.8% in November 2026 due to unfavourable base effect",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
-      "publishedAt": "Mon, 28 Dec 2026 21:46:34 +0530"
+      "link": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece",
+      "publishedAt": "Mon, 28 Dec 2026 22:48:33 +0530"
     },
     {
-      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+      "title": "FTAs, Exports, Jobs: What PM Modi Discussed With His Economic Advisers Ahead Of Budget 2027",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-      "publishedAt": "Mon, 28 Dec 2026 21:31:10 +0530"
+      "link": "https://www.ndtvprofit.com/economy/ftas-exports-jobs-what-pm-modi-discussed-with-his-economic-advisers-ahead-of-budget-2027-12523250#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:36:50 +0530"
     },
     {
-      "title": "Svatantra Microfin becomes first NBFC-MFI to secure AA+ rating from Icra",
+      "title": "Premier Explosives Wins Rs 375-Crore Defence Ministry Order For Counter Measures",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/companies/news/svatantra-microfin-becomes-first-nbfc-mfi-to-secure-aa-rating-from-icra-126122801249_1.html",
-      "publishedAt": "Mon, 28 Dec 2026 21:25:54 +0530"
+      "link": "https://www.ndtvprofit.com/business/premier-explosives-wins-rs-375-crore-defence-ministry-order-for-counter-measures-12522262#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:34:47 +0530"
     },
     {
-      "title": "Mumbai To Get Shaurya Chowk In Honour Of Captain Smit Machchhar, Announces Mayor Ritu Tawde",
+      "title": "India’s chemical import-substitution push needs infrastructure first, says Epigral chief",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/mumbai-to-get-shaurya-chowk-in-honour-of-captain-smit-machchhar-announces-mayor-ritu-tawde-12523027#publisher=newsstand",
-      "publishedAt": "Mon, 28 Dec 2026 21:22:38 +0530"
+      "link": "https://www.thehindu.com/business/indias-chemical-import-substitution-push-needs-infrastructure-first-says-epigral-chief/article71865680.ece",
+      "publishedAt": "Mon, 28 Dec 2026 22:34:29 +0530"
     },
     {
-      "title": "Singapore Charges Ex-Nvidia Customer Megaspeed Over $162 Million In Alleged Fraud Proceeds",
+      "title": "Record Coal Day: Thermal Plants Get Highest-Ever Supply As Winter Power Demand Builds",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/singapore-charges-ex-nvidia-customer-megaspeed-over-usd-162-million-in-alleged-fraud-proceeds-12522894#publisher=newsstand",
-      "publishedAt": "Mon, 28 Dec 2026 21:21:49 +0530"
+      "link": "https://www.ndtvprofit.com/business/record-coal-day-thermal-plants-get-highest-ever-supply-as-winter-power-demand-builds-12523383#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:33:08 +0530"
     },
     {
-      "title": "Budget 2027 Won't Settle It, This Number Will: How Much Rs 50,000 Basic Could Rise Under 8th Pay Commission",
+      "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/budget-2027-rs-50-000-basic-today-rs-91-500-or-rs-1-25-lakh-tomorrow-the-one-number-that-decides-your-8th-pay-commission-salary-12521898#publisher=newsstand",
-      "publishedAt": "Mon, 28 Dec 2026 21:21:14 +0530"
+      "link": "https://www.ndtvprofit.com/business/flat-it-hiring-booming-ai-roles-silent-layoffs-how-ai-reshaped-indias-job-market-in-2026-12523376#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:25:36 +0530"
     },
     {
-      "title": "HDFC Bank Faces Technical Glitch, Soundbox Services Hit But No Impact On Core Banking",
+      "title": "King Overseas Box Office: SRK Starrer Grosses Over $13 Million In Opening Weekend",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/hdfc-bank-faces-technical-glitch-soundbox-services-hit-but-no-impact-on-core-banking-12523120#publisher=newsstand",
-      "publishedAt": "Mon, 28 Dec 2026 21:17:40 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/cinema-bollywood-movie-king-overseas-box-office-collection-shah-rukh-khan-srk-hindi-film-opening-weekend-earnings-12523322#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:21:57 +0530"
     },
     {
-      "title": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
+      "title": "L&T's Digital Infra Arm Unveils Nvidia-Backed AI Platform, Plans To Set Up Giggawatt-Scale AI Factory In India",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
-      "publishedAt": "Mon, 28 Dec 2026 21:11:24 +0530"
+      "link": "https://www.ndtvprofit.com/business/l-ts-digital-infra-arm-unveils-nvidia-backed-ai-platform-plans-to-set-up-giggawatt-scale-ai-factory-in-india-12523297#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:03:43 +0530"
     },
     {
-      "title": "Posing As Police, Three Excise Staff Extort Rs 7,000 From Pune Teacher; Sub-Inspector Absconding",
+      "title": "Sheikh Hasina’s Awami League Office In Dhaka Set Ablaze After Bulldozer Attack",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/posing-as-police-three-excise-staff-extort-rs-7-000-from-pune-teacher-sub-inspector-absconding-12522853#publisher=newsstand",
-      "publishedAt": "Mon, 28 Dec 2026 21:09:19 +0530"
+      "link": "https://www.ndtvprofit.com/world/sheikh-hasina-s-awami-league-office-in-dhaka-set-ablaze-after-bulldozer-attack-12523254#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 22:01:53 +0530"
     },
     {
-      "title": "CERT-In issues second high-severity warning for Apple products in a week",
+      "title": "Govt Gives Details On SBI Data Breach: 3.75 Lakh Records Reported, 4,280 Customers Affected",
       "source": "Zerodha Pulse",
-      "link": "https://www.business-standard.com/technology/tech-news/cert-in-issues-second-high-severity-warning-for-apple-products-in-a-week-126122801200_1.html",
-      "publishedAt": "Mon, 28 Dec 2026 21:08:16 +0530"
+      "link": "https://www.ndtvprofit.com/economy/parliament-winter-session-lok-sabha-govt-gives-details-on-state-bank-of-india-sbi-data-breach-12523241#publisher=newsstand",
+      "publishedAt": "Mon, 28 Dec 2026 21:57:10 +0530"
     },
     {
       "title": "Sensex Today | Stock Market Highlights: Sensex ends 340 pts higher, Nifty near 25,400 at day's high; IT, realty, banks lead recovery - Moneycontrol.com",
