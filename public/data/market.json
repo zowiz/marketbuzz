@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty fall sharply as Tata Consumer and SBI lead losses; Premier Explosives surges on order win",
+  "headline": "Sensex tanks 600 points, Nifty falls below 25,200 as PSU banks and crude prices weigh on sentiment",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex dropped over 600 points while Nifty 50 slipped below the 25,200 mark during the session.",
-    "Major banking and consumer stocks like SBI and Tata Consumer faced significant selling pressure.",
-    "BSE increased margin requirements to 15% for several stocks in the F&O segment, making trading costlier.",
-    "The Nifty Bank index fell by 1%, contributing to the overall market weakness."
+    "Crude oil price volatility weighing on afternoon trade sentiment",
+    "Heavy selling in PSU bank stocks leading to a significant drop in Nifty Bank",
+    "Increased margin requirements for certain F&O stocks making trading costlier",
+    "Profit booking in major stocks like Tata Consumer and BEL"
   ],
   "whatHappening": [
-    "Premier Explosives shares surged after the company secured a substantial defence order worth Rs 375 crore.",
-    "Gold and silver prices gained across various Indian cities including Maharashtra and Bihar.",
-    "Tata Trusts is expected to discuss a letter from the Charities Commissioner at an upcoming meeting on January 4.",
-    "Market analysts suggest that US interest rates and AI-related capital expenditure will be primary market drivers for 2027."
+    "Sensex and Nifty 50 experienced sharp declines, losing over 0.6% to 0.75%",
+    "Premier Explosives secured a Rs 375 crore defence order, causing its stock to surge",
+    "BSE updated its margin list, affecting stocks like Biocon and Godrej Properties",
+    "Gold and silver prices saw gains amidst the equity market downturn"
   ],
   "stocksInNews": [
     {
       "symbol": "TATACONSUM",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         4
       ]
@@ -30,7 +30,7 @@
     {
       "symbol": "BEL",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         4
       ]
@@ -38,15 +38,24 @@
     {
       "symbol": "SBIN",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 2/7 sources",
       "articleIds": [
-        4
+        4,
+        13
+      ]
+    },
+    {
+      "symbol": "PREMEXPLN",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        9
       ]
     },
     {
       "symbol": "ANANDRATHI",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         6
       ]
@@ -54,7 +63,7 @@
     {
       "symbol": "GODREJPROP",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         6
       ]
@@ -62,22 +71,14 @@
     {
       "symbol": "BIOCON",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         6
       ]
-    },
-    {
-      "symbol": "PREMEXPLN",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/1 sources",
-      "articleIds": [
-        9
-      ]
     }
   ],
-  "summary": "The Indian equity markets witnessed a sharp decline with the Sensex falling 600 points and Nifty slipping below 25,200. Banking and consumer stocks led the downward trend, while Premier Explosives bucked the market sentiment following a major order win. Additionally, BSE tightened margin rules for several F&O stocks, increasing the cost of trading for those securities.",
-  "updatedAt": "2026-12-29T09:02:07.076Z",
+  "summary": "The Indian stock market faced a sharp decline on December 29, with the Sensex falling over 600 points and Nifty slipping below 25,200. Selling pressure was evident in PSU banks and top losers like Tata Consumer and BEL, while rising crude prices dampened sentiment. Conversely, Premier Explosives bucked the trend with a significant surge following a major defence order win.",
+  "updatedAt": "2026-12-29T09:31:42.408Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-29",
   "articleKeys": [
@@ -90,7 +91,17 @@
     "fo trading gets costlier bse adds anand rathi godrej properties biocon among others to 15 margin list",
     "video kutch police seize liquor worth rs 1019 lakh from secret vault beneath bathroom",
     "thailand issues merscov advisory ahead of new year travellers told to monitor health for 14 days",
-    "premier explosives shares surge the most in over a month after rs 375 crore defence order win"
+    "premier explosives shares surge the most in over a month after rs 375 crore defence order win",
+    "stock market today live december 29 sensex falls 075 nifty slips 061 as crude prices weigh on sentiment in afternoon trade businessline",
+    "stock market today highlights bse sensex ends over 290 points higher nse nifty50 closes above 25350 the times of india",
+    "stock market outlook today dec 29 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market live updates sensex drops over 550 pts nifty below 25200 psu bank stocks drop the economic times",
+    "sensex today stock market highlights sensex ends 340 pts higher nifty near 25400 at days high it realty banks lead recovery moneycontrolcom",
+    "stock market outlook today dec 28 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market highlights sensex settles 340 pts higher post cas nifty above 25350 adani ports drl rise 2 each the economic times",
+    "stock market close sensex snaps 3day losing run rebounds 430pts nifty at 25693 post mpc outcome business standard",
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline"
   ],
   "articles": [
     {
@@ -152,6 +163,66 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/premier-explosives-shares-surge-the-most-in-over-a-month-after-rs-375-crore-defence-order-win-12525284#publisher=newsstand",
       "publishedAt": "Tue, 29 Dec 2026 13:36:12 +0530"
+    },
+    {
+      "title": "Stock Market Today Live, December 29: Sensex falls 0.75%, Nifty slips 0.61% as crude prices weigh on sentiment in afternoon trade - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlh3NFBESWFvNGtDdFR6X29HRXRqSnhxRzIyTWpjSzlxaldZaElfWUhUNTRYQ2g3V0NhaXpUN0V4WXNvczhKMnV4cDV1dUVZUFZCOVJ1Zi1pMVFSRjl2eXlUWklrM2I0LUJHbEVrTnhLYzVLMGFBdWcyUGRfVlp2dkhla09GcXB0MS1ubk9wT0V3c0IyUF90ai1uZXZNM19Qd1J0WnM0MjYzVFI2S0tRc2lOUmxKallZeXVWX3JQRTEyMEVOeHpBaF9B0gHQAUFVX3lxTE1fOUM1ZjA5TTRNaXJSaUh3ekUxZ0FHdUdUSU9laG5xYjNWbHVobkM4aEhWNmV2ZXFCYW5YcXJBSVhpTGxuVm16UzdpdHhfMFZNZlFWUmh0Z0QwU3FFRlFaRWRVYWdVY0xLSnF2bUJIM0ZMa1JORi1sbnFIQmJzNkpnNTBCcmViQXRSTnJXZFE4eGV3QTZpSU90Um5Yc00weEF4X2RDSV9pLUVyYTJsT0VjUFh5LU96RWQ5TDY3WjRaMElvS2ZJVWpoeFBtS1ZwaFA?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 09:19:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: BSE Sensex ends over 290 points higher, NSE Nifty50 closes above 25,350 - The Times of India",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON0dlSjVYdmU2WEM0c0VyYkZvSEFZYUNYSzdoUXJHSHVobTUwWnV0bnQ3RG1oekpiUDA0bldEbmpaRldTTGJ5bmpidEswTkNDdmI0bkJfMjIxUkdwMkNYYmpaSXMteS1yWlBXc0lQbXZmZEdMc1VndlZCbVhnQkJMZG5Wc0ZwbHJoYWFOcDAyVTdnZnRNM3FLX3ZObjlodFhHVXk2Rk1UN3p1QVgxMUhMMzB2R1VfMnI5d2k1cTN4ZXM1OU81Yy1HY3FieG11RnJnNU5mWkJiMGhYMzRVOUdXV25wMGhKWlZuMlFzU213OVd2S0ppRlZxSjBMandPV1gtdWFLV2FHamlmM09QMjhTSDNEZFNGVHdfWXFvNE9oUkZBLXhGTnZPa1BrREx6blQzbVJCZkpn0gG7AkFVX3lxTE52MGJGVWh3VHAydmVwQTJRMkFIeVczTFdzdXJyMlN6QkJiOFEta1R4NWRSQmhjRUViNkY4V0FjZ1RTT290cE1ialctV3hMUWFyQlZ1TC1BQkg3YzdsNEFhOUNjUTZVRW9FTm9aSl9MRTI2RkgtdXNwOUFEdjJZTEhwX1ZVb0xPaW8xOFREWEt0MWo0NG9HcXdBWUUyWjRCamttS2c3bmxYZlNzNmlDY3ZRdDk5bmJpckgwSm82VmxEWGFvTWRyYmtsNXlqZWk4anRUYWllbEFjelFzN2xBMEFfRXpRbEJfbWQwQktYS0VXN2hLdmJ1MXM0ZGJYbW9RU0ZYbVk3eHh4M2k1NFhGTDVIZkdmX2V5dmp0dzZSYVMzZjQySjI2VF8zRTlBQTdyT0JIeXhWLS1FdTB0VQ?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 10:09:30 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 01:20:54 GMT"
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,200; PSU bank stocks drop - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSG53eUZ2anRJeVZGR243S20tTmlzZF9XWDlldnA5VTB1eEtsSkdyNG9wOEt6bVpRQ18yNUhycFlnTXg5eWZCUFlWdEdzX0Nna1BaUHZ1RVA2UzJaSy03cnVCMTI5Mmx3TDR0OGU3SkZYX3RDRDczNWp2RXg0RDVXaU5zcFRfazlKV0U5YkhRLTFldjBJb2FoWDlUcXA0WHNXQzlYS0tYdXpHaVlpVWNleVhQZHA1V29xZmFQUjd5QlZEWlNPclFubC04M0JOVVNfM2dUUzBqc3dueEdiMjZJMDFBWDZwUlpaLWFQVHFzUVc0c1A2OGtVVWRDYXpreGxfRTV0alhHZ01UX2Zwek5leFNzY1F0NFZHQS1r0gGgAkFVX3lxTFBIMHdMTzVjOWxxbGNQRkhXZDRQbzBUSkJ5REhNN3BJUjNDbi1hZUljSmhhakpveGJnbTY4ekZTOXgxdjZBRG1hMWZTQjZ2aFNZMzYxaml5WFREMkRvUk9lb2J4S1BzVlVYMmdSeHFGaTRlTVdqbzltYTI4RjFqTGNBWEItN0FRSjc1c2RlcUxmVE1seTNOdTQ0WW5RRzNHZnBfWnhGbWEzZVN3S0RoTHFiSW10ZUwxT1dPdUh3UVVfRTg0NVRPbmhQam1YQlNrSE5iaEdrQVRWV2RJR3V1NTZwZTJvQkh4NEpRdkFuOWdKZjBHSnBpOUJHUGxRc0JXbmY4RzVkckRudVF0NnJhMU4xVlZQVjZnbnVnWERfU3c2eg?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 09:14:48 GMT"
+    },
+    {
+      "title": "Sensex Today | Stock Market Highlights: Sensex ends 340 pts higher, Nifty near 25,400 at day's high; IT, realty, banks lead recovery - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPU2xlVTBYZnhHV3h3Q3NZcngyRG9FQndBMmFDeXp2SmtuZHBGdUtLbVk0eUZEZXBBR3FtZXVnby0tcUhpbGdxVkt6bjdtLWc0bWdsZDhmbUxuZzVyWDZpTzhTdjlMM1psLTJLR202WHgxb0pVR0p5YWZSVVJUV2s5dnZpVHV6QkRxSVNydWF1QTNrclNfTnB0UU9ZQTRFVmtTUUtocjlZMW1TWHgySGswTlBLSzJmLWtQYU80M0N1U0JyODdTbm45UnRnT2s3LU56ZTZ0R29JZUhMLU1TOVhlMmR3WkZObVBHQXppQnhGMHQ1SHdDd2VrMXk3d003ZDZ6eWdzVmx5VmMwUnJrN0tZMUJrNEVTTENCSTFtQWh4TFBBb1FiTkk5MDVFeFFGR2PSAbQCQVVfeXFMTWI1ODBpNi03Wnk5S014WWxwUzRfWlhDYUk0dExROEdDWHUtaHpUVFJfRktiUkVReEhhYnQ1QlVzdEtGQmx6NmQxN2swVlR5cWFoeUZhWlRrT3BqRWt3ZjZYTXBManFDS3VlNWo2dVJIR08wang5Z2dNZTBabzdfWmFnUUQ5QmtmaG9xRlk3WWM0djhQSTZzYkVDWHp5OTJLWWJLSUZvYTVMRW1xby1aZVNxVk54WFlEdXp4ekFkQlIwTWlSNzg3U0pGRVpUbDZ0MHN5eUxSRTA3UXR6NlVGWWNoS3NaRU54NXh0bHRLRkdLYWl3Mm9QS0M4SjZBbUhPSWZ0UDVlQXljMURyU3hFelh6U3cydWRBTExOTTBVQUpfWTgyUzM1ZDk3dGxBenRWOUNWQkI?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 10:31:08 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUQzSUx2bEVfV0NuOXJQT2ZtM0owaGhHM0dyUERqUDctc2NadkdkbzJSUmZkSUJMZkVJS2wyd0FqVlh6ZjM0TkFCc1RfVVRHek9Ld2ZyYUJfbi1udEI5aDNRSF9zd2RadjMzcS1FRF9aYTh3V0NKUDloRTZya1NuTWlhcDFkTnp6UC1nZEFaVjRhcURmSnIxeDBFYjA3b3lfVG5WRk9BeV9jUmFVWUlwSnJqM1hJT2dsc1RJRXZvVWJMc2pDU1EtY2JlVEh6YmFWT2I3QmUtcHRlZUlWWWlxT2ZDZUZMMDQ1UVZGVC1PU3RwLWwyVzNBZ2U0WFdUNnpLOHVoc9IBigJBVV95cUxNQmpqYUx5Y283YThHbFVFeUtWYnZXMUJpNWVZYmZlUzIxeS10enVzWmhwZTRLUmJGX2xraVpfTldoVDdQcXBJN0lBN3hlN1lyVG9GLXowLTE1bDFGLVBvZW1iZ0Z0ZDRPRmROaTdySnQ2dEV1RDhhRXM3R0oycl92d1dqV3JBSDRLTEZoS2w2R09DdjBKRmdkanJ0QUJaYzA3UVotUWhjb1JMY3JzZEZpTXNNTVZLb05oeExKbzlNUV9jMnQzMzlxSkJVY0pQUThmZmROQTh2NkdYZWw0NlFkVUFYMzhWU3BCSU5pUU1JZW1LQWQ2eloxR2RCTmpNNXplLTFTUVVOMmwtUQ?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 01:21:11 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex settles 340 pts higher post CAS, Nifty above 25,350; Adani Ports, DRL rise 2% each - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZktDTVVwZVFaQjlkQUtveEJPTEtxXy1kcENuNC1NM053MTlObmRYZnVQNDBaX2IxbktZVWR5cEREVGEzTks3VVpVV2VUOTdZZWNCNnNLRWpHUFFXd2lwcXFPSXJkeTNsRzh4MUxoaV9WN2VJMVh0UUFhUG5yWU5oT190cXlGNXltRllmZmpZX29mRmtJS2FXbkMwU1hyOGtMZW9tOHRiR2VxeXhQZ3VZVW12ZURpNU5qbXRidEVpc3plejJNdkVCenlqUWNhRWp1VWp4WHN1cHEtcXBKSWIxVlZfazFxd3ctblNMcHoyRjlNblEyNWgwbnBJWmFEM3dKdDJtM2I1czVLRk9CSHZ1ZmlR0gGXAkFVX3lxTFB2STE3cUkxa1VVU3pCTDhrV3l4c1YyV0hxYnAxZVY3RWFITXFVZ0ZyNjZjN1J2Z1hiTm1wUEpLSDlKcjdtbXNpemx4di1xREtQalJFM0dDTllpamtUV1dBWHVLa211NjdwVnBJUlZNTktTOWVGNElrd1Q0M0pUdFJaWU00WFJRS0NQU0piZE1xbElNbVdEWFFfWUk2REliV2JiUklNb280LTQzOGdiVm9nLVZfOFNxZFpDbEZ1WGJVMmRwb0JrdTNBWk9Zd3RkQWVuaHhkdWFEbmZiYjJvYVQtOTM2N0c2UFcwSzladG9NU2o3RVpuOUlXMDJLdVVrXzdXQ1VPd1QzX1Z6aUhPemhYOHJGY29GTQ?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 10:20:15 GMT"
+    },
+    {
+      "title": "Stock Market Close: Sensex snaps 3-day losing run, rebounds 430pts, Nifty at 25,693 post MPC outcome - Business Standard",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNandKeUo2UkRkQ0VuS1ZJYmtuaTU5am5tRVYtNl82bnlmdXdjWUFFdU1uaDZzbkoyeHdlSkdHSnREeEhjM1lNQUtLY2dvR19VcmNnWGlzRGZDenBxQzdfX3U3SUpBaGFKUnVzQ1hyYVNZa1hHTno0Y1N0ZXhjMk5GTS1GdzFUdFZnMEYwcENkY1V3dGFnNVhPNUlxaVRsSXk2cW9SenlkSnhkWkJaRWIxbE5NTkZvRnRONXZQNHVZbmZTZmZMeTRfOEpvWW5OWjc2RUlQYTA5R3p3c2x3a0wyWkx0Y2EyaVZmLUVBQlQ2ZDBuMnN0c1BEVWJqN3ZSVzJ0b0trUzA1UGxzT2Fa0gGSAkFVX3lxTE1JbDFpaDk4YXdxd0l2RFBFSV85RlBiSnFoeDZudFA3TEVqUmxnN2lMYUxtNVQ4Tm8ydHRvYmJrNjAtWTVldl9Ra0NDYnFLazZkQzU3UDZOTU8yQ2dqaThsR1R1em5VcjYwR2NRbXBrUXljaFdhb0ZXQ2xjQ3BjRzNuRFFEVGU3WnVNWGJKUjZ0ajNUNUNrenFJbERndm9oYkRMQWJZUVNUQlRibmxXbzZUQk1FeWxhSkhTSzViWDdlQ095QTdYUkhlY3BBSWlIS3p1MVBGNEYyUmxZSHQ3XzhRLTJPZE5JVE9pYktEaXNjU2xjLWR6UHE0emF1VzFGN2tPZ0VUQ1ZEaWJ1UzRUcDRqR3c?oc=5",
+      "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
     }
   ]
 }
