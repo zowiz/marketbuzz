@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty end lower as banks, RIL, and rising crude prices weigh on market sentiment",
+  "headline": "Indian benchmark indices end lower on December 29 dragged by banks, RIL, and rising crude prices",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,24 +7,34 @@
     "nextOpen": ""
   },
   "why": [
-    "Rising crude oil prices and rupee depreciation",
-    "Elevated US Treasury yields impacting global sentiment",
-    "Selling pressure in heavyweights like Reliance Industries and the banking sector",
-    "Global concerns regarding AI and geopolitical tensions in Cuba affecting US futures"
+    "Rising crude oil prices weighed on broader market sentiment.",
+    "Rupee depreciation and elevated US Treasury yields put pressure on Indian equities.",
+    "Heavyweights including banking stocks and Reliance Industries dragged the benchmarks lower.",
+    "Losses in auto and pharma majors like Maruti and Cipla further pushed Nifty lower."
   ],
   "whatHappening": [
-    "Sensex and Nifty closed lower, with Nifty ending below the 25,300 level",
-    "Shriram Food Industry IPO was subscribed 5.72 times on its second day",
-    "Maruti and Cipla shares dropped by 2% each, while the PSU Bank index fell 1%",
-    "Geojit Financial Services projected a Nifty target of 29,000 by the year 2027"
+    "Sensex settled over 330 points lower on December 29, with Nifty dropping below the 25,300 mark.",
+    "SpiceJet extended its flight suspension for the third time, with no flights scheduled till January 21.",
+    "SEBI tightened advertising rules for online bond platforms, mandating warnings that fixed returns are not guaranteed.",
+    "Starlink, Reliance Jio, and OneWeb demonstrated security compliance for satellite internet, while spectrum allocation remains pending."
   ],
   "stocksInNews": [
     {
       "symbol": "RELIANCE",
       "sentiment": "Negative",
+      "sources": "Mentioned by 2/7 sources",
+      "articleIds": [
+        2,
+        6,
+        11
+      ]
+    },
+    {
+      "symbol": "SPICEJET",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        11
+        8
       ]
     },
     {
@@ -44,45 +54,37 @@
       ]
     },
     {
-      "symbol": "SHRIRAMFOOD",
-      "sentiment": "Positive",
+      "symbol": "LT",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         6
       ]
     },
     {
-      "symbol": "TRANSLINE",
-      "sentiment": "Positive",
+      "symbol": "DIXON",
+      "sentiment": "Neutral",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         6
-      ]
-    },
-    {
-      "symbol": "GEOJIT",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        5
       ]
     }
   ],
-  "summary": "Indian benchmarks Sensex and Nifty closed lower on December 29, 2026, pressured by banking and Reliance stocks. Factors like rising crude prices, rupee weakness, and high US Treasury yields contributed to the decline. Meanwhile, the Shriram Food Industry IPO saw significant interest on its second day of bidding.",
-  "updatedAt": "2026-12-29T14:34:47.738Z",
+  "summary": "Indian stock markets closed lower on December 29 as rising crude prices, rupee weakness, and elevated US yields dampened investor sentiment. Sensex fell by over 330 points with heavyweights like Reliance Industries and banking stocks leading the decline. Meanwhile, SpiceJet extended its flight suspensions till January 21, and SEBI introduced stricter rules for online bond platform ads.",
+  "updatedAt": "2026-12-29T15:02:43.920Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-29",
   "articleKeys": [
-    "us stock market live updates us stock futures slip as ai concerns and cuba tensions weigh treasury yields jump",
-    "nbfc stocks down up to 30 in 3 months incred sees up to 70 upside in these 9 stocks time to buy",
-    "padmini kolhapure watches shraddha kapoors eetha in packed theatre 3 weeks after release",
-    "4 am emails and immediate exit how meta oracle informed employees of job cuts in 2026",
-    "allahabad hc stays declaration of results of lt grade teacher post exam over reservation roster",
-    "india missed the 2026 ai rally geojit says 2027 could be different sees nifty at 29000",
-    "shriram food industry ipo leads bidding race with 572 times subscription on day 2 transline technologies follows",
-    "avengers doomsday box office collection day 12 marvel film takes sharp dip after strong weekend run",
-    "replaced by ai twice in 7 months employee loses third job in two years",
-    "more snow and rain ahead fresh western disturbance to hit jk himachal uttarakhand delhi and punjab",
+    "us stock market today nvidia bounces after selloff but dow sp 500 barely move at open",
+    "will budget 2027 cut capital gains tax for foreign investors geojit thinks it might",
+    "satellite internet closer starlink jio oneweb have shown security compliance spectrum pending govt",
+    "sebi tightens advertising rules for online bond platforms mandates warning that fixed returns are not guaranteed",
+    "relief for tata sons charity commissioners order may pave way for ipo agm chandrasekaran vote",
+    "iit delhi opens sixmonth online course in chip design for rs 159300 check last date to apply",
+    "buy sell or hold reliance industries cupid lt hitachi energy and dixon tech ask profit",
+    "mumbai traffic police extends echallan amnesty scheme till jan 31 check how to get 20 off",
+    "no spicejet flights till january 21 airline extends suspension for third time sources",
+    "missed its december target where epfo 30s upi and atm withdrawals stand now",
     "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
     "stock market close banks ril drag sensex 337 pts lower nifty below 25300 psu bank index down 1 business standard",
     "stock market today highlights bse sensex ends over 290 points higher nse nifty50 closes above 25350 the times of india",
@@ -90,70 +92,70 @@
     "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
     "sensex today stock market highlights sensex ends 340 pts higher nifty near 25400 at days high it realty banks lead recovery moneycontrolcom",
     "stock market outlook today dec 28 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today live december 24 sensex drops 786 points nifty sheds 246 broader market sees more losers than gainers businessline",
-    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
-    "stock market close sensex drops 377 pts nifty settles at 25563 psu bank index plunges 4 business standard"
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
+    "stock market today highlights december 3 sensex falls 263 pts nifty slips 21 pts in third straight session of losses businessline",
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
     {
-      "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
+      "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-y",
-      "publishedAt": "Tue, 29 Dec 2026 18:39:14 +0530"
+      "link": "https://www.ndtvprofit.com/markets/us-stock-market-today-nvidia-bounces-after-selloff-but-dow-s-p-500-barely-move-at-open-12527144#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 20:09:38 +0530"
     },
     {
-      "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
+      "title": "Will Budget 2027 Cut Capital Gains Tax For Foreign Investors? Geojit Thinks It Might",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-      "publishedAt": "Tue, 29 Dec 2026 18:19:59 +0530"
+      "link": "https://www.ndtvprofit.com/economy/will-budget-2027-cut-capital-gains-tax-for-foreign-investors-geojit-thinks-it-might-12526573#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 20:08:44 +0530"
     },
     {
-      "title": "Padmini Kolhapure Watches Shraddha Kapoor’s Eetha In 'Packed' Theatre 3 Weeks After Release",
+      "title": "Satellite Internet Closer? Starlink, Jio, OneWeb Have Shown Security Compliance, Spectrum Pending: Govt",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shraddha-kapoor-wins-aunt-padmini-kolhapures-heart-with-her-performance-in-eetha-12526151#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 18:15:45 +0530"
+      "link": "https://www.ndtvprofit.com/business/satellite-internet-closer-starlink-jio-oneweb-have-shown-security-compliance-spectrum-pending-govt-12527102#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 20:08:00 +0530"
     },
     {
-      "title": "4 AM Emails And Immediate Exit: How Meta, Oracle Informed Employees Of Job Cuts In 2026",
+      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/4-am-emails-and-immediate-exit-how-meta-oracle-informed-employees-of-job-cuts-in-2026-12526589#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 18:14:54 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+      "publishedAt": "Tue, 29 Dec 2026 20:01:22 +0530"
     },
     {
-      "title": "Allahabad HC stays declaration of results of LT grade teacher post exam over reservation roster",
+      "title": "Relief For Tata Sons? Charity Commissioner's Order May Pave Way For IPO, AGM, Chandrasekaran Vote",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/allahabad-hc-stays-declaration-of-results-of-lt-grade-teacher-post-exam-over-reservation-roster-12526576#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 18:12:14 +0530"
+      "link": "https://www.ndtvprofit.com/business/relief-for-tata-sons-charity-commissioners-order-may-pave-way-for-ipo-agm-chandrasekaran-vote-12526823#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:59:32 +0530"
     },
     {
-      "title": "India Missed The 2026 AI Rally. Geojit Says 2027 Could Be Different, Sees Nifty At 29,000",
+      "title": "IIT Delhi Opens Six-Month Online Course In Chip Design For Rs 1,59,300; Check Last Date To Apply",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/india-missed-the-2026-ai-rally-geojit-says-2027-could-be-different-sees-nifty-at-29-000-12526566#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 18:10:51 +0530"
+      "link": "https://www.ndtvprofit.com/education/iit-delhi-opens-six-month-online-course-in-chip-design-for-rs-1-59-300-check-last-date-to-apply-12527091#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:58:57 +0530"
     },
     {
-      "title": "Shriram Food Industry IPO Leads Bidding Race With 5.72 Times Subscription On Day 2; Transline Technologies Follows",
+      "title": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/oswal-cables-vs-shriram-food-industry-vs-transline-technologies-ipo-day-2-check-subscription-status-price-band-and-more-12524100#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 18:04:26 +0530"
+      "link": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-reliance-industries-cupid-l-t-hitachi-energy-and-dixon-tech-ask-profit-12527044#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:50:25 +0530"
     },
     {
-      "title": "Avengers: Doomsday Box Office Collection Day 12: Marvel Film Takes Sharp Dip After Strong Weekend Run",
+      "title": "Mumbai Traffic Police Extends E-Challan Amnesty Scheme Till Jan 31: Check How To Get 20% Off",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/avengers-doomsday-box-office-collection-day-12-marvel-film-takes-a-sharp-58-monday-dip-after-strong-weekend-run-12526424#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 17:59:21 +0530"
+      "link": "https://www.ndtvprofit.com/india/mumbai-traffic-police-extends-e-challan-amnesty-scheme-till-jan-31-check-how-to-get-20-off-12527013#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:50:24 +0530"
     },
     {
-      "title": "Replaced By AI Twice In 7 Months, Employee Loses Third Job In Two Years",
+      "title": "No SpiceJet Flights Till January 21, Airline Extends Suspension For Third Time: Sources",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/replaced-by-ai-twice-in-7-months-employee-loses-third-job-in-two-years-12526497#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 17:59:00 +0530"
+      "link": "https://www.ndtvprofit.com/business/no-spicejet-flights-till-january-21-airline-extends-suspension-for-third-time-sources-12526991#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:38:48 +0530"
     },
     {
-      "title": "More Snow And Rain Ahead? Fresh Western Disturbance To Hit J&K, Himachal, Uttarakhand, Delhi And Punjab",
+      "title": "Missed Its December Target: Where EPFO 3.0's UPI And ATM Withdrawals Stand Now",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/more-snow-and-rain-ahead-fresh-western-disturbance-to-hit-j-k-himachal-uttarakhand-delhi-and-punjab-12526444#publisher=newsstand",
-      "publishedAt": "Tue, 29 Dec 2026 17:58:32 +0530"
+      "link": "https://www.ndtvprofit.com/personal-finance/missed-its-december-target-where-epfo-3-0s-upi-and-atm-withdrawals-stand-now-12526919#publisher=newsstand",
+      "publishedAt": "Tue, 29 Dec 2026 19:38:03 +0530"
     },
     {
       "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields - BusinessLine",
@@ -170,7 +172,7 @@
     {
       "title": "Stock Market Today Highlights: BSE Sensex ends over 290 points higher, NSE Nifty50 closes above 25,350 - The Times of India",
       "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON0dlSjVYdmU2WEM0c0VyYkZvSEFZYUNYSzdoUXJHSHVobTUwWnV0bnQ3RG1oekpiUDA0bldEbmpaRldTTGJ5bmpidEswTkNDdmI0bkJfMjIxUkdwMkNYYmpaSXMteS1yWlBXc0lQbXZmZEdMc1VndlZCbVhnQkJMZG5Wc0ZwbHJoYWFOcDAyVTdnZnRNM3FLX3ZObjlodFhHVXk2Rk1UN3p1QVgxMUhMMzB2R1VfMnI5d2k1cTN4ZXM1OU81Yy1HY3FieG11RnJnNU5mWkJiMGhYMzRVOUdXV25wMGhKWlZuMlFzU213OVd2S0ppRlZxSjBMandPV1gtdWFLV2FHamlmM09QMjhTSDNEZFNGVHdfWXFvNE9oUkZBLXhGTnZPa1BrREx6blQzbVJCZkpn0gG7AkFVX3lxTE52MGJGVWh3VHAydmVwQTJRMkFIeVczTFdzdXJyMlN6QkJiOFEta1R4NWRSQmhjRUViNkY4V0FjZ1RTT290cE1ialctV3hMUWFyQlZ1TC1BQkg3YzdsNEFhOUNjUTZVRW9FTm9aSl9MRTI2RkgtdXNwOUFEdjJZTEhwX1ZVb0xPaW8xOFREWEt0MWo0NG9HcXdBWUUyWjRCamttS2c3bmxYZlNzNmlDY3ZRdDk5bmJpckgwSm82VmxEWGFvTWRyYmtsNXlqZWk4anRUYWllbEFjelFzN2xBMEFfRXpRbEJfbWQwQktYS0VXN2hLdmJ1MXM0ZGJYbW9RU0ZYbVk3eHh4M2k1NFhGTDVIZkdmX2V5dmp0dzZSYVMzZjQySjI2VF8zRTlBQTdyT0JIeXhWLS1FdTB0VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON0dlSjVYdmU2WEM0c0VyYkZvSEFZYUNYSzdoUXJHSHVobTUwWnV0bnQ3RG1oekpiUDA0bldEbmpaRldTTGJ5bmpidEswTkNDdmI0bkJfMjIxUkdwMkNYYmpaSXMteS1yWlBXc0lQbXZmZEdMc1VndlZCbVhnQkJMZG5Wc0ZwbHJoYWFOcDAyVTdnZnRNM3FLX3ZObjlodFhHVXk2Rk1UN3p1QVgxMUhMMzB2R1VfMnI5d2k1cTN4ZXM1OU81Yy1HY3FieG11RnJnNU5mWkJiMGhYMzRVOUdXV25wMGhKWlZuMlFzU213OVd2S0ppRlZxSjBMandPV1gtdWFLV2FHamlmM09QMjhTSDNEZFNGVHdfWXFvNE9oUkZBLXhGTnZPa1BrREx6blQzbVJCZkpn?oc=5",
       "publishedAt": "Mon, 28 Dec 2026 10:09:30 GMT"
     },
     {
@@ -198,22 +200,22 @@
       "publishedAt": "Mon, 28 Dec 2026 01:21:11 GMT"
     },
     {
-      "title": "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers - BusinessLine",
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNkF4UXMzaHJlc2k1Ti1rUWhwZzc1OWhDVEFMY3dpRXQwU0FKdGFEdDUtTE56bnN4RW54Z0U2OFBveWM5SjFqNU9NTWJBbXl0WTJLNjd0OEVxZHJESzdDbzgxUlc4ZnZNeERMU212ZEtud29KR1JHSzc5d1Zla09IVUlkZjA3VWNlcm95a0pUZVNfRkxBSGdJODR5MW9yRnAyZzhYdFlCbWdXUGpBTEJTZTNoLUdnZDMtakl3WUpoR3JnZXNXVjVRLVl30gHQAUFVX3lxTE5ybW9MWGVWNEQ5bkFVVmRoOFo0T21pNERYV2ZPTjFLZGFBbVp4ZlBzem9CeWdhQVFtNjFJb0gtYnM4M21RQ0Z0OHptWng5TV9xWVhDa3Rtak1GaG1iUkVORnVLd3lZcGFiVFhILVdpYW0wN0pGQzlOb3JOQS1SZUwxb0NIU1g2TVFuckpwTzAxUG04Y3J3THkwOXhoU0RPME1VMVN0RXBsX1RGWnNTdjB4cWhKdXdfUERERjJ5QlgxRzFyWEk0N0RPRnNicm9yUFg?oc=5",
-      "publishedAt": "Thu, 24 Dec 2026 11:07:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
+      "title": "Stock Market Today Highlights, December 3: Sensex falls 263 pts, Nifty slips 21 pts in third straight session of losses - BusinessLine",
       "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
-      "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1lnVkJ0a2xWamRwZWhqY3pJNHhGZHd2dFlfYTd0QVZsZHB4YXZYYkhJbzFpeElGcElPWUE0NnNMMlZES3R5RExyN2pOWmYwWkN6a19iS2dOSUZJTlV0ZGVMdGVOME1WZkxQcnVEcnV0dXJTVnQ1QkQ3bXpuR1dZcThVUGVydG8wdktwOGVYbGFXWmlpYk8yZ2VjbEdEOHBNRnN4VUYxYWVsamMzdllzRG9TZl95aVhqbHBKSHNQUndaWjZyQXdaVdIBzwFBVV95cUxNQ2lfak14dlg4aXJGaHRTWVBCNUV3b2pCa0lsdWFqNjFpZmJYQ3VUaXhaWTh4RHBRTVpqMWkzMmZKcHdPbUZVTEo5QWx1Z05pRENlVTJ1bkRhUXN2YWQyYTQ2d1h6Qk1HNDJMd093eVdSLThFNDA1TUpDcFpxZnYycHQxVkItcTg0RU5kM0hoOWpJaDFGQUhBbnhtVDIxQTB2MWxaNENGQTVUakM1SDVlQ1VxM1FhUko1UXRyRy1OWDVnZDRVMzlSM0p6eTg1SGs?oc=5",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock Market Close: Sensex drops 377 pts, Nifty settles at 25,563; PSU Bank index plunges 4% - Business Standard",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSDVZRU5SUnR4cGx3bnJHSldweVRfakpPMW9JN3VzQzdCRjZnMWFzcjd2SjBkMDUwekhIRUFGb2xTOWxaNXFIck1OblNla1NMUmJUbVVJX2cxbG1TYktDVEsteXFiaThsOHF5M3Q0cG9JSjNzVnpLbmRDN3hMYVQ2bjdOSEtQTEsyWERfV3ltR3NfbnkzZ1hoQ2l2OTRtMngzUl8xWkhmWS13dXl3cHNXX09YdVpNMEs5cEV0dFJCRlZXNl9JY21YTjY0aThhRmhqMi1ITEFvcVNmVXdDN1haMmcxa25XZkp3aDBzLWt4Z0Q3cGNUSkHSAfsBQVVfeXFMT25SMHE3NW91Z2pIWEtybm5XSmpBUmluN2NoSnl5Zmg5c0Yzazd6QjBWUE9MRUFicENud3dSN09NSkRWQ2lYSS1EZzg5ZG81UWpKYXE1VDVmTVZWTEh5ekRXYkxIWFBCWkZ0ZTZLVkdJaFFWNW9vbEtVaWZwZmNvenlEYXRlZVZURzlmWWp5VGtUYU1ZX3JsalF4YVFERWoxNC1rb1lhVWhyOElSaXdGUWN2am5HdHU2bmJaYlg4TVR4Sm01dXQtZ3hhX0lSdkZvREtXWGYtZVAxOFQ2U2FQcXdmLTZUVjVmUnMyUzNKM0I2c2lMdzRPTzNfUDg?oc=5",
-      "publishedAt": "Mon, 21 Dec 2026 08:00:00 GMT"
+      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
   ]
 }
