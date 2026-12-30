@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex drops 635 points to 81,546 as Nifty closes at 25,078; BSE and Shriram Finance drag",
+  "headline": "Sensex plunges 635 points to close at 81,546 as Nifty slips below 25,100",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,18 +7,34 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex fell 635 points to end at 81,546 while Nifty closed at 25,078 on December 30.",
-    "Market sentiment was weakened by rising crude oil prices, elevated US Treasury yields, and rupee depreciation.",
-    "Major sell-offs in stocks such as BSE, Shriram Finance, Reliance, Maruti, and Cipla dragged indices down.",
-    "RBI identified cyber risks, AI developments, and tighter money conditions as potential headwinds."
+    "Rising crude oil prices, rupee depreciation, and elevated US Treasury yields put pressure on Indian equities.",
+    "Selling pressure in major heavyweights including banking, metals, and consumer durables dragged indices down.",
+    "BSE and Shriram Finance featured among the top losers in Dec 30 trading session.",
+    "RBI reported household debt hitting 45.9% of GDP, raising consumer spending concerns."
   ],
   "whatHappening": [
-    "Indian rupee depreciated by 5 paise to close at 93.68 against the US dollar.",
-    "BSE and Shriram Finance emerged as the top losers during the market session.",
-    "The Centre established a dedicated panel to review the National Mineral Policy.",
-    "RBI released reports highlighting AI and cyber security incidents as primary risks to financial stability."
+    "Sensex dropped 635 points on Dec 30 to close at 81,546, while Nifty ended at 25,078.",
+    "SMBC is set to acquire a majority stake in Yes Bank in a Rs 69,928 crore deal.",
+    "India's 10-year bond recorded its best single-day gain in a week following a retreat in oil prices.",
+    "Household debt in India rose to 45.9% of GDP according to latest RBI figures."
   ],
   "stocksInNews": [
+    {
+      "symbol": "YESBANK",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        7
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        12
+      ]
+    },
     {
       "symbol": "BSE",
       "sentiment": "Negative",
@@ -33,14 +49,6 @@
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
         14
-      ]
-    },
-    {
-      "symbol": "RELIANCE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        12
       ]
     },
     {
@@ -60,21 +68,21 @@
       ]
     }
   ],
-  "summary": "Indian equity markets saw significant selling pressure as Sensex dropped 635 points to end at 81,546 and Nifty closed at 25,078. Macroeconomic headwinds including rising crude prices, high US yields, and rupee falling to 93.68 weighed heavily on sentiment. Major stock decliners included BSE, Shriram Finance, Reliance, Maruti, and Cipla.",
-  "updatedAt": "2026-12-30T12:31:58.270Z",
+  "summary": "Indian benchmark equity indices extended losses on December 30 as Sensex tumbled 635 points to end at 81,546 and Nifty fell below 25,100.\nTop losers included BSE, Shriram Finance, Maruti, and Cipla amidst broad-based weakness in metals, consumer durables, and banking stocks.\nOn the corporate front, SMBC is set to take driver's seat at Yes Bank in a major Rs 69,928 crore transaction.",
+  "updatedAt": "2026-12-30T13:03:10.599Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-30",
   "articleKeys": [
-    "pm modi to give 71000 job letters rs 3900 crore incentives at 21st rozgar mela on jan 2",
-    "ai boom tighter money cyberattacks the 3 risks rbi is watching most closely",
-    "up food safety raid at aligarh dairy 2500 litres of milk 1 quintal paneer destroyed",
-    "reality box office collection day 5 kiran abbavaram film crosses over rs 30crore gross",
-    "she sold momos on a delhi street by day studied for neet at night now shes at lady hardinge",
-    "rbi flags cyber ai as top risks to financial stability as bank security incidents pile up",
-    "rate hikes crude at 90 ai cyber threats what could move sensex and nifty in 2027",
-    "centre sets up panel to review national mineral policy",
-    "rupee falls 5 paise to close at 9368 against us dollar",
-    "dune part three box office collection day 12 denis villeneuve film grosses over rs 50 crore in india",
+    "can india still reach wtc final qualification scenario after australianew zealand 3rd test draw",
+    "india opened space to foreign investors heres how many got through and how long it took",
+    "prabhas spirit preteaser gets cbfc clearance 3minute promo sparks excitement",
+    "neville tatas appointment as sdtt trustee comes under charity commissioners scrutiny",
+    "indias 10year bond posts best day in a week as oil retreats",
+    "who is tommy simsek meet the former csk physio taking charge of team india",
+    "budget 2027 after 8th pay commission can government peon earn more than it fresher",
+    "smbc set to take the drivers seat at yes bank what you need to know about the rs 69928 crore deal",
+    "india is worlds 6thlargest economy with gdp of 437 trillion says ncerts class 10 textbook",
+    "borrowing to spend indians household debt hits 459 of gdp most not for homes rbi",
     "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
     "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
     "stock market close banks ril drag sensex 337 pts lower nifty below 25300 psu bank index down 1 business standard",
@@ -88,64 +96,64 @@
   ],
   "articles": [
     {
-      "title": "PM Modi To Give 71,000+ Job Letters, Rs 3,900 Crore Incentives At 21st Rozgar Mela On Jan 2",
+      "title": "Can India Still Reach WTC Final? Qualification Scenario After Australia-New Zealand 3rd Test Draw",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/pm-modi-to-give-71-000-job-letters-rs-3-900-crore-incentives-at-21st-rozgar-mela-on-jan-2-12530765#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:11:40 +0530"
+      "link": "https://www.ndtvprofit.com/sports/can-india-still-reach-wtc-final-qualification-scenario-after-australia-new-zealand-3rd-test-draw-12530854#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 18:04:43 +0530"
     },
     {
-      "title": "AI Boom, Tighter Money, Cyberattacks: The 3 Risks RBI Is Watching Most Closely",
+      "title": "India Opened Space To Foreign Investors. Here's How Many Got Through, And How Long It Took",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/ai-boom-tighter-money-cyberattacks-the-3-risks-rbi-is-watching-most-closely-12530622#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:11:08 +0530"
+      "link": "https://www.ndtvprofit.com/business/india-opened-space-to-foreign-investors-heres-how-many-got-through-and-how-long-it-took-12531026#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 18:01:37 +0530"
     },
     {
-      "title": "UP Food Safety Raid At Aligarh Dairy: 2,500 Litres Of Milk, 1 Quintal Paneer Destroyed",
+      "title": "Prabhas' Spirit Pre-Teaser Gets CBFC Clearance, 3-Minute Promo Sparks Excitement",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/up-food-safety-raid-at-aligarh-dairy-2-500-litres-of-milk-1-quintal-paneer-destroyed-12530640#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:09:51 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/prabhas-spirit-pre-teaser-gets-cbfc-clearance-3-minute-promo-sparks-excitement-12530491#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 18:00:05 +0530"
     },
     {
-      "title": "Reality Box Office Collection Day 5: Kiran Abbavaram Film Crosses Over Rs 30-Crore Gross",
+      "title": "Neville Tata's Appointment As SDTT Trustee Comes Under Charity Commissioner's Scrutiny",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-5-kiran-abbavaram-film-crosses-over-rs-30-crore-gross-12530635#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:06:21 +0530"
+      "link": "https://www.ndtvprofit.com/business/neville-tatas-appointment-as-sdtt-trustee-comes-under-charity-commissioners-scrutiny-12530980#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 17:59:49 +0530"
     },
     {
-      "title": "She Sold Momos On A Delhi Street By Day, Studied For NEET At Night. Now She's At Lady Hardinge",
+      "title": "India's 10-year bond posts best day in a week as oil retreats",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/from-a-momo-cart-to-mbbs-how-beauty-jha-raised-her-neet-score-from-545-to-660-without-coaching-12530642#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:02:31 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "publishedAt": "Wed, 30 Dec 2026 17:58:01 +0530"
     },
     {
-      "title": "RBI Flags Cyber, AI As Top Risks To Financial Stability As Bank Security Incidents Pile Up",
+      "title": "Who Is Tommy Simsek? Meet The Former CSK Physio Taking Charge Of Team India",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/rbi-flags-cyber-ai-as-top-risks-to-financial-stability-as-bank-security-incidents-pile-up-12530518#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 17:01:34 +0530"
+      "link": "https://www.ndtvprofit.com/sports/who-is-tommy-simsek-meet-the-former-csk-physio-taking-charge-of-team-india-12530981#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 17:52:59 +0530"
     },
     {
-      "title": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+      "title": "Budget 2027: After 8th Pay Commission, Can Government Peon Earn More Than IT Fresher?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/rate-hikes-crude-at-90-ai-cyber-threats-what-could-move-sensex-and-nifty-in-2027-12530593#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 16:57:45 +0530"
+      "link": "https://www.ndtvprofit.com/business/budget-2027-after-8th-pay-commission-can-government-peon-earn-more-than-it-fresher-12530666#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 17:50:19 +0530"
     },
     {
-      "title": "Centre sets up panel to review National Mineral Policy",
+      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
-      "publishedAt": "Wed, 30 Dec 2026 16:53:23 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+      "publishedAt": "Wed, 30 Dec 2026 17:49:09 +0530"
     },
     {
-      "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+      "title": "India Is World's 6th-Largest Economy With GDP Of $4.37 Trillion, Says NCERT's Class 10 Textbook",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
-      "publishedAt": "Wed, 30 Dec 2026 16:52:36 +0530"
+      "link": "https://www.ndtvprofit.com/education/india-is-worlds-6th-largest-economy-with-gdp-of-4-06-trillion-says-ncert-class-10-social-science-textbook-12530918#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 17:40:44 +0530"
     },
     {
-      "title": "Dune: Part Three Box Office Collection Day 12: Denis Villeneuve Film Grosses Over Rs 50 Crore In India",
+      "title": "Borrowing To Spend? Indians' Household Debt Hits 45.9% Of GDP, Most Not For Homes: RBI",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/cinema-hollywood-movie-dune-part-three-box-office-collection-day-12-denis-villeneuve-film-grosses-over-rs-50-crore-in-india-check-tuesday-earnings-12530536#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 16:50:40 +0530"
+      "link": "https://www.ndtvprofit.com/economy/borrowing-to-spend-indians-household-debt-hits-45-9-of-gdp-most-not-for-homes-rbi-12530804#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 17:38:55 +0530"
     },
     {
       "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields - BusinessLine",
