@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Jumps 700 Points as IT and Banks Lead Recovery; Dixon Technologies Plunges 10% on JV Exit",
+  "headline": "Sensex and Nifty Erase Early Gains as Nifty Slips Below 25,300; Trent and IndiGo Lead Gainers",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,24 +7,24 @@
     "nextOpen": ""
   },
   "why": [
-    "IT and Banking sectors are leading a strong market recovery today",
-    "Motilal Oswal raised earnings estimates for capital market stocks including BSE and NSE",
-    "Positive momentum in Bajaj Finserv and IndiGo contributed to the Sensex jump",
-    "Embassy REIT received a 'Buy' initiation from Motilal Oswal citing growth potential"
+    "Easing crude oil prices and foreign fund inflows initially supported a rebound in early trade.",
+    "Selling pressure in small-cap stocks, which fell over 1.4%, weighed on the broader market indices.",
+    "Investors are seeking new winners as traditional blue-chip bets appear to be unraveling.",
+    "Rising US Treasury yields and a weakening rupee dampened sentiment in the previous trading session."
   ],
   "whatHappening": [
-    "Sensex surged over 700 points while Nifty 50 reclaimed the 25,400 level",
-    "Dixon Technologies shares crashed 10% following the termination of its joint venture with HKC",
-    "Sagar Defence listed on the exchanges at a 7% premium despite a low subscription rate",
-    "Smallcap stocks are underperforming the broader market indices today"
+    "Sensex and Nifty 50 gave up their early morning highs, with Nifty turning negative below 25,300.",
+    "Trent, IndiGo, and SBI Life are trading as the top gainers in the current session.",
+    "Dixon Tech and Cupid witnessed sharp declines, with Cupid plunging as small-caps slid.",
+    "The Indian Rupee hit 93.65 against the U.S. dollar in early trade, reflecting a slight dip."
   ],
   "stocksInNews": [
     {
-      "symbol": "BAJAJFINSV",
+      "symbol": "TRENT",
       "sentiment": "Positive",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        1
+        0
       ]
     },
     {
@@ -32,7 +32,15 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        1
+        0
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        0
       ]
     },
     {
@@ -40,39 +48,39 @@
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        5
+        0
       ]
     },
     {
-      "symbol": "EMBASSY",
-      "sentiment": "Positive",
+      "symbol": "KRISHNA",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
-        4
+        1
       ]
     },
     {
-      "symbol": "BSE",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        9
-      ]
-    },
-    {
-      "symbol": "NSE",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        9
-      ]
-    },
-    {
-      "symbol": "HEG",
+      "symbol": "MAHABANK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/7 sources",
       "articleIds": [
         7
+      ]
+    },
+    {
+      "symbol": "SUPREET",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        9
+      ]
+    },
+    {
+      "symbol": "CUPID",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        12
       ]
     },
     {
@@ -90,34 +98,26 @@
       "articleIds": [
         15
       ]
-    },
-    {
-      "symbol": "CIPLA",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        15
-      ]
     }
   ],
-  "summary": "The Indian market witnessed a sharp recovery on December 30, with the Sensex gaining over 700 points driven by IT and banking stocks. While Sagar Defence made a positive debut, Dixon Technologies plunged 10% after exiting a major joint venture. Analysts remain bullish on capital market intermediaries, raising targets for BSE and NSE.",
-  "updatedAt": "2026-12-30T05:31:50.908Z",
+  "summary": "The Indian market indices erased early morning gains to trade flat or negative, with the Nifty slipping below 25,300. While Trent and IndiGo emerged as top gainers, Dixon Tech and Cupid faced significant selling pressure. Corporate developments, including a cyber heist at Bank of Maharashtra and mixed IPO debuts, also influenced the session.",
+  "updatedAt": "2026-12-30T06:04:36.865Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-30",
   "articleKeys": [
-    "sagar defence shares list at 7 premium on bse nse but ipos 174x subscription tells a different story",
-    "stock market today sensex jumps over 700 points nifty 50 above 25400 it banks lead bajaj finserv indigo top gainers",
-    "gold rate today in jaipur december 30 check 22k 24k 18k gold prices in other rajasthan cities",
-    "humans are so stupid meta ai chief alexandr wang apologises for offensive remark at private event",
-    "embassy reit finds room to grow as motilal oswal initiates buy check target price",
-    "dixon technologies shares plunge 10 after hkc jv exit brokerages split on outlook",
-    "gold rate today in lucknow agra on december 30 check 22k 24k 18k gold prices in uttar pradesh cities",
-    "heg advanced materials among 5 stocks closing below vwap do you own any",
-    "harsh varrdhan kapoor shuts down rumours of sharing screen with cousin janhvi kapoor",
-    "stocks to buy in 2027 motilal oswal raises earnings estimates for bse nse 2 other capital market stocks check target prices",
+    "stock market today sensex nifty 50 offdays high trent indigo sbi life top gainers dixon tech cracks",
+    "krishna buildspace shares hit 5 lower circuit after muted debut",
+    "investors seek new winners on dstreet as bluechip bets unravel",
+    "rupee dips 2 paise to 9365 against us dollar in early trade",
+    "stock markets rebound sharply in early trade amid easing crude oil prices foreign fund inflows",
+    "gold rate today in kolkata december 30 check 22k 24k 18k in howrah siliguri asansol durgapur",
+    "maharashtra biketaxi aggregators get 12month extension to switch to evs",
+    "bank of maharashtra cyber heist what we know so far from arrests to rs 9254 crore money trail",
+    "parliament passes railways amendment bill ashwini vaishnaw dismisses privatisation concerns",
+    "supreet chemicals shares make decent debut list with over 9 premium at rs 155 apiece on bse",
     "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
-    "sensex today stock market live sensex pares gains to over 500 pts nifty holds above 25400 fmcg banks advance smallcaps fall moneycontrolcom",
     "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "sensex today stock market live sensex erases gains to turn flat nifty negative below 25300 smallcaps slide 14 cupid plunges moneycontrolcom",
     "stock market close banks ril drag sensex 337 pts lower nifty below 25300 psu bank index down 1 business standard",
     "stock market today highlights bse sensex ends over 290 points higher nse nifty50 closes above 25350 the times of india",
     "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
@@ -128,64 +128,64 @@
   ],
   "articles": [
     {
-      "title": "Sagar Defence Shares List At 7% Premium On BSE, NSE, But IPO's 1.74x Subscription Tells A Different Story",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/sagar-defence-ipo-listing-sagar-defence-shares-list-at-7-percent-premium-rs-104-9-bse-rs-105-nse-but-ipos-1-74x-subscription-tells-a-different-story-i-12528864#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:54:17 +0530"
-    },
-    {
-      "title": "Stock Market Today: Sensex Jumps Over 700 Points, Nifty 50 Above 25,400; IT, Banks Lead; Bajaj Finserv, IndiGo Top Gainers",
+      "title": "Stock Market Today: Sensex Nifty 50 Off-Day's High; Trent, IndiGo, SBI Life Top Gainers; Dixon Tech Cracks",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/stock-market-today-sensex-nifty-50-gold-rate-today-silver-prices-bitcoin-crude-oil-prices-us-treasury-yields-30-december-2026-12528765#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:51:40 +0530"
+      "publishedAt": "Wed, 30 Dec 2026 10:44:10 +0530"
     },
     {
-      "title": "Gold Rate Today In Jaipur, December 30: Check 22K, 24K, 18K Gold Prices In Other Rajasthan Cities",
+      "title": "Krishna Buildspace Shares Hit 5% Lower Circuit After Muted Debut",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-jaipur-december-30-check-22k-24k-18k-gold-prices-in-other-rajasthan-cities-12528408#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:50:01 +0530"
+      "link": "https://www.ndtvprofit.com/markets/krishna-buildspace-shares-hit-5-lower-circuit-after-muted-debut-12528997#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:35:37 +0530"
     },
     {
-      "title": "'Humans Are So Stupid': Meta AI Chief Alexandr Wang Apologises For Offensive Remark At Private Event",
+      "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/technology/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-for-offensive-retards-remark-at-private-event-12528804#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:48:32 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
+      "publishedAt": "Wed, 30 Dec 2026 10:28:44 +0530"
     },
     {
-      "title": "Embassy REIT Finds Room To Grow As Motilal Oswal Initiates 'Buy'; Check Target Price",
+      "title": "Rupee dips 2 paise to 93.65 against U.S. dollar in early trade",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/embassy-office-parks-reit-gets-motilal-oswals-buy-initiation-check-target-price-12528840#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:47:04 +0530"
+      "link": "https://www.thehindu.com/business/markets/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade/article71871326.ece",
+      "publishedAt": "Wed, 30 Dec 2026 10:26:53 +0530"
     },
     {
-      "title": "Dixon Technologies Shares Plunge 10% After HKC JV Exit; Brokerages Split On Outlook",
+      "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/dixon-technologies-shares-plunge-10-percent-after-hkc-jv-exit-brokerages-split-on-outlook-bse-nse-sensex-today-ems-stock-trending-12528780#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:27:25 +0530"
+      "link": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
+      "publishedAt": "Wed, 30 Dec 2026 10:26:36 +0530"
     },
     {
-      "title": "Gold Rate Today In Lucknow & Agra On December 30: Check 22K, 24K, 18K Gold Prices In Uttar Pradesh Cities",
+      "title": "Gold Rate Today In Kolkata, December 30: Check 22K, 24K, 18K In Howrah, Siliguri, Asansol, Durgapur",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-lucknow-agra-on-december-30-check-22k-24k-18k-gold-prices-in-uttar-pradesh-cities-12528398#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:25:39 +0530"
+      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-kolkata-december-30-check-22k-24k-18k-gold-prices-in-howrah-siliguri-asansol-durgapur-12528392#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:24:13 +0530"
     },
     {
-      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+      "title": "Maharashtra Bike-Taxi Aggregators Get 12-Month Extension To Switch To EVs",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
-      "publishedAt": "Wed, 30 Dec 2026 09:17:31 +0530"
+      "link": "https://www.ndtvprofit.com/india/maharashtra-bike-taxi-aggregators-get-12-month-extension-to-switch-to-evs-12528940#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:23:15 +0530"
     },
     {
-      "title": "Harsh Varrdhan Kapoor Shuts Down Rumours Of Sharing Screen With Cousin Janhvi Kapoor",
+      "title": "Bank Of Maharashtra Cyber Heist: What We Know So Far, From Arrests To Rs 92.54 Crore Money Trail",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/harsh-varrdhan-kapoor-shuts-down-rumours-of-sharing-screen-with-cousin-janhvi-kapoor-12528754#publisher=newsstand",
-      "publishedAt": "Wed, 30 Dec 2026 09:13:19 +0530"
+      "link": "https://www.ndtvprofit.com/business/bank-of-maharashtra-cyber-heist-what-we-know-so-far-from-arrests-to-rs-92-54-crore-money-trail-12528789#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:14:38 +0530"
     },
     {
-      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+      "title": "Parliament Passes Railways Amendment Bill; Ashwini Vaishnaw Dismisses Privatisation Concerns",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
-      "publishedAt": "Wed, 30 Dec 2026 09:08:48 +0530"
+      "link": "https://www.ndtvprofit.com/india/parliament-passes-railways-amendment-bill-ashwini-vaishnaw-dismisses-privatisation-concerns-12528902#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:10:14 +0530"
+    },
+    {
+      "title": "Supreet Chemicals Shares Make Decent Debut, List With Over 9% Premium At Rs 155 Apiece on BSE",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/supreet-chemicals-shares-make-decent-debut-list-with-over-9-premium-at-rs-155-apiece-on-bse-12528879#publisher=newsstand",
+      "publishedAt": "Wed, 30 Dec 2026 10:00:32 +0530"
     },
     {
       "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields - BusinessLine",
@@ -194,16 +194,16 @@
       "publishedAt": "Tue, 29 Dec 2026 10:53:46 GMT"
     },
     {
-      "title": "Sensex Today | Stock Market Live: Sensex pares gains to over 500 pts, Nifty holds above 25,400; FMCG, banks advance; smallcaps fall - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPTU1UTkVtZnlGaXhkSTg5dFl3YmVxNTB6ZHhTakxVWkNVTGJvV2w1dEYtOGxITDJSVmdtZDc3enFCMXpmNHlKMGFlYXJIYzNtbmducjMyRERLY3JvLVZvbEtZT2VTUjdSTEJBWkhSbC1GNkZtc2ZGcVZHTXZuSE9qNmtGdnlQcHQ0ci14c3Eya21XUDRDenJCcEkzXzcyblRaV1E3cFFwenQxeHlOcmstM0xyWlBxUk83aWkybGlXOFZVek5GUFZUQXZ1WWtNS1BtbHk1cWN1NFlNMXB6MS16RFVDOU1PdGNNc2VVVVFNSkFoeGJTTVhJREJJb1ptcGFLLTJVQ1p6VDhfR0dhX2hSUzB4WThmRjlrZmFhb3ZoWENYZ9IBpwJBVV95cUxOQTBMb1AydEZnWmlwNjBDREZzQVV2YW96QWFkVm05ZGNoTUpWOGdyQ2lfd0ZIQk9NT0x3Q1lram1zVW5KYVRpYjI3LWMxLTJhZEt6QVIzTzZmREstNVdESGtNX2xET2ZvQ19rX0EwZHZpRWN5cEFsNGw3bmhJWVZSZkxFV2VpT2NGNjZqU182VFFBazJYVVJJOVB4QmljU2wxaU9qbWRqMzJnOFJfTnlvWHZ3MnBXTXZZd1lSb2pDOFJLdDl2bjN1MXk5QkRPUHpheEZBdkF3UlFVaVFBRmNBZl96NEpFVER0blZUWGF5Z1lXeGNrZU5Ba2dIVWUtTWtGNlBLNEY1SWM5QzJubi1OOUh0ZlB0Ukt3M1h4clh5TWpBNDZscVJF?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 05:00:26 GMT"
-    },
-    {
       "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
       "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
+    },
+    {
+      "title": "Sensex Today | Stock Market Live: Sensex erases gains to turn flat; Nifty negative, below 25,300; smallcaps slide 1.4%; Cupid plunges - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPTU1UTkVtZnlGaXhkSTg5dFl3YmVxNTB6ZHhTakxVWkNVTGJvV2w1dEYtOGxITDJSVmdtZDc3enFCMXpmNHlKMGFlYXJIYzNtbmducjMyRERLY3JvLVZvbEtZT2VTUjdSTEJBWkhSbC1GNkZtc2ZGcVZHTXZuSE9qNmtGdnlQcHQ0ci14c3Eya21XUDRDenJCcEkzXzcyblRaV1E3cFFwenQxeHlOcmstM0xyWlBxUk83aWkybGlXOFZVek5GUFZUQXZ1WWtNS1BtbHk1cWN1NFlNMXB6MS16RFVDOU1PdGNNc2VVVVFNSkFoeGJTTVhJREJJb1ptcGFLLTJVQ1p6VDhfR0dhX2hSUzB4WThmRjlrZmFhb3ZoWENYZ9IBpwJBVV95cUxOQTBMb1AydEZnWmlwNjBDREZzQVV2YW96QWFkVm05ZGNoTUpWOGdyQ2lfd0ZIQk9NT0x3Q1lram1zVW5KYVRpYjI3LWMxLTJhZEt6QVIzTzZmREstNVdESGtNX2xET2ZvQ19rX0EwZHZpRWN5cEFsNGw3bmhJWVZSZkxFV2VpT2NGNjZqU182VFFBazJYVVJJOVB4QmljU2wxaU9qbWRqMzJnOFJfTnlvWHZ3MnBXTXZZd1lSb2pDOFJLdDl2bjN1MXk5QkRPUHpheEZBdkF3UlFVaVFBRmNBZl96NEpFVER0blZUWGF5Z1lXeGNrZU5Ba2dIVWUtTWtGNlBLNEY1SWM5QzJubi1OOUh0ZlB0Ukt3M1h4clh5TWpBNDZscVJF?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 05:50:57 GMT"
     },
     {
       "title": "Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300; PSU Bank index down 1% - Business Standard",
