@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex Plunges Over 600 Points as Nifty Slips Below 25,100 Ahead of Today's Open",
+  "headline": "Sensex and Nifty under pressure as bears tighten grip; banking stocks and Adani Group in focus",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": ""
   },
   "why": [
-    "Bears tightened their grip on the market as Sensex plunged over 600 points in the previous session.",
-    "Rising crude prices, rupee depreciation, and elevated US Treasury yields weighed on market sentiment.",
-    "Metals, consumer durables, and banking stocks led broad-based losses across indices.",
-    "RBI reported that deepfakes and cyber risks are increasingly costing Indian financial institutions."
+    "Bears tightened their grip as Nifty slipped below the 25,200 support level",
+    "Sensex plunged over 600 points due to selling pressure in heavyweights like HDFC Bank and ICICI Bank",
+    "RBI report highlighted financial risks to lenders from deepfake-related fraud",
+    "Market sentiment was dampened by rising crude prices and rupee depreciation in previous sessions"
   ],
   "whatHappening": [
-    "Nifty closed below 25,100 while Sensex settled 636 points lower at 81,546.",
-    "BSE and Shriram Finance were among the top individual losers in recent trading.",
-    "Banking heavyweights HDFC Bank and ICICI Bank dragged down the benchmark indices.",
-    "Stocks highlighted for focus today include Yes Bank, BHEL, IRFC, JSW Energy, and NTPC Green."
+    "Nifty closed below the crucial 25,100 mark on December 30",
+    "Adani Group rejected allegations regarding illegal land acquisition in Adivasi areas",
+    "Yes Bank, BHEL, and IRFC are among the key stocks to watch in today's session",
+    "BSE and Shriram Finance were among the top losers in the recent market sell-off"
   ],
   "stocksInNews": [
     {
@@ -52,6 +52,22 @@
       ]
     },
     {
+      "symbol": "NTPC",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        1
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/8 sources",
+      "articleIds": [
+        4
+      ]
+    },
+    {
       "symbol": "BSE",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
@@ -68,7 +84,7 @@
       ]
     },
     {
-      "symbol": "RELIANCE",
+      "symbol": "HDFCBANK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
@@ -76,32 +92,16 @@
       ]
     },
     {
-      "symbol": "HDFCBANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        15
-      ]
-    },
-    {
       "symbol": "ICICIBANK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/8 sources",
       "articleIds": [
-        15
-      ]
-    },
-    {
-      "symbol": "MARUTI",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/8 sources",
-      "articleIds": [
-        17
+        14
       ]
     }
   ],
-  "summary": "Indian benchmark indices experienced significant selling pressure in the prior session, with the Sensex dropping over 630 points and Nifty falling below 25,100. Key market drags included major private sector banks, metals, and consumer durables amidst pressure from high crude prices and Treasury yields. Investors enter today's session watching specific stocks like Yes Bank, BHEL, and JSW Energy alongside crucial support levels for Nifty.",
-  "updatedAt": "2026-12-30T21:32:06.882Z",
+  "summary": "The Indian stock market enters the final day of 2026 under bearish pressure, with the Nifty struggling to hold the 25,100 level. Major banking stocks like HDFC Bank and ICICI Bank have contributed to recent declines, while the RBI warns of deepfake risks. Investors are monitoring Yes Bank, BHEL, and Adani Group following specific news developments.",
+  "updatedAt": "2026-12-30T22:01:46.236Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-31",
   "articleKeys": [
@@ -118,12 +118,12 @@
     "stock market today highlights markets close in red sensex plunges over 600 points nifty below 25080 the times of india",
     "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline",
     "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
-    "sensex today stock market highlights sensex ends 636 pts lower nifty below 25100 metals consumer durables lead losses smallcaps slide 2 moneycontrolcom",
     "stock market close banks ril drag sensex 337 pts lower nifty below 25300 psu bank index down 1 business standard",
     "stock market highlights sensex tumbles 636 pts nifty below 25100 hdfc icici bank top drags the economic times",
     "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
     "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
     "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "sensex today stock market highlights sensex ends 340 pts higher nifty near 25400 at days high it realty banks lead recovery moneycontrolcom",
     "stock market today highlights bse sensex ends over 290 points higher nse nifty50 closes above 25350 the times of india"
   ],
   "articles": [
@@ -206,12 +206,6 @@
       "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
     },
     {
-      "title": "Sensex Today | Stock Market Highlights: Sensex ends 636 pts lower, Nifty below 25,100; metals, consumer durables lead losses; smallcaps slide 2% - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPTU1UTkVtZnlGaXhkSTg5dFl3YmVxNTB6ZHhTakxVWkNVTGJvV2w1dEYtOGxITDJSVmdtZDc3enFCMXpmNHlKMGFlYXJIYzNtbmducjMyRERLY3JvLVZvbEtZT2VTUjdSTEJBWkhSbC1GNkZtc2ZGcVZHTXZuSE9qNmtGdnlQcHQ0ci14c3Eya21XUDRDenJCcEkzXzcyblRaV1E3cFFwenQxeHlOcmstM0xyWlBxUk83aWkybGlXOFZVek5GUFZUQXZ1WWtNS1BtbHk1cWN1NFlNMXB6MS16RFVDOU1PdGNNc2VVVVFNSkFoeGJTTVhJREJJb1ptcGFLLTJVQ1p6VDhfR0dhX2hSUzB4WThmRjlrZmFhb3ZoWENYZ9IBpwJBVV95cUxOQTBMb1AydEZnWmlwNjBDREZzQVV2YW96QWFkVm05ZGNoTUpWOGdyQ2lfd0ZIQk9NT0x3Q1lram1zVW5KYVRpYjI3LWMxLTJhZEt6QVIzTzZmREstNVdESGtNX2xET2ZvQ19rX0EwZHZpRWN5cEFsNGw3bmhJWVZSZkxFV2VpT2NGNjZqU182VFFBazJYVVJJOVB4QmljU2wxaU9qbWRqMzJnOFJfTnlvWHZ3MnBXTXZZd1lSb2pDOFJLdDl2bjN1MXk5QkRPUHpheEZBdkF3UlFVaVFBRmNBZl96NEpFVER0blZUWGF5Z1lXeGNrZU5Ba2dIVWUtTWtGNlBLNEY1SWM5QzJubi1OOUh0ZlB0Ukt3M1h4clh5TWpBNDZscVJF?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:25:45 GMT"
-    },
-    {
       "title": "Stock Market Close: Banks, RIL drag Sensex 337 pts lower, Nifty below 25,300; PSU Bank index down 1% - Business Standard",
       "source": "Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcU1PMzlCaU4zdHUzeUF4eHNwWTNUcmFHeDFEempZV0JmMjVKeDJNUkVNN1hzNmRCLVg0czlCZktTSlBkQkhPcUlEd1o4VjRBbXdYdW5qSzMzbHN6dnFqWUxYbTRyeEFlc1ZqRm9yY3Bka1BlRDMtU19uWkR6THYzVE1TLVlpUUVhNXloUzc2b3N1ZlROQ1ZwN1ZMSXdweE5TMzQwYnBHN19jc3N0TkdyTjRuWWlTN21ISlJXdGJFRUZzTXJHZG44aHR0Sk1RdXZ5cXJzNHEtRk1yeDY4RDJ6UVh3S20yV2lJLTRFTGd6bjLSAfYBQVVfeXFMTjNhT2pjdmhWNXRvMmxfZ2lTRlRMVk9XY2hCOEdTVVEzdzlXeHIyTnJXdnFJTVdES21wakZhUGVvRmNmS1N1QnFvNXI3OHNMTElJUFZFTEV4czhzZU5md2FwWWpHRVEtOFVBRlZvRFp2VF9QTGRqQ2NJRXA4VzJhZDZydVNpbGlsUTMtSkE2RllGZ3VLN2VUUEdudTdIRXZwYkhNclVyVnlBREhFdnNOTlQ4Zk9STmlFMUZxZmY1NzFOaEs3T3plTTB1Q21VeVQxRWNfR3ZQQXJOdG1hTG9mSzJpT21LS2V3OHhIU3pLbjRQdGpNZ2dB?oc=5",
@@ -240,6 +234,12 @@
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
       "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
+    },
+    {
+      "title": "Sensex Today | Stock Market Highlights: Sensex ends 340 pts higher, Nifty near 25,400 at day's high; IT, realty, banks lead recovery - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPU2xlVTBYZnhHV3h3Q3NZcngyRG9FQndBMmFDeXp2SmtuZHBGdUtLbVk0eUZEZXBBR3FtZXVnby0tcUhpbGdxVkt6bjdtLWc0bWdsZDhmbUxuZzVyWDZpTzhTdjlMM1psLTJLR202WHgxb0pVR0p5YWZSVVJUV2s5dnZpVHV6QkRxSVNydWF1QTNrclNfTnB0UU9ZQTRFVmtTUUtocjlZMW1TWHgySGswTlBLSzJmLWtQYU80M0N1U0JyODdTbm45UnRnT2s3LU56ZTZ0R29JZUhMLU1TOVhlMmR3WkZObVBHQXppQnhGMHQ1SHdDd2VrMXk3d003ZDZ6eWdzVmx5VmMwUnJrN0tZMUJrNEVTTENCSTFtQWh4TFBBb1FiTkk5MDVFeFFGR2PSAbQCQVVfeXFMTWI1ODBpNi03Wnk5S014WWxwUzRfWlhDYUk0dExROEdDWHUtaHpUVFJfRktiUkVReEhhYnQ1QlVzdEtGQmx6NmQxN2swVlR5cWFoeUZhWlRrT3BqRWt3ZjZYTXBManFDS3VlNWo2dVJIR08wang5Z2dNZTBabzdfWmFnUUQ5QmtmaG9xRlk3WWM0djhQSTZzYkVDWHp5OTJLWWJLSUZvYTVMRW1xby1aZVNxVk54WFlEdXp4ekFkQlIwTWlSNzg3U0pGRVpUbDZ0MHN5eUxSRTA3UXR6NlVGWWNoS3NaRU54NXh0bHRLRkdLYWl3Mm9QS0M4SjZBbUhPSWZ0UDVlQXljMURyU3hFelh6U3cydWRBTExOTTBVQUpfWTgyUzM1ZDk3dGxBenRWOUNWQkI?oc=5",
+      "publishedAt": "Mon, 28 Dec 2026 10:31:08 GMT"
     },
     {
       "title": "Stock Market Today Highlights: BSE Sensex ends over 290 points higher, NSE Nifty50 closes above 25,350 - The Times of India",
