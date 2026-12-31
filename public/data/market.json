@@ -1,5 +1,5 @@
 {
-  "headline": "ICICI Bank Faces Tech Outage While SEBI Overhauls SME IPO Norms and Axis Bank Extends Listing Deadline",
+  "headline": "Sensex surges 702 points, Nifty crosses 25,300 on 2026's final trading day",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,22 @@
     "nextOpen": ""
   },
   "why": [
-    "ICICI Bank experienced digital service disruptions following reported DDoS attack errors.",
-    "SEBI revised SME IPO application limits and set tenure caps for depository MDs.",
-    "Axis Bank deferred the listing timeline for Axis Max Life to April 2028.",
-    "IRDAI extended the deadline for its panel reviewing insurance commission caps to January 31."
+    "Sensex gained 702 points and Nifty surged past 25,300 on the final trading day of 2026.",
+    "Markets rebounded strongly from the previous session's drop where Sensex fell over 630 points.",
+    "SEBI announced major reforms, including overhauling the SME IPO framework and depository MD tenure caps.",
+    "ICICI Bank faced disruption as users reported DDoS attack errors on its mobile and net banking services."
   ],
   "whatHappening": [
-    "ICICI Bank's iMobile app and internet banking platforms suffered outages displaying DDoS attack warnings to users.",
-    "SEBI lowered the minimum application size for SME IPOs to Rs 1 lakh and tightened gold and silver ETF storage rules.",
-    "Axis Bank announced a one-year extension for the listing deadline of Axis Max Life.",
-    "IRDAI granted an additional month to the insurance commission cap committee to submit its final report."
+    "SEBI reduced the minimum application size for SME IPOs to Rs 1 lakh.",
+    "Axis Bank extended the deadline for listing Axis Max Life by one year to April 2028.",
+    "IRDAI extended the submission deadline for the panel on insurance commission caps to January 31.",
+    "ICICI Bank digital banking platforms experienced outage errors due to detected DDoS attacks."
   ],
   "stocksInNews": [
     {
       "symbol": "ICICIBANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/4 sources",
       "articleIds": [
         3
       ]
@@ -30,14 +30,30 @@
     {
       "symbol": "AXISBANK",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/1 sources",
+      "sources": "Mentioned by 1/4 sources",
       "articleIds": [
         9
       ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/4 sources",
+      "articleIds": [
+        15
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/4 sources",
+      "articleIds": [
+        15
+      ]
     }
   ],
-  "summary": "ICICI Bank reported service disruptions on its digital platforms due to DDoS attack errors.\nSEBI announced regulatory changes including tighter ETF storage norms and a lowered SME IPO application threshold.\nAxis Bank extended the listing timeline for Axis Max Life by one year to April 2028.",
-  "updatedAt": "2026-12-31T13:02:36.700Z",
+  "summary": "Indian equity markets concluded the final trading day of 2026 on a strong note, with Sensex rallying 702 points and Nifty reclaiming 25,300.\nRegulatory updates from SEBI featured a cut in SME IPO minimum application sizes to Rs 1 lakh along with new storage norms for gold and silver ETFs.\nIn corporate news, ICICI Bank suffered digital banking disruptions, while Axis Bank deferred its Axis Max Life listing timeline to April 2028.",
+  "updatedAt": "2026-12-31T13:32:02.318Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-31",
   "articleKeys": [
@@ -50,7 +66,17 @@
     "budget 2027 appraisals layoffs and ai are keeping it employees up at night",
     "sebi notifies eightyear tenure cap for depository mds tighter gold and silver etf storage norms",
     "sebi overhauls sme ipo framework minimum application size cut to rs 1 lakh",
-    "axis bank extends axis max life listing deadline by a year to april 2028"
+    "axis bank extends axis max life listing deadline by a year to april 2028",
+    "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
+    "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
+    "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
+    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
+    "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
+    "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline",
+    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
+    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline"
   ],
   "articles": [
     {
@@ -112,6 +138,66 @@
       "source": "Zerodha Pulse",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
       "publishedAt": "Thu, 31 Dec 2026 17:29:48 +0530"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnprZXAzREVJbUd1UEE0RWhqcGMtcU9JMjk2NE9oOFFnU2pRMHg1QTZMUU1iUkhjdU5CUVRMclcwNXR6N0RLU2drSzk1NW1SU2toVkNqdENBc201UnBYbzd4Y0hnb2dOemlwV0hCR092UFRPZnAtbjBpY1hyWEp3akhqaUsyYmVMUHlRai10VC1fRndFM0pYNHoyMmRycndsLVZleDdybjE1Q25WalVtQklXOTBNc0FLNVhVbUFnMnhaT2NJUHZF0gHOAUFVX3lxTE1ZRWh4czljek1JQm1RQkN4NlRYX0JwelBITmRvU09JTDV2NWRLRVYwWEFLRkk4TWlSdGVEU2hZMUw4VXFROG1JNVRRdWllRmVIZVp4UnpabWZRbC1aQ3VZZ3hnU1NabVh2RkdpZENKalFCVVNUWjVfdERWR2xnY3habTRmOHA4c3BBYkZKb0daNUVrXy13ZENma3JyRGFBRUpFQW5GaG5sRHZzOVZBRXZXaXI0VU9IMm9RT3Zsb2pwU3d1dnJQQlJzUjBueEdB?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 11:08:07 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdlh3NFBESWFvNGtDdFR6X29HRXRqSnhxRzIyTWpjSzlxaldZaElfWUhUNTRYQ2g3V0NhaXpUN0V4WXNvczhKMnV4cDV1dUVZUFZCOVJ1Zi1pMVFSRjl2eXlUWklrM2I0LUJHbEVrTnhLYzVLMGFBdWcyUGRfVlp2dkhla09GcXB0MS1ubk9wT0V3c0IyUF90ai1uZXZNM19Qd1J0WnM0MjYzVFI2S0tRc2lOUmxKallZeXVWX3JQRTEyMEVOeHpBaF9B0gHQAUFVX3lxTE1fOUM1ZjA5TTRNaXJSaUh3ekUxZ0FHdUdUSU9laG5xYjNWbHVobkM4aEhWNmV2ZXFCYW5YcXJBSVhpTGxuVm16UzdpdHhfMFZNZlFWUmh0Z0QwU3FFRlFaRWRVYWdVY0xLSnF2bUJIM0ZMa1JORi1sbnFIQmJzNkpnNTBCcmViQXRSTnJXZFE4eGV3QTZpSU90Um5Yc00weEF4X2RDSV9pLUVyYTJsT0VjUFh5LU96RWQ5TDY3WjRaMElvS2ZJVWpoeFBtS1ZwaFA?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 10:53:46 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZFFyRlRoTFR3c3o2N1NwYUdoQ0VSbTdiamdzT0VXNWxqRkUzeHdxYTNsVWVBUjRFZ0g1ck5NM0lUdktpM3huNTJVRndSdTRuRHJxSldfdVUtdEItMm12VmhLRFlBNHVhUmpOWUNGalZiTFJJM0VlN3JzaFFYRVoxekFxVUNSSWhhdi1XRjNBbFJfUktzZHhwcE56OEZfbVZNbElGZk9FVko3bWlsR1hESHlYTEl2UTdmMkZFMmhNMHlERm9hQmVSMVJyalJfVl8wYUFHeVQzZmoyMGJvcTBaZWJ3cVZrYUlXTlBHbDRYd0puQnJSTlA2WjNlaHU4UDNUZzRMTDBVb1pOVzDSAZACQVVfeXFMTkd5azU4VGUtcFJuamh0bzNnMGZzTmgyUU5seXJvVW9QZmVmSjNrWjBrWXBJdjF0T1hMbTFvZE1Sdlk0ZmNDd3NXWGtXWGhqQW5Vb0tzanhLQlVUZE9iaWh2OWtPUVBkMU55c0NDOVdjWUV2RExBS0dpal9CbVE0Q3huX1Q5dDNRd1VDRHJPTURjMVhTUmlqZ2hMSExnNG5WOEtzVW9KaDdpdDd5VHJ5T0p0UjlrNHc1VjVrS0xCRVlEaXFoaG9YNUlhVndSb3l0Z0hUcV82SFhtQTh0MzdoUGJtM3FOTXozclRlaVRONXFpWi01Tk96Xy16bXRZVTJ6OEltMkRjaHNGME16bWJpYV8?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaW1QOVZTYmZNR0w4aVUtYzRtWXp1Rm1qaUlQYmZvRFpDZmMyam1uWUVWeWRieGMxNnZXaC1JYW1ZeWllTmd2SHhFT2FFSWRPUXhLdU1DU2NNNW1PZ2V3TTY4MjFlWk9DVGQ4UFpyM3d2TWhvZWloT0o4dE1GNVk3Z1EtWGFHeUloTFZlbTVVV0trUzB6TmJidVZCa0hLdkd0bGgtMGhfZ1RwbTlRXzk2MHQyRGUyclZiNEk2TG1FcDhHblNjd1lvSktvaWltZUxjRk43NGotNV80ZlI2SDJiX3didXpVWk85VGRuU2loc0czTi1UcnNZakJR0gH_AUFVX3lxTE4yV19ORmxfRVpBQ2UtN19IY2tfZUhZQ1I5NUliX0JSYWdScFlVV2NYd0JkUFQ0TjJzaC1iZjlLMkxqQjJOaGV3SzkxUmdaMjBxSm9UejRkdm10X25VYjVoOE84dXR1dkllMTBxUExiWkJvT1BjN2QxcEFwOVZrTUN6WmdLcUcyUUlyWnlFTEJzTHVjeDlFcVdPRHpjSmlTSHhrbVhzZ2thQTgwTmFtZF9XLW1NZEdsMVNQeW44TUZRb2s0aWI3WlhrMnV3b2JMZlllbndhelNqQlRHRkgxNXhRbHdQWTJtVG52TnNQWl9RMEpXOXlCaFM5MUxZU203RQ?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 01:22:15 GMT"
+    },
+    {
+      "title": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzRvTTdYN2pTWVRFVlZkc1hJSzluVnBRblVYLTRmM3MwMkhTZHdsa1Z1RjQzVzg3S2Y0NklUNGJUZG9iakNibHJhd01YNGt2LVQyY1YyNV81eXI1bnFxLVZFSjdNcFBfQ2ZJRDZWdk9LdVZnWE1zNEtMVjNZVHk3b2t0a2lVWk56SlBXS1IzRElTSFBJY1RHUTBnNWZOdWoxYnNuNW9ia29ERWx0RXhhV0pLWjNZb0E4ejFWd21BaWd2NVlpYXJzUTVn0gHQAUFVX3lxTE01SnBmU3VVbDhla2JyYmRiNlhKYV9oR0k2c09vN21OUzNMU1c0REFWcnlhYUJnNUtEX2tOTTJFc2FYMU52V2pkUXRGa25OYW5PeVBNNnNQaERidktYNldmWDg4OF8xMXZHeDZFVXZCN01hRjF1SmE5VGk2azE1ZXBzMU1XbWNmYXBYLWNrVkc0NGR3a3V2ZHNRazNpcjhhSTJzU01QaTh4cXdQZ1lnVmR2N3dSNkJ2ZV9WWk9ZRW9TbmJrbHl2OExwN1VSZkFtMlE?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 10:53:24 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, Dec 23: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24% - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
+      "publishedAt": "Wed, 23 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 9: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of US Fed decision - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
     }
   ]
 }
