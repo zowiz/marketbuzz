@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex and Nifty face pressure from hawkish Fed signals and rising oil prices as 2026 concludes",
+  "headline": "Indian Markets Under Pressure Amid Hawkish Fed Cues and Global Economic Headwinds",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,30 @@
     "nextOpen": ""
   },
   "why": [
-    "Hawkish Fed minutes and higher oil prices are putting pressure on the Indian rupee",
-    "Rising crude prices and elevated US Treasury yields have driven recent bearish sentiment",
-    "Global market cues from the US and Asia are impacting domestic investor confidence",
-    "Anticipation of Budget 2027 and potential changes in capital gains tax laws"
+    "Hawkish Fed minutes and rising oil prices are weighing heavily on the Indian rupee",
+    "The Sensex dropped over 630 points in the previous session due to global cues and rising crude prices",
+    "New US tariffs on copper and elevated US Treasury yields are impacting investor sentiment",
+    "Anticipation of Q3 IT earnings and Budget 2027 tax law changes are keeping markets cautious"
   ],
   "whatHappening": [
-    "Sensex ended over 600 points down in the previous session, closing near 81,546",
-    "IT sector Q3 earnings previews suggest a margin squeeze due to rupee depreciation",
-    "New US tariffs on copper are expected to impact commodity prices starting in 2027",
-    "Several stocks have recently closed below their 200-day moving averages, signaling a negative breakout"
+    "Nomura expects mid-cap IT firms like Persistent and Coforge to outpace industry leaders TCS and Infosys",
+    "BSE and Shriram Finance were among the top losers in the market's recent downturn",
+    "The rupee is facing a squeeze on margins for IT firms as it continues to depreciate",
+    "Technical indicators show a negative breakout with several stocks closing below their 200-day moving averages"
   ],
   "stocksInNews": [
     {
+      "symbol": "PERSISTENT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        7
+      ]
+    },
+    {
       "symbol": "COFORGE",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
         7
       ]
@@ -30,7 +38,7 @@
     {
       "symbol": "TCS",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
         7
       ]
@@ -38,38 +46,30 @@
     {
       "symbol": "INFY",
       "sentiment": "Neutral",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
         7
       ]
     },
     {
-      "symbol": "SHRIRAMFIN",
+      "symbol": "BSE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
         10
       ]
     },
     {
-      "symbol": "MARUTI",
+      "symbol": "SHRIRAMFIN",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        17
-      ]
-    },
-    {
-      "symbol": "CIPLA",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        17
+        10
       ]
     }
   ],
-  "summary": "Indian markets are ending 2026 under pressure as global headwinds, including hawkish Fed signals and rising oil prices, weigh on sentiment. While the IT sector prepares for Q3 results with mixed expectations, recent sessions have seen significant corrections in major indices. Investors are also monitoring Budget 2027 expectations and new international tariff policies.",
-  "updatedAt": "2026-12-31T04:01:45.955Z",
+  "summary": "The Indian stock market is facing significant volatility as the Sensex and Nifty struggle with global headwinds, including a hawkish US Fed and rising oil prices. While mid-cap IT stocks like Persistent and Coforge are expected to outperform, large-cap peers like TCS and Infosys may see margin pressure. Investors remain focused on upcoming Q3 earnings and 2027 budget expectations amid a broader market correction.",
+  "updatedAt": "2026-12-31T04:31:35.596Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-31",
   "articleKeys": [
@@ -89,10 +89,10 @@
     "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market today highlights december 29 sensex closed at 041 nifty down at 046 due to rising crude prices rupee depreciation elevated us treasury yields businessline",
     "sensex today stock market highlights sensex ends 340 pts higher nifty near 25400 at days high it realty banks lead recovery moneycontrolcom",
-    "why is market falling today sensex slides 600 points nifty below 25200 5 factors driving bulls away the economic times",
-    "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
     "stock market outlook today dec 28 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline"
+    "stock market today highlights dec 23 benchmarks close marginally higher as sensex rises 016 and nifty 50 gains 024 businessline",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
+    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline"
   ],
   "articles": [
     {
@@ -192,18 +192,6 @@
       "publishedAt": "Mon, 28 Dec 2026 10:31:08 GMT"
     },
     {
-      "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 07:55:04 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSG53eUZ2anRJeVZGR243S20tTmlzZF9XWDlldnA5VTB1eEtsSkdyNG9wOEt6bVpRQ18yNUhycFlnTXg5eWZCUFlWdEdzX0Nna1BaUHZ1RVA2UzJaSy03cnVCMTI5Mmx3TDR0OGU3SkZYX3RDRDczNWp2RXg0RDVXaU5zcFRfazlKV0U5YkhRLTFldjBJb2FoWDlUcXA0WHNXQzlYS0tYdXpHaVlpVWNleVhQZHA1V29xZmFQUjd5QlZEWlNPclFubC04M0JOVVNfM2dUUzBqc3dueEdiMjZJMDFBWDZwUlpaLWFQVHFzUVc0c1A2OGtVVWRDYXpreGxfRTV0alhHZ01UX2Zwek5leFNzY1F0NFZHQS1r0gGgAkFVX3lxTFBIMHdMTzVjOWxxbGNQRkhXZDRQbzBUSkJ5REhNN3BJUjNDbi1hZUljSmhhakpveGJnbTY4ekZTOXgxdjZBRG1hMWZTQjZ2aFNZMzYxaml5WFREMkRvUk9lb2J4S1BzVlVYMmdSeHFGaTRlTVdqbzltYTI4RjFqTGNBWEItN0FRSjc1c2RlcUxmVE1seTNOdTQ0WW5RRzNHZnBfWnhGbWEzZVN3S0RoTHFiSW10ZUwxT1dPdUh3UVVfRTg0NVRPbmhQam1YQlNrSE5iaEdrQVRWV2RJR3V1NTZwZTJvQkh4NEpRdkFuOWdKZjBHSnBpOUJHUGxRc0JXbmY4RzVkckRudVF0NnJhMU4xVlZQVjZnbnVnWERfU3c2eg?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 10:14:55 GMT"
-    },
-    {
       "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSUQzSUx2bEVfV0NuOXJQT2ZtM0owaGhHM0dyUERqUDctc2NadkdkbzJSUmZkSUJMZkVJS2wyd0FqVlh6ZjM0TkFCc1RfVVRHek9Ld2ZyYUJfbi1udEI5aDNRSF9zd2RadjMzcS1FRF9aYTh3V0NKUDloRTZya1NuTWlhcDFkTnp6UC1nZEFaVjRhcURmSnIxeDBFYjA3b3lfVG5WRk9BeV9jUmFVWUlwSnJqM1hJT2dsc1RJRXZvVWJMc2pDU1EtY2JlVEh6YmFWT2I3QmUtcHRlZUlWWWlxT2ZDZUZMMDQ1UVZGVC1PU3RwLWwyVzNBZ2U0WFdUNnpLOHVoc9IBigJBVV95cUxNQmpqYUx5Y283YThHbFVFeUtWYnZXMUJpNWVZYmZlUzIxeS10enVzWmhwZTRLUmJGX2xraVpfTldoVDdQcXBJN0lBN3hlN1lyVG9GLXowLTE1bDFGLVBvZW1iZ0Z0ZDRPRmROaTdySnQ2dEV1RDhhRXM3R0oycl92d1dqV3JBSDRLTEZoS2w2R09DdjBKRmdkanJ0QUJaYzA3UVotUWhjb1JMY3JzZEZpTXNNTVZLb05oeExKbzlNUV9jMnQzMzlxSkJVY0pQUThmZmROQTh2NkdYZWw0NlFkVUFYMzhWU3BCSU5pUU1JZW1LQWQ2eloxR2RCTmpNNXplLTFTUVVOMmwtUQ?oc=5",
@@ -214,6 +202,18 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaW9GdXdlNWlUVERCRmp0bUJ4cHIwamo0NXFjZUc1TXJZMUZBLV9FQmZfMnhtb2trb0RNQnE3UHl4eXYtZTZPdlZmMWVBZGtTT2pNOVd5Y0M0NnM3eFFhdzQyMXA0VkRPM25OaEl2VktDeUw0cXFJb1gzd2FjNm10OFVTejVmSzJ0bVBncm92YmNEdEZVYWdzUzl6UG1qbXVsVW1aeWlGeVMwaFE1OF85aFB1ajh0X3NRZy10YmhMV0ZBVDR6LTdZdmR30gHQAUFVX3lxTE1EZUlCRmhMVkVVWjZFNjFyUHExeVVpSDltdnlkSTBqLWN0blNOZnk0bUQ3MnhJMG5Gb3hSSDRoZjB1UWEzWjhSc0lkZUxfelJvMEVUbGQtTnJnZzUyeVZ0NXNRS0N3bnI0a1VXd1hRdzBINVRWcTZfcWw5Z3FscjdYTHFpNnhLUFc0R3dFMDRSUURqbDFOMnRocXNvRkptUUZYZGFra3ZSVEMzNEtZVTRGN1VNVVpKMDdkZVlOZjZ6MTZ1aVA5VnpwNm5ZUHMzYVE?oc=5",
       "publishedAt": "Wed, 23 Dec 2026 10:48:20 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
     }
   ]
 }
