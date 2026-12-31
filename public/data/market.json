@@ -1,5 +1,5 @@
 {
-  "headline": "Indian bond market completes worst year since 2022 while Petronet LNG faces Qatari supply cuts.",
+  "headline": "ICICI Bank faces digital outage; Adani stocks surge; Swiggy impacted by mass layoffs in 2026",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,22 +7,32 @@
     "nextOpen": ""
   },
   "why": [
-    "QatarEnergy announced a one-third cut in LNG supplies to Petronet starting in 2027.",
-    "Indian bond markets suffered their worst calendar year performance since 2022 due to rate hikes and oil shocks.",
-    "New government data revealed that GDP growth during PM Modi's first term was the lowest average since 1999."
+    "ICICI Bank reports digital service disruptions affecting mobile and internet banking",
+    "Adani Group stocks see significant gains of up to 27% during 2026",
+    "Mass layoffs hit the tech sector with Swiggy and Flipkart among those affected",
+    "Anand Rathi Wealth announces a New Year gift of shares for employees and household help"
   ],
   "whatHappening": [
-    "Petronet LNG faces supply reductions after QatarEnergy decided to scale back LNG commitments by a third for 2027.",
-    "Indian sovereign debt wrapped up a difficult year driven by elevated crude oil prices and tightening monetary policy.",
-    "Anand Rathi distributed 20 shares each to 3,866 employees and household help in a Rs 19-crore New Year initiative."
+    "ICICI Bank's digital infrastructure faces an outage impacting customer access to mobile and internet banking",
+    "Adani Power and Adani Enterprises lead gains within the Adani group for the year 2026",
+    "Global and Indian firms cut 1.65 lakh jobs in 2026, led by companies like Amazon and Swiggy",
+    "IRDAI extends the timeline for a panel report regarding insurance distribution reforms"
   ],
   "stocksInNews": [
     {
-      "symbol": "PETRONET",
+      "symbol": "ICICIBANK",
       "sentiment": "Negative",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        5
+        1
+      ]
+    },
+    {
+      "symbol": "SWIGGY",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        3
       ]
     },
     {
@@ -30,27 +40,85 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        0
+        7
+      ]
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        8
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        8
       ]
     }
   ],
-  "summary": "Indian bonds closed out their worst performing year since 2022, impacted by interest rate increases and volatile oil markets.\nPetronet LNG faces future supply headwinds following QatarEnergy's decision to trim LNG deliveries by a third in 2027.\nAnand Rathi made headlines after gifting Rs 19 crore worth of stock to thousands of staff and household workers.",
-  "updatedAt": "2026-12-31T14:02:21.381Z",
+  "summary": "ICICI Bank is under pressure due to a digital service outage, while Adani Group stocks end the year with strong gains. The tech sector faces headwinds from mass layoffs, and Anand Rathi rewards staff with shares.",
+  "updatedAt": "2026-12-31T15:01:43.628Z",
   "source": "zerodha-pulse",
   "dateChecked": "2026-12-31",
   "articleKeys": [
+    "protect micro enterprises in tn with subsidies and incentives industry associations",
+    "icici bank latest to face digital outage disruption affects banks mobile app internet banking services",
+    "modis first term saw lowest average growth since 1999 new government data show",
+    "165 lakh lose jobs in mass layoffs in 2026 amazon oracle led global cuts flipkart swiggy among indian names",
+    "irdai extends deadline for panel report on distribution reforms",
+    "4 centuries in 5 games still no odi spot dilip vengsarkar backs redhot yashasvi jaiswal",
+    "unmarried widowed divorced women can now get ivf costs reimbursed under govt health scheme report",
     "20 shares each for 3866 people anand rathis rs 19crore new year gift to staff and household help",
-    "jumanji open world box office collection day 1 dwayne johnson starrer gets the game going",
-    "from 34 billion to third straight revenue fall unacademys fy26 numbers before upgrad takeover",
-    "irandu vaanam box office collection day 7 tamil romantic drama shows no signs of slowing check earnings",
-    "modis first term saw lowest average growth since 1999 new government data shows",
-    "qatarenergy to cut lng supplies to petronet by a third in 2027",
-    "indian bonds suffer worst year since 2022 on oil shock rate hikes",
-    "shah rukh khans rahul naam toh suna hoga reference in king wins hearts so sweet",
-    "garlands shawl and salutes how andhra police honoured retiring sniffer dog dolly",
-    "2026s last sunset breathtaking views from mumbai kanyakumari kochi kolkata and more"
+    "adani power and adani enterprises among 5 adani group stocks that surge upto 27 in 2026 do you hold any of these shares",
+    "jumanji open world box office collection day 1 dwayne johnson starrer gets the game going"
   ],
   "articles": [
+    {
+      "title": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
+      "publishedAt": "Thu, 31 Dec 2026 19:46:45 +0530"
+    },
+    {
+      "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+      "publishedAt": "Thu, 31 Dec 2026 19:37:22 +0530"
+    },
+    {
+      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+      "publishedAt": "Thu, 31 Dec 2026 19:28:32 +0530"
+    },
+    {
+      "title": "1.65 Lakh Lose Jobs In Mass Layoffs In 2026: Amazon, Oracle Led Global Cuts; Flipkart, Swiggy Among Indian Names",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/1-65-000-lose-jobs-in-mass-layoffs-tech-giants-to-startups-check-list-of-companies-that-announced-job-cuts-in-2026-12534414#publisher=newsstand",
+      "publishedAt": "Thu, 31 Dec 2026 19:22:00 +0530"
+    },
+    {
+      "title": "IRDAI extends deadline for panel report on distribution reforms",
+      "source": "Zerodha Pulse",
+      "link": "https://www.thehindu.com/business/Industry/irdai-extends-deadline-for-panel-report-on-distribution-reforms/article71876838.ece",
+      "publishedAt": "Thu, 31 Dec 2026 19:21:55 +0530"
+    },
+    {
+      "title": "4 Centuries In 5 Games, Still No ODI Spot: Dilip Vengsarkar Backs Red-Hot Yashasvi Jaiswal",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/sports/4-centuries-in-5-games-still-no-odi-spot-dilip-vengsarkar-backs-red-hot-yashasvi-jaiswal-12535519#publisher=newsstand",
+      "publishedAt": "Thu, 31 Dec 2026 19:17:45 +0530"
+    },
+    {
+      "title": "Unmarried, Widowed, Divorced Women Can Now Get IVF Costs Reimbursed Under Govt Health Scheme: Report",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/unmarried-widowed-divorced-women-can-now-get-ivf-costs-reimbursed-under-govt-health-scheme-report-12535307#publisher=newsstand",
+      "publishedAt": "Thu, 31 Dec 2026 19:07:23 +0530"
+    },
     {
       "title": "20 Shares Each For 3,866 People: Anand Rathi’s Rs 19-Crore New Year Gift To Staff And Household Help",
       "source": "Zerodha Pulse",
@@ -58,58 +126,16 @@
       "publishedAt": "Thu, 31 Dec 2026 18:55:33 +0530"
     },
     {
+      "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+      "source": "Zerodha Pulse",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+      "publishedAt": "Thu, 31 Dec 2026 18:52:16 +0530"
+    },
+    {
       "title": "Jumanji: Open World Box Office Collection Day 1: Dwayne Johnson Starrer Gets The Game Going",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/entertainment/jumanji-open-world-box-office-collection-day-1-dwayne-johnson-starrer-gets-the-game-going-12535335#publisher=newsstand",
       "publishedAt": "Thu, 31 Dec 2026 18:47:36 +0530"
-    },
-    {
-      "title": "From $3.4 Billion To Third Straight Revenue Fall: Unacademy’s FY26 Numbers Before UpGrad Takeover",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/from-3-4-billion-to-third-straight-revenue-fall-unacademy-s-fy26-numbers-before-upgrad-takeover-12535079#publisher=newsstand",
-      "publishedAt": "Thu, 31 Dec 2026 18:43:22 +0530"
-    },
-    {
-      "title": "Irandu Vaanam Box Office Collection Day 7: Tamil Romantic Drama Shows No Signs Of Slowing, Check Earnings",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/irandu-vaanam-box-office-collection-day-7-tamil-romantic-drama-shows-no-signs-of-slowing-check-earnings-12535121#publisher=newsstand",
-      "publishedAt": "Thu, 31 Dec 2026 18:42:33 +0530"
-    },
-    {
-      "title": "Modi’s first term saw lowest average growth since 1999, new government data shows",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
-      "publishedAt": "Thu, 31 Dec 2026 18:40:37 +0530"
-    },
-    {
-      "title": "QatarEnergy to cut LNG supplies to Petronet by a third in 2027",
-      "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece",
-      "publishedAt": "Thu, 31 Dec 2026 18:39:44 +0530"
-    },
-    {
-      "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
-      "publishedAt": "Thu, 31 Dec 2026 18:38:02 +0530"
-    },
-    {
-      "title": "Shah Rukh Khan’s 'Rahul, Naam Toh Suna Hoga’ Reference In King Wins Hearts: 'So Sweet’",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khan-s-rahul-naam-toh-suna-hoga-reference-in-king-is-a-hit-online-12534956#publisher=newsstand",
-      "publishedAt": "Thu, 31 Dec 2026 18:37:53 +0530"
-    },
-    {
-      "title": "Garlands, Shawl And Salutes: How Andhra Police Honoured Retiring Sniffer Dog Dolly",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/trending/garlands-shawl-and-salutes-how-andhra-police-honoured-retiring-sniffer-dog-dolly-12535226#publisher=newsstand",
-      "publishedAt": "Thu, 31 Dec 2026 18:37:17 +0530"
-    },
-    {
-      "title": "2026's Last Sunset: Breathtaking Views From Mumbai, Kanyakumari, Kochi, Kolkata And More",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/2026s-last-sunset-breathtaking-views-from-mumbai-goa-kanyakumari-kochi-kolkata-and-more-12535029#publisher=newsstand",
-      "publishedAt": "Thu, 31 Dec 2026 18:36:00 +0530"
     }
   ]
 }
