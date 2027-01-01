@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex rebounds 500 points from day's low on January 1 as Nifty reclaims 25,300",
+  "headline": "GST collections jump 24% to ₹2.16 lakh crore; auto sales show strong growth in December",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,205 +7,143 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex erased morning losses and rebounded 500 points from its day's low on January 1.",
-    "Nifty reclaimed the 25,300 level following positive intraday momentum.",
-    "Heavyweight banking stocks like HDFC and ICICI Bank previously dragged indices in recent sessions.",
-    "Global market cues from DJIA, S&P, NASDAQ, and GIFT Nifty set the tone for trading."
+    "Gross GST collections rose 24% year-on-year to ₹2.16 lakh crore in December.",
+    "Auto majors reported strong December sales growth, led by Eicher Motors and M&M.",
+    "RBI Chief projected a limited impact on India's overall economic growth from rate hikes.",
+    "Morgan Stanley highlighted AI, Defence, and Energy as key engines driving India's CapEx supercycle."
   ],
   "whatHappening": [
-    "Indian stock market rebounded with Sensex recovering 500 points from early lows on Jan 1.",
-    "UPI transactions touched a record high of ₹32.4 lakh crore in December.",
-    "RBI announced plans to ramp up cybersecurity measures to safeguard commercial banks.",
-    "CGDs will face a penalty of ₹750 for every domestic piped gas connection short of targets."
+    "December GST collections surged 24% with net revenue increasing by 20%.",
+    "Government announced emission targets covering 255 companies in the iron and steel sector.",
+    "Eicher Motors reported a 46% jump in total sales for December, while M&M sales rose 23%.",
+    "Home loan interest rate comparisons were published across major banks including SBI, HDFC, ICICI, and PNB."
   ],
   "stocksInNews": [
     {
-      "symbol": "HDFCBANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "symbol": "EICHERMOT",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        16
+        6
+      ]
+    },
+    {
+      "symbol": "M&M",
+      "sentiment": "Positive",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        6
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        8
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        8
       ]
     },
     {
       "symbol": "ICICIBANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        16
+        8
       ]
     },
     {
-      "symbol": "CUPID",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
+      "symbol": "PNB",
+      "sentiment": "Neutral",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "TFCI",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        6
-      ]
-    },
-    {
-      "symbol": "BAAZARSTYLE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/5 sources",
-      "articleIds": [
-        6
+        8
       ]
     }
   ],
-  "summary": "Indian benchmark indices opened 2027 on a resilient note, with the Sensex erasing morning losses to rebound 500 points and Nifty reclaiming 25,300. Strong digital economy data emerged as UPI monthly volume touched a record ₹32.4 lakh crore in December. Meanwhile, regulatory updates saw RBI boosting bank cybersecurity and penalties introduced for city gas distributors missing domestic connection targets.",
-  "updatedAt": "2027-01-01T07:04:46.868Z",
+  "summary": "India's December GST collection reached ₹2.16 lakh crore, reflecting robust economic activity.\nStrong auto sales updates were driven by solid growth numbers from Eicher Motors and M&M.\nThe RBI expressed confidence in economic growth despite rate hikes, alongside new sector emission targets for iron and steel.",
+  "updatedAt": "2027-01-01T08:01:38.136Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-01",
   "articleKeys": [
-    "upi transactions hit record high of 324 lakh crore in december",
-    "cgds to pay 750 penalty for every domestic piped gas connection short of stipulated target",
-    "beyond rate cuts what will shape indias fixed income markets in 2027",
-    "irandu vaanam box office collection day 7 film continues its impressive run collects rs 9150 crore worldwide",
-    "rbi ramps up cybersecurity measures to shield banks",
-    "mysaa box office collection day 1 rashmika mandanna starrer gets off to a modest start mints this amount",
-    "cupid tfci baazar style the curious case of a 32yearold investor linking stocks that tumbled up to 48",
-    "why are anthropic shares falling 10 things investors need to know",
-    "gold wasnt the only safe haven to disappoint in 2026 these 6 defensive stocks also fell up to 24",
-    "rs 15 lakh lumpsum stocks gold mutual funds or fd where to invest in 2027",
-    "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
-    "stock market today live sensex gains 25 points to 82274 nifty slips 5 points to 25305 businessline",
-    "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
-    "why is market falling today sensex slides 600 points nifty below 25200 5 factors driving bulls away the economic times",
-    "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
-    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market highlights sensex tumbles 636 pts nifty below 25100 hdfc icici bank top drags the economic times",
-    "stock market highlights sensex ends 703 points higher post cas on final trading day of 2026 nifty above 25250 the economic times",
-    "stock market live updates sensex erases all losses rebounds 500 pts from days low nifty reclaims 25300 the economic times",
-    "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline"
+    "gross gst collections up 24 to over 216 lakh crore in december",
+    "gst collection jumps 24 to rs 216 lakh crore in december net revenue rises 20",
+    "government sets emission targets for iron and steel sector 255 companies covered",
+    "indian railways changes train numbers of these trains from january 1 2027 check full list",
+    "ai defence energy morgan stanleys chetan ahya sees four engines driving indias capex supercycle",
+    "jammu and kashmir avalanche boy found alive after deadly tragedy army teams reach gurez valley",
+    "december auto sales live updates eicher motors total sales up 46 mm total sales rises 23",
+    "sharad pawar being admitted to breach candy hospital for followup test",
+    "home loan interest rates 2027 sbi hdfc icici pnb and other banks compared check emi",
+    "rbi chief sees limited hit to indias growth from rate hike"
   ],
   "articles": [
     {
-      "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
+      "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
-      "publishedAt": "Fri, 01 Jan 2027 11:56:11 +0530"
+      "link": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+      "publishedAt": "Fri, 01 Jan 2027 13:05:34 +0530"
     },
     {
-      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "title": "GST Collection Jumps 24% To Rs 2.16 Lakh Crore In December; Net Revenue Rises 20%",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
-      "publishedAt": "Fri, 01 Jan 2027 11:45:15 +0530"
+      "link": "https://www.ndtvprofit.com/economy/gst-collection-jumps-24-to-rs-2-16-lakh-crore-in-december-net-revenue-rises-20-12537595#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:32:28 +0530"
     },
     {
-      "title": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+      "title": "Government Sets Emission Targets For Iron And Steel Sector, 255 Companies Covered",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
-      "publishedAt": "Fri, 01 Jan 2027 11:43:51 +0530"
+      "link": "https://www.ndtvprofit.com/business/government-sets-emission-targets-for-iron-and-steel-sector-255-companies-covered-12537581#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:28:26 +0530"
     },
     {
-      "title": "Irandu Vaanam Box Office Collection Day 7: Film Continues Its Impressive Run, Collects Rs 91.50 Crore Worldwide",
+      "title": "Indian Railways Changes Train Numbers Of These Trains From January 1, 2027: Check Full List",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/irandu-vaanam-box-office-collection-day-7-12537116#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 11:39:14 +0530"
+      "link": "https://www.ndtvprofit.com/india/indian-railways-changes-train-numbers-from-january-1-2027-check-full-list-12537539#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:21:21 +0530"
     },
     {
-      "title": "RBI Ramps Up Cybersecurity Measures to Shield Banks",
+      "title": "AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/rbi-ramps-up-cybersecurity-measures-to-shield-banks-12537447#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 11:37:01 +0530"
+      "link": "https://www.ndtvprofit.com/markets/ai-defence-energy-morgan-stanleys-chetan-ahya-sees-four-engines-driving-indias-capex-supercycle-12537542#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:17:57 +0530"
     },
     {
-      "title": "Mysaa Box Office Collection Day 1: Rashmika Mandanna Starrer Gets Off To A Modest Start, Mints This Amount",
+      "title": "Jammu And Kashmir Avalanche: Boy Found Alive After Deadly Tragedy; Army Teams Reach Gurez Valley",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/mysaa-box-office-collection-day-1-rashmika-mandanna-starrer-opens-to-rs-54-lakh-check-earnings-12537435#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 11:34:30 +0530"
+      "link": "https://www.ndtvprofit.com/india/jammu-and-kashmir-avalanche-boy-found-alive-after-deadly-tragedy-army-teams-reached-gurez-valley-12537492#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:10:55 +0530"
     },
     {
-      "title": "Cupid, TFCI, Baazar Style: The Curious Case Of A 32-Year-Old Investor Linking Stocks That Tumbled Up To 48%",
+      "title": "December Auto Sales Live Updates: Eicher Motors Total Sales Up 46%; M&M Total Sales Rises 23%",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/cupid-tfci-baazar-style-shares-tumble-up-to-48-the-aditya-kumar-halwasiya-connection-12537434#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 11:33:36 +0530"
+      "link": "https://www.ndtvprofit.com/business/december-auto-sales-live-updates-mahindra-ather-hero-motocorp-bajaj-auto-tata-motors-toyota-eicher-motors-ashok-leyland-hyundai-12536809#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:08:01 +0530"
     },
     {
-      "title": "Why are Anthropic shares falling? 10 things investors need to know",
+      "title": "Sharad Pawar Being Admitted To Breach Candy Hospital For Follow-Up Test",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
-      "publishedAt": "Fri, 01 Jan 2027 11:26:56 +0530"
+      "link": "https://www.ndtvprofit.com/india/sharad-pawar-admitted-to-breach-candy-hospital-12537499#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:03:10 +0530"
     },
     {
-      "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
+      "title": "Home Loan Interest Rates 2027: SBI, HDFC, ICICI, PNB And Other Banks Compared; Check EMI",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
-      "publishedAt": "Fri, 01 Jan 2027 11:20:00 +0530"
+      "link": "https://www.ndtvprofit.com/business/home-loan-interest-rates-2027-sbi-hdfc-icici-pnb-and-other-banks-compared-check-emi-12529754#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:03:03 +0530"
     },
     {
-      "title": "Rs 15 Lakh Lumpsum: Stocks, Gold, Mutual Funds Or FD - Where To Invest In 2027?",
+      "title": "RBI Chief Sees Limited Hit to India's Growth From Rate Hike",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/have-rs-15-lakh-stocks-gold-mutual-funds-or-fd-where-to-invest-in-2027-12529814#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 11:10:24 +0530"
-    },
-    {
-      "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 01:20:17 GMT"
-    },
-    {
-      "title": "Stock Market Today Live: Sensex gains 25 points to 82,274, Nifty slips 5 points to 25,305 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZW5WV1JSYjBtTnhReU1YZVJwOUFTQWlScHM2WEhuWEhIeTNRckp1VzRXU1pFZExfZFNMYmI2Y1pDUWNPeWlBc3BMUzJnbThxd01IeGxCU0UtZTZCWGVtamEydlB0d3dZaFJEWHBNQVJzVFFBX01iLVFNMS1HR2FxcjhIZWxHYml1SlRnN1QzQ3ItZ3FDamhpSl9fUTdWcGdyTkFHUkZxUWJBQ3hCUnpINFduSGtqUW5oTG9EeGFKdG1MeVo4TTc40gHOAUFVX3lxTE5icWdHZ3dBc3FublJhMFpyTnJnUTRIblhGTGtYblBZSkpyemZuNUlHQXlLMTRyQUVfQ1NxX1ZNSDJ2LTRBeFBCVVBGMjljSzctazBjdzh1ZXpUb040WW1oazNzdlNJWTdORVBnbF85djdUa1laM0JmRC10d3JXZDFUMWhOZnp0THk5RERVejA4VWNyM1hab19ZelJuQlhvTVhlVlFDeXRzNUZ0b2MwQXdCXzFxLWNqd0JyZ3NKOU9tck52eS02a2xyd3BMRk9B?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 06:58:06 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZFFyRlRoTFR3c3o2N1NwYUdoQ0VSbTdiamdzT0VXNWxqRkUzeHdxYTNsVWVBUjRFZ0g1ck5NM0lUdktpM3huNTJVRndSdTRuRHJxSldfdVUtdEItMm12VmhLRFlBNHVhUmpOWUNGalZiTFJJM0VlN3JzaFFYRVoxekFxVUNSSWhhdi1XRjNBbFJfUktzZHhwcE56OEZfbVZNbElGZk9FVko3bWlsR1hESHlYTEl2UTdmMkZFMmhNMHlERm9hQmVSMVJyalJfVl8wYUFHeVQzZmoyMGJvcTBaZWJ3cVZrYUlXTlBHbDRYd0puQnJSTlA2WjNlaHU4UDNUZzRMTDBVb1pOVzDSAZACQVVfeXFMTkd5azU4VGUtcFJuamh0bzNnMGZzTmgyUU5seXJvVW9QZmVmSjNrWjBrWXBJdjF0T1hMbTFvZE1Sdlk0ZmNDd3NXWGtXWGhqQW5Vb0tzanhLQlVUZE9iaWh2OWtPUVBkMU55c0NDOVdjWUV2RExBS0dpal9CbVE0Q3huX1Q5dDNRd1VDRHJPTURjMVhTUmlqZ2hMSExnNG5WOEtzVW9KaDdpdDd5VHJ5T0p0UjlrNHc1VjVrS0xCRVlEaXFoaG9YNUlhVndSb3l0Z0hUcV82SFhtQTh0MzdoUGJtM3FOTXozclRlaVRONXFpWi01Tk96Xy16bXRZVTJ6OEltMkRjaHNGME16bWJpYV8?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
-    },
-    {
-      "title": "Why is market falling today? Sensex slides 600 points, Nifty below 25,200. 5 factors driving bulls away - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMWVPeXZ4UkRLVVFMcnllU0dnMXlIUEZpRFRqTjkxY3A2UVBxNVJlYzFrNlgxQmZhMVRNaGsyQ1NvZDRRLVpWSmZmZ0xibGNlZ3A3T1BWSHZLNDkybkEybERueHhISUVqZjBDc0dLTFBiSzg3eGRod1VhUEw3Zld6VVowZGp6dl9uZ1dadll0Vk9adWVqS3lkTGpPTFR4SHlOeTVqbndfYy15TWI5dTd3SFV4X1pmTzcwR3NwSGpqZ0NlZkZBUGZxWVVKR0pfbzBmYVZBbDFFOHlyRDZEWG9wQ2M1YWJ6ZGprbjFhNjVkWEk3RzR5TkwtOXFieEJic1JHNmJN0gGIAkFVX3lxTE8yVExRaVJ0T0stMzYyTUpBcWdIRDBnbFlQbk9zdUFnT0FXV3dXVjR0UGlxYjBwbEVEZ3JuVS05bVd6dmN0TGZKR2dwNzFqRi1yMDAxQk1kYWxmRUtGcHhpeFdTSFNqaGdzOGhhQjhuTFJVSjZJODhIZDZCdVBrVlhsWWNzR1Z5cEtjUzlEN1Q2YU0wQXl5UHEwM1FsZlBMOFRjeDVwNUk3aUs5Qi1FTEJwSWwxb0dhNjB0ZjN5Y0h5TlZveWZWcWRCZTJjcHFiajYtSWN3cXE3RTdnaEVZY1ZSd0lQeWY5eGdnTnNHVDkxM25ZVHlKTTdCZGZJajJ6ME5IanhMc3hkZw?oc=5",
-      "publishedAt": "Tue, 29 Dec 2026 07:55:04 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaW1QOVZTYmZNR0w4aVUtYzRtWXp1Rm1qaUlQYmZvRFpDZmMyam1uWUVWeWRieGMxNnZXaC1JYW1ZeWllTmd2SHhFT2FFSWRPUXhLdU1DU2NNNW1PZ2V3TTY4MjFlWk9DVGQ4UFpyM3d2TWhvZWloT0o4dE1GNVk3Z1EtWGFHeUloTFZlbTVVV0trUzB6TmJidVZCa0hLdkd0bGgtMGhfZ1RwbTlRXzk2MHQyRGUyclZiNEk2TG1FcDhHblNjd1lvSktvaWltZUxjRk43NGotNV80ZlI2SDJiX3didXpVWk85VGRuU2loc0czTi1UcnNZakJR0gH_AUFVX3lxTE4yV19ORmxfRVpBQ2UtN19IY2tfZUhZQ1I5NUliX0JSYWdScFlVV2NYd0JkUFQ0TjJzaC1iZjlLMkxqQjJOaGV3SzkxUmdaMjBxSm9UejRkdm10X25VYjVoOE84dXR1dkllMTBxUExiWkJvT1BjN2QxcEFwOVZrTUN6WmdLcUcyUUlyWnlFTEJzTHVjeDlFcVdPRHpjSmlTSHhrbVhzZ2thQTgwTmFtZF9XLW1NZEdsMVNQeW44TUZRb2s0aWI3WlhrMnV3b2JMZlllbndhelNqQlRHRkgxNXhRbHdQWTJtVG52TnNQWl9RMEpXOXlCaFM5MUxZU203RQ?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 01:22:15 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeFoxXy1LOW1OdUd6TENCQzNfQVlNdUp6ZklONTY2THF1U1hyMVFEWlE4RHFaOFZUbExuMGZ4OVRQdVU0aE1BMlVOVWRpRS1xVGdMYkFDbURfN0gwMS1NaHBkcjg1STc0RjhJd1JlMVU4c0RTNG8wX0hhMGExNFZJZi00TGZnNEpnbVpfamVsQjNKeE56cmdLNURJSUNEMkprU0h4NGgyWWh2RnRNWlI4SGNJUjRwc2NPQmFDSGJITWNNNFhYTGFZaHh5VjlJMmFES2VwSGpEc01lUGpZNGhDNC1ENWx1ckZfUmxwVndCbFhGTzhsYVpJT1dNVlhHXzRkYTMwOEZIcklXUUhYWmh30gGUAkFVX3lxTE9kdXZWRlFENXNsN3J3cERsdEd4SFJEMXFlcmtXVjBmYWprVUtQTzNjVG1GbVZvV2VNSkczTXp5bjFJTnlIREM3QXkwVEJWb1F5MXhOOHIxS0UyUThQZlY1Skw0MUhKQnRVNlNHQjA2VkNqN2VFVUNncFAwbURmdGVfWlAtSHNmUWFSSF8tNTJNWkhzRnhYellnVlZTQ1NGRXZYVElWbXVENVlhUmFrc0tzRTZtdENKNDRlR1dYMjg4Uk15UjlHQko4bVdPZWdRd1dIYUJMaUtSd1NfWUR5cXhYMDVmSlp4czREY2I3Y2tiWlJVYmg4ZmY2WU1fS2VVRWdkWjd5YS1pdlZING1vZEszRFFTRQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:05:09 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex ends 703 points higher post CAS on final trading day of 2026; Nifty above 25,250 - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUE5NNjlVMzlvYmtNS0VEbWdvdkYyZlJUOGFGZ2E1czRqb1ZVa3M1ajk5UERUQjU3OXlPVDlJMG9mbEs2OWZVcklEOWZRcTZmazBJUFJSc0ZJYnRxaXp0ZEVtOEQyTnV2akJKSzgzb040WjdDeFF6M1hpYW5KQ2N4OWh1Q0ZrRjRYOW9mb2F3cDVxMnhJbHRxMlZ1RnNTMUZkWG82azg1b3FoQmViajVfSHEyRWs3cEZsTk96NWMwV1cyUVktb2p2d3Zwd2hOVWNWSjdCN19HMEpUYlVBZm1hazNaVzRnbFBCa0hpcWtjUXR5UTQ2T1Fqa0FZeUJXRXNQbFVHaXNoUdIBjAJBVV95cUxNOXFmVk9TelFsYnIyd0dMdEdTSnhmY3dqdnI4MFpCWWNjRWxrOXpHczloTE9xb3pqcGwzRkZ6eVNEbWFncUlsMm9SUVdxNXZhYU9tWGRmNXh2QlV1aUpmZmxfRDJVejhtNHRENnJCYi15YTJGQ25haDVDWVhQY2hXeXpPTGxyaWgwSlllcGJSeUtNaDRRc1hyNmo5bUhMMWVCeGRrakNkaUpRSTVmampYdUo0eUtUR3JGTWtvazJHNzliRWxoekJaMWFwSklqcmFPUmlubHRJSVE2dHlIUktCRFlZRUhSWEw5TWZ0Y2prTUdQTE9WU3lpcnRzZTlzdlU5X2t5dlI1M1RuNTRE?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 02:43:07 GMT"
-    },
-    {
-      "title": "Stock Market Live Updates: Sensex erases all losses, rebounds 500 pts from day's low; Nifty reclaims 25,300 - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVU1lY1BVU3JPY2l2a3BNY1JlUWp6b3VSMDYzV0tGemZpcDlwQ3dvd0hOcDE2YzFGNHRPNUVJVEhuSGh3dXJWdTFwQXY4Zkg5ZTlfajZvelV3dTFzV2NPeVpwQWZkdlFvd3Z2YW5icUQyTVA4UU0xb3ZXT2VQNWl2aHdldm52YW9NaGlRWW1leTZ5Q0J4Nl9GYkxod3ZoWF9vc0pPb3dpbUR5MkpZNXZVNGtucGZLZlB4cjhhQ2pFc1htSGNtaTFrX2JvUm1wRHJHN0lBeDBEOUk5cEpVanZVaW9NOHB0OWt5VkwwSHE2ZGQ0QnE5RnVwSTFCUUdabkZYa3Vyb1FzbWRVZE4yZnfSAZMCQVVfeXFMT2x2a1JlRE5DUkVyMllYTDJjNmtRR2FfZzFJUUp2WEhQX1dFVmF0dU02ZE1mQ3poY1IxYlBDc3BCeXpRbzBiVmUtX3FuNE9pOHRZbHZIX0Q1MVI4TXY4S0doMGEwQkRvZTRjOVRBeGwzQi0wT19VeXlUSERhTzVCU3kzU2lmQjhaV2tFQUktZzdFV3RfRWh0RndIb29lZHlQMXRVVjlCX3o5VjVHek5NSk11RHhQT3NIZnVXTEhmNzF2QjJSbFZueE5mWmtSUy16ZUE5ZmlqaGdEUUxFYVdKRG5XdE9MNWI4ZUdwNkxqQmo3bVJlcTRJYlFFSFVaTkdJVEhMMENRclltNUJvT2syU0lUdlU?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 06:53:10 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnprZXAzREVJbUd1UEE0RWhqcGMtcU9JMjk2NE9oOFFnU2pRMHg1QTZMUU1iUkhjdU5CUVRMclcwNXR6N0RLU2drSzk1NW1SU2toVkNqdENBc201UnBYbzd4Y0hnb2dOemlwV0hCR092UFRPZnAtbjBpY1hyWEp3akhqaUsyYmVMUHlRai10VC1fRndFM0pYNHoyMmRycndsLVZleDdybjE1Q25WalVtQklXOTBNc0FLNVhVbUFnMnhaT2NJUHZF0gHOAUFVX3lxTE1ZRWh4czljek1JQm1RQkN4NlRYX0JwelBITmRvU09JTDV2NWRLRVYwWEFLRkk4TWlSdGVEU2hZMUw4VXFROG1JNVRRdWllRmVIZVp4UnpabWZRbC1aQ3VZZ3hnU1NabVh2RkdpZENKalFCVVNUWjVfdERWR2xnY3habTRmOHA4c3BBYkZKb0daNUVrXy13ZENma3JyRGFBRUpFQW5GaG5sRHZzOVZBRXZXaXI0VU9IMm9RT3Zsb2pwU3d1dnJQQlJzUjBueEdB?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 11:08:07 GMT"
+      "link": "https://www.ndtvprofit.com/economy/rbi-chief-sees-limited-hit-to-indias-growth-from-rate-hike-12537510#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 12:02:13 +0530"
     }
   ]
 }
