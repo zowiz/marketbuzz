@@ -1,5 +1,5 @@
 {
-  "headline": "Sensex ends lower on 2027's first trading day; PSU banks drag while auto stocks gain",
+  "headline": "SEBI eases FPI norms and TVS Motor reports strong sales as India's forex reserves cross $700 billion",
   "marketStatus": {
     "isClosed": false,
     "isMuhuratTrading": false,
@@ -7,213 +7,111 @@
     "nextOpen": ""
   },
   "why": [
-    "Sensex ended around 95 to 100 points lower on the first trading day of 2027, with Nifty closing below 25,300.",
-    "PSU banking and oil & gas stocks dragged the market lower.",
-    "Adani Ports and SBI Life experienced losses of up to 3%.",
-    "Gains in FMCG and auto stocks helped markets recover from early lower levels during trading."
+    "SEBI lifted purchase freezes and scrapped additional disclosure norms for Foreign Portfolio Investors (FPIs).",
+    "India's foreign exchange reserves increased by $1.56 billion to reach a total of $702.43 billion.",
+    "The textile industry received relief through the extension of Customs Duty exemptions for cotton.",
+    "IRDAI proposed new reforms for products, claims, and grievance redressal in the insurance sector."
   ],
   "whatHappening": [
-    "Canara Bank released its Q3 business update showing global deposits crossed Rs 17.5 lakh crore and advances rose 17%.",
-    "South Indian Bank reported deposits crossing Rs 1.35 lakh crore and gross advances reaching Rs 1.14 lakh crore.",
-    "RBI maintained the 8.05% interest rate on Floating Rate Savings Bonds for the January-June 2027 period.",
-    "A selloff in US Treasuries dragged Indian bonds down to a 2-month low."
+    "TVS Motor reported a 27% jump in total dispatches for December, with EV sales surging 83%.",
+    "Maharashtra Cyber Police arrested a student in connection with a data breach involving SBI.",
+    "The RBI appointed Reeny Ajith as the new Executive Director to oversee financial market operations.",
+    "Wall Street concluded 2026 with its fourth consecutive year of gains despite a rocky finish."
   ],
   "stocksInNews": [
     {
-      "symbol": "SOUTHBANK",
+      "symbol": "SBIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/1 sources",
+      "articleIds": [
+        5
+      ]
+    },
+    {
+      "symbol": "TVSMOTOR",
       "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
+      "sources": "Mentioned by 1/1 sources",
       "articleIds": [
-        4
-      ]
-    },
-    {
-      "symbol": "CANBK",
-      "sentiment": "Positive",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        9
-      ]
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        13
-      ]
-    },
-    {
-      "symbol": "SBILIFE",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        13
-      ]
-    },
-    {
-      "symbol": "HDFCBANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        17
-      ]
-    },
-    {
-      "symbol": "ICICIBANK",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/6 sources",
-      "articleIds": [
-        17
+        7
       ]
     }
   ],
-  "summary": "Indian benchmark indices started 2027 on a muted note as Sensex fell nearly 100 points while Nifty settled below 25,300.\nPSU banks and oil & gas shares faced selling pressure, whereas auto and FMCG stocks offered support.\nKey banking stocks like Canara Bank and South Indian Bank posted positive business updates showing strong growth in deposits and advances.",
-  "updatedAt": "2027-01-01T14:32:51.110Z",
+  "summary": "SEBI has provided significant relief to foreign investors by easing disclosure norms, while India's forex reserves hit a new milestone. TVS Motor showcased strong December performance with surging EV sales. Meanwhile, regulatory reforms in insurance and leadership changes at the RBI highlight a busy start to the year.",
+  "updatedAt": "2027-01-01T15:02:48.929Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-01",
   "articleKeys": [
-    "king box office collection day 9 shah rukh khan film crosses rs 430 crore worldwide",
-    "fcnrb deposits drive bulk of 16688 billion rbi swap inflows ecb window open till jan 15",
-    "kerala woman conductor who stopped brakeless bus with a stone honoured",
-    "ipl franchises beyond cricket sports ministry calls key delhi meet on jan 13",
-    "south indian bank crosses rs 135 lakh crore in deposits gross advances reach rs 114 lakh crore",
-    "who is sunil kumar singh irs veteran takes charge as chairman of cbdt ahead of budget 2027",
-    "not ipl this time psl 2027 has a new scheduling problem",
-    "805 interest on floating rate savings bonds rbi keeps januaryjune 2027 rate unchanged",
-    "us treasury selloff drags india bonds to 2month low",
-    "canara bank q3 biz update global deposits cross rs 175 lakh crore advances surge 17",
-    "sensex today stock market live updates sensex nifty erase early losses as auto stocks gain businessline",
-    "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
-    "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
-    "stock market highlights sensex falls 95 points nifty ends below 25300 on 2027s 1st day adani ports sbi life drop up to 3 the economic times",
-    "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
-    "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
-    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market highlights sensex tumbles 636 pts nifty below 25100 hdfc icici bank top drags the economic times",
-    "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
-    "stock market open or closed tomorrow on 1st day of new year 2027 sensex nifty trading on or off livemint"
+    "irdai proposes product claim grievance redressal reforms",
+    "textile industry gets relief with extension of customs duty exemption for cotton",
+    "virginia to kansas five us states declare aidriven cyberattacks whats disrupted whose data is at risk",
+    "relief for foreign investors sebi lifts purchase freezes scraps additional disclosure norms for fpis",
+    "indias forex kitty jumps 156 bn to 70243 bn",
+    "sbi data breach maharashtra cyber police arrests 20yearold student telegram link under probe",
+    "who is reeny ajith rbis new executive director to oversee financial market operations",
+    "tvs motor total dispatches jump 27 to 610 lakh units in december ev sales surge 83",
+    "wall streets 2026 report card fourth straight year of gains but a rocky finish",
+    "irandu vaanam box office vishnu vishalmamitha baiju film nears rs 100 crore gross"
   ],
   "articles": [
     {
-      "title": "King Box Office Collection Day 9: Shah Rukh Khan Film Crosses Rs 430 Crore Worldwide",
+      "title": "IRDAI proposes product, claim, grievance redressal reforms",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/king-box-office-collection-day-9-shah-rukh-khan-film-crosses-rs-430-crore-worldwide-12538953#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:52:00 +0530"
+      "link": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
+      "publishedAt": "Fri, 01 Jan 2027 20:04:26 +0530"
     },
     {
-      "title": "FCNR(B) Deposits Drive Bulk Of $166.88 Billion RBI Swap Inflows; ECB Window Open Till Jan 15",
+      "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/fcnr-b-deposits-drive-bulk-of-166-88-billion-rbi-swap-inflows-ecb-window-open-till-jan-15-12538984#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:51:40 +0530"
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+      "publishedAt": "Fri, 01 Jan 2027 20:03:11 +0530"
     },
     {
-      "title": "Kerala Woman Conductor Who Stopped Brakeless Bus With A Stone Honoured",
+      "title": "Virginia To Kansas: Five US States Declare AI-Driven Cyberattacks; What’s Disrupted, Whose Data Is At Risk?",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/kerala-woman-conductor-who-stopped-brakeless-bus-with-a-stone-honoured-12538838#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:31:17 +0530"
+      "link": "https://www.ndtvprofit.com/world/virginia-to-kansas-five-us-states-declare-ai-driven-cyberattacks-what-s-disrupted-whose-data-is-at-risk-12539093#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:41:33 +0530"
     },
     {
-      "title": "IPL Franchises Beyond Cricket? Sports Ministry Calls Key Delhi Meet On Jan 13",
+      "title": "Relief For Foreign Investors: SEBI Lifts Purchase Freezes, Scraps Additional Disclosure Norms For FPIs",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/ipl-franchises-beyond-cricket-sports-ministry-calls-key-delhi-meet-on-jan-13-12538871#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:24:09 +0530"
+      "link": "https://www.ndtvprofit.com/markets/relief-for-foreign-investors-sebi-lifts-purchase-freezes-scraps-additional-disclosure-norms-for-fpis-12539139#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:39:34 +0530"
     },
     {
-      "title": "South Indian Bank Crosses Rs 1.35 Lakh Crore In Deposits, Gross Advances Reach Rs 1.14 Lakh Crore",
+      "title": "India's forex kitty jumps $1.56 bn to $702.43 bn",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/south-indian-bank-crosses-rs-1-35-lakh-crore-in-deposits-gross-advances-reach-rs-1-14-lakh-crore-12538629#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:11:50 +0530"
+      "link": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+      "publishedAt": "Fri, 01 Jan 2027 19:30:05 +0530"
     },
     {
-      "title": "Who Is Sunil Kumar Singh? IRS Veteran Takes Charge As Chairman Of CBDT Ahead Of Budget 2027",
+      "title": "SBI Data Breach: Maharashtra Cyber Police Arrests 20-Year-Old Student, Telegram Link Under Probe",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/who-is-sunil-kumar-singh-irs-veteran-takes-charge-as-chairman-of-cbdt-ahead-of-budget-2027-12538824#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:11:23 +0530"
+      "link": "https://www.ndtvprofit.com/india/sbi-data-breach-maharashtra-cyber-police-arrests-20-year-old-student-telegram-link-under-probe-12538990#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:23:29 +0530"
     },
     {
-      "title": "Not IPL This Time: PSL 2027 Has a New Scheduling Problem",
+      "title": "Who Is Reeny Ajith? RBI’s New Executive Director To Oversee Financial Market Operations",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/sports/not-ipl-this-time-psl-2027-has-a-new-scheduling-problem-12538818#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:10:09 +0530"
+      "link": "https://www.ndtvprofit.com/business/who-is-reeny-ajith-rbi-s-new-executive-director-to-oversee-financial-market-operations-12538795#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:19:13 +0530"
     },
     {
-      "title": "8.05% Interest On Floating Rate Savings Bonds: RBI Keeps January-June 2027 Rate Unchanged",
+      "title": "TVS Motor Total Dispatches Jump 27% To 6.10 Lakh Units In December, EV Sales Surge 83%",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/economy/8-05-interest-on-floating-rate-savings-bonds-rbi-keeps-january-june-2027-rate-unchanged-12538527#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 18:09:55 +0530"
+      "link": "https://www.ndtvprofit.com/business/tvs-motor-december-auto-sales-total-dispatches-jump-27-to-6-10-lakh-units-ev-sales-surge-83-12538936#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:16:47 +0530"
     },
     {
-      "title": "US Treasury selloff drags India bonds to 2-month low",
+      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
-      "publishedAt": "Fri, 01 Jan 2027 17:57:41 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
+      "publishedAt": "Fri, 01 Jan 2027 19:14:33 +0530"
     },
     {
-      "title": "Canara Bank Q3 Biz Update: Global Deposits Cross Rs 17.5 Lakh Crore, Advances Surge 17%",
+      "title": "Irandu Vaanam Box Office: Vishnu Vishal-Mamitha Baiju Film Nears Rs 100 Crore Gross",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/canara-bank-q3-biz-update-global-deposits-cross-rs-17-5-lakh-crore-advances-surge-17-12538762#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 17:56:33 +0530"
-    },
-    {
-      "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty erase early losses as auto stocks gain - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZW5WV1JSYjBtTnhReU1YZVJwOUFTQWlScHM2WEhuWEhIeTNRckp1VzRXU1pFZExfZFNMYmI2Y1pDUWNPeWlBc3BMUzJnbThxd01IeGxCU0UtZTZCWGVtamEydlB0d3dZaFJEWHBNQVJzVFFBX01iLVFNMS1HR2FxcjhIZWxHYml1SlRnN1QzQ3ItZ3FDamhpSl9fUTdWcGdyTkFHUkZxUWJBQ3hCUnpINFduSGtqUW5oTG9EeGFKdG1MeVo4TTc4?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 10:07:20 GMT"
-    },
-    {
-      "title": "Sensex Today | Stock Market Highlights: Sensex ends 100 pts lower, Nifty near 25,300; PSU banks, oil & gas drag; FMCG, auto gain - Moneycontrol.com",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQOUVsNDRlQUU3YmdLUHJ3YXZncnZwczlBOE1Id2p0NFBUM3I1VVJjNndXUk0zZm9qOW84SmF4U3ZKVG9Rc2htdnZPaVE5OXRVQTVCRHZITi1mZHN1VEI5ZVd1TGFpU3ZOQm9Jak9KcktBRkdxSUE2LUUxYkZibHpfRUprY0RXa1VNSksycTdkTF9qX0FxczhCT1Z3dFdGLXZ2a1RIVGxvVTZLQm5qaV83QV9hQW53bnk2UnFTMmdCbTMwanZtRXRMdWgxY2tQc3VFRENmYkRsSVVzVl9NejBRZ1lldmtDcHNBOTRUVDFxS1JucTVSUkpndjZ2eW1pTHFyM0phRFQ3MHFXMzRJbVNOdnBudU1HNUtpX3U2RGNBY1pBMVnSAagCQVVfeXFMT3c1RDNJclJERzdsTzFKQlBBY1puNkpPVGNOWUVBMUZnSlp3VDlXa0dJVDNjREE5dV8wX2V1bzZ6ZjE1QTJ2S0t2VGwwTDNJVFZvd0ROUjREcjc5bDhhZDQ3aFU4eWtFSkZ2bVd0Uy1waVVYdGRnU2c4VWl2ajNBNFpvVENVZGJvdG1lMFVkaGNJZDZ6ZjkzSlJ3T3ZQNzFEdC11ZHB2dzZQU0RyYzJwUTNhbGYtbU9TdGZ0OW54QjJWS0FmNDhvcDBrTUZHY2x2UnlwZEZxODhxZ3BTcmxBaWM3QURFMlc5V2t2V1YwYWNkWXlPdk9PbUxDQTJrTHZ2MGRlajhtcHgzMUpUWnZad1N5ZWNmUG1LYWNFUU9hTWJYbU5zZFRJRUw?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 10:20:43 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 01:20:17 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3% - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVU1lY1BVU3JPY2l2a3BNY1JlUWp6b3VSMDYzV0tGemZpcDlwQ3dvd0hOcDE2YzFGNHRPNUVJVEhuSGh3dXJWdTFwQXY4Zkg5ZTlfajZvelV3dTFzV2NPeVpwQWZkdlFvd3Z2YW5icUQyTVA4UU0xb3ZXT2VQNWl2aHdldm52YW9NaGlRWW1leTZ5Q0J4Nl9GYkxod3ZoWF9vc0pPb3dpbUR5MkpZNXZVNGtucGZLZlB4cjhhQ2pFc1htSGNtaTFrX2JvUm1wRHJHN0lBeDBEOUk5cEpVanZVaW9NOHB0OWt5VkwwSHE2ZGQ0QnE5RnVwSTFCUUdabkZYa3Vyb1FzbWRVZE4yZnfSAZMCQVVfeXFMT2x2a1JlRE5DUkVyMllYTDJjNmtRR2FfZzFJUUp2WEhQX1dFVmF0dU02ZE1mQ3poY1IxYlBDc3BCeXpRbzBiVmUtX3FuNE9pOHRZbHZIX0Q1MVI4TXY4S0doMGEwQkRvZTRjOVRBeGwzQi0wT19VeXlUSERhTzVCU3kzU2lmQjhaV2tFQUktZzdFV3RfRWh0RndIb29lZHlQMXRVVjlCX3o5VjVHek5NSk11RHhQT3NIZnVXTEhmNzF2QjJSbFZueE5mWmtSUy16ZUE5ZmlqaGdEUUxFYVdKRG5XdE9MNWI4ZUdwNkxqQmo3bVJlcTRJYlFFSFVaTkdJVEhMMENRclltNUJvT2syU0lUdlU?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 10:37:07 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZFFyRlRoTFR3c3o2N1NwYUdoQ0VSbTdiamdzT0VXNWxqRkUzeHdxYTNsVWVBUjRFZ0g1ck5NM0lUdktpM3huNTJVRndSdTRuRHJxSldfdVUtdEItMm12VmhLRFlBNHVhUmpOWUNGalZiTFJJM0VlN3JzaFFYRVoxekFxVUNSSWhhdi1XRjNBbFJfUktzZHhwcE56OEZfbVZNbElGZk9FVko3bWlsR1hESHlYTEl2UTdmMkZFMmhNMHlERm9hQmVSMVJyalJfVl8wYUFHeVQzZmoyMGJvcTBaZWJ3cVZrYUlXTlBHbDRYd0puQnJSTlA2WjNlaHU4UDNUZzRMTDBVb1pOVzDSAZACQVVfeXFMTkd5azU4VGUtcFJuamh0bzNnMGZzTmgyUU5seXJvVW9QZmVmSjNrWjBrWXBJdjF0T1hMbTFvZE1Sdlk0ZmNDd3NXWGtXWGhqQW5Vb0tzanhLQlVUZE9iaWh2OWtPUVBkMU55c0NDOVdjWUV2RExBS0dpal9CbVE0Q3huX1Q5dDNRd1VDRHJPTURjMVhTUmlqZ2hMSExnNG5WOEtzVW9KaDdpdDd5VHJ5T0p0UjlrNHc1VjVrS0xCRVlEaXFoaG9YNUlhVndSb3l0Z0hUcV82SFhtQTh0MzdoUGJtM3FOTXozclRlaVRONXFpWi01Tk96Xy16bXRZVTJ6OEltMkRjaHNGME16bWJpYV8?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaW1QOVZTYmZNR0w4aVUtYzRtWXp1Rm1qaUlQYmZvRFpDZmMyam1uWUVWeWRieGMxNnZXaC1JYW1ZeWllTmd2SHhFT2FFSWRPUXhLdU1DU2NNNW1PZ2V3TTY4MjFlWk9DVGQ4UFpyM3d2TWhvZWloT0o4dE1GNVk3Z1EtWGFHeUloTFZlbTVVV0trUzB6TmJidVZCa0hLdkd0bGgtMGhfZ1RwbTlRXzk2MHQyRGUyclZiNEk2TG1FcDhHblNjd1lvSktvaWltZUxjRk43NGotNV80ZlI2SDJiX3didXpVWk85VGRuU2loc0czTi1UcnNZakJR0gH_AUFVX3lxTE4yV19ORmxfRVpBQ2UtN19IY2tfZUhZQ1I5NUliX0JSYWdScFlVV2NYd0JkUFQ0TjJzaC1iZjlLMkxqQjJOaGV3SzkxUmdaMjBxSm9UejRkdm10X25VYjVoOE84dXR1dkllMTBxUExiWkJvT1BjN2QxcEFwOVZrTUN6WmdLcUcyUUlyWnlFTEJzTHVjeDlFcVdPRHpjSmlTSHhrbVhzZ2thQTgwTmFtZF9XLW1NZEdsMVNQeW44TUZRb2s0aWI3WlhrMnV3b2JMZlllbndhelNqQlRHRkgxNXhRbHdQWTJtVG52TnNQWl9RMEpXOXlCaFM5MUxZU203RQ?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 01:22:15 GMT"
-    },
-    {
-      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
-    },
-    {
-      "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags - The Economic Times",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeFoxXy1LOW1OdUd6TENCQzNfQVlNdUp6ZklONTY2THF1U1hyMVFEWlE4RHFaOFZUbExuMGZ4OVRQdVU0aE1BMlVOVWRpRS1xVGdMYkFDbURfN0gwMS1NaHBkcjg1STc0RjhJd1JlMVU4c0RTNG8wX0hhMGExNFZJZi00TGZnNEpnbVpfamVsQjNKeE56cmdLNURJSUNEMkprU0h4NGgyWWh2RnRNWlI4SGNJUjRwc2NPQmFDSGJITWNNNFhYTGFZaHh5VjlJMmFES2VwSGpEc01lUGpZNGhDNC1ENWx1ckZfUmxwVndCbFhGTzhsYVpJT1dNVlhHXzRkYTMwOEZIcklXUUhYWmh30gGUAkFVX3lxTE9kdXZWRlFENXNsN3J3cERsdEd4SFJEMXFlcmtXVjBmYWprVUtQTzNjVG1GbVZvV2VNSkczTXp5bjFJTnlIREM3QXkwVEJWb1F5MXhOOHIxS0UyUThQZlY1Skw0MUhKQnRVNlNHQjA2VkNqN2VFVUNncFAwbURmdGVfWlAtSHNmUWFSSF8tNTJNWkhzRnhYellnVlZTQ1NGRXZYVElWbXVENVlhUmFrc0tzRTZtdENKNDRlR1dYMjg4Uk15UjlHQko4bVdPZWdRd1dIYUJMaUtSd1NfWUR5cXhYMDVmSlp4czREY2I3Y2tiWlJVYmg4ZmY2WU1fS2VVRWdkWjd5YS1pdlZING1vZEszRFFTRQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:05:09 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnprZXAzREVJbUd1UEE0RWhqcGMtcU9JMjk2NE9oOFFnU2pRMHg1QTZMUU1iUkhjdU5CUVRMclcwNXR6N0RLU2drSzk1NW1SU2toVkNqdENBc201UnBYbzd4Y0hnb2dOemlwV0hCR092UFRPZnAtbjBpY1hyWEp3akhqaUsyYmVMUHlRai10VC1fRndFM0pYNHoyMmRycndsLVZleDdybjE1Q25WalVtQklXOTBNc0FLNVhVbUFnMnhaT2NJUHZF0gHOAUFVX3lxTE1ZRWh4czljek1JQm1RQkN4NlRYX0JwelBITmRvU09JTDV2NWRLRVYwWEFLRkk4TWlSdGVEU2hZMUw4VXFROG1JNVRRdWllRmVIZVp4UnpabWZRbC1aQ3VZZ3hnU1NabVh2RkdpZENKalFCVVNUWjVfdERWR2xnY3habTRmOHA4c3BBYkZKb0daNUVrXy13ZENma3JyRGFBRUpFQW5GaG5sRHZzOVZBRXZXaXI0VU9IMm9RT3Zsb2pwU3d1dnJQQlJzUjBueEdB?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 11:08:07 GMT"
-    },
-    {
-      "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off? - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMDIwNnRTLU9MU3lPdDNBU1VCeWloaGVZdGM1aGVoRWlSOWJzQVN4ZTBqdWl0Z1dHckF4OENVQWphR21rckFXOGxRNWF4NmZuejdtTmNDeDloR0J4cU5TVlhWRTRiSUlNQW4yZzRFc3h6WTYyZElxMGFIdUdONHlHZTVGakl2dDktSEo2N2pWcThXZ1B2M2hJbXhCenRSSVM0LTcwc1FsUVVYZUhrTXBwNEIzN282bG1EWXdkcU5mLXBaYXRha1d6czVkbnZlNzhGMUZpNE42bDYwQllSSE0wYzBUbUdqWTFkdkFPWl9ncE5ZdW9qUzU1QtIB_gFBVV95cUxQemdoV2VNandQNFc3WUtDUHdRZkVlR0tYUlVxRlQ0c0Y2emNmZlhFQWlkWXkzZllXdjVVUEdLRVl0YzlLVU1xRzRmMG03MnNXcjZoWTh3cmdqVURNMFZ4aG5FcVlQcnBTMGw1cjd5ckRvTGtBRXJtMFpXZUs3UlhHbFpTT0w5VGEtYVJ4WU0xcmNZQjVweU1EaVNhTXUtcENWNjUwY0lENDAtUFNLTHotTVkwTXNEb2ZoMkdJRUdDNWVKU2M1cDFOWlJLcldaWU90NHB5NmtfMGUxaldDNmF2Mk04M011OWZNdktTc3RORUo1dld1R0R4TDZtZzVEZw?oc=5",
-      "publishedAt": "Thu, 31 Dec 2026 11:55:39 GMT"
+      "link": "https://www.ndtvprofit.com/entertainment/irandu-vaanam-box-office-vishnu-vishal-mamitha-baiju-film-nears-rs-100-crore-gross-12539061#publisher=newsstand",
+      "publishedAt": "Fri, 01 Jan 2027 19:11:59 +0530"
     }
   ]
 }
