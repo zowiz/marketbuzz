@@ -1,22 +1,22 @@
 {
-  "headline": "Sensex and Nifty end lower on 2027's first trading day as PSU banks and oil & gas sectors drag",
+  "headline": "Last session: Sensex ends 100 points lower on 2027's first trading day; Nifty near 25,300",
   "marketStatus": {
-    "isClosed": false,
+    "isClosed": true,
     "isMuhuratTrading": false,
-    "message": "Market is open for trading today.",
-    "nextOpen": ""
+    "message": "Market is closed today because it is a weekend. It will reopen on Monday, 4 January.",
+    "nextOpen": "Monday, 4 January 2027"
   },
   "why": [
-    "Bearish sentiment dominated the first trading session of 2027",
-    "Selling pressure in PSU banks and the oil & gas sector weighed on the indices",
-    "Specific heavyweights like Adani Ports and SBI Life saw price drops of up to 3%",
-    "Regulatory penalties and convictions by RBI and SEBI affected specific banking and corporate entities"
+    "Sensex fell nearly 100 points and Nifty closed below 25,300 on the first trading session of 2027.",
+    "Losses in PSU banks, oil & gas sector stocks dragged the benchmark indices lower.",
+    "Shares of Adani Ports and SBI Life dropped by up to 3% during the session.",
+    "RBI imposed a Rs 66 lakh monetary penalty on Karnataka Bank for non-compliance with KYC norms."
   ],
   "whatHappening": [
-    "The Sensex closed approximately 95-100 points lower, while the Nifty ended below the 25,300 level",
-    "Adani Group announced a massive $100 billion investment plan for AI data centres, energy, and manufacturing",
-    "India's coal dispatches surged by 16.5% in December, with output exceeding 111 million tonnes",
-    "The RBI is strengthening its cyber defences by seeking high-level tech and AI leadership following recent bank attacks"
+    "FMCG and auto stocks managed to register gains despite overall market weakness on Friday.",
+    "Adani Group announced plans to invest $100 billion in AI data centres, energy, and manufacturing.",
+    "India's coal dispatches increased 16.5% as production crossed 111 MT in December.",
+    "RBI stepped up cyber defenses by seeking senior officers including CTO, CISO, and AI Chief following bank cyberattacks."
   ],
   "stocksInNews": [
     {
@@ -45,18 +45,42 @@
       ]
     },
     {
-      "symbol": "COALINDIA",
-      "sentiment": "Positive",
+      "symbol": "MARUTI",
+      "sentiment": "Negative",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        1
+        17
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        15
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        15
       ]
     }
   ],
-  "summary": "The Indian stock market began 2027 on a bearish note, with the Sensex and Nifty closing lower due to weakness in PSU banks and oil & gas sectors. While Adani Ports and SBI Life were among the top losers, the Adani Group made headlines with a $100 billion investment commitment. Regulatory actions remained a key focus as the RBI penalized Karnataka Bank and moved to bolster cyber security across the banking sector.",
-  "updatedAt": "2027-01-01T17:52:12.439Z",
+  "summary": "In the last session on January 1, Indian benchmark indices started 2027 on a muted note with Sensex slipping 95 points. Nifty closed near the 25,300 mark, weighed down by PSU banks, oil & gas, Adani Ports, and SBI Life. Markets are closed today for the weekend and will resume trading on Monday, 4 January.",
+  "updatedAt": "2027-01-01T18:32:16.102Z",
   "source": "zerodha-pulse",
-  "dateChecked": "2027-01-01",
+  "dateChecked": "2027-01-02",
   "articleKeys": [
     "happy new year from space nasa astronaut anil menon captures mumbai delhi at night",
     "indias coal dispatches jump 165 as output tops 111 mt in december what it means for power supply",
@@ -69,7 +93,7 @@
     "sebi convicts prakash ceramics prakash fotran softech common director for defualting penalty payments",
     "mohammed shami breaks silence on india snub questions gambhirs coaching and selection",
     "sensex today stock market live updates markets end first trading session of 2027 on bearish note businessline",
-    "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
+    "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
     "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
     "stock market highlights sensex falls 95 points nifty ends below 25300 on 2027s 1st day adani ports sbi life drop up to 3 the economic times",
     "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
@@ -147,10 +171,10 @@
       "publishedAt": "Fri, 01 Jan 2027 10:28:18 GMT"
     },
     {
-      "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues - Livemint",
+      "title": "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues - Livemint",
       "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5",
-      "publishedAt": "Fri, 01 Jan 2027 01:20:17 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaW1QOVZTYmZNR0w4aVUtYzRtWXp1Rm1qaUlQYmZvRFpDZmMyam1uWUVWeWRieGMxNnZXaC1JYW1ZeWllTmd2SHhFT2FFSWRPUXhLdU1DU2NNNW1PZ2V3TTY4MjFlWk9DVGQ4UFpyM3d2TWhvZWloT0o4dE1GNVk3Z1EtWGFHeUloTFZlbTVVV0trUzB6TmJidVZCa0hLdkd0bGgtMGhfZ1RwbTlRXzk2MHQyRGUyclZiNEk2TG1FcDhHblNjd1lvSktvaWltZUxjRk43NGotNV80ZlI2SDJiX3didXpVWk85VGRuU2loc0czTi1UcnNZakJR0gH_AUFVX3lxTE4yV19ORmxfRVpBQ2UtN19IY2tfZUhZQ1I5NUliX0JSYWdScFlVV2NYd0JkUFQ0TjJzaC1iZjlLMkxqQjJOaGV3SzkxUmdaMjBxSm9UejRkdm10X25VYjVoOE84dXR1dkllMTBxUExiWkJvT1BjN2QxcEFwOVZrTUN6WmdLcUcyUUlyWnlFTEJzTHVjeDlFcVdPRHpjSmlTSHhrbVhzZ2thQTgwTmFtZF9XLW1NZEdsMVNQeW44TUZRb2s0aWI3WlhrMnV3b2JMZlllbndhelNqQlRHRkgxNXhRbHdQWTJtVG52TnNQWl9RMEpXOXlCaFM5MUxZU203RQ?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 01:22:15 GMT"
     },
     {
       "title": "Sensex Today | Stock Market Highlights: Sensex ends 100 pts lower, Nifty near 25,300; PSU banks, oil & gas drag; FMCG, auto gain - Moneycontrol.com",
