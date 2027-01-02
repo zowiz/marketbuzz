@@ -1,24 +1,32 @@
 {
-  "headline": "On last trading day, Sensex fell 95 points as PSU banks and oil & gas stocks dragged.",
+  "headline": "On last trading day, Sensex fell around 100 points as Indian markets started 2027 on a bearish note.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 4 January.",
-    "nextOpen": "Monday, 4 January"
+    "nextOpen": "Monday, 4 January 2027"
   },
   "why": [
-    "PSU banks and oil & gas sectors dragged the market lower in the first session of 2027.",
-    "Shares of Adani Ports and SBI Life dropped by up to 3% on Friday.",
-    "The Sensex ended 95 points lower as bearish sentiment prevailed on the first day of the year.",
-    "Profit booking followed the strong 702-point gain seen on the final trading day of 2026."
+    "Indian markets started 2027 on a bearish note during the last trading session on January 1.",
+    "Pressure on PSU banks and oil & gas stocks along with declines in Adani Ports and SBI Life dragged indices down.",
+    "Rising geopolitical tensions from the US-Iran war disrupted flight operations in the region.",
+    "Telecom sector submitted demands regarding 5G, satellite internet, and levies ahead of Budget 2027."
   ],
   "whatHappening": [
-    "Air India is offering refunds for flights cancelled or diverted due to the West Asia crisis.",
-    "Cab fares in Bengaluru have been revised, affecting local commuters.",
-    "Binance Wallet suspended its crypto relay services after a security incident occurred.",
-    "IIM Mumbai is expected to open MBA registrations in January 2027 following CAT results."
+    "Sensex closed 95 to 100 points lower while Nifty ended near 25,300 on January 1.",
+    "Adani Ports and SBI Life shares dropped up to 3% during the last session.",
+    "IndiGo canceled 102 flights to and from the Middle East scheduled between January 2 and 3.",
+    "FMCG and auto stocks recorded gains despite broader market weakness."
   ],
   "stocksInNews": [
+    {
+      "symbol": "INDIGO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        6
+      ]
+    },
     {
       "symbol": "ADANIPORTS",
       "sentiment": "Negative",
@@ -34,23 +42,55 @@
       "articleIds": [
         13
       ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        19
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/7 sources",
+      "articleIds": [
+        19
+      ]
     }
   ],
-  "summary": "On the last trading day, the Indian market closed lower as the Sensex fell 95 points to start 2027. Heavyweights in the PSU bank and oil & gas sectors led the decline, while Adani Ports and SBI Life saw significant drops. Outside the market, Air India addressed flight disruptions caused by regional tensions in West Asia.",
-  "updatedAt": "2027-01-02T09:04:41.388Z",
+  "summary": "On the last trading day, Indian benchmarks started 2027 on a bearish note with the Sensex slipping around 100 points. Key laggards included Adani Ports, SBI Life, PSU banks, and oil & gas stocks, while FMCG and auto sectors bucked the trend. Meanwhile, geopolitical conflict led IndiGo to cancel over 100 Middle East flights.",
+  "updatedAt": "2027-01-02T10:02:04.296Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-02",
   "articleKeys": [
-    "eetha box office collection day 29 shraddha kapoorstarrer sees 60 growth nears rs 200 crore worldwide",
-    "air india shares list of flights diverted and cancelled due to west asia crisis to offer refund on cancellations",
-    "binance wallet suspends crypto relay services after security incident",
-    "bengaluru cab fares revised all you need to know",
-    "iim mumbai mba admissions 2027 january registration on cards aspirants await cat cutoff",
-    "harry potter season 1 episode 3 release date time recap episode guide and all you need to know",
-    "indianorigin nurse stabbed to death in canada",
-    "beyond the nifty 10 numbers that tell indias stock market story",
-    "loving each other is beautiful shah rukh khans 2027 message is all about bigger dreams hearts and wins",
-    "ik amitha the forgotten pioneer of the watch industry from karnataka",
+    "concurrent gainers 9 stocks that gain for 5 days in a row",
+    "planning a dubai holiday how iran war could affect your flights hotel bookings and travel insurance",
+    "iran war live updates us embassy in riyadh on fire indian national dies in dubai modi to chair cabinet meeting",
+    "did putin get cheek fillers new year appearance triggers speculation",
+    "next big thing is going to be coaches lalit modi predicts new ipl battle",
+    "budget 2027 what telecom companies want on 5g satellite internet and levies",
+    "iran war indigo cancels 102 flights to and from middle east between january 2 and 3",
+    "reality box office collection day 8 kiran abbavaram film records over 100 jump enters rs 50 crore club",
+    "peace and stability of region at risk pm modi urges for dialogue and diplomacy as usiran war escalates",
+    "suriyas upcoming film with jai bhim director tj gnanavel titled government doctor check first glimpse",
     "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
     "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
     "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
@@ -64,64 +104,64 @@
   ],
   "articles": [
     {
-      "title": "Eetha Box Office Collection Day 29: Shraddha Kapoor-Starrer Sees 60% Growth, Nears Rs 200 Crore Worldwide",
+      "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/eetha-box-office-collection-day-29-shraddha-kapoor-starrer-sees-60-growth-nears-rs-200-crore-worldwide-check-friday-earnings-12541402#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 13:57:57 +0530"
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/137244292.cms",
+      "publishedAt": "Sat, 02 Jan 2027 14:34:22 +0530"
     },
     {
-      "title": "Air India Shares List Of Flights Diverted And Cancelled Due To West Asia Crisis; To Offer Refund On Cancellations",
+      "title": "Planning A Dubai Holiday? How Iran War Could Affect Your Flights, Hotel Bookings And Travel Insurance",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/air-india-shares-list-of-flights-diverted-and-cancelled-due-to-west-asia-crisis-to-offer-refund-on-cancellations-12541321#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 13:37:06 +0530"
+      "link": "https://www.ndtvprofit.com/trending/planning-a-dubai-holiday-how-iran-war-could-affect-your-flights-hotel-bookings-and-travel-insurance-12541219#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:32:31 +0530"
     },
     {
-      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "title": "Iran War Live Updates: US Embassy In Riyadh On Fire; Indian National Dies In Dubai; Modi To Chair Cabinet Meeting",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
-      "publishedAt": "Sat, 02 Jan 2027 13:23:38 +0530"
+      "link": "https://www.ndtvprofit.com/world/iran-war-live-updates-us-strikes-iran-trump-warns-of-retaliation-against-energy-infrastructure-12540313#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:30:27 +0530"
     },
     {
-      "title": "Bengaluru Cab Fares Revised — All You Need To Know",
+      "title": "Did Putin Get Cheek Fillers? New Year Appearance Triggers Speculation",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/india/bengaluru-cab-fares-revised-all-you-need-to-know-12540889#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 13:12:35 +0530"
+      "link": "https://www.ndtvprofit.com/trending/did-putin-get-cheek-fillers-new-year-appearance-triggers-speculation-12541012#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:26:58 +0530"
     },
     {
-      "title": "IIM Mumbai MBA Admissions 2027: January Registration on Cards, Aspirants Await CAT Cutoff",
+      "title": "'Next Big Thing Is Going To Be Coaches': Lalit Modi Predicts New IPL Battle",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/education/iim-mumbai-mba-admissions-2027-january-registration-on-cards-aspirants-await-cat-cutoff-12541251#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 13:09:41 +0530"
+      "link": "https://www.ndtvprofit.com/sports/next-big-thing-is-going-to-be-coaches-lalit-modi-predicts-new-ipl-battle-12541505#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:23:45 +0530"
     },
     {
-      "title": "Harry Potter Season 1 Episode 3:  Release Date, Time, Recap, Episode Guide And All You Need To Know",
+      "title": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/harry-potter-season-1-episode-3-release-date-time-recap-episode-guide-and-where-to-watch-12541214#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 12:53:55 +0530"
+      "link": "https://www.ndtvprofit.com/business/budget-2027-what-telecom-companies-want-on-5g-satellite-internet-and-levies-12529006#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:22:47 +0530"
     },
     {
-      "title": "Indian-Origin Nurse Stabbed To Death In Canada",
+      "title": "Iran War: IndiGo cancels 102 flights to and from Middle East between January 2 and 3",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/indian-origin-nurse-stabbed-to-death-in-canada-12540771#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 12:52:57 +0530"
+      "link": "https://www.ndtvprofit.com/world/iran-war-indigo-cancels-102-flights-to-and-from-middle-east-between-january-2-and-3-12541479#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:19:07 +0530"
     },
     {
-      "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+      "title": "Reality Box Office Collection Day 8: Kiran Abbavaram Film Records Over 100% Jump, Enters Rs 50 Crore Club",
       "source": "Zerodha Pulse",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
-      "publishedAt": "Sat, 02 Jan 2027 12:47:52 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-8-kiran-abbavaram-film-records-over-100-jump-enters-rs-50-crore-club-check-friday-earnings-12541478#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:17:28 +0530"
     },
     {
-      "title": "'Loving Each Other Is Beautiful': Shah Rukh Khan's 2027 Message Is All About Bigger Dreams, Hearts And Wins",
+      "title": "'Peace And Stability Of Region At Risk': PM Modi Urges For Dialogue And Diplomacy As US-Iran War Escalates",
       "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/shah-rukh-khan-advocates-for-love-over-anything-else-in-new-year-s-post-amid-king-controversy-12540752#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 12:45:16 +0530"
+      "link": "https://www.ndtvprofit.com/india/peace-and-stability-of-region-at-risk-pm-modi-urges-for-dialogue-and-diplomacy-as-us-iran-war-escalates-12541475#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:16:12 +0530"
     },
     {
-      "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+      "title": "Suriya's Upcoming Film With 'Jai Bhim' Director TJ Gnanavel Titled 'Government Doctor' — Check First Glimpse",
       "source": "Zerodha Pulse",
-      "link": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece",
-      "publishedAt": "Sat, 02 Jan 2027 12:40:36 +0530"
+      "link": "https://www.ndtvprofit.com/entertainment/suriya-upcoming-film-with-jai-bhim-director-tj-gnanavel-titled-government-doctor-check-first-glimpse-12541197#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 14:08:51 +0530"
     },
     {
       "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
