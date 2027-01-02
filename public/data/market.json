@@ -1,5 +1,5 @@
 {
-  "headline": "On last trading day, Sensex dropped 95 points as Nifty closed below 25,300 to start 2027.",
+  "headline": "On last trading day, Sensex fell 95 points as markets started 2027 on a bearish note",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,16 +7,16 @@
     "nextOpen": "Monday, 4 January 2027"
   },
   "why": [
-    "Indian equities ended 2027's first trading session on a bearish note.",
-    "PSU banking and oil & gas stocks dragged down the benchmark indices.",
-    "Adani Ports and SBI Life experienced notable selling pressure, dropping up to 3%.",
-    "Gains in FMCG and auto stocks helped cap further downside in the market."
+    "Bearish start to the first trading session of 2027",
+    "Significant drops in stocks like Adani Ports and SBI Life",
+    "Sectoral drags from PSU banks and oil & gas companies",
+    "Gains in FMCG and auto sectors helped limit further losses"
   ],
   "whatHappening": [
-    "Sensex ended 95 to 100 points lower while Nifty closed near or below 25,300 on January 1.",
-    "Markets are closed today, January 2, for the weekend and will resume trading on Monday, January 4.",
-    "Gold remained steady at Rs 1.25 lakh and silver at Rs 1.51 lakh per kg.",
-    "Geopolitical tension escalated after Iran issued fresh warnings to the US and Israel."
+    "US-Iran conflict escalation leads to airspace closures and flight cancellations",
+    "Concerns over Brent crude prices and inflation due to Middle East unrest",
+    "Major airlines including IndiGo issue travel advisories for Middle East routes",
+    "Budget 2027 analysis highlights tax burdens on middle-income earners"
   ],
   "stocksInNews": [
     {
@@ -33,6 +33,22 @@
       "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        3
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        17
       ]
     },
     {
@@ -60,21 +76,21 @@
       ]
     }
   ],
-  "summary": "In the last trading session, Indian markets opened 2027 on a weak note with Sensex falling nearly 100 points and Nifty ending below 25,300. Losses in PSU banks, oil & gas, Adani Ports, and SBI Life pressured indices, though FMCG and auto gains provided support. The market is closed today for the weekend.",
-  "updatedAt": "2027-01-02T04:24:07.879Z",
+  "summary": "The Indian market started 2027 on a bearish note, with the Sensex falling nearly 100 points on January 1. Geopolitical tensions in the Middle East have triggered flight cancellations for carriers like IndiGo and Air India. Investors remain cautious as PSU banks and oil sectors drag the indices amid rising crude oil concerns.",
+  "updatedAt": "2027-01-02T05:04:21.541Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-02",
   "articleKeys": [
+    "usiran war what the renewed conflict means for brent crude petrol prices indian rupee and inflation",
+    "gurez legislator breaks down after avalanche kills over 70 makes an appeal",
+    "is dubai airport open uae partially closes airspace after iran attack flights delayed cancelled",
+    "middle east flights impacted air india indigo air india express issue travel advisory on cancelled flights",
+    "sahara star blames private organiser for new year party chaos says it had no role in ticket sales",
+    "mysaa box office collection day 1 rashmika mandanna starrer sees nearly rs 4crore opening",
+    "emirates suspends checkin for flights departing from dubai",
+    "what is the mother of all bombs inside the 10tonne weapon us dropped on iran",
+    "budget 2027 earning rs 2550 lakh you pay the most and get the least relief heres why",
     "anthropic apologises for sharing claude chat location data",
-    "we decide when it ends not you iran warns us israel after fresh strikes says all assets now targets",
-    "jetblue aircrafts nose gear collapses on landing in florida",
-    "jumanji open world box office collection day 2 dwayne johnsonstarrer gets new year boost jumps 308",
-    "buy gold now or wait what the latest iran strikes could mean for your wallet",
-    "gold rate today in maharashtra check 22k 24k 18k prices in mumbai pune nagpur other cities",
-    "gold rate today check citywise prices in telangana karnataka tamil nadu andhra pradesh kerala",
-    "gold and silver rates live on january 2 gold steady at rs 125 lakh silver at rs 151 lakh as markets shut for weekend check citywise 22k 24k 18k prices",
-    "ranveer singh aditya dhar to reunite after dhurandhar for a july 2027 film",
-    "gold rate today check 22k 24k 18k prices in hyderabad bengaluru chennai mumbai kochi other cities",
     "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
     "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
     "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
@@ -88,64 +104,64 @@
   ],
   "articles": [
     {
+      "title": "US-Iran War: What The Renewed Conflict Means For Brent Crude, Petrol Prices, Indian Rupee And Inflation",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/markets/us-iran-war-what-the-renewed-conflict-means-for-brent-crude-petrol-prices-indian-rupee-and-inflation-12540615#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:47:38 +0530"
+    },
+    {
+      "title": "Gurez Legislator Breaks Down After Avalanche Kills Over 70, Makes An Appeal",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/india/gurez-legislator-breaks-down-after-avalanche-kills-over-70-makes-an-appeal-12540465#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:44:12 +0530"
+    },
+    {
+      "title": "Is Dubai Airport Open?  UAE Partially Closes Airspace After Iran Attack, Flights Delayed, Cancelled",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/is-dubai-airport-open-uae-partially-closes-airspace-after-iran-attack-flights-delayed-cancelled-12540649#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:41:37 +0530"
+    },
+    {
+      "title": "Middle East Flights Impacted: Air India, IndiGo, Air India Express Issue Travel Advisory On Cancelled Flights",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/middle-east-flights-impacted-air-india-indigo-air-india-express-issue-travel-advisory-on-delayed-or-cancelled-flights-12540626#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:33:19 +0530"
+    },
+    {
+      "title": "Sahara Star Blames Private Organiser For New Year Party Chaos, Says It Had No Role In Ticket Sales",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/sahara-star-blames-private-organiser-for-new-year-party-chaos-says-it-had-no-role-in-ticket-sales-12540389#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:22:07 +0530"
+    },
+    {
+      "title": "Mysaa Box Office Collection Day 1: Rashmika Mandanna Starrer Sees Nearly Rs 4-Crore Opening",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/entertainment/mysaa-box-office-collection-day-1-rashmika-mandanna-starrer-sees-nearly-rs-4-crore-opening-12540336#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:15:17 +0530"
+    },
+    {
+      "title": "Emirates Suspends Check-In For Flights Departing From Dubai",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/world/emirates-suspends-check-in-for-flights-departing-from-dubai-12540583#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:12:58 +0530"
+    },
+    {
+      "title": "What Is The \"Mother Of All Bombs\"? Inside The 10-Tonne Weapon US Dropped On Iran",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/world/what-is-the-mother-of-all-bombs-inside-the-10-tonne-weapon-us-dropped-on-iran-12540566#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:04:07 +0530"
+    },
+    {
+      "title": "Budget 2027: Earning Rs 25-50 Lakh? You Pay The Most And Get The Least Relief; Here's Why",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/business/budget-2027-earning-rs-25-50-lakh-you-pay-the-most-and-get-the-least-relief-heres-why-12524356#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 09:00:58 +0530"
+    },
+    {
       "title": "Anthropic Apologises For Sharing Claude Chat, Location Data",
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/technology/anthropic-apologises-for-sharing-claude-chat-location-data-12540545#publisher=newsstand",
       "publishedAt": "Sat, 02 Jan 2027 08:56:24 +0530"
-    },
-    {
-      "title": "'We decide When It Ends, Not You': Iran Warns US, Israel After Fresh Strikes, Says All Assets Now Targets",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/we-decide-when-it-ends-not-you-iran-warns-us-israel-after-fresh-strikes-says-all-assets-now-targets-12540540#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:53:40 +0530"
-    },
-    {
-      "title": "JetBlue Aircraft's Nose Gear Collapses On Landing In Florida",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/world/jetblue-aircrafts-nose-gear-collapses-on-landing-in-florida-12540531#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:48:14 +0530"
-    },
-    {
-      "title": "Jumanji: Open World Box Office Collection Day 2: Dwayne Johnson-Starrer Gets New Year Boost, Jumps 30.8%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/jumanji-open-world-box-office-collection-day-2-dwayne-johnson-starrer-gets-new-year-boost-records-30-8-jump-check-friday-earnings-12540526#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:46:26 +0530"
-    },
-    {
-      "title": "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/personal-finance/buy-gold-now-or-wait-what-the-latest-iran-strikes-could-mean-for-your-wallet-12540516#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:44:29 +0530"
-    },
-    {
-      "title": "Gold Rate Today In Maharashtra: Check 22K, 24K, 18K Prices In Mumbai, Pune, Nagpur, Other Cities",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-january-2-check-22k-24k-18k-prices-in-mumbai-pune-nagpur-other-cities-12540229#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:37:11 +0530"
-    },
-    {
-      "title": "Gold Rate Today: Check City-Wise Prices In Telangana, Karnataka, Tamil Nadu, Andhra Pradesh, Kerala",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-january-2-check-prices-in-hyderabad-bengaluru-chennai-city-wise-rates-in-telangana-karnataka-tamil-nadu-andhra-pradesh-kerala-12540227#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:20:11 +0530"
-    },
-    {
-      "title": "Gold And Silver Rates Live On January 2: Gold Steady At Rs 1.25 Lakh, Silver At Rs 1.51 Lakh As Markets Shut For Weekend; Check City-wise 22K, 24K, 18K Prices",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-january-2-check-22k-24k-18k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-us-iran-12540454#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:18:21 +0530"
-    },
-    {
-      "title": "Ranveer Singh, Aditya Dhar To Reunite After Dhurandhar For A July 2027 Film",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/entertainment/ranveer-singh-aditya-dhar-to-reunite-after-dhurandhar-for-a-july-2027-film-12540430#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:07:23 +0530"
-    },
-    {
-      "title": "Gold Rate Today: Check 22K, 24K, 18K Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi, Other Cities",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/markets/gold-rate-today-january-2-check-22k-24k-18k-gold-prices-in-hyderabad-bengaluru-chennai-mumbai-kochi-and-other-indian-cities-12540224#publisher=newsstand",
-      "publishedAt": "Sat, 02 Jan 2027 08:06:13 +0530"
     },
     {
       "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
