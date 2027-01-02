@@ -1,28 +1,28 @@
 {
-  "headline": "Last session: Sensex falls nearly 100 points as Indian markets start 2027 on a bearish note",
+  "headline": "Last session: Sensex dropped 95 points as Indian markets started 2027 on a bearish note",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 4 January.",
-    "nextOpen": "Monday, 4 January 2027"
+    "nextOpen": "Monday, 4 January"
   },
   "why": [
-    "Indian equities started 2027 on a bearish note with the Sensex dropping around 95 to 100 points in the last trading session.",
-    "PSU banking and oil & gas sector stocks dragged the market lower on Friday.",
-    "Adani Ports and SBI Life witnessed selling pressure, dropping up to 3% during the session.",
-    "Geopolitical concerns mounted as QatarEnergy suspended port operations at its major LNG hub."
+    "Sensex ended 95 to 100 points lower on the first trading session of 2027.",
+    "Nifty closed below the 25,300 mark driven down by PSU banks, oil & gas sectors.",
+    "Adani Ports and SBI Life dragged the market, falling up to 3% in the session.",
+    "FMCG and auto stocks recorded gains, helping offset broader market losses."
   ],
   "whatHappening": [
-    "Nifty closed around the 25,300 mark on the first trading session of 2027.",
-    "FMCG and auto stocks bucked the weak market trend to record gains.",
-    "QatarEnergy halted port operations due to direct threats, raising global energy supply concerns.",
-    "Vikram Misri was named Additional NSA in Ajit Doval's team following the exit of the Foreign Secretary."
+    "Indian benchmark indices kicked off 2027 with modest losses on Friday, January 1.",
+    "On December 31, 2026, Sensex had rallied 702 points higher to cap off the year above 25,300.",
+    "QatarEnergy suspended all port operations at the world's biggest LNG hub due to threats.",
+    "Markets are closed today, Saturday, January 2, and will reopen on Monday, January 4."
   ],
   "stocksInNews": [
     {
       "symbol": "ADANIPORTS",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
@@ -30,38 +30,62 @@
     {
       "symbol": "SBILIFE",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         13
       ]
     },
     {
-      "symbol": "BSE",
+      "symbol": "HDFCBANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
-        19
-      ]
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
-      "articleIds": [
-        19
+        16
       ]
     },
     {
       "symbol": "ICICIBANK",
       "sentiment": "Negative",
-      "sources": "Mentioned by 1/7 sources",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        16
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
       "articleIds": [
         17
       ]
     }
   ],
-  "summary": "Indian stock markets are closed today for the weekend and will reopen on Monday, 4 January 2027.\nIn the last trading session on Friday, 1 January, the Sensex dropped nearly 100 points to open 2027 on a weak note.\nPSU banks, oil & gas, Adani Ports, and SBI Life led the losses, while FMCG and auto stocks registered gains.",
-  "updatedAt": "2027-01-02T11:53:45.980Z",
+  "summary": "On the last trading day, Indian benchmark indices started 2027 on a bearish note as Sensex fell around 95 points.\nDrags in PSU banks, oil & gas stocks pulled Nifty below 25,300 despite resilience in FMCG and auto counters.\nThe market is closed today for the weekend and will resume regular trading on Monday, 4 January.",
+  "updatedAt": "2027-01-02T12:32:36.675Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-02",
   "articleKeys": [
@@ -80,11 +104,11 @@
     "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
     "stock market highlights sensex falls 95 points nifty ends below 25300 on 2027s 1st day adani ports sbi life drop up to 3 the economic times",
     "sensex today stock market live updates markets end first trading session of 2027 on bearish note businessline",
-    "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
     "stock market today highlights markets close in red sensex plunges over 600 points nifty below 25080 the times of india",
     "stock market highlights sensex tumbles 636 pts nifty below 25100 hdfc icici bank top drags the economic times",
-    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
-    "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline"
+    "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline",
+    "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
+    "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline"
   ],
   "articles": [
     {
@@ -178,12 +202,6 @@
       "publishedAt": "Fri, 01 Jan 2027 10:28:18 GMT"
     },
     {
-      "title": "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZFFyRlRoTFR3c3o2N1NwYUdoQ0VSbTdiamdzT0VXNWxqRkUzeHdxYTNsVWVBUjRFZ0g1ck5NM0lUdktpM3huNTJVRndSdTRuRHJxSldfdVUtdEItMm12VmhLRFlBNHVhUmpOWUNGalZiTFJJM0VlN3JzaFFYRVoxekFxVUNSSWhhdi1XRjNBbFJfUktzZHhwcE56OEZfbVZNbElGZk9FVko3bWlsR1hESHlYTEl2UTdmMkZFMmhNMHlERm9hQmVSMVJyalJfVl8wYUFHeVQzZmoyMGJvcTBaZWJ3cVZrYUlXTlBHbDRYd0puQnJSTlA2WjNlaHU4UDNUZzRMTDBVb1pOVzDSAZACQVVfeXFMTkd5azU4VGUtcFJuamh0bzNnMGZzTmgyUU5seXJvVW9QZmVmSjNrWjBrWXBJdjF0T1hMbTFvZE1Sdlk0ZmNDd3NXWGtXWGhqQW5Vb0tzanhLQlVUZE9iaWh2OWtPUVBkMU55c0NDOVdjWUV2RExBS0dpal9CbVE0Q3huX1Q5dDNRd1VDRHJPTURjMVhTUmlqZ2hMSExnNG5WOEtzVW9KaDdpdDd5VHJ5T0p0UjlrNHc1VjVrS0xCRVlEaXFoaG9YNUlhVndSb3l0Z0hUcV82SFhtQTh0MzdoUGJtM3FOTXozclRlaVRONXFpWi01Tk96Xy16bXRZVTJ6OEltMkRjaHNGME16bWJpYV8?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
-    },
-    {
       "title": "Stock Market Today Highlights: Markets close in red; Sensex plunges over 600 points, Nifty below 25,080 - The Times of India",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQYVhkcmlTUWIzV0xUVHZmbXJzUXhhQTBKODNxNFN4ckNfWmRGYURkZVpNcXNPMUtRUHpGVExkOTdTYjlrUV9qaUhYTGZmLTloRFM5anBORnVKSVZ4UTJSazNZSFFWYzd2MWw0MWM5enQ3Vk5BVWVHNUxMaDZCeU1IMUdEcll4RnlrTGNqcXEzcHVEZzdEYmRRcS1QOGVEYnVTWTJDd3ozU0Q5UlhPV0JIWTBlVjdSUW1SQUhubXVEdjRjdXhxdU5ERHRDNTJ4cVdhR0s4MHJOVmpwVjlmUzRzRlVJWU0tUEVDVm1BcU1UaVZLb1RYVWZHZktHLVdBcWxucXNCczBsUld3a0FhUlF2Ny0teEQ5djV6TGRYemxScjg0N2JFcEx3WVJrTTI3b21EMnEycWpn0gG7AkFVX3lxTE5CZ3JKamg2V1VGVl9JeTlFUkVEZGRwbW5COHBMZmVQZmFkdTU2TVlFNWhYTjQ1ZnNaaFNoYzB2VXYyYVh2V2dDejN5bEY2a2d1SHlaeWxNdlk2N0d4NjM3SjQxSC1sQzY3N2NzNXRnd0RwbEZnRURMSXdkLUVjUkxRUWRHOXpaa043R1AzSG5Qb3ZjVGtraV8xVXduOEtNS2FPRDVBM2VhRnBqQnVqWVlUaTFSVW95SmktVlcweVBZdkRJN0tJaFVYSlQ5Rms2X1o5UnpEclFLUm9iWVVyZ01lZVI1cE9pOG15VThNb2pmdXRIR3UwNmJNa01uX0RfdnZBY2VrTEpsZk1RTU8tNEFpVGpyM29GWmNXaE5mNU4wN3o1WjdibXQ2OWZBZ25Teld3V0huUXZORWdzQQ?oc=5",
@@ -196,16 +214,22 @@
       "publishedAt": "Wed, 30 Dec 2026 10:05:09 GMT"
     },
     {
-      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
-      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
-    },
-    {
       "title": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzRvTTdYN2pTWVRFVlZkc1hJSzluVnBRblVYLTRmM3MwMkhTZHdsa1Z1RjQzVzg3S2Y0NklUNGJUZG9iakNibHJhd01YNGt2LVQyY1YyNV81eXI1bnFxLVZFSjdNcFBfQ2ZJRDZWdk9LdVZnWE1zNEtMVjNZVHk3b2t0a2lVWk56SlBXS1IzRElTSFBJY1RHUTBnNWZOdWoxYnNuNW9ia29ERWx0RXhhV0pLWjNZb0E4ejFWd21BaWd2NVlpYXJzUTVn0gHQAUFVX3lxTE01SnBmU3VVbDhla2JyYmRiNlhKYV9oR0k2c09vN21OUzNMU1c0REFWcnlhYUJnNUtEX2tOTTJFc2FYMU52V2pkUXRGa25OYW5PeVBNNnNQaERidktYNldmWDg4OF8xMXZHeDZFVXZCN01hRjF1SmE5VGk2azE1ZXBzMU1XbWNmYXBYLWNrVkc0NGR3a3V2ZHNRazNpcjhhSTJzU01QaTh4cXdQZ1lnVmR2N3dSNkJ2ZV9WWk9ZRW9TbmJrbHl2OExwN1VSZkFtMlE?oc=5",
       "publishedAt": "Wed, 30 Dec 2026 10:53:24 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSG53eUZ2anRJeVZGR243S20tTmlzZF9XWDlldnA5VTB1eEtsSkdyNG9wOEt6bVpRQ18yNUhycFlnTXg5eWZCUFlWdEdzX0Nna1BaUHZ1RVA2UzJaSy03cnVCMTI5Mmx3TDR0OGU3SkZYX3RDRDczNWp2RXg0RDVXaU5zcFRfazlKV0U5YkhRLTFldjBJb2FoWDlUcXA0WHNXQzlYS0tYdXpHaVlpVWNleVhQZHA1V29xZmFQUjd5QlZEWlNPclFubC04M0JOVVNfM2dUUzBqc3dueEdiMjZJMDFBWDZwUlpaLWFQVHFzUVc0c1A2OGtVVWRDYXpreGxfRTV0alhHZ01UX2Zwek5leFNzY1F0NFZHQS1r0gGgAkFVX3lxTFBIMHdMTzVjOWxxbGNQRkhXZDRQbzBUSkJ5REhNN3BJUjNDbi1hZUljSmhhakpveGJnbTY4ekZTOXgxdjZBRG1hMWZTQjZ2aFNZMzYxaml5WFREMkRvUk9lb2J4S1BzVlVYMmdSeHFGaTRlTVdqbzltYTI4RjFqTGNBWEItN0FRSjc1c2RlcUxmVE1seTNOdTQ0WW5RRzNHZnBfWnhGbWEzZVN3S0RoTHFiSW10ZUwxT1dPdUh3UVVfRTg0NVRPbmhQam1YQlNrSE5iaEdrQVRWV2RJR3V1NTZwZTJvQkh4NEpRdkFuOWdKZjBHSnBpOUJHUGxRc0JXbmY4RzVkckRudVF0NnJhMU4xVlZQVjZnbnVnWERfU3c2eg?oc=5",
+      "publishedAt": "Tue, 29 Dec 2026 10:14:55 GMT"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
     }
   ]
 }
