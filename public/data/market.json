@@ -1,22 +1,22 @@
 {
-  "headline": "Last session: Indian markets started 2027 on a bearish note as Sensex and Nifty ended lower",
+  "headline": "Last session: Sensex drops 95 points, Nifty ends below 25,300 on first trading day of 2027",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
     "message": "Market is closed today because it is a weekend. It will reopen on Monday, 4 January.",
-    "nextOpen": "Monday, 4 January"
+    "nextOpen": "Monday, 4 January 2027"
   },
   "why": [
-    "PSU banks and oil & gas sectors were the primary laggards in the first session of 2027",
-    "Specific heavyweights like Adani Ports and SBI Life saw declines of up to 3%",
-    "The Nifty failed to hold the 25,300 level on the first trading day of 2027",
-    "Market sentiment turned bearish as the Sensex fell 95 points despite gains in other sectors"
+    "On the last trading session, Indian markets opened 2027 on a bearish note with Sensex dropping nearly 100 points.",
+    "Nifty closed below the 25,300 mark due to weakness in PSU banking and oil & gas stocks.",
+    "Major losers including Adani Ports and SBI Life dropped up to 3% during the session.",
+    "FMCG and auto sectors provided some support against broader market drags."
   ],
   "whatHappening": [
-    "PNB reported an 11.16% growth in deposits, with global business crossing Rs 32.5 lakh crore",
-    "Indian real estate attracted a record $9.1 billion in investment throughout 2026",
-    "RBI's UDGAM 2.0 portal opened for centralised searches of unclaimed deposits across 40 banks",
-    "Gold and silver prices remained muted on the first trading day of the new year"
+    "Punjab National Bank reported an 11.16% growth in deposits as its global business crossed Rs 32.5 lakh crore.",
+    "Indian real estate sector attracted a record $9.1 billion investment in 2026, driven by residential bets in Q4.",
+    "RBI opened UDGAM 2.0 for centralized search of unclaimed money across 40 banks.",
+    "US and Israel launched fresh strikes against Iran, impacting global geopolitical sentiments."
   ],
   "stocksInNews": [
     {
@@ -24,7 +24,7 @@
       "sentiment": "Positive",
       "sources": "Mentioned by 1/5 sources",
       "articleIds": [
-        4
+        5
       ]
     },
     {
@@ -42,13 +42,30 @@
       "articleIds": [
         13
       ]
+    },
+    {
+      "symbol": "MARUTI",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/5 sources",
+      "articleIds": [
+        17
+      ]
     }
   ],
-  "summary": "Indian markets started 2027 on a bearish note as the Sensex fell 95 points and Nifty ended below 25,300. The decline was driven by weakness in PSU banks and oil & gas sectors, with Adani Ports and SBI Life dropping 3%. Meanwhile, PNB reported double-digit deposit growth and the real estate sector attracted record annual investments of $9.1 billion.",
-  "updatedAt": "2027-01-01T22:05:09.355Z",
+  "summary": "On the last trading day, Indian equity benchmark indices ended 2027's first session on a bearish note with Sensex falling 95 points.\nPSU banks and oil & gas stocks dragged Nifty below the 25,300 level, while Adani Ports and SBI Life saw declines of up to 3%.\nFMCG and auto stocks recorded gains despite overall muted market momentum.",
+  "updatedAt": "2027-01-02T01:30:02.179Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-02",
   "articleKeys": [
+    "us israel launch fresh strikes against iran",
     "tamil nadu sees marginal dip in pevc investment deals but emerging ventures attract funding",
     "indian real estate draws record 91 billion in 2026 residential bets more than double in q4",
     "rs 1498 crore invested without disclosures how fpi qsf closed sebi case for rs 2762 lakh",
@@ -58,19 +75,24 @@
     "gold and silver rates on jan 1 highlights gold silver prices muted on first trading day of 2027 check citywise 18k 24k 22k gold prices in mumbai delhi chennai and other cities",
     "elon musks 9532 billion yearend tally nearly matches walmarts market capheres what drove the 31 surge",
     "elon musks 9532 billion yearend net worth nearly matches walmarts market cap what drove the 31 surge",
-    "byd becomes brazils fourthlargest automaker as market share nearly doubles to 84",
     "sensex today stock market live updates markets end first trading session of 2027 on bearish note businessline",
     "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
     "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
     "stock market highlights sensex falls 95 points nifty ends below 25300 on 2027s 1st day adani ports sbi life drop up to 3 the economic times",
     "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
     "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline",
+    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint",
     "stock market highlights sensex settles 337 pts lower post cas nifty below 25250 maruti cipla drop 2 each the economic times",
     "stock market today highlights december 10 sensex tumbles 673 points nifty snaps 4day rally as feds hawkish stance weighs businessline",
-    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline",
-    "stock market today highlights sensex nifty end flat as fmcg it psu bank stocks weigh nifty closes at 25931 businessline"
+    "stock market today highlights december 9 sensex gains 105 points nifty ends above 25950 amid caution ahead of us fed decision businessline"
   ],
   "articles": [
+    {
+      "title": "US, Israel Launch Fresh Strikes Against Iran",
+      "source": "Zerodha Pulse",
+      "link": "https://www.ndtvprofit.com/world/us-israel-launch-fresh-strikes-against-iran-explosions-heard-around-the-country-12540174#publisher=newsstand",
+      "publishedAt": "Sat, 02 Jan 2027 05:21:07 +0530"
+    },
     {
       "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
       "source": "Zerodha Pulse",
@@ -126,12 +148,6 @@
       "publishedAt": "Fri, 01 Jan 2027 23:31:12 +0530"
     },
     {
-      "title": "BYD Becomes Brazil's Fourth-Largest Automaker As Market Share Nearly Doubles To 8.4%",
-      "source": "Zerodha Pulse",
-      "link": "https://www.ndtvprofit.com/business/byd-becomes-brazils-fourth-largest-automaker-as-market-share-nearly-doubles-to-8-4-12539784#publisher=newsstand",
-      "publishedAt": "Fri, 01 Jan 2027 23:29:36 +0530"
-    },
-    {
       "title": "Sensex today | Stock Market Live Updates: Markets end first trading session of 2027 on bearish note - BusinessLine",
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZW5WV1JSYjBtTnhReU1YZVJwOUFTQWlScHM2WEhuWEhIeTNRckp1VzRXU1pFZExfZFNMYmI2Y1pDUWNPeWlBc3BMUzJnbThxd01IeGxCU0UtZTZCWGVtamEydlB0d3dZaFJEWHBNQVJzVFFBX01iLVFNMS1HR2FxcjhIZWxHYml1SlRnN1QzQ3ItZ3FDamhpSl9fUTdWcGdyTkFHUkZxUWJBQ3hCUnpINFduSGtqUW5oTG9EeGFKdG1MeVo4TTc4?oc=5",
@@ -168,6 +184,12 @@
       "publishedAt": "Wed, 30 Dec 2026 10:53:24 GMT"
     },
     {
+      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
+    },
+    {
       "title": "Stock Market Highlights: Sensex settles 337 pts lower post CAS, Nifty below 25,250; Maruti, Cipla drop 2% each - The Economic Times",
       "source": "The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSG53eUZ2anRJeVZGR243S20tTmlzZF9XWDlldnA5VTB1eEtsSkdyNG9wOEt6bVpRQ18yNUhycFlnTXg5eWZCUFlWdEdzX0Nna1BaUHZ1RVA2UzJaSy03cnVCMTI5Mmx3TDR0OGU3SkZYX3RDRDczNWp2RXg0RDVXaU5zcFRfazlKV0U5YkhRLTFldjBJb2FoWDlUcXA0WHNXQzlYS0tYdXpHaVlpVWNleVhQZHA1V29xZmFQUjd5QlZEWlNPclFubC04M0JOVVNfM2dUUzBqc3dueEdiMjZJMDFBWDZwUlpaLWFQVHFzUVc0c1A2OGtVVWRDYXpreGxfRTV0alhHZ01UX2Zwek5leFNzY1F0NFZHQS1r0gGgAkFVX3lxTFBIMHdMTzVjOWxxbGNQRkhXZDRQbzBUSkJ5REhNN3BJUjNDbi1hZUljSmhhakpveGJnbTY4ekZTOXgxdjZBRG1hMWZTQjZ2aFNZMzYxaml5WFREMkRvUk9lb2J4S1BzVlVYMmdSeHFGaTRlTVdqbzltYTI4RjFqTGNBWEItN0FRSjc1c2RlcUxmVE1seTNOdTQ0WW5RRzNHZnBfWnhGbWEzZVN3S0RoTHFiSW10ZUwxT1dPdUh3UVVfRTg0NVRPbmhQam1YQlNrSE5iaEdrQVRWV2RJR3V1NTZwZTJvQkh4NEpRdkFuOWdKZjBHSnBpOUJHUGxRc0JXbmY4RzVkckRudVF0NnJhMU4xVlZQVjZnbnVnWERfU3c2eg?oc=5",
@@ -184,12 +206,6 @@
       "source": "BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmpnWHl3WVc1ZzdUNHZOVUxpMk1EOGR2TjBpLVdxMWxJWjM0bjRDWFQxUEFQWU9GMVU4Y202eFVJRGpxVVFkczZmekRHay1NLUhkZnJNU2p0RWRSTFpXa2E1bTJFMDVsenRBVDVqWXNJaG9EMmtDWjFPOW9OTFpTZDA1Y0VRQ0hpNjNYemZVaXpHY3lMNkZ3NkpJUkNKWUR5Ull1eDJMb2F5aVpTRmV3NEZXY3dBS0xKRXFRTXhaZndyQTDSAcoBQVVfeXFMT3lBUGZLcE4wMGQtcWFuaHR2TXh3VGE1N29DLWh3dF9YZGtrVVJObklTQVFNSXpvbmZVZ25YS3g1WDBDWlBFM1JkcE9KSnF5RWoxQ250aml6cEhjVTBLS1lYemR5eklyUVlZRnI5NHhZNnlDbHV5TEFjemlzbm93X2NEVlN4eGZJUWFtdnFlSkp2RUM1UUFhU3NrRVdWeW4xaHlBUl94QThjdU9CdUtEWkpzU3JsbXJRcEJRYm1sQzZNWWdHUnMtT1pHQQ?oc=5",
       "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931 - BusinessLine",
-      "source": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkFlMm5ob1ZYYVVoalYwV2hHUWtWSW9xRlFxY1VZZlVQVmFQVUI2M0Rxblo0cGRwMjVXLWI1ZE10d2E4UU5wMFhhd0V4NlFGRGVUV19XdG0zMXhqZWFENFA1bUk1MzVabnFRdDBJR1FUcmxQYnhMMldVa2RfX1BUVHNEWjRONkdoYnZGRUFJdXRCM0ZrNzBDZlpfRDBlNGRsMUJxYXhYRmNva2ZLNE5ZVUJjR1kyWmlzOVVtdDNSb21xZ0haTFpF0gHOAUFVX3lxTE0taWJyWnF6WFBQLUlFdTYzTG5WMF9oODVWS2N5Zms3RWdHcGcwMWg3emhId3IyMWJqNkFFMGRJYnhFYWtyY1VtU0lKdWRjb0FINmRRNDlyUEg4NUdwblRFa05yQkVMUmdzTHlfX01RdDJfNm9HRGpoNk5xaE5YWGhqVVFzLVEwTkFkbHFLMkhHdXhLdWJBWXlyZzk0S0hjcXVidHBJc3Z6UEstc3RkU0dpMWlDelB3bHg4bXhfZ3NTd1VMOEhqNWktMU9Ua2tB?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
     }
   ]
 }
