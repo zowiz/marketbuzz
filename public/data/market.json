@@ -1,5 +1,5 @@
 {
-  "headline": "Last session: Nifty 500 stocks saw weekly gains; market closed as Middle East tensions drive gold prices higher.",
+  "headline": "Last session: Sensex fell 95 points as Indian markets started 2027 on a bearish note amid global tensions.",
   "marketStatus": {
     "isClosed": true,
     "isMuhuratTrading": false,
@@ -7,20 +7,69 @@
     "nextOpen": "Monday, 4 January"
   },
   "why": [
-    "Escalation of Middle East conflict involving Iran and Israel",
-    "Nomura's bullish 2027 outlook for the IT sector",
-    "Double-digit weekly gains for select Nifty 500 stocks",
-    "Impact of geopolitical shocks on the Rupee and energy markets"
+    "Selling pressure in PSU banks and oil & gas sectors dragged the indices lower",
+    "Bearish sentiment prevailed on the first trading day of 2027",
+    "Significant drops in heavyweights like Adani Ports and SBI Life weighed on the Nifty",
+    "Geopolitical instability in the Middle East dampened investor appetite for risk"
   ],
   "whatHappening": [
-    "Gold prices hit Rs 1,24,960 as missile attacks rock the Middle East",
-    "Nomura projects up to 67% upside for top IT sector picks in 2027",
-    "An Indian national died in Dubai following regional missile strikes",
-    "The GI amendment Bill is under focus during trade talks with the EU"
+    "Gold prices surged to Rs 1,24,960 as US-Israel strikes on Iran occurred while markets were closed",
+    "Nomura analysts highlighted IT stocks as top picks for 2027 with potential upsides of up to 67%",
+    "The GI amendment Bill is under focus amid ongoing trade negotiations with the EU",
+    "Middle East conflict escalated with reports of missile attacks in Dubai and assassination attempts in Iran"
   ],
-  "stocksInNews": [],
-  "summary": "The Indian market is closed for the weekend following a week where select Nifty 500 stocks achieved double-digit gains. Geopolitical tensions in the Middle East are currently dominating headlines, driving gold prices to record levels. Despite these risks, brokerage Nomura has issued a highly positive outlook for the IT sector heading into 2027.",
-  "updatedAt": "2027-01-02T06:04:28.527Z",
+  "stocksInNews": [
+    {
+      "symbol": "ADANIPORTS",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        13
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        17
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "sentiment": "Negative",
+      "sources": "Mentioned by 1/6 sources",
+      "articleIds": [
+        18
+      ]
+    }
+  ],
+  "summary": "On the last trading day, the Sensex fell 95 points as Indian markets began 2027 on a bearish note led by declines in banking and energy stocks. Over the weekend, gold prices hit record highs as geopolitical tensions escalated following military strikes in the Middle East. Investors are now monitoring IT sector outlooks and trade policy developments for the upcoming week.",
+  "updatedAt": "2027-01-02T06:31:33.080Z",
   "source": "zerodha-pulse",
   "dateChecked": "2027-01-02",
   "articleKeys": [
@@ -33,7 +82,17 @@
     "energy markets in 2026 geopolitical shocks supply disruptions and the outlook for 2027",
     "israel attempts to assassinate irans supreme leader mojtaba khamenei says report",
     "athimanoharam box office collection day 9 mohanlal starrer sees 467 jump in earnings mints this amount",
-    "gold rate live on january 2 usisrael strikes on iran come with markets shut gold at rs 124960 silver at rs 150720"
+    "gold rate live on january 2 usisrael strikes on iran come with markets shut gold at rs 124960 silver at rs 150720",
+    "stock market today highlights december 31 sensex ends 702 pts higher nifty goes past 25300 on 2026s final trading day businessline",
+    "sensex today stock market highlights sensex ends 100 pts lower nifty near 25300 psu banks oil gas drag fmcg auto gain moneycontrolcom",
+    "stock market outlook today jan 1 sensex nifty predictiondjia sp nasdaq gift nifty cues livemint",
+    "stock market highlights sensex falls 95 points nifty ends below 25300 on 2027s 1st day adani ports sbi life drop up to 3 the economic times",
+    "sensex today stock market live updates markets end first trading session of 2027 on bearish note businessline",
+    "stock market outlook today dec 31 sensex nifty predictiondjia sp nasdaq gift nifty taiwan cues livemint",
+    "stock market highlights sensex ends 636 points lower nifty slips below 25100 metals consumer durables lea cnbc tv18",
+    "stock market highlights sensex tumbles 636 pts nifty below 25100 hdfc icici bank top drags the economic times",
+    "stock market today live december 30 sensex ends 635 pts down at 81546 nifty closes at 25078 bse shriram finance lose most businessline",
+    "stock market outlook today dec 30 sensex nifty predictiondjia sp nasdaq gift nifty kospi nikkei taiwan cues livemint"
   ],
   "articles": [
     {
@@ -95,6 +154,66 @@
       "source": "Zerodha Pulse",
       "link": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-january-2-check-22k-24k-18k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-us-iran-12540454#publisher=newsstand",
       "publishedAt": "Sat, 02 Jan 2027 10:05:04 +0530"
+    },
+    {
+      "title": "Stock Market Today Highlights, December 31: Sensex ends 702 pts higher, Nifty goes past 25,300 on 2026's final trading day - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnprZXAzREVJbUd1UEE0RWhqcGMtcU9JMjk2NE9oOFFnU2pRMHg1QTZMUU1iUkhjdU5CUVRMclcwNXR6N0RLU2drSzk1NW1SU2toVkNqdENBc201UnBYbzd4Y0hnb2dOemlwV0hCR092UFRPZnAtbjBpY1hyWEp3akhqaUsyYmVMUHlRai10VC1fRndFM0pYNHoyMmRycndsLVZleDdybjE1Q25WalVtQklXOTBNc0FLNVhVbUFnMnhaT2NJUHZF0gHOAUFVX3lxTE1ZRWh4czljek1JQm1RQkN4NlRYX0JwelBITmRvU09JTDV2NWRLRVYwWEFLRkk4TWlSdGVEU2hZMUw4VXFROG1JNVRRdWllRmVIZVp4UnpabWZRbC1aQ3VZZ3hnU1NabVh2RkdpZENKalFCVVNUWjVfdERWR2xnY3habTRmOHA4c3BBYkZKb0daNUVrXy13ZENma3JyRGFBRUpFQW5GaG5sRHZzOVZBRXZXaXI0VU9IMm9RT3Zsb2pwU3d1dnJQQlJzUjBueEdB?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 11:08:07 GMT"
+    },
+    {
+      "title": "Sensex Today | Stock Market Highlights: Sensex ends 100 pts lower, Nifty near 25,300; PSU banks, oil & gas drag; FMCG, auto gain - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQOUVsNDRlQUU3YmdLUHJ3YXZncnZwczlBOE1Id2p0NFBUM3I1VVJjNndXUk0zZm9qOW84SmF4U3ZKVG9Rc2htdnZPaVE5OXRVQTVCRHZITi1mZHN1VEI5ZVd1TGFpU3ZOQm9Jak9KcktBRkdxSUE2LUUxYkZibHpfRUprY0RXa1VNSksycTdkTF9qX0FxczhCT1Z3dFdGLXZ2a1RIVGxvVTZLQm5qaV83QV9hQW53bnk2UnFTMmdCbTMwanZtRXRMdWgxY2tQc3VFRENmYkRsSVVzVl9NejBRZ1lldmtDcHNBOTRUVDFxS1JucTVSUkpndjZ2eW1pTHFyM0phRFQ3MHFXMzRJbVNOdnBudU1HNUtpX3U2RGNBY1pBMVnSAagCQVVfeXFMT3c1RDNJclJERzdsTzFKQlBBY1puNkpPVGNOWUVBMUZnSlp3VDlXa0dJVDNjREE5dV8wX2V1bzZ6ZjE1QTJ2S0t2VGwwTDNJVFZvd0ROUjREcjc5bDhhZDQ3aFU4eWtFSkZ2bVd0Uy1waVVYdGRnU2c4VWl2ajNBNFpvVENVZGJvdG1lMFVkaGNJZDZ6ZjkzSlJ3T3ZQNzFEdC11ZHB2dzZQU0RyYzJwUTNhbGYtbU9TdGZ0OW54QjJWS0FmNDhvcDBrTUZHY2x2UnlwZEZxODhxZ3BTcmxBaWM3QURFMlc5V2t2V1YwYWNkWXlPdk9PbUxDQTJrTHZ2MGRlajhtcHgzMUpUWnZad1N5ZWNmUG1LYWNFUU9hTWJYbU5zZFRJRUw?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 10:20:43 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 01:20:17 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex falls 95 points, Nifty ends below 25,300 on 2027's 1st day; Adani Ports, SBI Life drop up to 3% - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVU1lY1BVU3JPY2l2a3BNY1JlUWp6b3VSMDYzV0tGemZpcDlwQ3dvd0hOcDE2YzFGNHRPNUVJVEhuSGh3dXJWdTFwQXY4Zkg5ZTlfajZvelV3dTFzV2NPeVpwQWZkdlFvd3Z2YW5icUQyTVA4UU0xb3ZXT2VQNWl2aHdldm52YW9NaGlRWW1leTZ5Q0J4Nl9GYkxod3ZoWF9vc0pPb3dpbUR5MkpZNXZVNGtucGZLZlB4cjhhQ2pFc1htSGNtaTFrX2JvUm1wRHJHN0lBeDBEOUk5cEpVanZVaW9NOHB0OWt5VkwwSHE2ZGQ0QnE5RnVwSTFCUUdabkZYa3Vyb1FzbWRVZE4yZnfSAZMCQVVfeXFMT2x2a1JlRE5DUkVyMllYTDJjNmtRR2FfZzFJUUp2WEhQX1dFVmF0dU02ZE1mQ3poY1IxYlBDc3BCeXpRbzBiVmUtX3FuNE9pOHRZbHZIX0Q1MVI4TXY4S0doMGEwQkRvZTRjOVRBeGwzQi0wT19VeXlUSERhTzVCU3kzU2lmQjhaV2tFQUktZzdFV3RfRWh0RndIb29lZHlQMXRVVjlCX3o5VjVHek5NSk11RHhQT3NIZnVXTEhmNzF2QjJSbFZueE5mWmtSUy16ZUE5ZmlqaGdEUUxFYVdKRG5XdE9MNWI4ZUdwNkxqQmo3bVJlcTRJYlFFSFVaTkdJVEhMMENRclltNUJvT2syU0lUdlU?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 10:37:07 GMT"
+    },
+    {
+      "title": "Sensex today | Stock Market Live Updates: Markets end first trading session of 2027 on bearish note - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZW5WV1JSYjBtTnhReU1YZVJwOUFTQWlScHM2WEhuWEhIeTNRckp1VzRXU1pFZExfZFNMYmI2Y1pDUWNPeWlBc3BMUzJnbThxd01IeGxCU0UtZTZCWGVtamEydlB0d3dZaFJEWHBNQVJzVFFBX01iLVFNMS1HR2FxcjhIZWxHYml1SlRnN1QzQ3ItZ3FDamhpSl9fUTdWcGdyTkFHUkZxUWJBQ3hCUnpINFduSGtqUW5oTG9EeGFKdG1MeVo4TTc4?oc=5",
+      "publishedAt": "Fri, 01 Jan 2027 10:28:18 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaW1QOVZTYmZNR0w4aVUtYzRtWXp1Rm1qaUlQYmZvRFpDZmMyam1uWUVWeWRieGMxNnZXaC1JYW1ZeWllTmd2SHhFT2FFSWRPUXhLdU1DU2NNNW1PZ2V3TTY4MjFlWk9DVGQ4UFpyM3d2TWhvZWloT0o4dE1GNVk3Z1EtWGFHeUloTFZlbTVVV0trUzB6TmJidVZCa0hLdkd0bGgtMGhfZ1RwbTlRXzk2MHQyRGUyclZiNEk2TG1FcDhHblNjd1lvSktvaWltZUxjRk43NGotNV80ZlI2SDJiX3didXpVWk85VGRuU2loc0czTi1UcnNZakJR0gH_AUFVX3lxTE4yV19ORmxfRVpBQ2UtN19IY2tfZUhZQ1I5NUliX0JSYWdScFlVV2NYd0JkUFQ0TjJzaC1iZjlLMkxqQjJOaGV3SzkxUmdaMjBxSm9UejRkdm10X25VYjVoOE84dXR1dkllMTBxUExiWkJvT1BjN2QxcEFwOVZrTUN6WmdLcUcyUUlyWnlFTEJzTHVjeDlFcVdPRHpjSmlTSHhrbVhzZ2thQTgwTmFtZF9XLW1NZEdsMVNQeW44TUZRb2s0aWI3WlhrMnV3b2JMZlllbndhelNqQlRHRkgxNXhRbHdQWTJtVG52TnNQWl9RMEpXOXlCaFM5MUxZU203RQ?oc=5",
+      "publishedAt": "Thu, 31 Dec 2026 01:22:15 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex ends 636 points lower, Nifty slips below 25,100; metals, consumer durables lea - CNBC TV18",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZFFyRlRoTFR3c3o2N1NwYUdoQ0VSbTdiamdzT0VXNWxqRkUzeHdxYTNsVWVBUjRFZ0g1ck5NM0lUdktpM3huNTJVRndSdTRuRHJxSldfdVUtdEItMm12VmhLRFlBNHVhUmpOWUNGalZiTFJJM0VlN3JzaFFYRVoxekFxVUNSSWhhdi1XRjNBbFJfUktzZHhwcE56OEZfbVZNbElGZk9FVko3bWlsR1hESHlYTEl2UTdmMkZFMmhNMHlERm9hQmVSMVJyalJfVl8wYUFHeVQzZmoyMGJvcTBaZWJ3cVZrYUlXTlBHbDRYd0puQnJSTlA2WjNlaHU4UDNUZzRMTDBVb1pOVzDSAZACQVVfeXFMTkd5azU4VGUtcFJuamh0bzNnMGZzTmgyUU5seXJvVW9QZmVmSjNrWjBrWXBJdjF0T1hMbTFvZE1Sdlk0ZmNDd3NXWGtXWGhqQW5Vb0tzanhLQlVUZE9iaWh2OWtPUVBkMU55c0NDOVdjWUV2RExBS0dpal9CbVE0Q3huX1Q5dDNRd1VDRHJPTURjMVhTUmlqZ2hMSExnNG5WOEtzVW9KaDdpdDd5VHJ5T0p0UjlrNHc1VjVrS0xCRVlEaXFoaG9YNUlhVndSb3l0Z0hUcV82SFhtQTh0MzdoUGJtM3FOTXozclRlaVRONXFpWi01Tk96Xy16bXRZVTJ6OEltMkRjaHNGME16bWJpYV8?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 10:24:57 GMT"
+    },
+    {
+      "title": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags - The Economic Times",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeFoxXy1LOW1OdUd6TENCQzNfQVlNdUp6ZklONTY2THF1U1hyMVFEWlE4RHFaOFZUbExuMGZ4OVRQdVU0aE1BMlVOVWRpRS1xVGdMYkFDbURfN0gwMS1NaHBkcjg1STc0RjhJd1JlMVU4c0RTNG8wX0hhMGExNFZJZi00TGZnNEpnbVpfamVsQjNKeE56cmdLNURJSUNEMkprU0h4NGgyWWh2RnRNWlI4SGNJUjRwc2NPQmFDSGJITWNNNFhYTGFZaHh5VjlJMmFES2VwSGpEc01lUGpZNGhDNC1ENWx1ckZfUmxwVndCbFhGTzhsYVpJT1dNVlhHXzRkYTMwOEZIcklXUUhYWmh30gGUAkFVX3lxTE9kdXZWRlFENXNsN3J3cERsdEd4SFJEMXFlcmtXVjBmYWprVUtQTzNjVG1GbVZvV2VNSkczTXp5bjFJTnlIREM3QXkwVEJWb1F5MXhOOHIxS0UyUThQZlY1Skw0MUhKQnRVNlNHQjA2VkNqN2VFVUNncFAwbURmdGVfWlAtSHNmUWFSSF8tNTJNWkhzRnhYellnVlZTQ1NGRXZYVElWbXVENVlhUmFrc0tzRTZtdENKNDRlR1dYMjg4Uk15UjlHQko4bVdPZWdRd1dIYUJMaUtSd1NfWUR5cXhYMDVmSlp4czREY2I3Y2tiWlJVYmg4ZmY2WU1fS2VVRWdkWjd5YS1pdlZING1vZEszRFFTRQ?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 10:05:09 GMT"
+    },
+    {
+      "title": "Stock Market Today Live, December 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most - BusinessLine",
+      "source": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzRvTTdYN2pTWVRFVlZkc1hJSzluVnBRblVYLTRmM3MwMkhTZHdsa1Z1RjQzVzg3S2Y0NklUNGJUZG9iakNibHJhd01YNGt2LVQyY1YyNV81eXI1bnFxLVZFSjdNcFBfQ2ZJRDZWdk9LdVZnWE1zNEtMVjNZVHk3b2t0a2lVWk56SlBXS1IzRElTSFBJY1RHUTBnNWZOdWoxYnNuNW9ia29ERWx0RXhhV0pLWjNZb0E4ejFWd21BaWd2NVlpYXJzUTVn0gHQAUFVX3lxTE01SnBmU3VVbDhla2JyYmRiNlhKYV9oR0k2c09vN21OUzNMU1c0REFWcnlhYUJnNUtEX2tOTTJFc2FYMU52V2pkUXRGa25OYW5PeVBNNnNQaERidktYNldmWDg4OF8xMXZHeDZFVXZCN01hRjF1SmE5VGk2azE1ZXBzMU1XbWNmYXBYLWNrVkc0NGR3a3V2ZHNRazNpcjhhSTJzU01QaTh4cXdQZ1lnVmR2N3dSNkJ2ZV9WWk9ZRW9TbmJrbHl2OExwN1VSZkFtMlE?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 10:53:24 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5",
+      "publishedAt": "Wed, 30 Dec 2026 01:18:34 GMT"
     }
   ]
 }
